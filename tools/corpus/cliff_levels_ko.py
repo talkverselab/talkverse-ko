@@ -16,7 +16,7 @@ from rd_ko import to_rd
 
 VERB = ('VV', 'VA', 'VX', 'VCP', 'VCN', 'XSV', 'XSA')
 DROP = ('SF', 'SP', 'SS', 'SSO', 'SSC', 'SE', 'SO', 'SW', 'SN', 'SL', 'SH', 'SB', 'W_URL', 'W_EMAIL', 'W_HASHTAG', 'W_MENTION', 'W_SERIAL', 'W_EMOJI', 'UN')
-NAMES = ['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4']
+NAMES = ['L0A', 'L0B', 'L1', 'L2', 'L3', '학습범위 밖']
 
 MINW = 5  # 이 회차 수보다 적게 나온 말은 뺀다(한 작품에 몰린 이름·오타)
 full = list(csv.DictReader(open(sys.argv[1], encoding='utf-8')))
@@ -49,8 +49,8 @@ g1 = ends(0, [55, 60, 70, 80]); l0 = g1[1]
 g2 = ends(l0, [55, 60, 70, 80]); l1 = g2[0]
 g3 = ends(l1, [55, 60, 70, 80])
 g4 = ends(g3[1], [55, 60, 70, 80])  # L0·L1·L2 를 뺀 나머지로 다시 끊기
-# 확정(사용자 12-01): L2 = L0·L1 뺀 나머지의 60% 직전, L3 = L0·L1·L2 뺀 나머지의 60% 직전, 그 뒤 표 끝(LIMIT)까지 전부 L4
-E = [g1[0], g1[1], l1, g3[1], g4[1], LIMIT]
+# 확정(사용자 12-01 「2503에서 끊어」): L2 = L0·L1 뺀 나머지의 60% 직전, L3 = L0·L1·L2 뺀 나머지의 55% 직전, 그 뒤는 지우지 않고 「학습범위 밖」
+E = [g1[0], g1[1], l1, g3[1], g4[0], LIMIT]
 rank = {w[0]: i + 1 for i, w in enumerate(words)}
 
 kiwi = Kiwi()
@@ -99,6 +99,13 @@ for e in eps:
 byreg = {}
 for r in ('R0', 'R1', 'R2', 'R3'):
     byreg[r] = {'n': sum(e['region'] == r for e in eps), 'known': [cover(x, lambda e, r=r: e['region'] == r) for x in E]}
+EX = json.load(open(os.path.join(ROOT, 'data/corpus/cliff_exclude_ko.json'), encoding='utf-8'))
+why = {k: r for r, ws in EX.items() if not r.startswith('_') for k in ws}
+def reason(w): return why.get(f'{w[0]}/{w[1]}') or why.get(w[0]) or ''
+rem_why = {k: r for r, ws in EX['_removed'].items() for k in ws}
+th = keep[E[4] - 1]['freq']
+removed = [[r['word'], rem_why.get(r['word'], '사람 이름' if r['pos'] == 'NNP' else '5회차 미만에만 나옴'), int(r['freq'])] for r in full
+           if (r['pos'] == 'NNP' or int(r['works']) < MINW) and int(r['freq']) >= int(th)]
 vocab = {x['word']: x.get('gloss_en') or '' for x in json.load(open(os.path.join(ROOT, 'assets/seed/vocab.json'), encoding='utf-8'))}
 WU = None
 if len(sys.argv) > 3 and sys.argv[3].endswith('.csv'):  # 낱말 단위 표(조사·어미를 세지 않음) — 견줄 값
@@ -121,9 +128,14 @@ res = {'ends': dict(zip(NAMES, E)), 'types': len(words), 'tokens': tot, 'dropped
        'g4': rows(['L3', 'L4', 'L5', 'L6', '그 밖'], g4 + [OUT], g3[1], g3[1]),
        'cuts': {'g1': g1, 'g2': g2, 'g3': g3, 'g4': g4}, 'byreg': byreg, 'place': place,
        'curve': [round(c, 3) for c in tcum], 'limit': LIMIT, 'limit_cum': round(cum[LIMIT - 1], 2),
-       'words': [[w[0], w[1], to_rd(w[0]), vocab.get(w[0], '')] for w in words[:LIMIT]]}
+       'words': [[w[0], w[1], to_rd(w[0]), vocab.get(w[0], ''), reason(w)] for w in words[:LIMIT]], 'removed': removed}
 json.dump(res, open(sys.argv[2], 'w', encoding='utf-8'), ensure_ascii=False)
 print(res['ends'], len(words), DROPPED)
+from collections import Counter as _C
+prev = 0
+for nme, e in zip(NAMES[:5], E[:5]):
+    c = _C(reason(w) for w in words[prev:e] if reason(w)); print(nme, e - prev, '제외', sum(c.values()), dict(c)); prev = e
+miss = [k for k in why if not any(k in (w[0], f'{w[0]}/{w[1]}') for w in words[:E[4]])]; print('표에 없는 제외 낱말', miss)
 for o in merged: print(o)
 print(byreg)
 from collections import Counter
