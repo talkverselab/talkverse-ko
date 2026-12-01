@@ -1,9 +1,9 @@
 import json, html, sys
 S = sys.argv[1]
 d = json.load(open(S + '/ko_cliff.json', encoding='utf-8'))
-C = {'L0A': 'c0', 'L0B': 'c1', 'L1': 'c2', 'L2': 'c3', 'L3': 'c5', 'L4': 'c6', 'L5': 'c7', 'L4 밖': 'c4', '그 밖': 'c4'}
+C = {'L0A': 'c0', 'L0B': 'c1', 'L1': 'c2', 'L2': 'c3', 'L3': 'c5', 'L4': 'c6', 'L5': 'c7', 'L6': 'c8', 'L4 밖': 'c4', '그 밖': 'c4'}
 n = lambda x: f'{x:,}'
-cum = d['curve']; E = d['ends']; NE = len(d['episodes'] if isinstance(d['episodes'], list) else []) or d['episodes']
+cum = d['curve']; E = d['ends']; LIM = d['limit']; LT = [x for x in range(500, LIM + 1, 500 if LIM <= 3000 else 1000)]; NE = len(d['episodes'] if isinstance(d['episodes'], list) else []) or d['episodes']
 
 def chart(start, xmax, cuts, names, rebased, ticks):
     W, H, l, r, t, b = 720, 318, 44, 14, 40, 30
@@ -42,15 +42,18 @@ def table(heads, rows):
 rg = lambda o: f"{n(o['from'])}~{n(o['to'])}위"
 M = d['merged']
 bars = '<div class="bars"><span class="lab">낱말 수</span><div class="bar">' + ''.join(f'<span class="{C[o["level"]]}" style="flex:{o["words"]}" title="{o["level"]} {n(o["words"])}개"></span>' for o in M[:6]) + '</div><span class="lab">덮는 몫</span><div class="bar">' + ''.join(f'<span class="{C[o["level"]]}" style="flex:{o["share"]}" title="{o["level"]} {o["share"]:.1f}%p"><b>{o["level"] if o["share"]>4 else ""}</b></span>' for o in M[:6]) + '</div></div>'
-t_m = table(['구간', '빈도 순위', '낱말 수', '3,000어 안 누적', '전체 대사 누적', '낱말 100개당 %p', f'|지금 회화 {NE}편에서 아는 낱말(누적)', '통째로 읽히는 줄(누적)', '|회화에 나온 구간 낱말'],
+t_m = table(['구간', '빈도 순위', '낱말 수', f'{n(LIM)}어 안 누적', '전체 대사 누적', '낱말 100개당 %p', f'|지금 회화 {NE}편에서 아는 낱말(누적)', '통째로 읽히는 줄(누적)', '|회화에 나온 구간 낱말'],
             [[o['level'], rg(o), n(o['words']), f"{o['tcum']:.1f}%", f"{o['cum']:.1f}%", f"{o['per100']:.2f}", f"|{o['known']}%", f"{o['lines']}%", f"|{o['in_conv']}%"] for o in M])
 g1, g2, g3 = d['g1'], d['g2'], d['g3']; c1, c2, c3 = d['cuts']['g1'], d['cuts']['g2'], d['cuts']['g3']
-t1 = table(['구간', '빈도 순위', '낱말 수', '3,000어 안 누적', '전체 대사 누적', f'|지금 회화 {NE}편에서 아는 낱말(누적)', '통째로 읽히는 줄(누적)'],
+t1 = table(['구간', '빈도 순위', '낱말 수', f'{n(LIM)}어 안 누적', '전체 대사 누적', f'|지금 회화 {NE}편에서 아는 낱말(누적)', '통째로 읽히는 줄(누적)'],
            [[o['level'], rg(o), n(o['words']), f"{o['tcum']:.1f}%", f"{o['cum']:.1f}%", f"|{o['known']}%", f"{o['lines']}%"] for o in g1])
 t2 = table(['구간', '빈도 순위', '낱말 수', '남은 낱말 기준 누적', '전체 대사 누적', '낱말 100개당 %p', f'|지금 회화 {NE}편에서 아는 낱말(누적)', '통째로 읽히는 줄(누적)'],
            [[o['level'], rg(o), n(o['words']), f"{o['rest_cum']}%", f"{o['cum']:.1f}%", f"{o['per100']:.2f}", f"|{o['known']}%", f"{o['lines']}%"] for o in g2])
 t3 = table(['구간', '빈도 순위', '낱말 수', '남은 낱말 기준 누적', '전체 대사 누적', '낱말 100개당 %p', '등장 횟수(첫 → 끝)'],
            [[o['level'], rg(o), n(o['words']), f"{o['rest_cum']}%", f"{o['cum']:.1f}%", f"{o['per100']:.2f}", f"{n(o['c_first'])} → {n(o['c_last'])}"] for o in g3])
+g4 = d['g4']; c4 = d['cuts']['g4']
+t4 = table(['구간', '빈도 순위', '낱말 수', '남은 낱말 기준 누적', '전체 대사 누적', '낱말 100개당 %p', '등장 횟수(첫 → 끝)', f'|지금 회화 {NE}편에서 아는 낱말(누적)', '통째로 읽히는 줄(누적)'],
+           [[o['level'], rg(o), n(o['words']), f"{o['rest_cum']}%", f"{o['cum']:.1f}%", f"{o['per100']:.2f}", f"{n(o['c_first'])} → {n(o['c_last'])}", f"|{o['known']}%", f"{o['lines']}%"] for o in g4])
 RN = {'R0': '왕초보', 'R1': '초보', 'R2': '중급', 'R3': '고급'}
 br = d['byreg']
 t_r = '<div class="tw"><table><thead><tr><th>지금 단계</th><th>편 수</th>' + ''.join(f'<th>{x}까지</th>' for x in E) + '</tr></thead><tbody>' + ''.join(
@@ -69,7 +72,8 @@ for x in LV:
 wl = ''.join(f'<details class="lv words" data-from="{o["from"]}" data-to="{o["to"]}"><summary><span class="dot {C[o["level"]]}"></span><b>{o["level"]}</b><span class="sm">{rg(o)} · {n(o["words"])}개</span></summary><ul class="tiles"></ul></details>' for o in M)
 m = {o['level']: o for o in M}
 WU = d['word_unit']; DR = d['dropped']
-cmp_rows = [('한국어 · 형태소 · 3,000어(이 페이지)', list(E.values())),
+cmp_rows = [('한국어 · 형태소 · 5,000어', [63, 84, 417, 1350, 1754, 2352]),
+            ('한국어 · 형태소 · 3,000어', [58, 77, 351, 1028, 1286, 1651]),
             ('한국어 · 형태소 · 표 전체(26,226종)', [70, 96, 552, 2240, 3153, 4804]),
             ('한국어 · 낱말 · 표 전체(' + n(WU['types']) + '종)', [r['to'] for r in WU['rows']]),
             ('일본어 · 형태소 · 표 전체(18,927종)', [48, 70, 599, 2625, 3606, 5217]),
@@ -85,17 +89,17 @@ page = f'''<title>한국어 절벽구간</title>
 <style>
 /* 배치: 위에 「낱말 수 대 커버율」 두 줄 막대로 절벽을 보여 주고, 구간 표, 그래프 세 개, 회화 배치, 구간별 낱말 타일 */
 :root{{--bg:#f6f8f7;--card:#fff;--fg:#17211e;--mut:#5d6b66;--line:#dbe3df;
---c0:#d9363e;--c1:#e07a1c;--c2:#b58a00;--c3:#1f8a6b;--c4:#7d8a94;--c5:#2f6fb5;--c6:#7a55b8;--c7:#b5478f;
+--c0:#d9363e;--c1:#e07a1c;--c2:#b58a00;--c3:#1f8a6b;--c4:#7d8a94;--c5:#2f6fb5;--c6:#7a55b8;--c7:#b5478f;--c8:#3d8fa3;
 --kr:"Noto Sans KR",system-ui,sans-serif}}
-@media (prefers-color-scheme:dark){{:root:not([data-theme="light"]){{--bg:#121816;--card:#1b2320;--fg:#e9efec;--mut:#9aa9a3;--line:#2c3733;--c0:#f0646b;--c1:#f09a4a;--c2:#d9b23a;--c3:#4fc3a0;--c4:#93a1ab;--c5:#6aa5e6;--c6:#ab8be6;--c7:#e07fc0;color-scheme:dark}}}}
-:root[data-theme="dark"]{{--bg:#121816;--card:#1b2320;--fg:#e9efec;--mut:#9aa9a3;--line:#2c3733;--c0:#f0646b;--c1:#f09a4a;--c2:#d9b23a;--c3:#4fc3a0;--c4:#93a1ab;--c5:#6aa5e6;--c6:#ab8be6;--c7:#e07fc0;color-scheme:dark}}
+@media (prefers-color-scheme:dark){{:root:not([data-theme="light"]){{--bg:#121816;--card:#1b2320;--fg:#e9efec;--mut:#9aa9a3;--line:#2c3733;--c0:#f0646b;--c1:#f09a4a;--c2:#d9b23a;--c3:#4fc3a0;--c4:#93a1ab;--c5:#6aa5e6;--c6:#ab8be6;--c7:#e07fc0;--c8:#6cc3d6;color-scheme:dark}}}}
+:root[data-theme="dark"]{{--bg:#121816;--card:#1b2320;--fg:#e9efec;--mut:#9aa9a3;--line:#2c3733;--c0:#f0646b;--c1:#f09a4a;--c2:#d9b23a;--c3:#4fc3a0;--c4:#93a1ab;--c5:#6aa5e6;--c6:#ab8be6;--c7:#e07fc0;--c8:#6cc3d6;color-scheme:dark}}
 body{{background:var(--bg);color:var(--fg);font-family:var(--kr);font-size:15px;line-height:1.65;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}}
 main{{max-width:920px;margin:0 auto;display:flex;flex-direction:column;gap:28px}}
 section{{display:flex;flex-direction:column;gap:12px;min-width:0}}
 h1{{font-size:28px;font-weight:900;margin:0;text-wrap:balance}}
 h2{{font-size:18px;font-weight:700;margin:0;text-wrap:balance}}
 p{{margin:0;max-width:62ch}} .mut{{color:var(--mut)}}
-.c0{{background:var(--c0)}}.c1{{background:var(--c1)}}.c2{{background:var(--c2)}}.c3{{background:var(--c3)}}.c4{{background:var(--c4)}}.c5{{background:var(--c5)}}.c6{{background:var(--c6)}}.c7{{background:var(--c7)}}
+.c0{{background:var(--c0)}}.c1{{background:var(--c1)}}.c2{{background:var(--c2)}}.c3{{background:var(--c3)}}.c4{{background:var(--c4)}}.c5{{background:var(--c5)}}.c6{{background:var(--c6)}}.c7{{background:var(--c7)}}.c8{{background:var(--c8)}}
 .bars{{display:grid;grid-template-columns:auto 1fr;gap:10px 12px;align-items:center}}
 .bars .lab{{font-size:13px;color:var(--mut);white-space:nowrap}}
 .bar{{display:flex;height:34px;border-radius:6px;overflow:hidden;gap:2px;min-width:0}}
@@ -123,31 +127,35 @@ svg{{width:100%;height:auto;display:block}}.g{{stroke:var(--line);stroke-width:1
 </style>
 <main>
 <header><h1>한국어 절벽구간</h1>
-<p class="mut">한국어 대사에 나오는 말을 자주 쓰는 순서로 세우고, 앞에서 3,000개까지만 잘라 그 합을 100%로 놓고 구간을 끊었습니다. 끊는 문턱은 베트남어에서 확정한 55 · 60 · 70 · 80% 그대로입니다. 낱말 단위는 형태소입니다. 조사와 어미도 한 낱말로 세고, 동사와 형용사는 기본형으로 묶습니다. 사람·땅 이름 {n(DR["names_types"])}종(등장의 {DR["names_share"]}%)과 5회차 미만에만 나온 말 {n(DR["rare_types"])}종({DR["rare_share"]}%)은 뺐습니다. 3,000위까지가 전체 대사의 {d["limit_cum"]:.1f}%를 덮습니다. 분석만 한 것이고 앱의 구간과 단원은 바꾸지 않았습니다.</p></header>
-<section><h2>합친 안 — L0A · L0B · L1 · L2 · L3 · L4</h2>
-<p class="mut">끝 순위는 {" · ".join(n(v) for v in E.values())}위입니다. L0와 L1을 빼고 다시 끊은 그래프에서 좁은 둘째 구간({n(c3[0]+1)}~{n(c3[1])}위, {n(c3[1]-c3[0])}개)을 첫째 구간에 합쳤습니다. 「L4 밖」은 {n(E["L4"]+1)}위부터 3,000위까지입니다.</p>
+<p class="mut">한국어 대사에 나오는 말을 자주 쓰는 순서로 세우고, 앞에서 {n(LIM)}개까지만 잘라 그 합을 100%로 놓고 구간을 끊었습니다. 끊는 문턱은 베트남어에서 확정한 55 · 60 · 70 · 80% 그대로입니다. 낱말 단위는 형태소입니다. 조사와 어미도 한 낱말로 세고, 동사와 형용사는 기본형으로 묶습니다. 사람·땅 이름 {n(DR["names_types"])}종(등장의 {DR["names_share"]}%)과 5회차 미만에만 나온 말 {n(DR["rare_types"])}종({DR["rare_share"]}%)은 뺐습니다. {n(LIM)}위까지가 전체 대사의 {d["limit_cum"]:.1f}%를 덮습니다. 분석만 한 것이고 앱의 구간과 단원은 바꾸지 않았습니다.</p></header>
+<section><h2>확정안 — L0A · L0B · L1 · L2 · L3 · L4</h2>
+<p class="mut">끝 순위는 {" · ".join(n(v) for v in list(E.values())[:5])}위이고, L3 뒤부터 {n(LIM)}위까지는 전부 L4입니다. L0A · L0B는 {n(LIM)}어 합의 55 · 60% 직전, L1은 L0를 뺀 나머지의 55% 직전, L2는 L0 · L1을 뺀 나머지의 60% 직전, L3은 L0 · L1 · L2를 뺀 나머지의 60% 직전 자리입니다. L3 뒤로는 곡선이 꺾이는 자리가 없어 더 나누지 않습니다.</p>
 {bars}{t_m}
-<p class="mut">「3,000어 안 누적」은 구간을 끊는 데 쓴 값이고, 「전체 대사 누적」은 그 순위까지 익혔을 때 실제 대사를 덮는 몫입니다. 오른쪽 세 칸은 지금 앱의 회화 {NE}편({n(d["turns"])}줄)을 같은 규칙으로 쪼개 잰 값입니다. L1 끝({n(E["L1"])}위)까지 익히면 회화 낱말의 {m["L1"]["known"]}%를 알고, 모르는 낱말 없이 읽히는 줄은 {m["L1"]["lines"]}%입니다. L4 끝({n(E["L4"])}위)에서 낱말 {m["L4"]["known"]}%, 줄 {m["L4"]["lines"]}%가 됩니다.</p></section>
+<p class="mut">「{n(LIM)}어 안 누적」은 구간을 끊는 데 쓴 값이고, 「전체 대사 누적」은 그 순위까지 익혔을 때 실제 대사를 덮는 몫입니다. 오른쪽 세 칸은 지금 앱의 회화 {NE}편({n(d["turns"])}줄)을 같은 규칙으로 쪼개 잰 값입니다. L1 끝({n(E["L1"])}위)까지 익히면 회화 낱말의 {m["L1"]["known"]}%를 알고, 모르는 낱말 없이 읽히는 줄은 {m["L1"]["lines"]}%입니다. L3 끝({n(E["L3"])}위)에서 낱말 {m["L3"]["known"]}%, 줄 {m["L3"]["lines"]}%가 됩니다.</p></section>
 <section><h2>세는 단위와 표 길이에 따라 달라지는 값</h2>
-<p class="mut">같은 방법이라도 무엇을 한 낱말로 세는지, 빈도표를 어디까지 쓰는지에 따라 끝 순위가 크게 달라집니다. 형태소 단위는 조사·어미가 앞쪽을 채워 구간이 짧고, 조사·어미를 세지 않는 낱말 단위는 더 깁니다. 표를 끝까지 쓰면 드문 낱말의 긴 꼬리가 분모에 들어가 L2부터 수천 위가 됩니다. 일본어와 몽골어 값은 각 세션이 낸 것입니다. 몽골어는 말뭉치가 작아(자막 34편) 표 전체가 7,000종쯤입니다.</p>
+<p class="mut">확정안을 정하기 전에 견준 값입니다. 여기서는 L2 · L3 · L4를 「L0 · L1을 뺀 나머지의 60 · 70 · 80%」로 끊었습니다. 같은 방법이라도 무엇을 한 낱말로 세는지, 빈도표를 어디까지 쓰는지에 따라 끝 순위가 크게 달라집니다. 형태소 단위는 조사·어미가 앞쪽을 채워 구간이 짧고, 조사·어미를 세지 않는 낱말 단위는 더 깁니다. 표를 끝까지 쓰면 드문 낱말의 긴 꼬리가 분모에 들어가 L2부터 수천 위가 됩니다. 일본어와 몽골어 값은 각 세션이 낸 것입니다. 몽골어는 말뭉치가 작아(자막 34편) 표 전체가 7,000종쯤입니다.</p>
 {t_c}</section>
-<section><h2>L0 포함 — 3,000어 전체로 끊기</h2>
-{chart(0, 3000, c1, ['L0A','L0B','L1','L2','L3'], False, [1,500,1000,1500,2000,2500,3000])}
-<p class="mut">3,000어 합의 55 · 60 · 70 · 80%에 닿기 직전 자리가 {" · ".join(n(x) for x in c1)}위입니다. 앞의 두 구간(1~{n(E["L0B"])}위)이 L0A · L0B입니다. 지금 앱의 구간 끝(75 · 104 · 215 · 521위)은 전체 대사를 100%로 놓고 이름을 빼지 않은 값이라 다릅니다.</p>
+<section><h2>L0 포함 — {n(LIM)}어 전체로 끊기</h2>
+{chart(0, LIM, c1, ['L0A','L0B','L1','L2','L3'], False, [1] + LT)}
+<p class="mut">{n(LIM)}어 합의 55 · 60 · 70 · 80%에 닿기 직전 자리가 {" · ".join(n(x) for x in c1)}위입니다. 앞의 두 구간(1~{n(E["L0B"])}위)이 L0A · L0B입니다. 지금 앱의 구간 끝(75 · 104 · 215 · 521위)은 전체 대사를 100%로 놓고 이름을 빼지 않은 값이라 다릅니다.</p>
 {t1}</section>
 <section><h2>L0 제외 — {n(E["L0B"]+1)}위부터 남은 낱말로 다시 끊기</h2>
-{chart(E["L0B"], 3000, c2, ['L1','L2','L3','L4','L4 밖'], True, [E["L0B"]+1,500,1000,1500,2000,2500,3000])}
+{chart(E["L0B"], LIM, c2, ['L1','L2','L3','L4','L4 밖'], True, [E["L0B"]+1] + LT)}
 <p class="mut">L0(1~{n(E["L0B"])}위)가 덮는 {m["L0B"]["tcum"]:.0f}%를 빼고, 남은 {100-m["L0B"]["tcum"]:.0f}%를 100%로 놓고 같은 기준으로 끊었습니다. 끊는 자리는 {" · ".join(n(x) for x in c2)}위입니다. 첫 자리 {n(c2[0])}위가 L1 끝입니다.</p>
 {t2}</section>
 <section><h2>L0 · L1 제외 — {n(E["L1"]+1)}위부터 남은 낱말로 다시 끊기</h2>
-{chart(E["L1"], 3000, c3, ['L2','L3','L4','L5','그 밖'], True, [E["L1"]+1,1000,1500,2000,2500,3000])}
-<p class="mut">L0와 L1이 덮는 {m["L1"]["tcum"]:.0f}%를 빼고, 남은 {100-m["L1"]["tcum"]:.0f}%를 100%로 놓고 끊었습니다. 끊는 자리는 {" · ".join(n(x) for x in c3)}위입니다. 네 구간이 나오므로 이름을 L2부터 붙이면 넷째가 L5가 됩니다. 합친 안은 여기서 둘째 구간을 첫째에 합쳐 L4에서 끝냅니다.</p>
+{chart(E["L1"], LIM, c3, ['L2','L3','L4','L5','그 밖'], True, [E["L1"]+1] + [x for x in LT if x > E["L1"] + 300])}
+<p class="mut">L0와 L1이 덮는 {m["L1"]["tcum"]:.0f}%를 빼고, 남은 {100-m["L1"]["tcum"]:.0f}%를 100%로 놓고 끊었습니다. 끊는 자리는 {" · ".join(n(x) for x in c3)}위입니다. 둘째 자리 {n(c3[1])}위가 확정안의 L2 끝입니다.</p>
 {t3}</section>
+<section><h2>L0 · L1 · L2 제외 — {n(E["L2"]+1)}위부터 남은 낱말로 다시 끊기</h2>
+{chart(E["L2"], LIM, c4, ['L3','L4','L5','L6','그 밖'], True, [E["L2"]+1] + [x for x in LT if x > E["L2"] + 300])}
+<p class="mut">L0 · L1 · L2(1~{n(E["L2"])}위)가 덮는 {m["L2"]["tcum"]:.0f}%를 빼고, 남은 {100-m["L2"]["tcum"]:.0f}%를 100%로 놓고 같은 기준으로 끊었습니다. 끊는 자리는 {" · ".join(n(x) for x in c4)}위입니다. 둘째 자리 {n(c4[1])}위가 확정안의 L3 끝이고, 그 뒤는 전부 L4입니다. 여기서부터는 곡선이 거의 곧은 선이라 꺾이는 자리가 없습니다. 낱말 100개당 오르는 몫이 {g4[0]["per100"]:.2f} → {g4[-1]["per100"]:.2f}%p로 천천히만 줄어듭니다.</p>
+{t4}</section>
 <section><h2>지금 회화가 구간 낱말로 읽히는 정도</h2>
 <p class="mut">지금 단계별로, 그 구간 끝까지 익혔을 때 회화 낱말의 몇 %를 아는지입니다. 왕초보부터 고급까지 값이 거의 같습니다. 지금 단계는 문장 길이와 상황으로 나눈 것이고, 낱말 빈도로는 나뉘어 있지 않습니다.</p>
 {t_r}</section>
 <section><h2>회화 배치 — 지금 {NE}편을 구간에 놓기</h2>
-<p class="mut">편마다 「그 구간까지 익히면 대사 낱말의 몇 %를 아는가」를 재어, 90%를 처음 넘는 구간에 놓았습니다. L4까지 익혀도 90%가 안 되는 편은 「L4 밖」입니다. 구간이 3,000어 안에서 끊겨 끝 순위가 낮아진 만큼 「L4 밖」 편이 많습니다. 아래 목록의 숫자는 L1까지 / L2까지 익혔을 때 아는 낱말 비율입니다. 실제로 옮긴 것은 없습니다.</p>
+<p class="mut">편마다 「그 구간까지 익히면 대사 낱말의 몇 %를 아는가」를 재어, 90%를 처음 넘는 구간에 놓았습니다. {n(LIM)}위까지 익혀도 90%가 안 되는 편은 「L4 밖」입니다. 아래 목록의 숫자는 L1까지 / L2까지 익혔을 때 아는 낱말 비율입니다. 실제로 옮긴 것은 없습니다.</p>
 {t_p}{pl}</section>
 <section><h2>구간별 낱말 (합친 안 기준)</h2>
 <p class="mut">순위 · 낱말 · 로마자 · 품사 순서이고, 영어 뜻은 앱 단어장에 있는 낱말에만 붙습니다. 이름을 빼고 다시 센 순위라 앱 단어표의 순위와 조금 다릅니다. 구간을 누르면 펼쳐집니다.</p>

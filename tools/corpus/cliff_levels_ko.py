@@ -28,7 +28,7 @@ DROPPED = {'names_types': sum(r['pos'] == 'NNP' for r in full), 'names_share': r
            'rare_share': round(sum(int(r['freq']) for r in full if r['pos'] != 'NNP' and int(r['works']) < MINW) / tot_all * 100, 2), 'tokens_all': tot_all, 'types_all': len(full)}
 words = [(r['word'], r['pos'], int(r['freq']) / tot) for r in keep]
 f = [w[2] for w in words]
-LIMIT = 3000  # 낱말 3,000개에서 끊는다(사용자 12-01) — 이 3,000개의 합을 100% 로 놓고 구간을 자른다
+LIMIT = int(sys.argv[sys.argv.index('--limit') + 1]) if '--limit' in sys.argv else 3000  # 낱말 3,000개에서 끊는다(사용자 12-01) — 이 3,000개의 합을 100% 로 놓고 구간을 자른다
 fl = f[:LIMIT]; fs = sum(fl)
 cum = []; a = 0
 for x in f: a += x; cum.append(a * 100)  # 전체 대사 기준 누적
@@ -48,7 +48,9 @@ def ends(start, targets):
 g1 = ends(0, [55, 60, 70, 80]); l0 = g1[1]
 g2 = ends(l0, [55, 60, 70, 80]); l1 = g2[0]
 g3 = ends(l1, [55, 60, 70, 80])
-E = [g1[0], g1[1], l1, g3[1], g3[2], g3[3]]
+g4 = ends(g3[1], [55, 60, 70, 80])  # L0·L1·L2 를 뺀 나머지로 다시 끊기
+# 확정(사용자 12-01): L2 = L0·L1 뺀 나머지의 60% 직전, L3 = L0·L1·L2 뺀 나머지의 60% 직전, 그 뒤 표 끝(LIMIT)까지 전부 L4
+E = [g1[0], g1[1], l1, g3[1], g4[1], LIMIT]
 rank = {w[0]: i + 1 for i, w in enumerate(words)}
 
 kiwi = Kiwi()
@@ -85,7 +87,7 @@ def rows(names, es, start, base_start=None):
 
 used = {r for e in eps for l in e['lines'] for r in l}
 OUT = LIMIT  # 「L4 밖」 = L4 끝 다음부터 3,000위까지
-merged = rows(NAMES + ['L4 밖'], E + [OUT], 0)
+merged = rows(NAMES, E, 0)
 prev = 0
 for o in merged:
     o['in_conv'] = round(sum(1 for r in range(o['from'], o['to'] + 1) if r in used) / o['words'] * 100, 1)
@@ -99,7 +101,7 @@ for r in ('R0', 'R1', 'R2', 'R3'):
     byreg[r] = {'n': sum(e['region'] == r for e in eps), 'known': [cover(x, lambda e, r=r: e['region'] == r) for x in E]}
 vocab = {x['word']: x.get('gloss_en') or '' for x in json.load(open(os.path.join(ROOT, 'assets/seed/vocab.json'), encoding='utf-8'))}
 WU = None
-if len(sys.argv) > 3:  # 낱말 단위 표(조사·어미를 세지 않음) — 견줄 값
+if len(sys.argv) > 3 and sys.argv[3].endswith('.csv'):  # 낱말 단위 표(조사·어미를 세지 않음) — 견줄 값
     wf = list(csv.DictReader(open(sys.argv[3], encoding='utf-8'))); wt = sum(int(r['freq']) for r in wf)
     wk = [int(r['freq']) for r in wf if r['pos'] != 'NNP' and int(r['works']) >= MINW]; ws = sum(wk)
     def e2(start, targets):
@@ -116,11 +118,12 @@ res = {'ends': dict(zip(NAMES, E)), 'types': len(words), 'tokens': tot, 'dropped
        'g1': rows(['L0A', 'L0B', 'L1', 'L2', 'L3'], g1 + [OUT], 0),
        'g2': rows(['L1', 'L2', 'L3', 'L4', 'L4 밖'], g2 + [OUT], l0, l0),
        'g3': rows(['L2', 'L3', 'L4', 'L5', '그 밖'], g3 + [OUT], l1, l1),
-       'cuts': {'g1': g1, 'g2': g2, 'g3': g3}, 'byreg': byreg, 'place': place,
+       'g4': rows(['L3', 'L4', 'L5', 'L6', '그 밖'], g4 + [OUT], g3[1], g3[1]),
+       'cuts': {'g1': g1, 'g2': g2, 'g3': g3, 'g4': g4}, 'byreg': byreg, 'place': place,
        'curve': [round(c, 3) for c in tcum], 'limit': LIMIT, 'limit_cum': round(cum[LIMIT - 1], 2),
        'words': [[w[0], w[1], to_rd(w[0]), vocab.get(w[0], '')] for w in words[:LIMIT]]}
 json.dump(res, open(sys.argv[2], 'w', encoding='utf-8'), ensure_ascii=False)
-print(res['ends'], len(words), DROPPED, WU and [r['to'] for r in WU['rows']])
+print(res['ends'], len(words), DROPPED)
 for o in merged: print(o)
 print(byreg)
 from collections import Counter
