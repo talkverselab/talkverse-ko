@@ -16,7 +16,7 @@ from rd_ko import to_rd
 
 VERB = ('VV', 'VA', 'VX', 'VCP', 'VCN', 'XSV', 'XSA')
 DROP = ('SF', 'SP', 'SS', 'SSO', 'SSC', 'SE', 'SO', 'SW', 'SN', 'SL', 'SH', 'SB', 'W_URL', 'W_EMAIL', 'W_HASHTAG', 'W_MENTION', 'W_SERIAL', 'W_EMOJI', 'UN')
-NAMES = ['L0A', 'L0B', 'L1', 'L2', 'L3', '학습범위 밖']
+NAMES = ['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4', '학습범위 밖']
 
 MINW = 5  # 이 회차 수보다 적게 나온 말은 뺀다(한 작품에 몰린 이름·오타)
 full = list(csv.DictReader(open(sys.argv[1], encoding='utf-8')))
@@ -50,7 +50,8 @@ g2 = ends(l0, [55, 60, 70, 80]); l1 = g2[0]
 g3 = ends(l1, [55, 60, 70, 80])
 g4 = ends(g3[1], [55, 60, 70, 80])  # L0·L1·L2 를 뺀 나머지로 다시 끊기
 # 확정(사용자 12-01 「2503에서 끊어」): L2 = L0·L1 뺀 나머지의 60% 직전, L3 = L0·L1·L2 뺀 나머지의 55% 직전, 그 뒤는 지우지 않고 「학습범위 밖」
-E = [g1[0], g1[1], l1, g3[1], g4[0], LIMIT]
+# 12-01 뒤에: 「지금 L3 안에 L3 L4를 넣어」 — 1,351~2,503 을 L0·L1 뺀 나머지의 70% 자리(g3[2])에서 L3·L4 로 나눈다
+E = [g1[0], g1[1], l1, g3[1], g3[2], g4[0], LIMIT]
 rank = {w[0]: i + 1 for i, w in enumerate(words)}
 
 kiwi = Kiwi()
@@ -103,7 +104,7 @@ EX = json.load(open(os.path.join(ROOT, 'data/corpus/cliff_exclude_ko.json'), enc
 why = {k: r for r, ws in EX.items() if not r.startswith('_') for k in ws}
 def reason(w): return why.get(f'{w[0]}/{w[1]}') or why.get(w[0]) or ''
 rem_why = {k: r for r, ws in EX['_removed'].items() for k in ws}
-th = keep[E[4] - 1]['freq']
+th = keep[E[5] - 1]['freq']
 removed = [[r['word'], rem_why.get(r['word'], '사람 이름' if r['pos'] == 'NNP' else '5회차 미만에만 나옴'), int(r['freq'])] for r in full
            if (r['pos'] == 'NNP' or int(r['works']) < MINW) and int(r['freq']) >= int(th)]
 vocab = {x['word']: x.get('gloss_en') or '' for x in json.load(open(os.path.join(ROOT, 'assets/seed/vocab.json'), encoding='utf-8'))}
@@ -118,7 +119,7 @@ if len(sys.argv) > 3 and sys.argv[3].endswith('.csv'):  # 낱말 단위 표(조�
             while ti < len(targets) and acc / base * 100 >= targets[ti]: out.append(i); ti += 1
         return out
     a_, b_ = e2(0, [55, 60]); (c_,) = e2(b_, [55]); d_ = e2(c_, [60, 70, 80]); we = [a_, b_, c_] + d_; prev = 0; WU = {'types': len(wk), 'tokens': ws, 'dropped': round(100 - ws / wt * 100, 1), 'rows': []}
-    for n_, e_ in zip(NAMES, we):
+    for n_, e_ in zip(['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4'], we):
         WU['rows'].append({'level': n_, 'from': prev + 1, 'to': e_, 'words': e_ - prev, 'share': round(sum(wk[prev:e_]) / ws * 100, 2), 'cum': round(sum(wk[:e_]) / ws * 100, 2)}); prev = e_
 res = {'ends': dict(zip(NAMES, E)), 'types': len(words), 'tokens': tot, 'dropped': DROPPED, 'word_unit': WU, 'episodes': len(eps), 'turns': sum(len(e['lines']) for e in eps),
        'merged': merged,
@@ -133,9 +134,9 @@ json.dump(res, open(sys.argv[2], 'w', encoding='utf-8'), ensure_ascii=False)
 print(res['ends'], len(words), DROPPED)
 from collections import Counter as _C
 prev = 0
-for nme, e in zip(NAMES[:5], E[:5]):
+for nme, e in zip(NAMES[:6], E[:6]):
     c = _C(reason(w) for w in words[prev:e] if reason(w)); print(nme, e - prev, '제외', sum(c.values()), dict(c)); prev = e
-miss = [k for k in why if not any(k in (w[0], f'{w[0]}/{w[1]}') for w in words[:E[4]])]; print('표에 없는 제외 낱말', miss)
+miss = [k for k in why if not any(k in (w[0], f'{w[0]}/{w[1]}') for w in words[:E[5]])]; print('표에 없는 제외 낱말', miss)
 for o in merged: print(o)
 print(byreg)
 from collections import Counter

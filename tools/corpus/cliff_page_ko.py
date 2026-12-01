@@ -42,7 +42,7 @@ def table(heads, rows):
 
 rg = lambda o: f"{n(o['from'])}~{n(o['to'])}위"
 M = d['merged']
-bars = '<div class="bars"><span class="lab">낱말 수</span><div class="bar">' + ''.join(f'<span class="{C[o["level"]]}" style="flex:{o["words"]}" title="{o["level"]} {n(o["words"])}개"></span>' for o in M[:6]) + '</div><span class="lab">덮는 몫</span><div class="bar">' + ''.join(f'<span class="{C[o["level"]]}" style="flex:{o["share"]}" title="{o["level"]} {o["share"]:.1f}%p"><b>{o["level"] if o["share"]>4 else ""}</b></span>' for o in M[:6]) + '</div></div>'
+bars = '<div class="bars"><span class="lab">낱말 수</span><div class="bar">' + ''.join(f'<span class="{C[o["level"]]}" style="flex:{o["words"]}" title="{o["level"]} {n(o["words"])}개"></span>' for o in M) + '</div><span class="lab">덮는 몫</span><div class="bar">' + ''.join(f'<span class="{C[o["level"]]}" style="flex:{o["share"]}" title="{o["level"]} {o["share"]:.1f}%p"><b>{o["level"] if o["share"]>4 else ""}</b></span>' for o in M) + '</div></div>'
 t_m = table(['구간', '빈도 순위', '낱말 수', f'{n(LIM)}어 안 누적', '전체 대사 누적', '낱말 100개당 %p', f'|지금 회화 {NE}편에서 아는 낱말(누적)', '통째로 읽히는 줄(누적)', '|회화에 나온 구간 낱말'],
             [[o['level'], rg(o), n(o['words']), f"{o['tcum']:.1f}%", f"{o['cum']:.1f}%", f"{o['per100']:.2f}", f"|{o['known']}%", f"{o['lines']}%", f"|{o['in_conv']}%"] for o in M])
 g1, g2, g3 = d['g1'], d['g2'], d['g3']; c1, c2, c3 = d['cuts']['g1'], d['cuts']['g2'], d['cuts']['g3']
@@ -54,7 +54,7 @@ t3 = table(['구간', '빈도 순위', '낱말 수', '남은 낱말 기준 누�
            [[o['level'], rg(o), n(o['words']), f"{o['rest_cum']}%", f"{o['cum']:.1f}%", f"{o['per100']:.2f}", f"{n(o['c_first'])} → {n(o['c_last'])}"] for o in g3])
 g4 = d['g4']; c4 = d['cuts']['g4']
 t4 = table(['구간', '빈도 순위', '낱말 수', '남은 낱말 기준 누적', '전체 대사 누적', '낱말 100개당 %p', '등장 횟수(첫 → 끝)', f'|지금 회화 {NE}편에서 아는 낱말(누적)', '통째로 읽히는 줄(누적)'],
-           [[o['level'], rg(o), n(o['words']), f"{o['rest_cum']}%", f"{o['cum']:.1f}%", f"{o['per100']:.2f}", f"{n(o['c_first'])} → {n(o['c_last'])}", f"|{o['known']}%", f"{o['lines']}%"] for o in g4])
+           [[o['level'], rg(o), n(o['words']), f"{(o['tcum'] - M[3]['tcum']) / (100 - M[3]['tcum']) * 100:.1f}%", f"{o['cum']:.1f}%", f"{o['per100']:.2f}", f"{n(o['c_first'])} → {n(o['c_last'])}", f"|{o['known']}%", f"{o['lines']}%"] for o in M[4:]])
 RN = {'R0': '왕초보', 'R1': '초보', 'R2': '중급', 'R3': '고급'}
 br = d['byreg']
 t_r = '<div class="tw"><table><thead><tr><th>지금 단계</th><th>편 수</th>' + ''.join(f'<th>{x}까지</th>' for x in E) + '</tr></thead><tbody>' + ''.join(
@@ -77,15 +77,15 @@ m = {o['level']: o for o in M}
 WU = d['word_unit']; DR = d['dropped']
 from collections import Counter, defaultdict
 exc = defaultdict(lambda: defaultdict(list)); prev = 0
-for o in M[:5]:
+for o in M[:6]:
     for w in d['words'][o['from'] - 1:o['to']]:
         if w[4]: exc[w[4]][o['level']].append(w[0])
-LS = [o['level'] for o in M[:5]]
+LS = [o['level'] for o in M[:6]]
 nex = {l: sum(len(exc[r][l]) for r in exc) for l in LS}
 t_x = '<div class="tw"><table><thead><tr><th>제외한 이유</th>' + ''.join(f'<th>{l}</th>' for l in LS) + '<th>합계</th><th class="grp" style="text-align:left">낱말</th></tr></thead><tbody>' + ''.join(
     f'<tr><th>{r}</th>' + ''.join(f'<td>{len(exc[r][l]) or "·"}</td>' for l in LS) + f'<td>{sum(len(exc[r][l]) for l in LS)}</td><td class="grp wl">' + ' · '.join(html.escape(x) for l in LS for x in exc[r][l]) + '</td></tr>' for r in sorted(exc, key=lambda r: -sum(len(v) for v in exc[r].values()))) + '<tr><th>합계</th>' + ''.join(f'<td>{nex[l]}</td>' for l in LS) + f'<td>{sum(nex.values())}</td><td class="grp"></td></tr></tbody></table></div>'
 t_teach = '<div class="tw"><table><thead><tr><th>구간</th><th>빈도 순위</th><th>낱말 수</th><th>제외</th><th>가르칠 낱말</th></tr></thead><tbody>' + ''.join(
-    f'<tr><th><span class="dot {C[o["level"]]}"></span>{o["level"]}</th><td>{rg(o)}</td><td>{n(o["words"])}</td><td>{nex[o["level"]]}</td><td>{n(o["words"] - nex[o["level"]])}</td></tr>' for o in M[:5]) + f'<tr><th>합계</th><td>1~{n(E["L3"])}위</td><td>{n(E["L3"])}</td><td>{sum(nex.values())}</td><td>{n(E["L3"] - sum(nex.values()))}</td></tr></tbody></table></div>'
+    f'<tr><th><span class="dot {C[o["level"]]}"></span>{o["level"]}</th><td>{rg(o)}</td><td>{n(o["words"])}</td><td>{nex[o["level"]]}</td><td>{n(o["words"] - nex[o["level"]])}</td></tr>' for o in M[:6]) + f'<tr><th>합계</th><td>1~{n(E["L4"])}위</td><td>{n(E["L4"])}</td><td>{sum(nex.values())}</td><td>{n(E["L4"] - sum(nex.values()))}</td></tr></tbody></table></div>'
 rmv = defaultdict(list)
 for w, r, c in d['removed']: rmv[r].append(w)
 t_r2 = '<div class="tw"><table><thead><tr><th>빈도표에 넣지 않은 이유</th><th>낱말 수</th><th class="grp" style="text-align:left">낱말</th></tr></thead><tbody>' + ''.join(
@@ -148,14 +148,14 @@ svg{{width:100%;height:auto;display:block}}.g{{stroke:var(--line);stroke-width:1
 <main>
 <header><h1>한국어 절벽구간</h1>
 <p class="mut">한국어 대사에 나오는 말을 자주 쓰는 순서로 세우고, 앞에서 {n(LIM)}개까지만 잘라 그 합을 100%로 놓고 구간을 끊었습니다. 끊는 문턱은 베트남어에서 확정한 55 · 60 · 70 · 80% 그대로입니다. 낱말 단위는 형태소입니다. 조사와 어미도 한 낱말로 세고, 동사와 형용사는 기본형으로 묶습니다. 사람·땅 이름 {n(DR["names_types"])}종(등장의 {DR["names_share"]}%)과 5회차 미만에만 나온 말 {n(DR["rare_types"])}종({DR["rare_share"]}%)은 뺐습니다. {n(LIM)}위까지가 전체 대사의 {d["limit_cum"]:.1f}%를 덮습니다. 분석만 한 것이고 앱의 구간과 단원은 바꾸지 않았습니다.</p></header>
-<section><h2>확정안 — L0A · L0B · L1 · L2 · L3</h2>
-<p class="mut">끝 순위는 {" · ".join(n(v) for v in list(E.values())[:5])}위입니다. L3 끝({n(E["L3"])}위)까지가 학습 범위이고, 그 뒤 {n(E["L3"]+1)}위부터 {n(LIM)}위까지는 지우지 않고 「학습범위 밖」으로 둡니다. L0A · L0B는 {n(LIM)}어 합의 55 · 60% 직전, L1은 L0를 뺀 나머지의 55% 직전, L2는 L0 · L1을 뺀 나머지의 60% 직전, L3은 L0 · L1 · L2를 뺀 나머지의 55% 직전 자리입니다.</p>
+<section><h2>확정안 — L0A · L0B · L1 · L2 · L3 · L4</h2>
+<p class="mut">끝 순위는 {" · ".join(n(v) for v in list(E.values())[:6])}위입니다. L4 끝({n(E["L4"])}위)까지가 학습 범위이고, 그 뒤 {n(E["L4"]+1)}위부터 {n(LIM)}위까지는 지우지 않고 「학습범위 밖」으로 둡니다. L0A · L0B는 {n(LIM)}어 합의 55 · 60% 직전, L1은 L0를 뺀 나머지의 55% 직전, L2 · L3은 L0 · L1을 뺀 나머지의 60 · 70% 직전, L4는 L0 · L1 · L2를 뺀 나머지의 55% 직전 자리입니다.</p>
 {bars}{t_m}
-<p class="mut">「{n(LIM)}어 안 누적」은 구간을 끊는 데 쓴 값이고, 「전체 대사 누적」은 그 순위까지 익혔을 때 실제 대사를 덮는 몫입니다. 오른쪽 세 칸은 지금 앱의 회화 {NE}편({n(d["turns"])}줄)을 같은 규칙으로 쪼개 잰 값입니다. L3 끝({n(E["L3"])}위)까지 익히면 회화 낱말의 {m["L3"]["known"]}%를 알고, 모르는 낱말 없이 읽히는 줄은 {m["L3"]["lines"]}%입니다.</p></section>
+<p class="mut">「{n(LIM)}어 안 누적」은 구간을 끊는 데 쓴 값이고, 「전체 대사 누적」은 그 순위까지 익혔을 때 실제 대사를 덮는 몫입니다. 오른쪽 세 칸은 지금 앱의 회화 {NE}편({n(d["turns"])}줄)을 같은 규칙으로 쪼개 잰 값입니다. L4 끝({n(E["L4"])}위)까지 익히면 회화 낱말의 {m["L4"]["known"]}%를 알고, 모르는 낱말 없이 읽히는 줄은 {m["L4"]["lines"]}%입니다.</p></section>
 <section><h2>가르치지 않을 낱말 — 지우지 않고 이유를 붙임</h2>
-<p class="mut">학습 범위 {n(E["L3"])}개 가운데 {sum(nex.values())}개는 가르치지 않을 말로 보고 이유를 붙였습니다. 순위와 구간은 그대로 두었고, 아래 구간별 낱말 목록에서도 흐리게 표시되어 남아 있습니다. 판정은 1차로 한 것이라 검토가 필요합니다.</p>
+<p class="mut">학습 범위 {n(E["L4"])}개 가운데 {sum(nex.values())}개는 가르치지 않을 말로 보고 이유를 붙였습니다. 순위와 구간은 그대로 두었고, 아래 구간별 낱말 목록에서도 흐리게 표시되어 남아 있습니다. 판정은 1차로 한 것이라 검토가 필요합니다.</p>
 {t_teach}{t_x}
-<p class="mut">아래는 빈도표를 만들 때 처음부터 넣지 않은 말 가운데 {n(E["L3"])}위 낱말보다 자주 나온 것입니다. 순위를 매기지 않았고 구간 계산에도 들어가지 않았습니다.</p>
+<p class="mut">아래는 빈도표를 만들 때 처음부터 넣지 않은 말 가운데 {n(E["L4"])}위 낱말보다 자주 나온 것입니다. 순위를 매기지 않았고 구간 계산에도 들어가지 않았습니다.</p>
 {t_r2}</section>
 <section><h2>세는 단위와 표 길이에 따라 달라지는 값</h2>
 <p class="mut">확정안을 정하기 전에 견준 값입니다. 여기서는 L2 · L3 · L4를 「L0 · L1을 뺀 나머지의 60 · 70 · 80%」로 끊었습니다. 같은 방법이라도 무엇을 한 낱말로 세는지, 빈도표를 어디까지 쓰는지에 따라 끝 순위가 크게 달라집니다. 형태소 단위는 조사·어미가 앞쪽을 채워 구간이 짧고, 조사·어미를 세지 않는 낱말 단위는 더 깁니다. 표를 끝까지 쓰면 드문 낱말의 긴 꼬리가 분모에 들어가 L2부터 수천 위가 됩니다. 일본어와 몽골어 값은 각 세션이 낸 것입니다. 몽골어는 말뭉치가 작아(자막 34편) 표 전체가 7,000종쯤입니다.</p>
@@ -171,17 +171,17 @@ svg{{width:100%;height:auto;display:block}}.g{{stroke:var(--line);stroke-width:1
 {t2}</section>
 <section><h2>L0 · L1 제외 — {n(E["L1"]+1)}위부터 남은 낱말로 다시 끊기</h2>
 {chart(E["L1"], GX, c3, ['L2','L3','L4','L5','그 밖'], True, [E["L1"]+1] + [x for x in LT if x > E["L1"] + 300])}
-<p class="mut">L0와 L1이 덮는 {m["L1"]["tcum"]:.0f}%를 빼고, 남은 {100-m["L1"]["tcum"]:.0f}%를 100%로 놓고 끊었습니다. 끊는 자리는 {" · ".join(n(x) for x in c3)}위입니다. 둘째 자리 {n(c3[1])}위가 확정안의 L2 끝입니다.</p>
+<p class="mut">L0와 L1이 덮는 {m["L1"]["tcum"]:.0f}%를 빼고, 남은 {100-m["L1"]["tcum"]:.0f}%를 100%로 놓고 끊었습니다. 끊는 자리는 {" · ".join(n(x) for x in c3)}위입니다. 둘째 자리 {n(c3[1])}위가 확정안의 L2 끝, 셋째 자리 {n(c3[2])}위가 L3 끝입니다.</p>
 {t3}</section>
-<section><h2>L0 · L1 · L2 제외 — {n(E["L2"]+1)}위부터 남은 낱말로 다시 끊기</h2>
-{chart(E["L2"], GX, c4, ['L3','L4','L5','L6','그 밖'], True, [E["L2"]+1] + [x for x in LT if x > E["L2"] + 300])}
-<p class="mut">L0 · L1 · L2(1~{n(E["L2"])}위)가 덮는 {m["L2"]["tcum"]:.0f}%를 빼고, 남은 {100-m["L2"]["tcum"]:.0f}%를 100%로 놓고 같은 기준으로 끊었습니다. 끊는 자리는 {" · ".join(n(x) for x in c4)}위입니다. 첫째 자리 {n(c4[0])}위가 확정안의 L3 끝이고, 그 뒤는 학습범위 밖입니다. 이 그래프의 L4 · L5 · L6 이름은 끊는 자리를 보이려고 붙인 것입니다. 여기서부터는 곡선이 거의 곧은 선이라 꺾이는 자리가 없습니다. 낱말 100개당 오르는 몫이 {g4[0]["per100"]:.2f} → {g4[-1]["per100"]:.2f}%p로 천천히만 줄어듭니다.</p>
+<section><h2>L2 뒤 — {n(E["L2"]+1)}위부터 L3 · L4 · 학습범위 밖</h2>
+{chart(E["L2"], GX, [E["L3"], E["L4"]], ['L3','L4','학습범위 밖'], True, [E["L2"]+1] + [x for x in LT if x > E["L2"] + 300])}
+<p class="mut">L0 · L1 · L2(1~{n(E["L2"])}위)가 덮는 {m["L2"]["tcum"]:.0f}%를 빼고, 남은 {100-m["L2"]["tcum"]:.0f}%를 100%로 놓은 그래프입니다. {n(E["L3"])}위에서 L3이 끝나고, {n(E["L4"])}위에서 L4와 학습 범위가 끝납니다. 이 구간의 곡선은 거의 곧은 선이고, 낱말 100개당 오르는 몫은 L3 {m["L3"]["per100"]:.2f} · L4 {m["L4"]["per100"]:.2f} · 학습범위 밖 {m["학습범위 밖"]["per100"]:.2f}%p입니다.</p>
 {t4}</section>
 <section><h2>지금 회화가 구간 낱말로 읽히는 정도</h2>
 <p class="mut">지금 단계별로, 그 구간 끝까지 익혔을 때 회화 낱말의 몇 %를 아는지입니다. 왕초보부터 고급까지 값이 거의 같습니다. 지금 단계는 문장 길이와 상황으로 나눈 것이고, 낱말 빈도로는 나뉘어 있지 않습니다.</p>
 {t_r}</section>
 <section><h2>회화 배치 — 지금 {NE}편을 구간에 놓기</h2>
-<p class="mut">편마다 「그 구간까지 익히면 대사 낱말의 몇 %를 아는가」를 재어, 90%를 처음 넘는 구간에 놓았습니다. 「학습범위 밖」은 L3 뒤 낱말까지 익혀야 90%가 되는 편이고, {n(LIM)}위까지 익혀도 90%가 안 되는 편은 「{n(LIM)}위 밖」입니다. 아래 목록의 숫자는 L1까지 / L2까지 익혔을 때 아는 낱말 비율입니다. 실제로 옮긴 것은 없습니다.</p>
+<p class="mut">편마다 「그 구간까지 익히면 대사 낱말의 몇 %를 아는가」를 재어, 90%를 처음 넘는 구간에 놓았습니다. 「학습범위 밖」은 L4 뒤 낱말까지 익혀야 90%가 되는 편이고, {n(LIM)}위까지 익혀도 90%가 안 되는 편은 「{n(LIM)}위 밖」입니다. 아래 목록의 숫자는 L1까지 / L2까지 익혔을 때 아는 낱말 비율입니다. 실제로 옮긴 것은 없습니다.</p>
 {t_p}{pl}</section>
 <section><h2>구간별 낱말 (합친 안 기준)</h2>
 <p class="mut">순위 · 낱말 · 로마자 · 품사 순서이고, 영어 뜻은 앱 단어장에 있는 낱말에만 붙습니다. 이름을 빼고 다시 센 순위라 앱 단어표의 순위와 조금 다릅니다. 가르치지 않을 말은 흐리게 두고 「제외 — 이유」를 붙였습니다. 구간을 누르면 펼쳐집니다.</p>
