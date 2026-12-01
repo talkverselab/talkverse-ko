@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """절벽구간 분석(2026-12-01 방식, ~/talkverse/NOTICES.md) — 분석만, 앱의 구간·키는 바꾸지 않는다.
 
-  <kiwi 있는 python> tools/corpus/cliff_levels_ko.py <전체 빈도 CSV(word,pos,freq)> <출력.json>
+  <kiwi 있는 python> tools/corpus/cliff_levels_ko.py <morph_counts.csv> <출력.json> [word_counts.csv]
 
-빈도표 = 앱 단어표(data/corpus/lang_ko_top2500.csv, 순위·비율 그대로) + 2,501위부터는 전체 빈도 CSV 의 나머지 낱말.
+빈도표 = count_units_ko.py 의 형태소 단위 표에서 사람·땅 이름(고유명사)과 5회차 미만에만 나온 말을 뺀 것(uk 12-01 「원형으로 묶고 이름·오타는 뺀다」).
 끊는 법: ① 전체 55·60% 직전 = L0A·L0B 끝 ② L0 뺀 나머지의 55% 직전 = L1 끝 ③ L0·L1 뺀 나머지의 60·70·80% 직전 = L2·L3·L4 끝.
 회화: 편의 턴 `ko` 를 말뭉치와 같은 규칙(kiwi 형태소, 용언 기본형, 기호·숫자·외국어 제외, {name} 제거)으로 쪼개 순위와 맞춘다. 줄 = 한 턴.
 """
@@ -18,21 +18,28 @@ VERB = ('VV', 'VA', 'VX', 'VCP', 'VCN', 'XSV', 'XSA')
 DROP = ('SF', 'SP', 'SS', 'SSO', 'SSC', 'SE', 'SO', 'SW', 'SN', 'SL', 'SH', 'SB', 'W_URL', 'W_EMAIL', 'W_HASHTAG', 'W_MENTION', 'W_SERIAL', 'W_EMOJI', 'UN')
 NAMES = ['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4']
 
-app = list(csv.DictReader(open(os.path.join(ROOT, 'data/corpus/lang_ko_top2500.csv'), encoding='utf-8-sig')))
+MINW = 5  # 이 회차 수보다 적게 나온 말은 뺀다(한 작품에 몰린 이름·오타)
 full = list(csv.DictReader(open(sys.argv[1], encoding='utf-8')))
-tot = sum(int(r['freq']) for r in full)
-have = {r['word'] for r in app}
-words = [(r['word'], r['pos'], float(r['frequency'])) for r in app] + [(r['word'], r['pos'], int(r['freq']) / tot) for r in full if r['word'] not in have]
-s = sum(w[2] for w in words)
-f = [w[2] / s for w in words]  # 합 = 1 로 맞춤(앱 표와 다시 센 표의 토큰 수 차이 0.01% 미만)
+tot_all = sum(int(r['freq']) for r in full)
+keep = [r for r in full if r['pos'] != 'NNP' and int(r['works']) >= MINW]
+tot = sum(int(r['freq']) for r in keep)
+DROPPED = {'names_types': sum(r['pos'] == 'NNP' for r in full), 'names_share': round(sum(int(r['freq']) for r in full if r['pos'] == 'NNP') / tot_all * 100, 2),
+           'rare_types': sum(r['pos'] != 'NNP' and int(r['works']) < MINW for r in full),
+           'rare_share': round(sum(int(r['freq']) for r in full if r['pos'] != 'NNP' and int(r['works']) < MINW) / tot_all * 100, 2), 'tokens_all': tot_all, 'types_all': len(full)}
+words = [(r['word'], r['pos'], int(r['freq']) / tot) for r in keep]
+f = [w[2] for w in words]
+LIMIT = 3000  # 낱말 3,000개에서 끊는다(사용자 12-01) — 이 3,000개의 합을 100% 로 놓고 구간을 자른다
+fl = f[:LIMIT]; fs = sum(fl)
 cum = []; a = 0
-for x in f: a += x; cum.append(a * 100)
+for x in f: a += x; cum.append(a * 100)  # 전체 대사 기준 누적
+tcum = []; a = 0
+for x in fl: a += x; tcum.append(a / fs * 100)  # 3,000어 안 누적
 
 
 def ends(start, targets):
-    base, acc, out, ti = sum(f[start:]), 0, [], 0
-    for i in range(start, len(f)):
-        acc += f[i]
+    base, acc, out, ti = sum(fl[start:]), 0, [], 0
+    for i in range(start, len(fl)):
+        acc += fl[i]
         while ti < len(targets) and acc / base * 100 >= targets[ti]:
             out.append(i); ti += 1
     return out
@@ -69,15 +76,15 @@ def rows(names, es, start, base_start=None):
     out, prev = [], start
     for n, e in zip(names, es):
         sh = sum(f[prev:e]) * 100; kn, ln = cover(e)
-        o = {'level': n, 'from': prev + 1, 'to': e, 'words': e - prev, 'share': round(sh, 2), 'cum': round(cum[e - 1], 2),
+        o = {'level': n, 'from': prev + 1, 'to': e, 'words': e - prev, 'share': round(sh, 2), 'cum': round(cum[e - 1], 2), 'tcum': round(tcum[e - 1], 2),
              'per100': round(sh / (e - prev) * 100, 2), 'known': kn, 'lines': ln, 'c_first': round(f[prev] * tot), 'c_last': round(f[e - 1] * tot)}
-        if base_start is not None: o['rest_cum'] = round(sum(f[base_start:e]) / sum(f[base_start:]) * 100, 1)
+        if base_start is not None: o['rest_cum'] = round(sum(fl[base_start:e]) / sum(fl[base_start:]) * 100, 1)
         out.append(o); prev = e
     return out
 
 
 used = {r for e in eps for l in e['lines'] for r in l}
-OUT = 10000  # 「L4 밖」 표시는 10,000위까지
+OUT = LIMIT  # 「L4 밖」 = L4 끝 다음부터 3,000위까지
 merged = rows(NAMES + ['L4 밖'], E + [OUT], 0)
 prev = 0
 for o in merged:
@@ -91,16 +98,29 @@ byreg = {}
 for r in ('R0', 'R1', 'R2', 'R3'):
     byreg[r] = {'n': sum(e['region'] == r for e in eps), 'known': [cover(x, lambda e, r=r: e['region'] == r) for x in E]}
 vocab = {x['word']: x.get('gloss_en') or '' for x in json.load(open(os.path.join(ROOT, 'assets/seed/vocab.json'), encoding='utf-8'))}
-res = {'ends': dict(zip(NAMES, E)), 'types': len(words), 'tokens': tot, 'episodes': len(eps), 'turns': sum(len(e['lines']) for e in eps),
+WU = None
+if len(sys.argv) > 3:  # 낱말 단위 표(조사·어미를 세지 않음) — 견줄 값
+    wf = list(csv.DictReader(open(sys.argv[3], encoding='utf-8'))); wt = sum(int(r['freq']) for r in wf)
+    wk = [int(r['freq']) for r in wf if r['pos'] != 'NNP' and int(r['works']) >= MINW]; ws = sum(wk)
+    def e2(start, targets):
+        base, acc, out, ti = sum(wk[start:]), 0, [], 0
+        for i in range(start, len(wk)):
+            acc += wk[i]
+            while ti < len(targets) and acc / base * 100 >= targets[ti]: out.append(i); ti += 1
+        return out
+    a_, b_ = e2(0, [55, 60]); (c_,) = e2(b_, [55]); d_ = e2(c_, [60, 70, 80]); we = [a_, b_, c_] + d_; prev = 0; WU = {'types': len(wk), 'tokens': ws, 'dropped': round(100 - ws / wt * 100, 1), 'rows': []}
+    for n_, e_ in zip(NAMES, we):
+        WU['rows'].append({'level': n_, 'from': prev + 1, 'to': e_, 'words': e_ - prev, 'share': round(sum(wk[prev:e_]) / ws * 100, 2), 'cum': round(sum(wk[:e_]) / ws * 100, 2)}); prev = e_
+res = {'ends': dict(zip(NAMES, E)), 'types': len(words), 'tokens': tot, 'dropped': DROPPED, 'word_unit': WU, 'episodes': len(eps), 'turns': sum(len(e['lines']) for e in eps),
        'merged': merged,
        'g1': rows(['L0A', 'L0B', 'L1', 'L2', 'L3'], g1 + [OUT], 0),
        'g2': rows(['L1', 'L2', 'L3', 'L4', 'L4 밖'], g2 + [OUT], l0, l0),
        'g3': rows(['L2', 'L3', 'L4', 'L5', '그 밖'], g3 + [OUT], l1, l1),
        'cuts': {'g1': g1, 'g2': g2, 'g3': g3}, 'byreg': byreg, 'place': place,
-       'curve': [round(c, 3) for c in cum[:OUT]],
-       'words': [[w[0], w[1], to_rd(w[0]), vocab.get(w[0], '')] for w in words[:E[-1]]]}
+       'curve': [round(c, 3) for c in tcum], 'limit': LIMIT, 'limit_cum': round(cum[LIMIT - 1], 2),
+       'words': [[w[0], w[1], to_rd(w[0]), vocab.get(w[0], '')] for w in words[:LIMIT]]}
 json.dump(res, open(sys.argv[2], 'w', encoding='utf-8'), ensure_ascii=False)
-print(res['ends'], len(words), round(s, 5))
+print(res['ends'], len(words), DROPPED, WU and [r['to'] for r in WU['rows']])
 for o in merged: print(o)
 print(byreg)
 from collections import Counter
