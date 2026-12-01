@@ -1,5 +1,5 @@
 {
- "build": 56,
+ "build": 60,
  "pages": [
   {
    "page": "ep/r0_culture_a1",
@@ -1263,42 +1263,42 @@
   },
   {
    "page": "sense/L2-talk",
-   "tier": "pro",
+   "tier": "free",
    "title": "Sentence endings (해요 · 합니다 · 해 …) — Sentence endings — the language exchange"
   },
   {
    "page": "sense/L2-ref",
-   "tier": "pro",
+   "tier": "free",
    "title": "Sentence endings (해요 · 합니다 · 해 …) — Sentence endings at a glance"
   },
   {
    "page": "sense/L3-talk",
-   "tier": "pro",
+   "tier": "free",
    "title": "Loanwords (외래어 · Konglish) — Loanwords — the café"
   },
   {
    "page": "sense/L3-ref",
-   "tier": "pro",
+   "tier": "free",
    "title": "Loanwords (외래어 · Konglish) — How English becomes Korean (sound rules)"
   },
   {
    "page": "sense/L4-talk",
-   "tier": "pro",
+   "tier": "free",
    "title": "One English word, two Korean — One word, two Korean — the party"
   },
   {
    "page": "sense/L4-ref",
-   "tier": "pro",
+   "tier": "free",
    "title": "One English word, two Korean — One English word, many Korean"
   },
   {
    "page": "sense/L5-talk",
-   "tier": "pro",
+   "tier": "free",
    "title": "Shapes English doesn't have — Shapes English doesn't have — the picnic"
   },
   {
    "page": "sense/L5-ref",
-   "tier": "pro",
+   "tier": "free",
    "title": "Shapes English doesn't have — Shapes English doesn't have — at a glance"
   },
   {
@@ -1394,7 +1394,7 @@
   {
    "page": "vocab",
    "tier": "free",
-   "title": "Cliff words R1-R5"
+   "title": "Cliff words L0A-L3"
   },
   {
    "page": "particles",

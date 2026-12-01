@@ -19,7 +19,7 @@ class UsagePages {
   static void view(String page) => UsageLog.view(page);
 }
 
-/// 환불 기준 숫자는 여기 한 곳(사용자가 바꿀 수 있음 — 서버 REFUND_RULE·talkverse.uk/refund/ 와 함께 고칠 것).
+/// 환불 기준 숫자의 기본값(서버 rule.none_from 을 받으면 그 값)은 여기 한 곳(사용자가 바꿀 수 있음 — 서버 REFUND_RULE·talkverse.uk/refund/ 와 함께 고칠 것).
 class RefundRule {
   RefundRule._();
   static const noRefundPct = 30;
@@ -34,8 +34,8 @@ class RefundRule {
 
 /// 「내 정보」 열람률 — GET /v1/usage/summary?lang=ko. 로그인 전·실패면 null.
 class UsageSummary {
-  final int viewed, total;
-  const UsageSummary(this.viewed, this.total);
+  final int viewed, total, cut; // cut = 환불 불가 기준 %(서버 rule.none_from, 없으면 RefundRule)
+  const UsageSummary(this.viewed, this.total, [this.cut = RefundRule.noRefundPct]);
   int get pct => total == 0 ? 0 : (viewed * 100 / total).floor();
 
   static Future<UsageSummary?> fetch({String lang = 'ko'}) async {
@@ -53,7 +53,9 @@ class UsageSummary {
         v += (m['viewed'] as num?)?.toInt() ?? 0;
         t += (m['total'] as num?)?.toInt() ?? 0;
       }
-      return t == 0 ? null : UsageSummary(v, t);
+      final rule = j['rule'];
+      final c = rule is Map ? rule['none_from'] : null; // 비율(0~1)
+      return t == 0 ? null : UsageSummary(v, t, c is num && c > 0 && c <= 1 ? (c * 100).round() : RefundRule.noRefundPct);
     } catch (_) {
       return null;
     }

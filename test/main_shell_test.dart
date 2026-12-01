@@ -106,7 +106,7 @@ void main() {
       await _settle(t, 15);
       await _shot(t, '${e.key}_6_me');
       await tap('탐색');
-      await tap('절벽 단어 R1~R5');
+      await tap('절벽 단어 L0A~L3');
       var tries = 0;
       while (find.textContaining('1단원', skipOffstage: false).evaluate().isEmpty && tries++ < 30) {
         await _settle(t, 2);
@@ -119,7 +119,7 @@ void main() {
       await t.tap(convBtn);
       await _settle(t);
       if (hasConv) {
-        await t.drag(find.widgetWithText(ChoiceChip, 'R3'), const Offset(-300, 0));
+        await t.drag(find.widgetWithText(ChoiceChip, 'L1'), const Offset(-300, 0));
         await _settle(t, 4);
         await t.tap(find.widgetWithText(ChoiceChip, '회화'));
         await _settle(t, 10);

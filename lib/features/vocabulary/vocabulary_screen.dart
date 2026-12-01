@@ -18,6 +18,7 @@ import '../../services/achievement_service.dart';
 import '../../services/content_sync.dart';
 import '../../services/tts_service.dart';
 import '../../data/usage_pages.dart';
+import '../../core/level_label.dart';
 
 /// 절벽 단어 — 일본어앱 2026-11-07 개편과 같은 구조(`docs/MENU_WORDS_2026-11-07.md`).
 /// R5 는 2,000위에서 끊고, 20어 = 한 단원(머리줄 「1단원 · #1-20 · R1」), 단어는 네모 타일 격자(순위·로마자·그림·단어·뜻), 탭하면 발음.
@@ -129,7 +130,7 @@ class _VocabularyScreenState extends State<VocabularyScreen> {
                       Padding(
                         padding: const EdgeInsets.only(right: 8),
                         child: ChoiceChip(
-                          label: Text(b == '전체' || b == '회화' ? tr(b) : b),
+                          label: Text(b == '전체' || b == '회화' ? tr(b) : cliffLabel(b)),
                           selected: _band == b,
                           showCheckmark: false,
                           selectedColor: DramaColors.jade,
@@ -156,7 +157,7 @@ class _VocabularyScreenState extends State<VocabularyScreen> {
                             final first = list.first, last = list.last;
                             final head = first.rank == 0
                                 ? '${tr('회화')} · ${u * 20 + 1}-${u * 20 + list.length}'
-                                : '#${first.rank}-${last.rank} · ${first.region == last.region ? first.region : '${first.region}~${last.region}'}';
+                                : '#${first.rank}-${last.rank} · ${first.region == last.region ? cliffLabel(first.region) : '${cliffLabel(first.region)}~${cliffLabel(last.region)}'}';
                             return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                               Padding(
                                 padding: const EdgeInsets.fromLTRB(4, 12, 4, 6),

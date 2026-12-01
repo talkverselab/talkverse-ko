@@ -5,6 +5,7 @@ import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../drama/drama_theme.dart';
 import '../services/achievement_service.dart';
+import '../core/level_label.dart';
 
 /// 「앱 소개」 — 절벽 구간이 무엇인지(일본어앱 about_screen 과 같은 짜임, 숫자는 한국어 산출값 `data/corpus/ko_cliff_summary.json`).
 /// 공개 저장소 규칙: 말뭉치 제공처·작품 이름은 적지 않는다.
@@ -32,7 +33,7 @@ class AboutScreen extends StatelessWidget {
         const SizedBox(height: 22),
         Text('2. ${tr('산출 방식')}', style: h),
         const SizedBox(height: 6),
-        Text(tr('말뭉치: 한국 제작 영화 430편과 드라마 3,838회차의 대사 자막, 약 2,322만 토큰. 단위는 형태소 — 조사·어미도 한 단어로 세고 용언은 기본형으로 묶습니다. 빈도 = 그 단어의 토큰 수 ÷ 전체 토큰 수. 구간 경계는 누적 빈도가 55 · 60 · 70 · 80%에 처음 닿는 순위로, 19개 언어 앱이 같은 기준을 씁니다. 80% 밖은 R5(2,000위까지).'), style: p),
+        Text(tr('말뭉치: 한국 제작 영화 430편과 드라마 3,838회차의 대사 자막, 약 2,322만 토큰. 단위는 형태소 — 조사·어미도 한 단어로 세고 용언은 기본형으로 묶습니다. 빈도 = 그 단어의 토큰 수 ÷ 전체 토큰 수. 구간 경계는 누적 빈도가 55 · 60 · 70 · 80%에 처음 닿는 순위로, 19개 언어 앱이 같은 기준을 씁니다. 80% 밖은 L3(2,000위까지).'), style: p),
         const SizedBox(height: 22),
         Text('3. ${tr('앱에서 쓰는 곳')}', style: h),
         const SizedBox(height: 6),
@@ -58,7 +59,7 @@ class _Bars extends StatelessWidget {
             child: Column(children: [
               Container(height: 10, decoration: BoxDecoration(color: DramaColors.jade.withValues(alpha: 1 - i * 0.17), borderRadius: BorderRadius.horizontal(left: Radius.circular(i == 0 ? 5 : 1), right: Radius.circular(i == rows.length - 1 ? 5 : 1)))),
               const SizedBox(height: 4),
-              Text('${rows[i].$1} · ${rows[i].$4.toStringAsFixed(0)}%', style: const TextStyle(fontSize: 10.5, fontWeight: FontWeight.w800, color: DramaColors.ink)),
+              Text('${cliffLabel(rows[i].$1)} · ${rows[i].$4.toStringAsFixed(0)}%', style: const TextStyle(fontSize: 10.5, fontWeight: FontWeight.w800, color: DramaColors.ink)),
             ]),
           ),
         ],
@@ -80,7 +81,7 @@ class _Table extends StatelessWidget {
         columnWidths: const {0: FixedColumnWidth(44)},
         children: [
           TableRow(children: [cell(tr('구간'), st: hs, a: TextAlign.left), cell(tr('순위'), st: hs), cell(tr('개수'), st: hs), cell(tr('누적'), st: hs)]),
-          for (final r in rows) TableRow(children: [cell(r.$1, a: TextAlign.left, st: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w900, color: DramaColors.jade)), cell('${r.$2}–${r.$3}'), cell('${r.$3 - r.$2 + 1}'), cell('${r.$4.toStringAsFixed(1)}%')]),
+          for (final r in rows) TableRow(children: [cell(cliffLabel(r.$1), a: TextAlign.left, st: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w900, color: DramaColors.jade)), cell('${r.$2}–${r.$3}'), cell('${r.$3 - r.$2 + 1}'), cell('${r.$4.toStringAsFixed(1)}%')]),
         ],
       ),
     );

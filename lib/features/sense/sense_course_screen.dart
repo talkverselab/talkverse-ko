@@ -16,6 +16,7 @@ import '../../services/script_sync.dart';
 import '../../services/tts_service.dart';
 import '../loanwords/loanword_screen.dart';
 import '../../data/usage_pages.dart';
+import '../../core/level_label.dart';
 
 /// 언어감각 익히기 — 정규과정(일본어앱에서 옮김 2026-11-18, 원래 사용자 지시 2026-11-11). 목표어 `ko` · 로마자 `rd` · 학습자 언어 `en`. L1~L10, 급마다 외울 대화 1회 + 참고(2026-11-17 전면 수정).
 /// 회차 = 문법 짧은 설명(points.tip) → 감 익히는 문장(points.sentences). 데이터 `assets/data/grammar/sense_course.json`.
@@ -150,7 +151,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
     for (final lv in SenseCourse.visibleLevels(d)) {
       children.add(Padding(
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
-        child: Text('${lv['id']}  ${lv['title']}',
+        child: Text('${senseLabel(lv['id'] as String)}  ${lv['title']}',
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: DramaColors.ink)),
       ));
       var n = 1;
@@ -284,7 +285,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: DramaColors.bg,
       appBar: AppBar(
-        title: Text('${lv['id']} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
+        title: Text('${senseLabel(lv['id'] as String)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
         actions: const [RomanToggleAction()],
       ),
       body: ListView(

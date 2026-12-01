@@ -26,12 +26,12 @@ void main() {
     expect(n, greaterThan(200));
   });
 
-  test('언어감각 회차 — 보이는 급 순서로 freeSenseLevels(1)까지 free', () {
+  test('언어감각 회차 — 보이는 급 순서로 freeSenseLevels(5)까지 free', () {
     final d = jsonDecode(File('assets/data/grammar/sense_course.json').readAsStringSync()) as Map<String, dynamic>;
     final levels = SenseCourse.visibleLevels(d);
     for (final (lv, ls) in SenseCourse.flat(d)) {
       final i = levels.indexWhere((x) => x['id'] == lv['id']);
-      expect(cat[UsagePages.sense(ls['id'] as String)], i < 1 ? 'free' : 'pro', reason: ls['id'] as String);
+      expect(cat[UsagePages.sense(ls['id'] as String)], i < 5 ? 'free' : 'pro', reason: ls['id'] as String);
     }
   });
 

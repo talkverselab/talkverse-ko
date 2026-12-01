@@ -309,7 +309,7 @@ class CurStage {
       for (final s in (j['stages'] as List).cast<Map<String, dynamic>>())
         _stage(s),
     ]..sort((a, b) => a.n.compareTo(b.n));
-    return (rev: (j['rev'] as num?)?.toInt() ?? 0, stages: st, freeSense: (j['freeSenseLevels'] as num?)?.toInt() ?? 1);
+    return (rev: (j['rev'] as num?)?.toInt() ?? 0, stages: st, freeSense: (j['freeSenseLevels'] as num?)?.toInt() ?? 5);
   } catch (_) {
     return null;
   }
@@ -374,8 +374,8 @@ class CurriculumService {
   // ── 단계표 ──
   List<CurStage> _stages = [];
   int planRev = 0;
-  /// 언어감각 무료 급 수(단계표 최상위 freeSenseLevels, 없으면 1).
-  int freeSenseLevels = 1;
+  /// 언어감각 무료 급 수(단계표 최상위 freeSenseLevels, 없으면 5 — 전 언어 S5 통일 2026-11-29).
+  int freeSenseLevels = 5;
   @visibleForTesting
   static bool network = true;
   static const planUrl = 'https://talkverse.uk/api/curriculum/ko';

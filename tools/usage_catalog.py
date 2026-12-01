@@ -47,7 +47,7 @@ def main():
         e = json.load(open(p, encoding='utf-8'))
         region = e.get('region') or 'R1'
         pages.append({'page': f"ep/{e['id']}", 'tier': 'free' if region in ('R0', 'R1') else 'pro', 'title': e.get('title', '')})
-    free_sense = int(load('assets/curriculum_ko.json').get('freeSenseLevels', 1))
+    free_sense = int(load('assets/curriculum_ko.json').get('freeSenseLevels', 5))
     vis = 0
     for lv in load('assets/data/grammar/sense_course.json').get('levels', []):
         lessons = [ls for ls in lv.get('lessons', []) if has_content(ls)]
@@ -59,7 +59,7 @@ def main():
         vis += 1
     for s in load('assets/seed/scenarios.json'):
         pages.append({'page': f"scn/{s['id']}", 'tier': 'free', 'title': s.get('title_en') or s.get('title_ko') or s['id']})
-    for pid, title in (('vocab', 'Cliff words R1-R5'), ('particles', 'Particles & endings'), ('loanwords', 'Loanwords'),
+    for pid, title in (('vocab', 'Cliff words L0A-L3'), ('particles', 'Particles & endings'), ('loanwords', 'Loanwords'),
                        ('loanwords/quiz', 'Loanword quiz'), ('hanja', 'Hanja practice'), ('hangul', 'Hangul & pronunciation')):
         pages.append({'page': pid, 'tier': 'free', 'title': title})
     bad = [x['page'] for x in pages if not PAGE_RE.match(x['page'])]
