@@ -1,0 +1,162 @@
+import json, html, sys
+S = sys.argv[1]
+d = json.load(open(S + '/ko_cliff.json', encoding='utf-8'))
+C = {'L0A': 'c0', 'L0B': 'c1', 'L1': 'c2', 'L2': 'c3', 'L3': 'c5', 'L4': 'c6', 'L5': 'c7', 'L4 밖': 'c4', '그 밖': 'c4'}
+n = lambda x: f'{x:,}'
+cum = d['curve']; E = d['ends']; NE = len(d['episodes'] if isinstance(d['episodes'], list) else []) or d['episodes']
+
+def chart(start, xmax, cuts, names, rebased, ticks):
+    W, H, l, r, t, b = 720, 318, 44, 14, 40, 30
+    base = cum[start - 1] if start else 0
+    Y = lambda v: (v - base) / (100 - base) * 100 if rebased else v
+    px = lambda k: l + (k - start) / (xmax - start) * (W - l - r)
+    py = lambda v: t + (100 - v) / 100 * (H - t - b)
+    o = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="누적 커버율 그래프">']
+    for g in (0, 20, 40, 60, 80, 100):
+        o.append(f'<line class="g" x1="{l}" x2="{W-r}" y1="{py(g):.1f}" y2="{py(g):.1f}"/><text class="ax" x="{l-6}" y="{py(g)+4:.1f}" text-anchor="end">{g}%</text>')
+    for tk in ticks:
+        o.append(f'<text class="ax" x="{px(tk):.1f}" y="{H-8}" text-anchor="{"end" if tk == ticks[-1] else "start" if tk == ticks[0] else "middle"}">{n(tk)}위</text>')
+    bounds = [start] + [c for c in cuts if c < xmax] + [xmax]
+    step = max(1, (xmax - start) // 700)
+    for i in range(len(bounds) - 1):
+        a, z = bounds[i], bounds[i + 1]
+        ks = sorted(set(list(range(max(a, 1), z + 1, step)) + [z]))
+        pts = ' '.join(f'{px(k):.1f},{py(Y(cum[k-1])):.1f}' for k in ks)
+        if a > start or start > 0: pts = f'{px(a):.1f},{py(Y(cum[a-1]) if a else 0):.1f} ' + pts
+        elif a == 0: pts = f'{px(0):.1f},{py(0):.1f} ' + pts
+        o.append(f'<polyline fill="none" stroke="var(--{C[names[i]]})" stroke-width="3" stroke-linejoin="round" points="{pts}"/>')
+    for i, c in enumerate(c for c in cuts if c < xmax):
+        x = px(c); y0 = t - 18 + (i % 2) * 13
+        o.append(f'<line class="cut" x1="{x:.1f}" x2="{x:.1f}" y1="{y0 + 3}" y2="{H-b}"/><text class="ax" x="{max(x, l + 8):.1f}" y="{y0}" text-anchor="middle">{n(c)}</text>')
+    o.append('</svg>')
+    leg = ''.join(f'<span><span class="dot {C[x]}"></span>{x}</span>' for x in names)
+    return f'<div class="fig">{"".join(o)}<div class="leg">{leg}</div></div>'
+
+def table(heads, rows):
+    h = ''.join(f'<th{" class=grp" if x.startswith("|") else ""}>{x.lstrip("|")}</th>' for x in heads)
+    b = ''
+    for r in rows:
+        b += f'<tr><th><span class="dot {C[r[0]]}"></span>{r[0]}</th>' + ''.join(f'<td{" class=grp" if str(x).startswith("|") else ""}>{str(x).lstrip("|")}</td>' for x in r[1:]) + '</tr>'
+    return f'<div class="tw"><table><thead><tr>{h}</tr></thead><tbody>{b}</tbody></table></div>'
+
+rg = lambda o: f"{n(o['from'])}~{n(o['to'])}위"
+M = d['merged']
+bars = '<div class="bars"><span class="lab">낱말 수</span><div class="bar">' + ''.join(f'<span class="{C[o["level"]]}" style="flex:{o["words"]}" title="{o["level"]} {n(o["words"])}개"></span>' for o in M[:6]) + '</div><span class="lab">덮는 몫</span><div class="bar">' + ''.join(f'<span class="{C[o["level"]]}" style="flex:{o["share"]}" title="{o["level"]} {o["share"]:.1f}%p"><b>{o["level"] if o["share"]>4 else ""}</b></span>' for o in M[:6]) + '</div></div>'
+t_m = table(['구간', '빈도 순위', '낱말 수', '덮는 몫', '전체 누적', '낱말 100개당 %p', f'|지금 회화 {NE}편에서 아는 낱말(누적)', '통째로 읽히는 줄(누적)', '|회화에 나온 구간 낱말'],
+            [[o['level'], rg(o), n(o['words']), f"{o['share']:.1f}%p", f"{o['cum']:.1f}%", f"{o['per100']:.2f}", f"|{o['known']}%", f"{o['lines']}%", f"|{o['in_conv']}%"] for o in M])
+g1, g2, g3 = d['g1'], d['g2'], d['g3']; c1, c2, c3 = d['cuts']['g1'], d['cuts']['g2'], d['cuts']['g3']
+t1 = table(['구간', '빈도 순위', '낱말 수', '누적 커버율', f'|지금 회화 {NE}편에서 아는 낱말(누적)', '통째로 읽히는 줄(누적)'],
+           [[o['level'], rg(o), n(o['words']), f"{o['cum']:.1f}%", f"|{o['known']}%", f"{o['lines']}%"] for o in g1])
+t2 = table(['구간', '빈도 순위', '낱말 수', '남은 낱말 기준 누적', '전체 기준 누적', '낱말 100개당 %p', f'|지금 회화 {NE}편에서 아는 낱말(누적)', '통째로 읽히는 줄(누적)'],
+           [[o['level'], rg(o), n(o['words']), f"{o['rest_cum']}%", f"{o['cum']:.1f}%", f"{o['per100']:.2f}", f"|{o['known']}%", f"{o['lines']}%"] for o in g2])
+t3 = table(['구간', '빈도 순위', '낱말 수', '남은 낱말 기준 누적', '전체 기준 누적', '낱말 100개당 %p', '등장 횟수(첫 → 끝)'],
+           [[o['level'], rg(o), n(o['words']), f"{o['rest_cum']}%", f"{o['cum']:.1f}%", f"{o['per100']:.2f}", f"{n(o['c_first'])} → {n(o['c_last'])}"] for o in g3])
+RN = {'R0': '왕초보', 'R1': '초보', 'R2': '중급', 'R3': '고급'}
+br = d['byreg']
+t_r = '<div class="tw"><table><thead><tr><th>지금 단계</th><th>편 수</th>' + ''.join(f'<th>{x}까지</th>' for x in E) + '</tr></thead><tbody>' + ''.join(
+    f'<tr><th>{RN[r]} ({r})</th><td>{v["n"]}</td>' + ''.join(f'<td>{k[0]}%</td>' for k in v['known']) + '</tr>' for r, v in br.items()) + '</tbody></table></div>'
+LV = list(E) + ['L4 밖']
+cnt = {r: {x: 0 for x in LV} for r in RN}
+for p in d['place']: cnt[p['region']][p['level']] += 1
+t_p = '<div class="tw"><table><thead><tr><th>지금 단계</th>' + ''.join(f'<th>{x}</th>' for x in LV) + '</tr></thead><tbody>' + ''.join(
+    f'<tr><th>{RN[r]} ({r})</th>' + ''.join(f'<td>{cnt[r][x] or "·"}</td>' for x in LV) + '</tr>' for r in RN) + '<tr><th>합계</th>' + ''.join(f'<td>{sum(cnt[r][x] for r in RN)}</td>' for x in LV) + '</tr></tbody></table></div>'
+pl = ''
+for x in LV:
+    es = sorted([p for p in d['place'] if p['level'] == x], key=lambda p: -p['pc'][2])
+    if not es: continue
+    pl += f'<details class="lv"><summary><span class="dot {C[x]}"></span><b>{x}</b><span class="sm">{len(es)}편</span></summary><ul class="tiles wide">' + ''.join(
+        f'<li><span class="ep">{html.escape(p["title"])}</span><span class="rd">{RN[p["region"]]} · {p["island"]} · {p["pc"][2]}% / {p["pc"][3]}%</span></li>' for p in es) + '</ul></details>'
+wl = ''.join(f'<details class="lv words" data-from="{o["from"]}" data-to="{o["to"]}"><summary><span class="dot {C[o["level"]]}"></span><b>{o["level"]}</b><span class="sm">{rg(o)} · {n(o["words"])}개</span></summary><ul class="tiles"></ul></details>' for o in M[:6])
+m = {o['level']: o for o in M}
+page = f'''<title>한국어 절벽구간</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<style>
+/* 배치: 위에 「낱말 수 대 커버율」 두 줄 막대로 절벽을 보여 주고, 구간 표, 그래프 세 개, 회화 배치, 구간별 낱말 타일 */
+:root{{--bg:#f6f8f7;--card:#fff;--fg:#17211e;--mut:#5d6b66;--line:#dbe3df;
+--c0:#d9363e;--c1:#e07a1c;--c2:#b58a00;--c3:#1f8a6b;--c4:#7d8a94;--c5:#2f6fb5;--c6:#7a55b8;--c7:#b5478f;
+--kr:"Noto Sans KR",system-ui,sans-serif}}
+@media (prefers-color-scheme:dark){{:root:not([data-theme="light"]){{--bg:#121816;--card:#1b2320;--fg:#e9efec;--mut:#9aa9a3;--line:#2c3733;--c0:#f0646b;--c1:#f09a4a;--c2:#d9b23a;--c3:#4fc3a0;--c4:#93a1ab;--c5:#6aa5e6;--c6:#ab8be6;--c7:#e07fc0;color-scheme:dark}}}}
+:root[data-theme="dark"]{{--bg:#121816;--card:#1b2320;--fg:#e9efec;--mut:#9aa9a3;--line:#2c3733;--c0:#f0646b;--c1:#f09a4a;--c2:#d9b23a;--c3:#4fc3a0;--c4:#93a1ab;--c5:#6aa5e6;--c6:#ab8be6;--c7:#e07fc0;color-scheme:dark}}
+body{{background:var(--bg);color:var(--fg);font-family:var(--kr);font-size:15px;line-height:1.65;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}}
+main{{max-width:920px;margin:0 auto;display:flex;flex-direction:column;gap:28px}}
+section{{display:flex;flex-direction:column;gap:12px;min-width:0}}
+h1{{font-size:28px;font-weight:900;margin:0;text-wrap:balance}}
+h2{{font-size:18px;font-weight:700;margin:0;text-wrap:balance}}
+p{{margin:0;max-width:62ch}} .mut{{color:var(--mut)}}
+.c0{{background:var(--c0)}}.c1{{background:var(--c1)}}.c2{{background:var(--c2)}}.c3{{background:var(--c3)}}.c4{{background:var(--c4)}}.c5{{background:var(--c5)}}.c6{{background:var(--c6)}}.c7{{background:var(--c7)}}
+.bars{{display:grid;grid-template-columns:auto 1fr;gap:10px 12px;align-items:center}}
+.bars .lab{{font-size:13px;color:var(--mut);white-space:nowrap}}
+.bar{{display:flex;height:34px;border-radius:6px;overflow:hidden;gap:2px;min-width:0}}
+.bar span{{display:flex;align-items:center;justify-content:center;min-width:3px}}
+.bar b{{color:#fff;font-size:12px;font-weight:700}}
+.dot{{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px}}
+.tw{{overflow-x:auto}}
+table{{border-collapse:collapse;width:100%;min-width:640px;font-variant-numeric:tabular-nums}}
+th,td{{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}}
+thead th{{font-size:12px;color:var(--mut);font-weight:500;vertical-align:bottom;white-space:normal}}
+tbody th,th:first-child{{text-align:left}} tbody th{{font-weight:700}}
+.grp{{border-left:1px solid var(--line)}}
+.lv{{border-top:1px solid var(--line);padding:10px 0}}
+summary{{cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:16px}}
+summary:focus-visible{{outline:2px solid var(--c3);outline-offset:3px}}
+.sm{{font-size:13px;color:var(--mut)}}
+.tiles{{list-style:none;margin:12px 0 4px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}}
+.tiles.wide{{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}}
+.tiles li{{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:7px 8px;display:flex;flex-direction:column;min-width:0}}
+.rk{{font-size:10px;color:var(--mut);font-variant-numeric:tabular-nums}}
+.w{{font-weight:700;font-size:17px;line-height:1.3;overflow-wrap:anywhere}} .ep{{font-size:14px;font-weight:500;overflow-wrap:anywhere}}
+.rd{{font-size:12px;color:var(--mut);overflow-wrap:anywhere}} .en{{font-size:12px;overflow-wrap:anywhere}}
+svg{{width:100%;height:auto;display:block}}.g{{stroke:var(--line);stroke-width:1}}.cut{{stroke:var(--fg);stroke-width:1;stroke-dasharray:3 3}}.ax{{fill:var(--mut);font-size:11px;font-family:var(--kr)}}
+.leg{{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;margin:8px 0 0}}.fig{{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px}}
+</style>
+<main>
+<header><h1>한국어 절벽구간</h1>
+<p class="mut">한국어 대사에 나오는 말을 자주 쓰는 순서로 세우면 앞쪽 몇십 개가 절반을 넘게 차지하고, 뒤로 갈수록 한 낱말이 보태는 몫이 급하게 줄어듭니다. 베트남어에서 확정한 방법 그대로 누적 커버율 55 · 60 · 70 · 80%에서 구간을 끊었습니다. 낱말 단위는 형태소입니다. 조사와 어미도 한 낱말로 세고, 동사와 형용사는 기본형으로 묶습니다. 대사 {d["tokens"]/1e4:,.0f}만 토큰, 낱말 {n(d["types"])}종에서 냈습니다. 분석만 한 것이고 앱의 구간과 단원은 바꾸지 않았습니다.</p></header>
+<section><h2>합친 안 — L0A · L0B · L1 · L2 · L3 · L4</h2>
+<p class="mut">끝 순위는 {" · ".join(n(v) for v in E.values())}위입니다. L0와 L1을 빼고 다시 끊은 그래프에서 좁은 둘째 구간({n(c3[0]+1)}~{n(c3[1])}위, {n(c3[1]-c3[0])}개)을 첫째 구간에 합쳤습니다. 그러면 L4에서 끝납니다. 「L4 밖」은 10,000위까지 셌습니다.</p>
+{bars}{t_m}
+<p class="mut">오른쪽 세 칸은 지금 앱의 회화 {NE}편({n(d["turns"])}줄)을 같은 형태소 규칙으로 쪼개 잰 값입니다. 「회화에 나온 구간 낱말」은 그 구간 낱말 가운데 회화에 한 번이라도 나온 비율입니다. L1 끝({n(E["L1"])}위)까지 익히면 회화 낱말의 {m["L1"]["known"]}%를 알지만, 모르는 낱말 없이 읽히는 줄은 {m["L1"]["lines"]}%입니다. L2 끝({n(E["L2"])}위)에서 낱말 {m["L2"]["known"]}%, 줄 {m["L2"]["lines"]}%가 됩니다.</p></section>
+<section><h2>베트남어와 다른 점</h2>
+<p class="mut">L0와 L1의 끝은 베트남어(89 · 115 · 413위)와 비슷한 크기입니다. L2부터는 훨씬 깁니다. 베트남어 L2 · L3 · L4 끝이 983 · 1,195 · 1,528위인데 한국어는 {n(E["L2"])} · {n(E["L3"])} · {n(E["L4"])}위입니다. 한국어 대사는 낱말 종류가 {n(d["types"])}종으로 많고 뒤쪽 꼬리가 길어서, 남은 몫의 같은 비율을 채우려면 낱말이 몇 배 필요합니다. L2는 낱말 100개당 {m["L2"]["per100"]:.2f}%p, L3은 {m["L3"]["per100"]:.2f}%p만 오릅니다.</p></section>
+<section><h2>L0 포함 — 전체 낱말로 끊기</h2>
+{chart(0, 3000, c1, ['L0A','L0B','L1','L2','L3'], False, [1,500,1000,1500,2000,2500,3000])}
+<p class="mut">전체 대사의 55 · 60 · 70 · 80%에 닿기 직전 자리가 {" · ".join(n(x) for x in c1)}위입니다. 앞의 두 구간(1~{n(E["L0B"])}위)이 L0A · L0B입니다. 지금 앱의 구간 끝은 문턱에 처음 닿는 순위(75 · 104 · 215 · 521위)라서 한 칸씩 다릅니다.</p>
+{t1}</section>
+<section><h2>L0 제외 — {n(E["L0B"]+1)}위부터 남은 낱말로 다시 끊기</h2>
+{chart(E["L0B"], 6000, c2, ['L1','L2','L3','L4','L4 밖'], True, [E["L0B"]+1,1000,2000,3000,4000,5000,6000])}
+<p class="mut">L0(1~{n(E["L0B"])}위)가 덮는 {m["L0B"]["cum"]:.0f}%를 빼고, 남은 {100-m["L0B"]["cum"]:.0f}%를 100%로 놓고 같은 기준으로 끊었습니다. 끊는 자리는 {" · ".join(n(x) for x in c2)}위입니다. 첫 자리 {n(c2[0])}위가 L1 끝입니다.</p>
+{t2}</section>
+<section><h2>L0 · L1 제외 — {n(E["L1"]+1)}위부터 남은 낱말로 다시 끊기</h2>
+{chart(E["L1"], 10000, c3, ['L2','L3','L4','L5','그 밖'], True, [E["L1"]+1,2000,4000,6000,8000,10000])}
+<p class="mut">L0와 L1이 덮는 {m["L1"]["cum"]:.0f}%를 빼고, 남은 {100-m["L1"]["cum"]:.0f}%를 100%로 놓고 끊었습니다. 끊는 자리는 {" · ".join(n(x) for x in c3)}위입니다. 네 구간이 나오므로 이름을 L2부터 붙이면 넷째가 L5가 됩니다. 합친 안은 여기서 둘째 구간을 첫째에 합쳐 L4에서 끝냅니다.</p>
+{t3}</section>
+<section><h2>지금 회화가 구간 낱말로 읽히는 정도</h2>
+<p class="mut">지금 단계별로, 그 구간 끝까지 익혔을 때 회화 낱말의 몇 %를 아는지입니다. 왕초보부터 고급까지 값이 거의 같습니다. 지금 단계는 문장 길이와 상황으로 나눈 것이고, 낱말 빈도로는 나뉘어 있지 않습니다.</p>
+{t_r}</section>
+<section><h2>회화 배치 — 지금 {NE}편을 구간에 놓기</h2>
+<p class="mut">편마다 「그 구간까지 익히면 대사 낱말의 몇 %를 아는가」를 재어, 90%를 처음 넘는 구간에 놓았습니다. L4까지 익혀도 90%가 안 되는 편은 「L4 밖」입니다. 아래 목록의 숫자는 L1까지 / L2까지 익혔을 때 아는 낱말 비율입니다. 실제로 옮긴 것은 없습니다.</p>
+{t_p}{pl}</section>
+<section><h2>구간별 낱말 (합친 안 기준)</h2>
+<p class="mut">순위 · 낱말 · 로마자 · 품사 순서이고, 영어 뜻은 앱 단어장에 있는 2,500위까지만 붙습니다. 1~2,500위 순서는 앱 단어표 그대로이고 그 뒤는 같은 대사를 다시 세어 이었습니다. 구간을 누르면 펼쳐집니다.</p>
+{wl}<p class="mut" id="werr" hidden>낱말 목록을 불러오지 못했습니다. 페이지를 새로 고쳐 주세요.</p></section>
+</main>
+<script>
+const POS={{NNG:'명사',NNP:'고유명사',NNB:'의존명사',NP:'대명사',NR:'수사',VV:'동사',VA:'형용사',VX:'보조용언',VCP:'지정사',VCN:'지정사',MM:'관형사',MAG:'부사',MAJ:'접속부사',IC:'감탄사',XR:'어근',XSN:'접미사',XSV:'접미사',XSA:'접미사',XSM:'접미사',XPN:'접두사'}};
+const pos=t=>POS[t]||(t[0]==='J'?'조사':t[0]==='E'?'어미':t);
+let W=null;
+const load=()=>W||(W=fetch('words.json').then(r=>{{if(!r.ok)throw 0;return r.json()}}));
+document.querySelectorAll('details.words').forEach(el=>el.addEventListener('toggle',()=>{{
+  const ul=el.querySelector('ul'); if(!el.open||ul.childElementCount)return;
+  load().then(w=>{{const f=+el.dataset.from,t=+el.dataset.to,fr=document.createDocumentFragment();
+    for(let i=f;i<=t;i++){{const x=w[i-1],li=document.createElement('li');
+      for(const [c,v] of [['rk',i.toLocaleString()],['w',x[0]],['rd',x[2]+' · '+pos(x[1])],['en',x[3]]]){{if(!v)continue;const s=document.createElement('span');s.className=c;s.textContent=v;li.appendChild(s)}}
+      fr.appendChild(li)}}
+    ul.appendChild(fr)}}).catch(()=>{{W=null;document.getElementById('werr').hidden=false}});
+}}));
+</script>
+'''
+open(S + '/page/ko-cliff.html', 'w', encoding='utf-8').write(page)
+with open(S + '/page/words.json', 'w', encoding='utf-8') as fo:
+    fo.write('[\n' + ',\n'.join(json.dumps(w, ensure_ascii=False) for w in d['words']) + '\n]\n')
+print(len(page))
