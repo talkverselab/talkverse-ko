@@ -3,7 +3,8 @@ S = sys.argv[1]
 d = json.load(open(S + '/ko_cliff.json', encoding='utf-8'))
 C = {'L0A': 'c0', 'L0B': 'c1', 'L1': 'c2', 'L2': 'c3', 'L3': 'c5', 'L4': 'c6', 'L5': 'c7', 'L6': 'c8', 'L4 밖': 'c4', '그 밖': 'c4', '학습범위 밖': 'c4', '5,000위 밖': 'c4'}
 n = lambda x: f'{x:,}'
-cum = d['curve']; E = d['ends']; LIM = d['limit']; LT = [x for x in range(500, LIM + 1, 500 if LIM <= 3000 else 1000)]; NE = len(d['episodes'] if isinstance(d['episodes'], list) else []) or d['episodes']
+cum = d['curve']; E = d['ends']; LIM = d['limit']; GX = min(LIM, 3000); LT = [x for x in range(500, GX + 1, 500)];  # 그래프 가로축은 3,000위까지만(사용자 12-01)
+NE = len(d['episodes'] if isinstance(d['episodes'], list) else []) or d['episodes']
 
 def chart(start, xmax, cuts, names, rebased, ticks):
     W, H, l, r, t, b = 720, 318, 44, 14, 40, 30
@@ -29,7 +30,7 @@ def chart(start, xmax, cuts, names, rebased, ticks):
         x = px(c); y0 = t - 18 + (i % 2) * 13
         o.append(f'<line class="cut" x1="{x:.1f}" x2="{x:.1f}" y1="{y0 + 3}" y2="{H-b}"/><text class="ax" x="{max(x, l + 8):.1f}" y="{y0}" text-anchor="middle">{n(c)}</text>')
     o.append('</svg>')
-    leg = ''.join(f'<span><span class="dot {C[x]}"></span>{x}</span>' for x in names)
+    leg = ''.join(f'<span><span class="dot {C[x]}"></span>{x}</span>' for x in names[:len(bounds) - 1])
     return f'<div class="fig">{"".join(o)}<div class="leg">{leg}</div></div>'
 
 def table(heads, rows):
@@ -160,19 +161,20 @@ svg{{width:100%;height:auto;display:block}}.g{{stroke:var(--line);stroke-width:1
 <p class="mut">확정안을 정하기 전에 견준 값입니다. 여기서는 L2 · L3 · L4를 「L0 · L1을 뺀 나머지의 60 · 70 · 80%」로 끊었습니다. 같은 방법이라도 무엇을 한 낱말로 세는지, 빈도표를 어디까지 쓰는지에 따라 끝 순위가 크게 달라집니다. 형태소 단위는 조사·어미가 앞쪽을 채워 구간이 짧고, 조사·어미를 세지 않는 낱말 단위는 더 깁니다. 표를 끝까지 쓰면 드문 낱말의 긴 꼬리가 분모에 들어가 L2부터 수천 위가 됩니다. 일본어와 몽골어 값은 각 세션이 낸 것입니다. 몽골어는 말뭉치가 작아(자막 34편) 표 전체가 7,000종쯤입니다.</p>
 {t_c}</section>
 <section><h2>L0 포함 — {n(LIM)}어 전체로 끊기</h2>
-{chart(0, LIM, c1, ['L0A','L0B','L1','L2','L3'], False, [1] + LT)}
+<p class="mut">아래 그래프 네 개는 가로축을 3,000위까지만 그렸습니다. 구간은 {n(LIM)}어 합을 100%로 놓고 끊은 값 그대로라, 3,000위에서 곡선이 100%에 닿지 않습니다.</p>
+{chart(0, GX, c1, ['L0A','L0B','L1','L2','L3'], False, [1] + LT)}
 <p class="mut">{n(LIM)}어 합의 55 · 60 · 70 · 80%에 닿기 직전 자리가 {" · ".join(n(x) for x in c1)}위입니다. 앞의 두 구간(1~{n(E["L0B"])}위)이 L0A · L0B입니다. 지금 앱의 구간 끝(75 · 104 · 215 · 521위)은 전체 대사를 100%로 놓고 이름을 빼지 않은 값이라 다릅니다.</p>
 {t1}</section>
 <section><h2>L0 제외 — {n(E["L0B"]+1)}위부터 남은 낱말로 다시 끊기</h2>
-{chart(E["L0B"], LIM, c2, ['L1','L2','L3','L4','L4 밖'], True, [E["L0B"]+1] + LT)}
+{chart(E["L0B"], GX, c2, ['L1','L2','L3','L4','L4 밖'], True, [E["L0B"]+1] + LT)}
 <p class="mut">L0(1~{n(E["L0B"])}위)가 덮는 {m["L0B"]["tcum"]:.0f}%를 빼고, 남은 {100-m["L0B"]["tcum"]:.0f}%를 100%로 놓고 같은 기준으로 끊었습니다. 끊는 자리는 {" · ".join(n(x) for x in c2)}위입니다. 첫 자리 {n(c2[0])}위가 L1 끝입니다.</p>
 {t2}</section>
 <section><h2>L0 · L1 제외 — {n(E["L1"]+1)}위부터 남은 낱말로 다시 끊기</h2>
-{chart(E["L1"], LIM, c3, ['L2','L3','L4','L5','그 밖'], True, [E["L1"]+1] + [x for x in LT if x > E["L1"] + 300])}
+{chart(E["L1"], GX, c3, ['L2','L3','L4','L5','그 밖'], True, [E["L1"]+1] + [x for x in LT if x > E["L1"] + 300])}
 <p class="mut">L0와 L1이 덮는 {m["L1"]["tcum"]:.0f}%를 빼고, 남은 {100-m["L1"]["tcum"]:.0f}%를 100%로 놓고 끊었습니다. 끊는 자리는 {" · ".join(n(x) for x in c3)}위입니다. 둘째 자리 {n(c3[1])}위가 확정안의 L2 끝입니다.</p>
 {t3}</section>
 <section><h2>L0 · L1 · L2 제외 — {n(E["L2"]+1)}위부터 남은 낱말로 다시 끊기</h2>
-{chart(E["L2"], LIM, c4, ['L3','L4','L5','L6','그 밖'], True, [E["L2"]+1] + [x for x in LT if x > E["L2"] + 300])}
+{chart(E["L2"], GX, c4, ['L3','L4','L5','L6','그 밖'], True, [E["L2"]+1] + [x for x in LT if x > E["L2"] + 300])}
 <p class="mut">L0 · L1 · L2(1~{n(E["L2"])}위)가 덮는 {m["L2"]["tcum"]:.0f}%를 빼고, 남은 {100-m["L2"]["tcum"]:.0f}%를 100%로 놓고 같은 기준으로 끊었습니다. 끊는 자리는 {" · ".join(n(x) for x in c4)}위입니다. 첫째 자리 {n(c4[0])}위가 확정안의 L3 끝이고, 그 뒤는 학습범위 밖입니다. 이 그래프의 L4 · L5 · L6 이름은 끊는 자리를 보이려고 붙인 것입니다. 여기서부터는 곡선이 거의 곧은 선이라 꺾이는 자리가 없습니다. 낱말 100개당 오르는 몫이 {g4[0]["per100"]:.2f} → {g4[-1]["per100"]:.2f}%p로 천천히만 줄어듭니다.</p>
 {t4}</section>
 <section><h2>지금 회화가 구간 낱말로 읽히는 정도</h2>
