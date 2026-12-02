@@ -96,6 +96,15 @@ rmv = defaultdict(list)
 for w, r, c in d['removed']: rmv[r].append(w)
 t_r = ('<div class="tw"><table><thead><tr><th>빈도표에 넣지 않은 이유</th><th>낱말 수</th><th class="grp" style="text-align:left">낱말</th></tr></thead><tbody>' + ''.join(
     f'<tr><th>{r}</th><td>{len(v)}</td><td class="grp wl">' + ' · '.join(e(x) for x in v) + '</td></tr>' for r, v in sorted(rmv.items(), key=lambda x: -len(x[1]))) + '</tbody></table></div>')
+# 새 회화 리뷰 진행(uk 공지 2026-12-02 저녁) — 리뷰 페이지가 생기면 REVIEW 에 (레벨, 이름, 주소)를 넣는다
+REVIEW = []   # 예: [('L1', 'L1 새 회화 리뷰 1', 'https://claude.ai/artifact/…')]
+DONE = {'L1': (0, 0), 'L2': (0, 0), 'L3': (0, 0)}   # 레벨 → (사용자 리뷰를 마친 편, 앱에 넣은 편)
+def rvrow(l):
+    w = 0; g = P['goal'][l]; r, a = DONE[l]
+    links = ' · '.join(f'<a href="{u}">{e(t)}</a>' for ll, t, u in REVIEW if ll == l) or f'리뷰 페이지 없음 — 초안 {w}편'
+    return f'<tr><th><span class="dot {C[l]}"></span>{l}</th><td class="m">{meter(w, g, C[l])}</td><td>{r}편</td><td>{a}편</td><td class="tx">{links}</td></tr>'
+rv = (f'<tr><th><span class="dot {C["L0"]}"></span>L0</th><td class="m"><span class="mv">문장 {P["l0"]}개</span></td><td>—</td><td>{P["l0"]}문장</td><td class="tx">리뷰 없이 바로 게시(사용자 12-02) — 리뷰 페이지 없음</td></tr>'
+      + ''.join(rvrow(l) for l in ('L1', 'L2', 'L3')))
 now = datetime.datetime.now().strftime('%Y년 %-m월 %-d일 %H:%M'); kept = sum(P['n'][l] for l in ('L1', 'L2', 'L3')); totex = sum(nex.values())
 page = f'''<title>한국어 절벽구간과 진행률</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -149,6 +158,9 @@ svg{{width:100%;height:auto;display:block}}.g{{stroke:var(--line);stroke-width:1
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{wr}</tbody></table></div>
 <p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L1 줄은, L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 {P["ws"]["L1"]["learn"]}개 가운데 실제로 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 95%입니다. 「더 넣을 낱말」이 목표까지 남은 수이고, 새 회화로 채웁니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 오른쪽 칸은 레벨과 상관없이 앱의 어느 회화에든 나오는 낱말 수입니다. 낱말은 형태소 단위라 조사와 어미도 한 낱말로 셉니다.</p></section>
+<section><h2>새 회화 리뷰 진행</h2>
+<div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">쓴 편 / 목표</th><th>사용자 리뷰를 마친 편</th><th>앱에 넣은 편</th><th style="text-align:left">리뷰 페이지</th></tr></thead><tbody>{rv}</tbody></table></div>
+<p class="mut" style="margin-top:10px">새 회화는 Grok이 다시 열리면 씁니다. 10편이 될 때마다 리뷰 페이지를 올리고, 편마다 판정과 메모를 남길 수 있게 합니다. 장면 그림은 리뷰를 마친 편만 그립니다.</p></section>
 <h1 style="margin-top:14px">절벽구간</h1>
 <section><h2>구간 — L0 · L1 · L2 · L3 · L4</h2>
 {bars}
