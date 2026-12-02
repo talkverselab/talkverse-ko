@@ -16,16 +16,16 @@ import '../../services/tts_service.dart';
 
 /// 시험용 예시 10문장(2026-12-02 사용자 「예시 10문장으로 일단 만들어봐 내가 시험해보게」) — 짧은 말부터 긴 말까지.
 const _samples = [
-  SpeakLine(1, '안녕하세요.', 'annyeonghaseyo.', 'Hello.'),
-  SpeakLine(2, '감사합니다.', 'gamsahamnida.', 'Thank you.'),
-  SpeakLine(3, '이거 얼마예요?', 'igeo eolmayeyo?', 'How much is this?'),
-  SpeakLine(4, '화장실이 어디예요?', 'hwajangsiri eodiyeyo?', 'Where is the restroom?'),
-  SpeakLine(5, '저는 한국어를 공부해요.', 'jeoneun hangugeoreul gongbuhaeyo.', 'I study Korean.'),
-  SpeakLine(6, '커피 한 잔 주세요.', 'keopi han jan juseyo.', 'One coffee, please.'),
-  SpeakLine(7, '천천히 말해 주세요.', 'cheoncheonhi malhae juseyo.', 'Please speak slowly.'),
-  SpeakLine(8, '내일 같이 영화 볼래요?', 'naeil gachi yeonghwa bollaeyo?', 'Do you want to watch a movie together tomorrow?'),
-  SpeakLine(9, '오늘 날씨가 정말 좋네요.', 'oneul nalssiga jeongmal jonneyo.', 'The weather is really nice today.'),
-  SpeakLine(10, '지하철역까지 어떻게 가요?', 'jihacheollyeokkkaji eotteoke gayo?', 'How do I get to the subway station?'),
+  SpeakLine(1, '처음 뵙겠습니다, 저는 미국에서 온 알렉스라고 합니다.', 'cheoeum boepgetseumnida, jeoneun migugeseo on alleksseurago hamnida.', 'Nice to meet you, I am Alex from the United States.'),
+  SpeakLine(2, '죄송하지만 이 근처에 지하철역이 어디 있는지 아세요?', 'joesonghajiman i geuncheoe jihacheollyeogi eodi inneunji aseyo?', 'Excuse me, do you know where the subway station is around here?'),
+  SpeakLine(3, '어제 친구랑 같이 본 영화가 생각보다 훨씬 재미있었어요.', 'eoje chingurang gachi bon yeonghwaga saenggakboda hwolssin jaemiisseosseoyo.', 'The movie I watched with my friend yesterday was much more fun than I expected.'),
+  SpeakLine(4, '주말에 시간 있으면 같이 맛있는 거 먹으러 갈래요?', 'jumare sigan isseumyeon gachi masinneun geo meogeureo gallaeyo?', 'If you have time on the weekend, do you want to go eat something good together?'),
+  SpeakLine(5, '한국어를 공부한 지 일 년쯤 됐는데 아직 말하기가 어려워요.', 'hangugeoreul gongbuhan ji il nyeonjjeum dwaenneunde ajik malhagiga eoryeowoyo.', 'I have been studying Korean for about a year, but speaking is still hard.'),
+  SpeakLine(6, '여기서 공항까지 택시로 가면 시간이 얼마나 걸려요?', 'yeogiseo gonghangkkaji taeksiro gamyeon sigani eolmana geollyeoyo?', 'How long does it take to get to the airport from here by taxi?'),
+  SpeakLine(7, '오늘은 비가 많이 온다고 하니까 우산을 꼭 챙기세요.', 'oneureun biga mani ondago hanikka usaneul kkok chaenggiseyo.', 'They say it will rain a lot today, so be sure to bring an umbrella.'),
+  SpeakLine(8, '이 옷 마음에 드는데 혹시 더 큰 사이즈도 있나요?', 'i ot maeume deuneunde hoksi deo keun saijeudo innayo?', 'I like these clothes, but do you happen to have a bigger size?'),
+  SpeakLine(9, '회의가 늦게 끝나서 약속 시간보다 조금 늦을 것 같아요.', 'hoeuiga neutge kkeunnaseo yaksok siganboda jogeum neujeul geot gatayo.', 'The meeting ended late, so I think I will be a little late for our appointment.'),
+  SpeakLine(10, '다음에 한국에 오면 제가 맛있는 식당을 소개해 드릴게요.', 'daeume hanguge omyeon jega masinneun sikdangeul sogaehae deurilgeyo.', 'Next time you come to Korea, I will introduce you to a good restaurant.'),
 ];
 
 /// 단계별 제한 시간(초) — 아랍어앱과 같다.
@@ -456,7 +456,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
             switch (_phase) {
               _Phase.ready => tr('곧 녹음합니다…'),
               _Phase.listening => trf('말해 보세요 · {0}초', [_left]),
-              _Phase.judged => _pass ? 'PASS' : 'FAIL',
+              _Phase.judged => _pass ? tr('잘했어요! 👏') : tr('아쉬워요, 다시 해 봐요'),
               _ => '',
             },
             textAlign: TextAlign.center,

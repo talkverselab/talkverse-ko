@@ -4,6 +4,8 @@
 // ignore_for_file: lines_longer_than_80_chars
 
 const Map<String, String> kDictEn = {
+  '잘했어요! 👏': 'Well done! 👏',
+  '아쉬워요, 다시 해 봐요': 'So close — try again',
   '예시 10문장': '10 sample sentences',
   '한국어 문장을 보고 그대로 읽기 · 시험용': 'Read the Korean sentence aloud · for testing',
   '문장 말하기': 'Say the sentence',
@@ -523,6 +525,8 @@ const Map<String, String> kDictEn = {
 };
 
 const Map<String, String> kDictJa = {
+  '잘했어요! 👏': 'よくできました! 👏',
+  '아쉬워요, 다시 해 봐요': '惜しい、もう一度',
   '예시 10문장': '例文10',
   '한국어 문장을 보고 그대로 읽기 · 시험용': '韓国語の文を見てそのまま読む · テスト用',
   '문장 말하기': '文を話す',
@@ -1031,6 +1035,8 @@ const Map<String, String> kDictJa = {
 };
 
 const Map<String, String> kDictZh = {
+  '잘했어요! 👏': '做得好! 👏',
+  '아쉬워요, 다시 해 봐요': '差一点，再试一次',
   '예시 10문장': '例句10句',
   '한국어 문장을 보고 그대로 읽기 · 시험용': '看韩语句子照读 · 测试用',
   '문장 말하기': '说句子',
