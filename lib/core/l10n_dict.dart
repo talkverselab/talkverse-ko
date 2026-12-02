@@ -4,6 +4,8 @@
 // ignore_for_file: lines_longer_than_80_chars
 
 const Map<String, String> kDictEn = {
+  '예시 10문장': '10 sample sentences',
+  '짧은 인사부터 긴 문장까지 · 시험용': 'Short greetings to longer sentences · for testing',
   '문장 말하기': 'Say the sentence',
   '영어 보고 한국어로 · 10초/5초/2초': 'See English, say it in Korean · 10s/5s/2s',
   '본 회화 — 탭하면 바로 시작합니다': 'Dialogues you watched — tap to start',
@@ -521,6 +523,8 @@ const Map<String, String> kDictEn = {
 };
 
 const Map<String, String> kDictJa = {
+  '예시 10문장': '例文10',
+  '짧은 인사부터 긴 문장까지 · 시험용': '短い挨拶から長い文まで · テスト用',
   '문장 말하기': '文を話す',
   '영어 보고 한국어로 · 10초/5초/2초': '英語を見て韓国語で · 10秒/5秒/2秒',
   '본 회화 — 탭하면 바로 시작합니다': '見た会話 — タップですぐ開始',
@@ -1027,6 +1031,8 @@ const Map<String, String> kDictJa = {
 };
 
 const Map<String, String> kDictZh = {
+  '예시 10문장': '例句10句',
+  '짧은 인사부터 긴 문장까지 · 시험용': '从简短问候到长句 · 测试用',
   '문장 말하기': '说句子',
   '영어 보고 한국어로 · 10초/5초/2초': '看英文说韩语 · 10秒/5秒/2秒',
   '본 회화 — 탭하면 바로 시작합니다': '看过的会话 — 点按立即开始',

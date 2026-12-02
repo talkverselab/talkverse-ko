@@ -14,6 +14,20 @@ import '../../services/speak_match.dart';
 import '../../services/speech_service.dart';
 import '../../services/tts_service.dart';
 
+/// 시험용 예시 10문장(2026-12-02 사용자 「예시 10문장으로 일단 만들어봐 내가 시험해보게」) — 짧은 말부터 긴 말까지.
+const _samples = [
+  SpeakLine(1, '안녕하세요.', 'annyeonghaseyo.', 'Hello.'),
+  SpeakLine(2, '감사합니다.', 'gamsahamnida.', 'Thank you.'),
+  SpeakLine(3, '이거 얼마예요?', 'igeo eolmayeyo?', 'How much is this?'),
+  SpeakLine(4, '화장실이 어디예요?', 'hwajangsiri eodiyeyo?', 'Where is the restroom?'),
+  SpeakLine(5, '저는 한국어를 공부해요.', 'jeoneun hangugeoreul gongbuhaeyo.', 'I study Korean.'),
+  SpeakLine(6, '커피 한 잔 주세요.', 'keopi han jan juseyo.', 'One coffee, please.'),
+  SpeakLine(7, '천천히 말해 주세요.', 'cheoncheonhi malhae juseyo.', 'Please speak slowly.'),
+  SpeakLine(8, '내일 같이 영화 볼래요?', 'naeil gachi yeonghwa bollaeyo?', 'Do you want to watch a movie together tomorrow?'),
+  SpeakLine(9, '오늘 날씨가 정말 좋네요.', 'oneul nalssiga jeongmal jonneyo.', 'The weather is really nice today.'),
+  SpeakLine(10, '지하철역까지 어떻게 가요?', 'jihacheollyeokkkaji eotteoke gayo?', 'How do I get to the subway station?'),
+];
+
 /// 단계별 제한 시간(초) — 아랍어앱과 같다.
 const _stageSeconds = {1: 10, 2: 5, 3: 2};
 
@@ -100,6 +114,21 @@ class _SpeakingPracticeScreenState extends State<SpeakingPracticeScreen> {
                   ],
                 ),
                 const SizedBox(height: 16),
+                Card(
+                  color: DramaColors.jadeSoft,
+                  margin: const EdgeInsets.only(bottom: 8),
+                  child: ListTile(
+                    leading: const Text('🎙', style: TextStyle(fontSize: 26)),
+                    title: Text(tr('예시 10문장'), style: const TextStyle(fontWeight: FontWeight.w700)),
+                    subtitle: Text(tr('짧은 인사부터 긴 문장까지 · 시험용'), style: const TextStyle(fontSize: 12)),
+                    trailing: const Icon(Icons.mic, color: DramaColors.jade),
+                    onTap: () async {
+                      await Navigator.push(context, MaterialPageRoute(builder: (_) => SpeakingTestScreen.lines(title: tr('예시 10문장'), keyId: 'sample', lines: _samples, stage: _stage)));
+                      _load();
+                    },
+                  ),
+                ),
+                const SizedBox(height: 8),
                 Text(
                   _onlyWatched ? tr('본 회화 — 탭하면 바로 시작합니다') : tr('전체 회화 — 회화를 끝까지 보면 그 회화만 모아 보여 줍니다'),
                   style: const TextStyle(fontSize: 12, color: DramaColors.muted),
@@ -163,14 +192,14 @@ class _StageChip extends StatelessWidget {
 
 // ─── 테스트 ────────────────────────────────────────────────────────────────
 
-class _Line {
+class SpeakLine {
   final int num;
   final String ko, rd, en;
-  const _Line(this.num, this.ko, this.rd, this.en);
+  const SpeakLine(this.num, this.ko, this.rd, this.en);
 }
 
 class _Result {
-  final _Line line;
+  final SpeakLine line;
   final bool pass;
   final String heard;
   const _Result(this.line, this.pass, this.heard);
@@ -179,9 +208,17 @@ class _Result {
 enum _Phase { ready, listening, judged, batchResult, done, error }
 
 class SpeakingTestScreen extends StatefulWidget {
-  final DramaEpisode ep;
+  final DramaEpisode? ep;
+  final String title, keyId;
+  final List<SpeakLine>? fixed;
   final int stage;
-  const SpeakingTestScreen({super.key, required this.ep, required this.stage});
+  SpeakingTestScreen({super.key, required DramaEpisode this.ep, required this.stage})
+      : title = ep.title,
+        keyId = ep.id,
+        fixed = null;
+  const SpeakingTestScreen.lines({super.key, required this.title, required this.keyId, required List<SpeakLine> lines, required this.stage})
+      : ep = null,
+        fixed = lines;
 
   @override
   State<SpeakingTestScreen> createState() => _SpeakingTestScreenState();
@@ -191,7 +228,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
   static final _kHint = pk('speak_show_hint');
   static const _batch = 4;
 
-  List<_Line> _lines = [];
+  List<SpeakLine> _lines = [];
   int _i = 0;
   _Phase _phase = _Phase.ready;
   String _heard = '';
@@ -226,12 +263,12 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
     final prefs = await SharedPreferences.getInstance();
     _showHint = prefs.getBool(_kHint) ?? false;
     final e = widget.ep;
-    _lines = [
-      for (final t in e.turns)
+    _lines = widget.fixed ?? [
+      for (final t in e!.turns)
         if (t.ko.trim().isNotEmpty)
           () {
             final v = e.view(t);
-            return _Line(t.num, DramaEpisode.fill(v.ko), v.rd, t.en);
+            return SpeakLine(t.num, DramaEpisode.fill(v.ko), v.rd, t.en);
           }(),
     ];
     if (!mounted) return;
@@ -301,7 +338,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
     final line = _lines[_i];
     if (pass) {
       final prefs = await SharedPreferences.getInstance();
-      final key = pk('speak_best_${widget.ep.id}_${line.num}');
+      final key = pk('speak_best_${widget.keyId}_${line.num}');
       if ((prefs.getInt(key) ?? 0) < widget.stage) await prefs.setInt(key, widget.stage);
     }
     _results.add(_Result(line, pass, _heard));
@@ -342,9 +379,9 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
   }
 
   /// 녹음 음성이 있으면 그것, 없으면 기기 음성.
-  Future<void> _say(_Line l) async {
-    final t = widget.ep.turns.firstWhere((x) => x.num == l.num);
-    final ok = await DramaAudio.instance.play(widget.ep.id, l.num, t: t);
+  Future<void> _say(SpeakLine l) async {
+    final e = widget.ep;
+    final ok = e != null && await DramaAudio.instance.play(e.id, l.num, t: e.turns.firstWhere((x) => x.num == l.num));
     if (!ok) await TtsService.instance.speak(l.ko);
   }
 
@@ -353,7 +390,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
     return Scaffold(
       backgroundColor: DramaColors.bg,
       appBar: AppBar(
-        title: Text(trf('{0} · {1}단계', [widget.ep.title, widget.stage])),
+        title: Text(trf('{0} · {1}단계', [widget.title, widget.stage])),
         actions: [
           IconButton(
             tooltip: tr('힌트'),
