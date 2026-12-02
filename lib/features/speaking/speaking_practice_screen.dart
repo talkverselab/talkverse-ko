@@ -120,10 +120,10 @@ class _SpeakingPracticeScreenState extends State<SpeakingPracticeScreen> {
                   child: ListTile(
                     leading: const Text('🎙', style: TextStyle(fontSize: 26)),
                     title: Text(tr('예시 10문장'), style: const TextStyle(fontWeight: FontWeight.w700)),
-                    subtitle: Text(tr('짧은 인사부터 긴 문장까지 · 시험용'), style: const TextStyle(fontSize: 12)),
+                    subtitle: Text(tr('한국어 문장을 보고 그대로 읽기 · 시험용'), style: const TextStyle(fontSize: 12)),
                     trailing: const Icon(Icons.mic, color: DramaColors.jade),
                     onTap: () async {
-                      await Navigator.push(context, MaterialPageRoute(builder: (_) => SpeakingTestScreen.lines(title: tr('예시 10문장'), keyId: 'sample', lines: _samples, stage: _stage)));
+                      await Navigator.push(context, MaterialPageRoute(builder: (_) => SpeakingTestScreen.lines(title: tr('예시 10문장'), keyId: 'sample', lines: _samples, stage: _stage, koFirst: true)));
                       _load();
                     },
                   ),
@@ -211,12 +211,15 @@ class SpeakingTestScreen extends StatefulWidget {
   final DramaEpisode? ep;
   final String title, keyId;
   final List<SpeakLine>? fixed;
+  /// true 면 한국어 문장을 크게 보여 주고 그대로 읽게 한다(예시 10문장 — 사용자 「한국어로 10문장해야지」).
+  final bool koFirst;
   final int stage;
   SpeakingTestScreen({super.key, required DramaEpisode this.ep, required this.stage})
       : title = ep.title,
         keyId = ep.id,
-        fixed = null;
-  const SpeakingTestScreen.lines({super.key, required this.title, required this.keyId, required List<SpeakLine> lines, required this.stage})
+        fixed = null,
+        koFirst = false;
+  const SpeakingTestScreen.lines({super.key, required this.title, required this.keyId, required List<SpeakLine> lines, required this.stage, this.koFirst = false})
       : ep = null,
         fixed = lines;
 
@@ -429,11 +432,19 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
         children: [
           Text('${_i + 1} / ${_lines.length}', style: const TextStyle(fontWeight: FontWeight.w800, color: DramaColors.muted)),
           const SizedBox(height: 24),
-          Text(l.en,
-              textAlign: TextAlign.center,
-              style: const TextStyle(fontSize: 22, height: 1.4, fontWeight: FontWeight.w800, color: DramaColors.ink)),
-          const SizedBox(height: 14),
-          if (_showHint || judged) ...[
+          if (widget.koFirst) ...[
+            Text(l.ko,
+                textAlign: TextAlign.center,
+                style: const TextStyle(fontSize: 26, height: 1.4, fontWeight: FontWeight.w800, color: DramaColors.ink)),
+            const SizedBox(height: 10),
+            Text(l.en, textAlign: TextAlign.center, style: const TextStyle(fontSize: 14, color: DramaColors.muted)),
+          ] else ...[
+            Text(l.en,
+                textAlign: TextAlign.center,
+                style: const TextStyle(fontSize: 22, height: 1.4, fontWeight: FontWeight.w800, color: DramaColors.ink)),
+            const SizedBox(height: 14),
+          ],
+          if (!widget.koFirst && (_showHint || judged)) ...[
             Text(l.ko, textAlign: TextAlign.center, style: const TextStyle(fontSize: 20, color: DramaColors.jade, fontWeight: FontWeight.w700)),
             if (l.rd.isNotEmpty) Text(l.rd, textAlign: TextAlign.center, style: const TextStyle(fontSize: 14, color: DramaColors.muted)),
           ],
