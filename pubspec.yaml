@@ -41,6 +41,7 @@ dependencies:
   provider: ^6.1.5+1
   flutter_tts: ^4.2.5
   video_player: ^2.14.1
+  speech_to_text: ^7.4.0 # 문장 말하기(아랍어앱과 같음)
   audioplayers: ^6.1.0 # 회화 생성 음성(mp4) 재생
   flutter_svg: ^2.3.0
   shared_preferences: ^2.5.5

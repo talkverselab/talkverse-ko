@@ -4,6 +4,11 @@
 // ignore_for_file: lines_longer_than_80_chars
 
 const Map<String, String> kDictEn = {
+  '문장 말하기': 'Say the sentence',
+  '영어 보고 한국어로 · 10초/5초/2초': 'See English, say it in Korean · 10s/5s/2s',
+  '본 회화 — 탭하면 바로 시작합니다': 'Dialogues you watched — tap to start',
+  '전체 회화 — 회화를 끝까지 보면 그 회화만 모아 보여 줍니다': 'All dialogues — once you finish watching one, only those are listed',
+  '(없음)': '(nothing)',
   'L0 자주 쓰는 문장': 'L0 Everyday sentences',
   '하루 20문장 · 누적 복습 · 달성률': '20 a day · cumulative review · progress',
   '놀랍지 않나요? 하루 10~20분이면 2주 만에 200문장을 80% 이상 말할 수 있어요.': 'Amazing, right? With 10–20 minutes a day you can say over 80% of 200 sentences in two weeks.',
@@ -516,6 +521,11 @@ const Map<String, String> kDictEn = {
 };
 
 const Map<String, String> kDictJa = {
+  '문장 말하기': '文を話す',
+  '영어 보고 한국어로 · 10초/5초/2초': '英語を見て韓国語で · 10秒/5秒/2秒',
+  '본 회화 — 탭하면 바로 시작합니다': '見た会話 — タップですぐ開始',
+  '전체 회화 — 회화를 끝까지 보면 그 회화만 모아 보여 줍니다': '全会話 — 会話を最後まで見るとその会話だけを表示します',
+  '(없음)': '(なし)',
   'L0 자주 쓰는 문장': 'L0 よく使う文',
   '하루 20문장 · 누적 복습 · 달성률': '1日20文・累積復習・達成率',
   '놀랍지 않나요? 하루 10~20분이면 2주 만에 200문장을 80% 이상 말할 수 있어요.': '驚きでしょう？1日10〜20分で、2週間で200文の80%以上が言えるようになります。',
@@ -1017,6 +1027,11 @@ const Map<String, String> kDictJa = {
 };
 
 const Map<String, String> kDictZh = {
+  '문장 말하기': '说句子',
+  '영어 보고 한국어로 · 10초/5초/2초': '看英文说韩语 · 10秒/5秒/2秒',
+  '본 회화 — 탭하면 바로 시작합니다': '看过的会话 — 点按立即开始',
+  '전체 회화 — 회화를 끝까지 보면 그 회화만 모아 보여 줍니다': '全部会话 — 看完会话后只显示看过的',
+  '(없음)': '(无)',
   'L0 자주 쓰는 문장': 'L0 常用句',
   '하루 20문장 · 누적 복습 · 달성률': '每天20句 · 累积复习 · 达成率',
   '놀랍지 않나요? 하루 10~20분이면 2주 만에 200문장을 80% 이상 말할 수 있어요.': '很神奇吧？每天10~20分钟，两周就能说出200句中的80%以上。',
