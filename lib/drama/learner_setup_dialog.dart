@@ -28,7 +28,7 @@ Future<void> editLearner(BuildContext context) async {
         content: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
           Text(tr('대사 속 내 이름 자리에 들어갑니다. 언제든 바꿀 수 있어요.'), style: const TextStyle(fontSize: 12.5, color: DramaColors.body, height: 1.4)),
           const SizedBox(height: 12),
-          TextField(controller: c, maxLength: 20, autofocus: true, decoration: InputDecoration(hintText: tr('이름 (예: Mina, Alex)'), counterText: '')),
+          TextField(controller: c, maxLength: 20, autofocus: true, decoration: InputDecoration(hintText: tr('이름 (예: Alex, Stella)'), counterText: '')),
           const SizedBox(height: 10),
           SegmentedButton<String>(
             segments: [ButtonSegment(value: 'male', label: Text(tr('남'))), ButtonSegment(value: 'female', label: Text(tr('여')))],

@@ -8,6 +8,7 @@ import '../../screens/about_screen.dart';
 import 'package:k_universe/ui/colors.dart';
 import 'package:k_universe/ui/spacing.dart';
 import '../../core/l10n.dart';
+import '../../drama/drama_service.dart';
 import '../../drama/learner_setup_dialog.dart';
 import '../../drama/roman_toggle.dart';
 import '../../services/learner_prefs.dart';
@@ -111,7 +112,7 @@ class _LearnerRow extends StatelessWidget {
               emoji: '🙂',
               tile: KColors.tileBlush,
               title: tr('회화 속 「나」'),
-              subtitle: '${name.isEmpty ? tr('나') : name} · ${tr(gender == 'female' ? '여' : '남')}',
+              subtitle: '${name.isEmpty ? DramaEpisode.defaultLearnerName : name} · ${tr(gender == 'female' ? '여' : '남')}',
               trailing: Icon(Icons.arrow_forward_rounded, size: 18, color: KColors.inkFaint),
             ),
           ),

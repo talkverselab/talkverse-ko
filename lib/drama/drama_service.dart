@@ -120,11 +120,14 @@ class DramaEpisode {
   /// `{name}` 자리가 있는 편인지(있으면 이름이 빈 학습자에게 이름·성별을 묻는다).
   bool get needsName => speakers.values.any((v) => v.contains('{name}')) || turns.any((t) => t.ko.contains('{name}'));
 
-  /// 학습자 자리(`{name}`)에 들어갈 이름 — 「나」 설정 이름 → 로그인 계정 이름 → 「나」.
+  /// 학습자 자리(`{name}`)에 들어갈 이름 — 「나」 설정 이름 → 로그인 계정 이름 → 알렉스(남)·스텔라(여).
+  /// 기본 이름은 전 언어 Alex·Stella(uk 공지 2026-12-02, 사용자 확정) — 한국어앱은 학습자가 외국인이라 한글 표기.
+  static String get defaultLearnerName => LearnerPrefs.isFemale ? '스텔라' : '알렉스';
+
   static String learnerName() {
     if (LearnerPrefs.name.value.isNotEmpty) return LearnerPrefs.name.value;
     final n = Account.user.value?['display_name'] as String?;
-    return (n != null && n.trim().isNotEmpty) ? n.trim() : '나';
+    return (n != null && n.trim().isNotEmpty) ? n.trim() : defaultLearnerName;
   }
 
   String speakerName(String sp) {
@@ -132,7 +135,7 @@ class DramaEpisode {
     return raw.contains('{name}') ? learnerName() : raw.replaceAll(RegExp(r'[{}]'), '');
   }
 
-  /// 화면에 보일 장면 설명 — 원고의 「A」(학습자)를 이름(없으면 「나」)으로(일본어앱 2026-11-17 사용자 지시와 같게).
+  /// 화면에 보일 장면 설명 — 원고의 「A」(학습자)를 이름(없으면 알렉스·스텔라)으로(일본어앱 2026-11-17 사용자 지시와 같게).
   String get sceneShown => scene.replaceAllMapped(RegExp(r'(?<![A-Za-z])A(?![A-Za-z]) ?(?=[가-힣])'), (_) => speakerName('A'));
 
   /// 화면에 보일 문장 — 변수 채우기.
