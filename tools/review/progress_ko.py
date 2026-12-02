@@ -74,10 +74,10 @@ def drow(l):
     return f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>{n}편<span class="sub">옛 {n} · 새 0{" · " + by if by else ""}</span></td><td class="m">{goal}</td></tr>'
 dr = ''.join(drow(l) for l in LV)
 def wrow(l):
-    w = WS[l]; goal = round(w['learn'] * PCT / 100); left = max(goal - w['upto'], 0); dn = '문장 0개' if l == 'L0' else f'{len(D[l])}편'
+    w = WS[l]; goal = round(w['learn'] * PCT / 100); left = max(goal - w['upto'], 0); dn = '문장 0개' if l == 'L0' else f'{len(D[l])}편'; pl = '—' if l in ('L0', 'L4') else f'{len(D[l]) + GOAL[l][2]}편<span class="sub">옛 {len(D[l])} + 새 {GOAL[l][2]}</span>'
     if l == 'L4':
-        return (f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td>{dn}</td><td>{w["learn"]:,}</td><td>{w["ex"]}</td><td>—</td><td class="m"><span class="mv">{w["upto"]:,}개 · 목표 없음</span></td><td>—</td><td class="m">{meter(w["any"], w["learn"], col[l])}</td></tr>')
-    return (f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td>{dn}</td><td>{w["learn"]:,}</td><td>{w["ex"]}</td><td>{goal:,}</td><td class="m">{meter(w["upto"], goal, col[l])}</td><td>{left:,}</td><td class="m">{meter(w["any"], w["learn"], col[l])}</td></tr>')
+        return (f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td>{dn}</td><td>{pl}</td><td>{w["learn"]:,}</td><td>{w["ex"]}</td><td>—</td><td class="m"><span class="mv">{w["upto"]:,}개 · 목표 없음</span></td><td>—</td><td class="m">{meter(w["any"], w["learn"], col[l])}</td></tr>')
+    return (f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td>{dn}</td><td>{pl}</td><td>{w["learn"]:,}</td><td>{w["ex"]}</td><td>{goal:,}</td><td class="m">{meter(w["upto"], goal, col[l])}</td><td>{left:,}</td><td class="m">{meter(w["any"], w["learn"], col[l])}</td></tr>')
 wr = ''.join(wrow(l) for l in LV)
 def eprow(x):
     a = x['cum']; sh = [a[0], a[1] - a[0], a[2] - a[1], a[3] - a[2], a[4] - a[3], 100 - a[4]]
@@ -136,7 +136,7 @@ summary:focus-visible{{outline:2px solid var(--c3);outline-offset:3px}}
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th></tr></thead><tbody>{dr}</tbody></table></div>
 <p class="mut">옛 회화 {tot}편을 절벽구간으로 다시 나눴습니다. L1~L3에는 쓸 만한 편만 남겼습니다. 그 레벨까지 낱말의 90% 이상을 알고, 그 레벨 밖 낱말이 4종류 이하이며, 그 구간 낱말을 L2는 3종류 이상, L3는 4종류 이상 쓰는 편입니다. 나머지 {len(D["L4"])}편은 L4에 두고 주제 다섯으로 나눴습니다. L4로 간 편 가운데 낱말 90% 기준만 보면 L1에 {near["L1"]}편, L2에 {near["L2"]}편, L3에 {near["L3"]}편이 들지만, 레벨 밖 낱말이 5종류 이상이라 빠졌습니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐입니다. L0 「자주 쓰는 문장」은 한국어에 아직 없습니다.</p></section>
 <section><h2>레벨별 낱말 목표</h2>
-<div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{wr}</tbody></table></div>
+<div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{wr}</tbody></table></div>
 <p class="mut">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L2 줄은, L1과 L2 회화를 모두 공부한 사람이 L2 학습 낱말 {WS["L2"]["learn"]:,}개 가운데 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 95%이고, 「더 넣을 낱말」이 목표까지 남은 수입니다. 오른쪽 칸은 레벨과 상관없이 앱의 어느 회화에든 나오는 낱말 수입니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 낱말은 형태소 단위라 조사와 어미도 한 낱말로 셉니다.</p></section>
 <section><h2>회화별 절벽구간 낱말 커버율</h2>
 <p class="mut">편마다 대사 낱말이 어느 구간에 속하는지 나눈 것입니다. 숫자는 %입니다. 「밖」은 2,503위 밖 낱말과 이름입니다.</p>{legend}
