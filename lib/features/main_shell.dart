@@ -306,7 +306,6 @@ class _LearnTabState extends State<LearnTab> {
           _section(tr('회화')),
           _NavRow(seal: 'L0', title: tr('L0 자주 쓰는 문장'), subtitle: tr('하루 20문장 · 누적 복습 · 달성률'), onTap: () => _open((_) => const L0CourseScreen())),
           _NavRow(seal: '회화', title: tr('주제별 회화 L1~L4'), subtitle: tr('모든 문장 듣기 · 그림 카드 · 왕초보/초보'), onTap: () => _open((_) => const SeriesScreen())),
-          _NavRow(seal: '말', title: tr('문장 말하기'), subtitle: tr('영어 보고 한국어로 · 10초/5초/2초'), onTap: () => _open((_) => const SpeakingPracticeScreen())),
           // AI 회화 작성 — 일본어앱과 같은 화면, 작성기가 켜지고 사용자가 정할 때까지 숨김(CURRICULUM_SPEC §11)
           if (kCustomScriptLive) _NavRow(seal: '✨', title: tr('맞춤 회화 만들기'), subtitle: tr('주제·상황·레벨 → 나만의 1편 · 첫 편 무료'), onTap: () => _open((_) => const CustomScriptScreen())),
           _section(tr('단어')),
@@ -401,6 +400,7 @@ class ReviewTab extends StatelessWidget {
       const _TodayReview(),
       const SizedBox(height: 12),
       _section(tr('복습')),
+      _NavRow(seal: '말', title: tr('문장 말하기'), subtitle: tr('학습한 회화별 · 영어 보고 한국어로 · 10초/5초/3초 · 메달'), onTap: () => openPane(context, (_) => const SpeakingPracticeScreen())),
       _NavRow(
         seal: '문장',
         title: tr('문장 카드'),
@@ -501,7 +501,6 @@ class ExploreTab extends StatelessWidget {
       _section(tr('회화')),
       _NavRow(seal: 'L0', title: tr('L0 자주 쓰는 문장'), subtitle: tr('하루 20문장 · 누적 복습 · 달성률'), onTap: () => openPane(context, (_) => const L0CourseScreen())),
       _NavRow(seal: '회화', title: tr('주제별 회화 L1~L4'), subtitle: tr('모든 문장 듣기 · 그림 카드 · 왕초보/초보'), onTap: () => openPane(context, (_) => const SeriesScreen())),
-      _NavRow(seal: '말', title: tr('문장 말하기'), subtitle: tr('영어 보고 한국어로 · 10초/5초/2초'), onTap: () => openPane(context, (_) => const SpeakingPracticeScreen())),
       _NavRow(seal: '기본', color: DramaColors.ink, title: tr('기본 회화 8장면'), subtitle: tr('문법 표시가 달린 짧은 장면'), onTap: () => openPane(context, (_) => const ScenarioListScreen())),
       _section(tr('정보')),
       _NavRow(seal: 'ⓘ', color: DramaColors.muted, title: tr('앱 소개'), subtitle: tr('절벽 구간 · 산출 방식'), onTap: () => openPane(context, (_) => const AboutScreen())),

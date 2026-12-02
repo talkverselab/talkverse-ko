@@ -46,10 +46,51 @@ const _samples = [
 /// 단계별 제한 시간(초) — 아랍어앱과 같다.
 const _stageSeconds = {1: 10, 2: 5, 3: 3};
 
+/// 메달(사용자 12-02): 단계마다 통과율 80% 이상 🎉 축하 · 100% 🏅 클리어.
+/// 세 단계(10·5·3초)를 모두 80% 이상 👍 투썸 · 모두 100% 👑 마스터.
+/// 저장 = 세트·단계별 최고 통과율(%) `speak_rate_<세트>_<단계>`.
+class SpeakMedals {
+  SpeakMedals._();
+  static String key(String set, int stage) => pk('speak_rate_${set}_$stage');
+
+  static Future<Map<int, int>> rates(String set) async {
+    final p = await SharedPreferences.getInstance();
+    return {for (final st in _stageSeconds.keys) st: p.getInt(key(set, st)) ?? -1};
+  }
+
+  /// 최고 기록이면 저장. 새로 받은 메달 이름 목록을 돌려준다.
+  static Future<List<String>> record(String set, int stage, int pct) async {
+    final p = await SharedPreferences.getInstance();
+    final before = await rates(set);
+    final old = before[stage] ?? -1;
+    if (pct <= old) return const [];
+    await p.setInt(key(set, stage), pct);
+    final after = {...before, stage: pct};
+    final got = <String>[];
+    if (stageMedal(after[stage]!) != stageMedal(old)) got.add(stageMedal(pct));
+    final o1 = overall(before), o2 = overall(after);
+    if (o2.isNotEmpty && o2 != o1) got.add(o2);
+    return got.where((x) => x.isNotEmpty).toList();
+  }
+
+  static String stageMedal(int pct) => pct >= 100 ? tr('🏅 클리어 메달') : (pct >= 80 ? tr('🎉 축하 메달') : '');
+  static String stageIcon(int pct) => pct >= 100 ? '🏅' : (pct >= 80 ? '🎉' : (pct >= 0 ? '·' : '–'));
+
+  static String overall(Map<int, int> r) {
+    if (r.values.every((v) => v >= 100)) return tr('👑 마스터 메달');
+    if (r.values.every((v) => v >= 80)) return tr('👍 투썸 메달');
+    return '';
+  }
+
+  static bool master(Map<int, int> r) => r.values.every((v) => v >= 100);
+}
+
 /// 문장 말하기 — 아랍어앱 `speaking_practice_screen.dart` 를 옮김(2026-12-02 사용자 지시).
 /// 영어 뜻을 보고 한국어로 말한다. 회화 목록: 본 편이 있으면 본 편만, 없으면 전체(레벨 순).
 class SpeakingPracticeScreen extends StatefulWidget {
-  const SpeakingPracticeScreen({super.key});
+  /// 회화를 막 끝내고 들어왔을 때 그 편을 맨 위에 둔다.
+  final String? focus;
+  const SpeakingPracticeScreen({super.key, this.focus});
 
   @override
   State<SpeakingPracticeScreen> createState() => _SpeakingPracticeScreenState();
@@ -57,8 +98,8 @@ class SpeakingPracticeScreen extends StatefulWidget {
 
 class _EpItem {
   final DramaEpisode ep;
-  final int passed3;
-  const _EpItem(this.ep, this.passed3);
+  final Map<int, int> rates;
+  const _EpItem(this.ep, this.rates);
 }
 
 class _SpeakingPracticeScreenState extends State<SpeakingPracticeScreen> {
@@ -81,7 +122,8 @@ class _SpeakingPracticeScreenState extends State<SpeakingPracticeScreen> {
     final eps = <DramaEpisode>[for (final r in DramaService.levels) ...ds.list(r)];
     // 학습한 회화 = 끝까지 본 편 + 마지막으로 연 편(사용자 12-02 「이용자가 학습한 다이얼로그로 Set」).
     final watched = eps.where((e) => ds.watched.contains(e.id) || e.id == ds.lastOpened).toList();
-    final items = [for (final e in watched) _EpItem(e, e.turns.where((t) => (prefs.getInt(pk('speak_best_${e.id}_${t.num}')) ?? 0) >= 3).length)];
+    final items = [for (final e in watched) _EpItem(e, await SpeakMedals.rates(e.id))];
+    _sort(items);
     if (!mounted) return;
     setState(() {
       _items = items;
@@ -89,9 +131,27 @@ class _SpeakingPracticeScreenState extends State<SpeakingPracticeScreen> {
     });
   }
 
+  /// 순서: 방금 끝낸 편 → 고른 단계를 아직 클리어 못 한 편 → 클리어한 편 → 마스터(맨 아래). 같은 무리 안에서는 레벨 순.
+  void _sort(List<_EpItem> items) {
+    int rank(_EpItem e) {
+      if (SpeakMedals.master(e.rates)) return 3;
+      if ((e.rates[_stage] ?? -1) >= 100) return 2;
+      return e.ep.id == widget.focus ? 0 : 1;
+    }
+
+    final order = {for (var i = 0; i < items.length; i++) items[i].ep.id: i};
+    items.sort((a, b) {
+      final c = rank(a).compareTo(rank(b));
+      return c != 0 ? c : order[a.ep.id]!.compareTo(order[b.ep.id]!);
+    });
+  }
+
   Future<void> _setStage(int s) async {
     (await SharedPreferences.getInstance()).setInt(_kStage, s);
-    setState(() => _stage = s);
+    setState(() {
+      _stage = s;
+      _sort(_items);
+    });
   }
 
   @override
@@ -158,8 +218,15 @@ class _SpeakingPracticeScreenState extends State<SpeakingPracticeScreen> {
                     child: ListTile(
                       leading: Text(e.ep.emoji, style: const TextStyle(fontSize: 26)),
                       title: Text(e.ep.title, style: const TextStyle(fontWeight: FontWeight.w700)),
-                      subtitle: Text(trf('{0} · {1}문장 · 3단계 통과 {2}', [dialogueLevelLabel(e.ep.region), e.ep.turns.length, e.passed3]), style: const TextStyle(fontSize: 12)),
-                      trailing: const Icon(Icons.mic, color: DramaColors.jade),
+                      subtitle: Text(
+                        '${trf('{0} · {1}문장', [dialogueLevelLabel(e.ep.region), e.ep.turns.length])}\n'
+                        '${[for (final st in _stageSeconds.keys) '${_stageSeconds[st]}${tr('초')} ${SpeakMedals.stageIcon(e.rates[st]!)}${e.rates[st]! >= 0 ? ' ${e.rates[st]}%' : ''}'].join('  ')}',
+                        style: const TextStyle(fontSize: 12, height: 1.4),
+                      ),
+                      isThreeLine: true,
+                      trailing: SpeakMedals.overall(e.rates).isNotEmpty
+                          ? Text(SpeakMedals.overall(e.rates).characters.first, style: const TextStyle(fontSize: 26))
+                          : const Icon(Icons.mic, color: DramaColors.jade),
                       onTap: () async {
                         await Navigator.push(
                           context,
@@ -369,13 +436,26 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
   void _next() {
     if (_disposed) return;
     if (_i >= _lines.length - 1) {
-      setState(() => _phase = _Phase.done);
+      _finish();
     } else if ((_i + 1) % _batch == 0) {
       setState(() => _phase = _Phase.batchResult);
     } else {
       _i++;
       _startTurn();
     }
+  }
+
+  int _pct = 0;
+  List<String> _medals = const [];
+  Map<int, int> _rates = const {};
+
+  Future<void> _finish() async {
+    final passed = _results.where((r) => r.pass).length;
+    _pct = _results.isEmpty ? 0 : (passed * 100 / _results.length).floor();
+    _medals = await SpeakMedals.record(widget.keyId, widget.stage, _pct);
+    _rates = await SpeakMedals.rates(widget.keyId);
+    if (_disposed) return;
+    setState(() => _phase = _Phase.done);
   }
 
   void _continue() {
@@ -385,6 +465,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
 
   void _restart() {
     _results.clear();
+    _medals = const [];
     _i = 0;
     _startTurn();
   }
@@ -414,7 +495,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
           : switch (_phase) {
               _Phase.error => _message(_error ?? tr('오류')),
               _Phase.batchResult => _resultView(_results.sublist(_results.length - _batch.clamp(0, _results.length)), button: tr('계속'), onTap: _continue),
-              _Phase.done => _resultView(_results, button: tr('처음부터 다시'), onTap: _restart, summary: true),
+              _Phase.done => _resultView(_results, button: tr('목록으로'), onTap: () => Navigator.pop(context), summary: true),
               _ => _testView(),
             },
     );
@@ -492,9 +573,32 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
       children: [
         Padding(
           padding: const EdgeInsets.all(16),
-          child: Text(
-            summary ? trf('전체 결과 · {0} / {1}', [passed, list.length]) : trf('결과 · {0} / {1}', [passed, list.length]),
-            style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: DramaColors.ink),
+          child: Column(
+            children: [
+              Text(
+                summary ? trf('전체 결과 · {0} / {1} ({2}%)', [passed, list.length, _pct]) : trf('결과 · {0} / {1}', [passed, list.length]),
+                style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: DramaColors.ink),
+              ),
+              if (summary) ...[
+                const SizedBox(height: 8),
+                for (final m in _medals.isNotEmpty ? _medals : [SpeakMedals.stageMedal(_pct)].where((x) => x.isNotEmpty))
+                  Text(
+                    m,
+                    style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: DramaColors.jade),
+                  ),
+                if (_pct < 80) Text(tr('80% 이상이면 축하 메달, 100%면 클리어 메달'), style: const TextStyle(fontSize: 12, color: DramaColors.muted)),
+                const SizedBox(height: 6),
+                Text(
+                  [for (final st in _stageSeconds.keys) '${_stageSeconds[st]}${tr('초')} ${SpeakMedals.stageIcon(_rates[st] ?? -1)}'].join('   '),
+                  style: const TextStyle(fontSize: 13, color: DramaColors.muted),
+                ),
+                if (SpeakMedals.overall(_rates).isNotEmpty)
+                  Text(
+                    SpeakMedals.overall(_rates),
+                    style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: DramaColors.ink),
+                  ),
+              ],
+            ],
           ),
         ),
         const Divider(height: 1),
@@ -521,14 +625,31 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
         ),
         Padding(
           padding: EdgeInsets.fromLTRB(16, 4, 16, 20 + bottomInset(context)),
-          child: SizedBox(
-            width: double.infinity,
-            height: 50,
-            child: FilledButton(
-              style: FilledButton.styleFrom(backgroundColor: DramaColors.jade),
-              onPressed: onTap,
-              child: Text(button, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
-            ),
+          child: Row(
+            children: [
+              if (summary) ...[
+                Expanded(
+                  child: SizedBox(
+                    height: 50,
+                    child: OutlinedButton(
+                      onPressed: _restart,
+                      child: Text(tr('다시 하기'), style: const TextStyle(fontWeight: FontWeight.w800)),
+                    ),
+                  ),
+                ),
+                const SizedBox(width: 10),
+              ],
+              Expanded(
+                child: SizedBox(
+                  height: 50,
+                  child: FilledButton(
+                    style: FilledButton.styleFrom(backgroundColor: DramaColors.jade),
+                    onPressed: onTap,
+                    child: Text(button, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
+                  ),
+                ),
+              ),
+            ],
           ),
         ),
       ],

@@ -16,6 +16,7 @@ import 'lemma_text.dart';
 import 'roman_toggle.dart';
 import 'scene_art.dart';
 import '../data/usage_pages.dart';
+import '../features/speaking/speaking_practice_screen.dart';
 
 /// 드라마 한 회 보기 — Grok UXUI 시안 04(사용자 채택, `data/review/uxui/sian_04.md`).
 /// 넓으면(900+) 왼쪽 「대화 스크립트」 · 오른쪽 「회화 장면」(점토 컷 + 아래 자막), 좁으면 장면 위 · 스크립트 아래.
@@ -418,6 +419,22 @@ class _NextEpisode extends StatelessWidget {
                 child: Text('${next!.emoji}  ${next!.title}', style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: DramaColors.ink)),
               ),
             ],
+            // 회화를 끝내면 「문장 말하기」로 바로 — 이 편이 목록 맨 위(사용자 12-02).
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
+              child: SizedBox(
+                height: 48,
+                child: FilledButton.icon(
+                  style: FilledButton.styleFrom(backgroundColor: DramaColors.ink),
+                  icon: const Icon(Icons.mic),
+                  label: Text(tr('문장 말하기로 복습'), style: const TextStyle(fontWeight: FontWeight.w800)),
+                  onPressed: () {
+                    onClose();
+                    Navigator.of(context).push(MaterialPageRoute(builder: (_) => SpeakingPracticeScreen(focus: ep.id)));
+                  },
+                ),
+              ),
+            ),
             Padding(
               padding: const EdgeInsets.fromLTRB(16, 10, 16, 16),
               child: Row(children: [
