@@ -145,5 +145,8 @@ summary:focus-visible{{outline:2px solid var(--c3);outline-offset:3px}}
 <div>{secs}</div></section>
 </main>'''
 open(os.path.join(sys.argv[2], 'progress.html'), 'w', encoding='utf-8').write(page)
+json.dump({'eps': tot, 'l0': len(L0S), 'n': {l: len(D[l]) for l in LV}, 'region': {l: {r: sum(x['region'] == r for x in D[l]) for r in RN} for l in LV},
+           'topic': {k: sum(x['dom'] == k for x in D['L4']) for k in DK}, 'ws': WS, 'near': near, 'goal': {l: GOAL[l][2] for l in LV}},
+          open(os.path.join(sys.argv[2], 'prog.json'), 'w', encoding='utf-8'), ensure_ascii=False)
 print({l: len(D[l]) for l in LV}); print({l: (WS[l]['learn'], WS[l]['ex'], WS[l]['upto'], WS[l]['any']) for l in LV}); print(near)
 print({l: collections.Counter(x['region'] for x in D[l]) for l in LV[1:]})
