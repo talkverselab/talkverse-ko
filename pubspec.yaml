@@ -98,6 +98,7 @@ flutter:
     - assets/data/hanja/families_ko.json
     - assets/images/ipa/
     - assets/data/freq/conv_words_ko.json
+    - assets/data/sentences/ko_l0_sentences.json
     - assets/data/dialogues/R0/culture/
     - assets/data/dialogues/R0/friends/
     - assets/data/dialogues/R0/life/

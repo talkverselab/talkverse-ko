@@ -1,0 +1,1212 @@
+{
+ "_meta": "L0 자주 쓰는 문장(한국어) — 화자가 정말 많이 쓰는 문장, 하루 20문장·누적 복습. Claude 초안을 스스로 한 번 훑은 판(2026-12-02, 사용자 「리뷰없이 바로 게시」). 원고 data/l0/l0_ko.tsv, 만들기 tools/l0/build_l0_ko.py.",
+ "perDay": 20,
+ "sets": [
+  {
+   "id": "l0",
+   "title": "자주 쓰는 문장",
+   "sentences": [
+    {
+     "id": "s001",
+     "ko": "네.",
+     "rd": "ne.",
+     "en": "Yes."
+    },
+    {
+     "id": "s002",
+     "ko": "아니요.",
+     "rd": "aniyo.",
+     "en": "No."
+    },
+    {
+     "id": "s003",
+     "ko": "안녕하세요.",
+     "rd": "annyeonghaseyo.",
+     "en": "Hello."
+    },
+    {
+     "id": "s004",
+     "ko": "감사합니다.",
+     "rd": "gamsahamnida.",
+     "en": "Thank you."
+    },
+    {
+     "id": "s005",
+     "ko": "고마워요.",
+     "rd": "gomawoyo.",
+     "en": "Thanks."
+    },
+    {
+     "id": "s006",
+     "ko": "죄송합니다.",
+     "rd": "joesonghamnida.",
+     "en": "I'm sorry."
+    },
+    {
+     "id": "s007",
+     "ko": "미안해요.",
+     "rd": "mianhaeyo.",
+     "en": "Sorry."
+    },
+    {
+     "id": "s008",
+     "ko": "괜찮아요.",
+     "rd": "gwaenchanayo.",
+     "en": "It's okay."
+    },
+    {
+     "id": "s009",
+     "ko": "알겠습니다.",
+     "rd": "algetseumnida.",
+     "en": "Understood."
+    },
+    {
+     "id": "s010",
+     "ko": "알았어.",
+     "rd": "arasseo.",
+     "en": "Got it."
+    },
+    {
+     "id": "s011",
+     "ko": "몰라요.",
+     "rd": "mollayo.",
+     "en": "I don't know."
+    },
+    {
+     "id": "s012",
+     "ko": "잘 모르겠어요.",
+     "rd": "jal moreugesseoyo.",
+     "en": "I'm not sure."
+    },
+    {
+     "id": "s013",
+     "ko": "그래요?",
+     "rd": "geuraeyo?",
+     "en": "Is that so?"
+    },
+    {
+     "id": "s014",
+     "ko": "진짜?",
+     "rd": "jinjja?",
+     "en": "Really?"
+    },
+    {
+     "id": "s015",
+     "ko": "맞아요.",
+     "rd": "majayo.",
+     "en": "That's right."
+    },
+    {
+     "id": "s016",
+     "ko": "아니야.",
+     "rd": "aniya.",
+     "en": "No, it's not."
+    },
+    {
+     "id": "s017",
+     "ko": "좋아요.",
+     "rd": "joayo.",
+     "en": "Sounds good."
+    },
+    {
+     "id": "s018",
+     "ko": "싫어요.",
+     "rd": "sileoyo.",
+     "en": "I don't want to."
+    },
+    {
+     "id": "s019",
+     "ko": "잠깐만요.",
+     "rd": "jamkkanmanyo.",
+     "en": "Just a moment."
+    },
+    {
+     "id": "s020",
+     "ko": "여기요.",
+     "rd": "yeogiyo.",
+     "en": "Excuse me! (calling someone over)"
+    },
+    {
+     "id": "s021",
+     "ko": "이거 뭐예요?",
+     "rd": "igeo mwoyeyo?",
+     "en": "What is this?"
+    },
+    {
+     "id": "s022",
+     "ko": "뭐 해?",
+     "rd": "mwo hae?",
+     "en": "What are you doing?"
+    },
+    {
+     "id": "s023",
+     "ko": "지금 뭐 하고 있어요?",
+     "rd": "jigeum mwo hago isseoyo?",
+     "en": "What are you doing right now?"
+    },
+    {
+     "id": "s024",
+     "ko": "왜?",
+     "rd": "wae?",
+     "en": "Why?"
+    },
+    {
+     "id": "s025",
+     "ko": "왜 그래?",
+     "rd": "wae geurae?",
+     "en": "What's wrong?"
+    },
+    {
+     "id": "s026",
+     "ko": "왜 안 와?",
+     "rd": "wae an wa?",
+     "en": "Why aren't you coming?"
+    },
+    {
+     "id": "s027",
+     "ko": "지은아, 어디 가?",
+     "rd": "jieuna, eodi ga?",
+     "en": "Jieun, where are you going?"
+    },
+    {
+     "id": "s028",
+     "ko": "어디에 있어요?",
+     "rd": "eodie isseoyo?",
+     "en": "Where are you?"
+    },
+    {
+     "id": "s029",
+     "ko": "누구세요?",
+     "rd": "nuguseyo?",
+     "en": "Who is it?"
+    },
+    {
+     "id": "s030",
+     "ko": "뭐라고?",
+     "rd": "mworago?",
+     "en": "What did you say?"
+    },
+    {
+     "id": "s031",
+     "ko": "뭐라고 했어요?",
+     "rd": "mworago haesseoyo?",
+     "en": "What did you say?"
+    },
+    {
+     "id": "s032",
+     "ko": "무슨 말이야?",
+     "rd": "museun mariya?",
+     "en": "What do you mean?"
+    },
+    {
+     "id": "s033",
+     "ko": "그게 뭐야?",
+     "rd": "geuge mwoya?",
+     "en": "What's that?"
+    },
+    {
+     "id": "s034",
+     "ko": "그 사람 누구야?",
+     "rd": "geu saram nuguya?",
+     "en": "Who is this person?"
+    },
+    {
+     "id": "s035",
+     "ko": "언제 와요?",
+     "rd": "eonje wayo?",
+     "en": "When are you coming?"
+    },
+    {
+     "id": "s036",
+     "ko": "어떻게 알았어?",
+     "rd": "eotteoke arasseo?",
+     "en": "How did you know?"
+    },
+    {
+     "id": "s037",
+     "ko": "얼마예요?",
+     "rd": "eolmayeyo?",
+     "en": "How much is it?"
+    },
+    {
+     "id": "s038",
+     "ko": "밥은 먹었니?",
+     "rd": "babeun meogeonni?",
+     "en": "Have you eaten?"
+    },
+    {
+     "id": "s039",
+     "ko": "그런 거 아니에요.",
+     "rd": "geureon geo anieyo.",
+     "en": "It's not like that."
+    },
+    {
+     "id": "s040",
+     "ko": "아무것도 아니야.",
+     "rd": "amugeotdo aniya.",
+     "en": "It's nothing."
+    },
+    {
+     "id": "s041",
+     "ko": "시간 있어요?",
+     "rd": "sigan isseoyo?",
+     "en": "Do you have time?"
+    },
+    {
+     "id": "s042",
+     "ko": "시간이 없어요.",
+     "rd": "sigani eopseoyo.",
+     "en": "I don't have time."
+    },
+    {
+     "id": "s043",
+     "ko": "여기 있어요.",
+     "rd": "yeogi isseoyo.",
+     "en": "Here it is."
+    },
+    {
+     "id": "s044",
+     "ko": "집에 있어.",
+     "rd": "jibe isseo.",
+     "en": "I'm at home."
+    },
+    {
+     "id": "s045",
+     "ko": "아무도 없어요.",
+     "rd": "amudo eopseoyo.",
+     "en": "Nobody's here."
+    },
+    {
+     "id": "s046",
+     "ko": "돈이 없어.",
+     "rd": "doni eopseo.",
+     "en": "I have no money."
+    },
+    {
+     "id": "s047",
+     "ko": "같이 가요.",
+     "rd": "gachi gayo.",
+     "en": "Let's go together."
+    },
+    {
+     "id": "s048",
+     "ko": "나 먼저 갈게.",
+     "rd": "na meonjeo galge.",
+     "en": "I'll head out first."
+    },
+    {
+     "id": "s049",
+     "ko": "지금 가고 있어요.",
+     "rd": "jigeum gago isseoyo.",
+     "en": "I'm on my way."
+    },
+    {
+     "id": "s050",
+     "ko": "빨리 와.",
+     "rd": "ppalli wa.",
+     "en": "Come quickly."
+    },
+    {
+     "id": "s051",
+     "ko": "이리 와 봐.",
+     "rd": "iri wa bwa.",
+     "en": "Come here for a second."
+    },
+    {
+     "id": "s052",
+     "ko": "어서 오세요.",
+     "rd": "eoseo oseyo.",
+     "en": "Welcome."
+    },
+    {
+     "id": "s053",
+     "ko": "다 왔어요.",
+     "rd": "da wasseoyo.",
+     "en": "We're here."
+    },
+    {
+     "id": "s054",
+     "ko": "집에 가고 싶어요.",
+     "rd": "jibe gago sipeoyo.",
+     "en": "I want to go home."
+    },
+    {
+     "id": "s055",
+     "ko": "여기서 뭐 해?",
+     "rd": "yeogiseo mwo hae?",
+     "en": "What are you doing here?"
+    },
+    {
+     "id": "s056",
+     "ko": "우리 집에 와.",
+     "rd": "uri jibe wa.",
+     "en": "Come over to my place."
+    },
+    {
+     "id": "s057",
+     "ko": "내일 봐요.",
+     "rd": "naeil bwayo.",
+     "en": "See you tomorrow."
+    },
+    {
+     "id": "s058",
+     "ko": "다시 올게요.",
+     "rd": "dasi olgeyo.",
+     "en": "I'll come again."
+    },
+    {
+     "id": "s059",
+     "ko": "가지 마.",
+     "rd": "gaji ma.",
+     "en": "Don't go."
+    },
+    {
+     "id": "s060",
+     "ko": "안 가도 돼요.",
+     "rd": "an gado dwaeyo.",
+     "en": "You don't have to go."
+    },
+    {
+     "id": "s061",
+     "ko": "이거 주세요.",
+     "rd": "igeo juseyo.",
+     "en": "This one, please."
+    },
+    {
+     "id": "s062",
+     "ko": "물 좀 주세요.",
+     "rd": "mul jom juseyo.",
+     "en": "Some water, please."
+    },
+    {
+     "id": "s063",
+     "ko": "좀 도와주세요.",
+     "rd": "jom dowajuseyo.",
+     "en": "Please help me."
+    },
+    {
+     "id": "s064",
+     "ko": "한 번만 봐 주세요.",
+     "rd": "han beonman bwa juseyo.",
+     "en": "Please let it slide just this once."
+    },
+    {
+     "id": "s065",
+     "ko": "말해 줘.",
+     "rd": "malhae jwo.",
+     "en": "Tell me."
+    },
+    {
+     "id": "s066",
+     "ko": "나한테 줘.",
+     "rd": "nahante jwo.",
+     "en": "Give it to me."
+    },
+    {
+     "id": "s067",
+     "ko": "해도 돼요?",
+     "rd": "haedo dwaeyo?",
+     "en": "May I?"
+    },
+    {
+     "id": "s068",
+     "ko": "그렇게 하면 안 돼요.",
+     "rd": "geureoke hamyeon an dwaeyo.",
+     "en": "You can't do it that way."
+    },
+    {
+     "id": "s069",
+     "ko": "이렇게 하면 돼요.",
+     "rd": "ireoke hamyeon dwaeyo.",
+     "en": "You can do it like this."
+    },
+    {
+     "id": "s070",
+     "ko": "안 돼.",
+     "rd": "an dwae.",
+     "en": "No way."
+    },
+    {
+     "id": "s071",
+     "ko": "할 수 있어요.",
+     "rd": "hal su isseoyo.",
+     "en": "I can do it."
+    },
+    {
+     "id": "s072",
+     "ko": "할 수 없어요.",
+     "rd": "hal su eopseoyo.",
+     "en": "I can't do it."
+    },
+    {
+     "id": "s073",
+     "ko": "해 볼게요.",
+     "rd": "hae bolgeyo.",
+     "en": "I'll give it a try."
+    },
+    {
+     "id": "s074",
+     "ko": "하지 마세요.",
+     "rd": "haji maseyo.",
+     "en": "Please don't."
+    },
+    {
+     "id": "s075",
+     "ko": "걱정하지 마.",
+     "rd": "geokjeonghaji ma.",
+     "en": "Don't worry."
+    },
+    {
+     "id": "s076",
+     "ko": "그만해.",
+     "rd": "geumanhae.",
+     "en": "Stop it."
+    },
+    {
+     "id": "s077",
+     "ko": "다 했어요.",
+     "rd": "da haesseoyo.",
+     "en": "I'm done."
+    },
+    {
+     "id": "s078",
+     "ko": "뭐 좀 먹자.",
+     "rd": "mwo jom meokja.",
+     "en": "Let's get something to eat."
+    },
+    {
+     "id": "s079",
+     "ko": "잘 부탁합니다.",
+     "rd": "jal butakamnida.",
+     "en": "I look forward to working with you."
+    },
+    {
+     "id": "s080",
+     "ko": "기다려 주세요.",
+     "rd": "gidaryeo juseyo.",
+     "en": "Please wait."
+    },
+    {
+     "id": "s081",
+     "ko": "저를 아세요?",
+     "rd": "jeoreul aseyo?",
+     "en": "Do you know me?"
+    },
+    {
+     "id": "s082",
+     "ko": "나도 알아.",
+     "rd": "nado ara.",
+     "en": "I know, too."
+    },
+    {
+     "id": "s083",
+     "ko": "그런 줄 몰랐어요.",
+     "rd": "geureon jul mollasseoyo.",
+     "en": "I didn't know that."
+    },
+    {
+     "id": "s084",
+     "ko": "무슨 말인지 알겠어요.",
+     "rd": "museun marinji algesseoyo.",
+     "en": "I see what you mean."
+    },
+    {
+     "id": "s085",
+     "ko": "내 말 좀 들어 봐.",
+     "rd": "nae mal jom deureo bwa.",
+     "en": "Just listen to me."
+    },
+    {
+     "id": "s086",
+     "ko": "말도 안 돼.",
+     "rd": "maldo an dwae.",
+     "en": "That makes no sense."
+    },
+    {
+     "id": "s087",
+     "ko": "그렇게 말하지 마.",
+     "rd": "geureoke malhaji ma.",
+     "en": "Don't say it like that."
+    },
+    {
+     "id": "s088",
+     "ko": "잘 생각해 봐.",
+     "rd": "jal saenggakae bwa.",
+     "en": "Think it over."
+    },
+    {
+     "id": "s089",
+     "ko": "내 생각에는 그게 좋은 것 같아요.",
+     "rd": "nae saenggageneun geuge joeun geot gatayo.",
+     "en": "I think that one is good."
+    },
+    {
+     "id": "s090",
+     "ko": "그런 것 같아요.",
+     "rd": "geureon geot gatayo.",
+     "en": "I think so."
+    },
+    {
+     "id": "s091",
+     "ko": "아닌 것 같은데.",
+     "rd": "anin geot gateunde.",
+     "en": "I don't think so."
+    },
+    {
+     "id": "s092",
+     "ko": "그럴 수도 있죠.",
+     "rd": "geureol sudo itjyo.",
+     "en": "That could be."
+    },
+    {
+     "id": "s093",
+     "ko": "괜찮다고 했잖아.",
+     "rd": "gwaenchantago haetjana.",
+     "en": "I told you it's fine."
+    },
+    {
+     "id": "s094",
+     "ko": "다들 그렇게 말해요.",
+     "rd": "dadeul geureoke malhaeyo.",
+     "en": "Everyone says so."
+    },
+    {
+     "id": "s095",
+     "ko": "뭐라고 말해야 할지 모르겠어요.",
+     "rd": "mworago malhaeya halji moreugesseoyo.",
+     "en": "I don't know what to say."
+    },
+    {
+     "id": "s096",
+     "ko": "그런 말 하지 마세요.",
+     "rd": "geureon mal haji maseyo.",
+     "en": "Please don't say such things."
+    },
+    {
+     "id": "s097",
+     "ko": "무슨 일 있어?",
+     "rd": "museun il isseo?",
+     "en": "Is something wrong?"
+    },
+    {
+     "id": "s098",
+     "ko": "무슨 일이에요?",
+     "rd": "museun irieyo?",
+     "en": "What's the matter?"
+    },
+    {
+     "id": "s099",
+     "ko": "아무 일도 없어요.",
+     "rd": "amu ildo eopseoyo.",
+     "en": "Nothing's wrong."
+    },
+    {
+     "id": "s100",
+     "ko": "그게 아니라고.",
+     "rd": "geuge anirago.",
+     "en": "I said that's not it."
+    },
+    {
+     "id": "s101",
+     "ko": "너무 좋아요.",
+     "rd": "neomu joayo.",
+     "en": "I love it."
+    },
+    {
+     "id": "s102",
+     "ko": "기분이 좋아.",
+     "rd": "gibuni joa.",
+     "en": "I feel good."
+    },
+    {
+     "id": "s103",
+     "ko": "진짜 맛있다.",
+     "rd": "jinjja masitda.",
+     "en": "This is really delicious."
+    },
+    {
+     "id": "s104",
+     "ko": "보고 싶어.",
+     "rd": "bogo sipeo.",
+     "en": "I miss you."
+    },
+    {
+     "id": "s105",
+     "ko": "사랑해요.",
+     "rd": "saranghaeyo.",
+     "en": "I love you."
+    },
+    {
+     "id": "s106",
+     "ko": "나는 네가 좋아.",
+     "rd": "naneun nega joa.",
+     "en": "I like you."
+    },
+    {
+     "id": "s107",
+     "ko": "우리 같이 있자.",
+     "rd": "uri gachi itja.",
+     "en": "Let's stay together."
+    },
+    {
+     "id": "s108",
+     "ko": "힘들어요.",
+     "rd": "himdeureoyo.",
+     "en": "It's tough."
+    },
+    {
+     "id": "s109",
+     "ko": "아파요.",
+     "rd": "apayo.",
+     "en": "It hurts."
+    },
+    {
+     "id": "s110",
+     "ko": "무서워.",
+     "rd": "museowo.",
+     "en": "I'm scared."
+    },
+    {
+     "id": "s111",
+     "ko": "잘됐다.",
+     "rd": "jaldwaetda.",
+     "en": "That worked out well."
+    },
+    {
+     "id": "s112",
+     "ko": "다행이다.",
+     "rd": "dahaengida.",
+     "en": "What a relief."
+    },
+    {
+     "id": "s113",
+     "ko": "큰일 났어.",
+     "rd": "keunil nasseo.",
+     "en": "We're in trouble."
+    },
+    {
+     "id": "s114",
+     "ko": "어떡하지?",
+     "rd": "eotteokaji?",
+     "en": "What should I do?"
+    },
+    {
+     "id": "s115",
+     "ko": "재미있어요.",
+     "rd": "jaemiisseoyo.",
+     "en": "It's fun."
+    },
+    {
+     "id": "s116",
+     "ko": "이상한데.",
+     "rd": "isanghande.",
+     "en": "That's strange."
+    },
+    {
+     "id": "s117",
+     "ko": "똑같아요.",
+     "rd": "ttokgatayo.",
+     "en": "It's the same."
+    },
+    {
+     "id": "s118",
+     "ko": "내 거야.",
+     "rd": "nae geoya.",
+     "en": "It's mine."
+    },
+    {
+     "id": "s119",
+     "ko": "나 같으면 안 해.",
+     "rd": "na gateumyeon an hae.",
+     "en": "If I were you, I wouldn't."
+    },
+    {
+     "id": "s120",
+     "ko": "그렇지 않아요.",
+     "rd": "geureochi anayo.",
+     "en": "That's not so."
+    },
+    {
+     "id": "s121",
+     "ko": "처음 뵙겠습니다.",
+     "rd": "cheoeum boepgetseumnida.",
+     "en": "Nice to meet you."
+    },
+    {
+     "id": "s122",
+     "ko": "안녕히 가세요.",
+     "rd": "annyeonghi gaseyo.",
+     "en": "Goodbye. (to someone leaving)"
+    },
+    {
+     "id": "s123",
+     "ko": "안녕히 계세요.",
+     "rd": "annyeonghi gyeseyo.",
+     "en": "Goodbye. (to someone staying)"
+    },
+    {
+     "id": "s124",
+     "ko": "잘 먹겠습니다.",
+     "rd": "jal meokgetseumnida.",
+     "en": "Thank you for the meal. (before eating)"
+    },
+    {
+     "id": "s125",
+     "ko": "잘 먹었습니다.",
+     "rd": "jal meogeotseumnida.",
+     "en": "Thank you for the meal. (after eating)"
+    },
+    {
+     "id": "s126",
+     "ko": "수고하셨습니다.",
+     "rd": "sugohasyeotseumnida.",
+     "en": "Thank you for your hard work."
+    },
+    {
+     "id": "s127",
+     "ko": "실례합니다.",
+     "rd": "sillyehamnida.",
+     "en": "Excuse me."
+    },
+    {
+     "id": "s128",
+     "ko": "여기 앉으세요.",
+     "rd": "yeogi anjeuseyo.",
+     "en": "Please sit here."
+    },
+    {
+     "id": "s129",
+     "ko": "들어오세요.",
+     "rd": "deureooseyo.",
+     "en": "Please come in."
+    },
+    {
+     "id": "s130",
+     "ko": "조심하세요.",
+     "rd": "josimhaseyo.",
+     "en": "Be careful."
+    },
+    {
+     "id": "s131",
+     "ko": "잘 지내셨어요?",
+     "rd": "jal jinaesyeosseoyo?",
+     "en": "Have you been well?"
+    },
+    {
+     "id": "s132",
+     "ko": "뭐 드시겠어요?",
+     "rd": "mwo deusigesseoyo?",
+     "en": "What would you like to have?"
+    },
+    {
+     "id": "s133",
+     "ko": "어디 가세요?",
+     "rd": "eodi gaseyo?",
+     "en": "Where are you going?"
+    },
+    {
+     "id": "s134",
+     "ko": "이쪽으로 오세요.",
+     "rd": "ijjogeuro oseyo.",
+     "en": "Please come this way."
+    },
+    {
+     "id": "s135",
+     "ko": "말씀하세요.",
+     "rd": "malsseumhaseyo.",
+     "en": "Please go ahead."
+    },
+    {
+     "id": "s136",
+     "ko": "도와드릴까요?",
+     "rd": "dowadeurilkkayo?",
+     "en": "May I help you?"
+    },
+    {
+     "id": "s137",
+     "ko": "다시 한번 말씀해 주세요.",
+     "rd": "dasi hanbeon malsseumhae juseyo.",
+     "en": "Please say that once more."
+    },
+    {
+     "id": "s138",
+     "ko": "그렇습니다.",
+     "rd": "geureosseumnida.",
+     "en": "That is correct."
+    },
+    {
+     "id": "s139",
+     "ko": "아닙니다.",
+     "rd": "animnida.",
+     "en": "No, it isn't."
+    },
+    {
+     "id": "s140",
+     "ko": "알겠습니다, 그렇게 하겠습니다.",
+     "rd": "algetseumnida, geureoke hagetseumnida.",
+     "en": "Understood, I'll do that."
+    },
+    {
+     "id": "s141",
+     "ko": "지금 좀 바쁜데 나중에 얘기하자.",
+     "rd": "jigeum jom bappeunde najunge yaegihaja.",
+     "en": "I'm a bit busy now, so let's talk later."
+    },
+    {
+     "id": "s142",
+     "ko": "가고 싶은데 시간이 없어요.",
+     "rd": "gago sipeunde sigani eopseoyo.",
+     "en": "I want to go, but I don't have time."
+    },
+    {
+     "id": "s143",
+     "ko": "좋은데 좀 비싸요.",
+     "rd": "joeunde jom bissayo.",
+     "en": "It's nice, but a bit expensive."
+    },
+    {
+     "id": "s144",
+     "ko": "시간 있으면 같이 가요.",
+     "rd": "sigan isseumyeon gachi gayo.",
+     "en": "If you have time, let's go together."
+    },
+    {
+     "id": "s145",
+     "ko": "그러면 안 되는데.",
+     "rd": "geureomyeon an doeneunde.",
+     "en": "That won't do."
+    },
+    {
+     "id": "s146",
+     "ko": "모르면 물어봐.",
+     "rd": "moreumyeon mureobwa.",
+     "en": "If you don't know, ask."
+    },
+    {
+     "id": "s147",
+     "ko": "늦어서 미안해요.",
+     "rd": "neujeoseo mianhaeyo.",
+     "en": "Sorry I'm late."
+    },
+    {
+     "id": "s148",
+     "ko": "와 줘서 고마워요.",
+     "rd": "wa jwoseo gomawoyo.",
+     "en": "Thanks for coming."
+    },
+    {
+     "id": "s149",
+     "ko": "만나서 반가워요.",
+     "rd": "mannaseo bangawoyo.",
+     "en": "Nice to meet you."
+    },
+    {
+     "id": "s150",
+     "ko": "배고파서 죽겠어.",
+     "rd": "baegopaseo jukgesseo.",
+     "en": "I'm starving."
+    },
+    {
+     "id": "s151",
+     "ko": "너무 좋아서 그래.",
+     "rd": "neomu joaseo geurae.",
+     "en": "It's because I'm so happy."
+    },
+    {
+     "id": "s152",
+     "ko": "알고 있었는데 말 안 했어.",
+     "rd": "algo isseonneunde mal an haesseo.",
+     "en": "I knew, but I didn't say anything."
+    },
+    {
+     "id": "s153",
+     "ko": "그렇게 하면 좋겠어요.",
+     "rd": "geureoke hamyeon jokesseoyo.",
+     "en": "I'd like it that way."
+    },
+    {
+     "id": "s154",
+     "ko": "가 보니 아무도 없었어요.",
+     "rd": "ga boni amudo eopseosseoyo.",
+     "en": "When I got there, nobody was there."
+    },
+    {
+     "id": "s155",
+     "ko": "지금 가야 돼요.",
+     "rd": "jigeum gaya dwaeyo.",
+     "en": "I have to go now."
+    },
+    {
+     "id": "s156",
+     "ko": "먼저 먹어야지.",
+     "rd": "meonjeo meogeoyaji.",
+     "en": "We should eat first."
+    },
+    {
+     "id": "s157",
+     "ko": "말해야 알지.",
+     "rd": "malhaeya alji.",
+     "en": "You have to tell me for me to know."
+    },
+    {
+     "id": "s158",
+     "ko": "봐야 알아요.",
+     "rd": "bwaya arayo.",
+     "en": "We'll have to see."
+    },
+    {
+     "id": "s159",
+     "ko": "하고 싶은 거 해.",
+     "rd": "hago sipeun geo hae.",
+     "en": "Do what you want to do."
+    },
+    {
+     "id": "s160",
+     "ko": "가기 싫어요.",
+     "rd": "gagi sileoyo.",
+     "en": "I don't want to go."
+    },
+    {
+     "id": "s161",
+     "ko": "내일 할 거예요.",
+     "rd": "naeil hal geoyeyo.",
+     "en": "I'll do it tomorrow."
+    },
+    {
+     "id": "s162",
+     "ko": "뭐 먹을 거야?",
+     "rd": "mwo meogeul geoya?",
+     "en": "What are you going to eat?"
+    },
+    {
+     "id": "s163",
+     "ko": "그럴 줄 알았어.",
+     "rd": "geureol jul arasseo.",
+     "en": "I knew it."
+    },
+    {
+     "id": "s164",
+     "ko": "괜찮을 거야.",
+     "rd": "gwaenchaneul geoya.",
+     "en": "It'll be okay."
+    },
+    {
+     "id": "s165",
+     "ko": "다 잘될 거예요.",
+     "rd": "da jaldoel geoyeyo.",
+     "en": "Everything will work out."
+    },
+    {
+     "id": "s166",
+     "ko": "이제 어떻게 할 거야?",
+     "rd": "ije eotteoke hal geoya?",
+     "en": "What are you going to do now?"
+    },
+    {
+     "id": "s167",
+     "ko": "좋은 일이 있을 거야.",
+     "rd": "joeun iri isseul geoya.",
+     "en": "Something good will happen."
+    },
+    {
+     "id": "s168",
+     "ko": "그럴 수 있어.",
+     "rd": "geureol su isseo.",
+     "en": "That can happen."
+    },
+    {
+     "id": "s169",
+     "ko": "어쩔 수 없지.",
+     "rd": "eojjeol su eopji.",
+     "en": "It can't be helped."
+    },
+    {
+     "id": "s170",
+     "ko": "일이 좀 있어서 못 가요.",
+     "rd": "iri jom isseoseo mot gayo.",
+     "en": "Something came up, so I can't go."
+    },
+    {
+     "id": "s171",
+     "ko": "할 일이 많아요.",
+     "rd": "hal iri manayo.",
+     "en": "I have a lot to do."
+    },
+    {
+     "id": "s172",
+     "ko": "무슨 일 하세요?",
+     "rd": "museun il haseyo?",
+     "en": "What do you do for work?"
+    },
+    {
+     "id": "s173",
+     "ko": "먹을 것 좀 있어요?",
+     "rd": "meogeul geot jom isseoyo?",
+     "en": "Is there anything to eat?"
+    },
+    {
+     "id": "s174",
+     "ko": "그건 네 것이 아니야.",
+     "rd": "geugeon ne geosi aniya.",
+     "en": "That's not yours."
+    },
+    {
+     "id": "s175",
+     "ko": "그게 다야?",
+     "rd": "geuge daya?",
+     "en": "Is that all?"
+    },
+    {
+     "id": "s176",
+     "ko": "그런 사람 아니에요.",
+     "rd": "geureon saram anieyo.",
+     "en": "I'm not that kind of person."
+    },
+    {
+     "id": "s177",
+     "ko": "한 사람만 오면 돼요.",
+     "rd": "han saramman omyeon dwaeyo.",
+     "en": "Just one person needs to come."
+    },
+    {
+     "id": "s178",
+     "ko": "우리 다 같이 해요.",
+     "rd": "uri da gachi haeyo.",
+     "en": "Let's all do it together."
+    },
+    {
+     "id": "s179",
+     "ko": "사람들이 다 알아요.",
+     "rd": "saramdeuri da arayo.",
+     "en": "Everybody knows."
+    },
+    {
+     "id": "s180",
+     "ko": "선생님, 질문 있어요.",
+     "rd": "seonsaengnim, jilmun isseoyo.",
+     "en": "Teacher, I have a question."
+    },
+    {
+     "id": "s181",
+     "ko": "자, 가자.",
+     "rd": "ja, gaja.",
+     "en": "All right, let's go."
+    },
+    {
+     "id": "s182",
+     "ko": "예, 알겠습니다.",
+     "rd": "ye, algetseumnida.",
+     "en": "Yes, understood."
+    },
+    {
+     "id": "s183",
+     "ko": "아니, 그게 아니고.",
+     "rd": "ani, geuge anigo.",
+     "en": "No, that's not what I mean."
+    },
+    {
+     "id": "s184",
+     "ko": "네, 맞아요.",
+     "rd": "ne, majayo.",
+     "en": "Yes, that's right."
+    },
+    {
+     "id": "s185",
+     "ko": "그래, 알았어.",
+     "rd": "geurae, arasseo.",
+     "en": "Okay, got it."
+    },
+    {
+     "id": "s186",
+     "ko": "이따 봐.",
+     "rd": "itta bwa.",
+     "en": "See you later."
+    },
+    {
+     "id": "s187",
+     "ko": "잘 자요.",
+     "rd": "jal jayo.",
+     "en": "Good night."
+    },
+    {
+     "id": "s188",
+     "ko": "잘 가.",
+     "rd": "jal ga.",
+     "en": "Bye."
+    },
+    {
+     "id": "s189",
+     "ko": "밥 먹었어요?",
+     "rd": "bap meogeosseoyo?",
+     "en": "Have you eaten?"
+    },
+    {
+     "id": "s190",
+     "ko": "뭐 하고 싶어?",
+     "rd": "mwo hago sipeo?",
+     "en": "What do you want to do?"
+    },
+    {
+     "id": "s191",
+     "ko": "나도 그래.",
+     "rd": "nado geurae.",
+     "en": "Me too."
+    },
+    {
+     "id": "s192",
+     "ko": "저도요.",
+     "rd": "jeodoyo.",
+     "en": "Me too. (polite)"
+    },
+    {
+     "id": "s193",
+     "ko": "너만 알고 있어.",
+     "rd": "neoman algo isseo.",
+     "en": "Keep it to yourself."
+    },
+    {
+     "id": "s194",
+     "ko": "지영 씨, 지금 어디예요?",
+     "rd": "jiyeong ssi, jigeum eodiyeyo?",
+     "en": "Jiyeong, where are you now?"
+    },
+    {
+     "id": "s195",
+     "ko": "이쪽으로 가면 돼요.",
+     "rd": "ijjogeuro gamyeon dwaeyo.",
+     "en": "You can go this way."
+    },
+    {
+     "id": "s196",
+     "ko": "버스로 가요.",
+     "rd": "beoseuro gayo.",
+     "en": "I'm going by bus."
+    },
+    {
+     "id": "s197",
+     "ko": "친구한테 들었어요.",
+     "rd": "chinguhante deureosseoyo.",
+     "en": "I heard it from a friend."
+    },
+    {
+     "id": "s198",
+     "ko": "학교에서 만나요.",
+     "rd": "hakgyoeseo mannayo.",
+     "en": "Let's meet at school."
+    },
+    {
+     "id": "s199",
+     "ko": "친구의 친구예요.",
+     "rd": "chinguui chinguyeyo.",
+     "en": "He's a friend of a friend."
+    },
+    {
+     "id": "s200",
+     "ko": "좀 쉬었다 하자.",
+     "rd": "jom swieotda haja.",
+     "en": "Let's take a break and then do it."
+    }
+   ]
+  }
+ ]
+}

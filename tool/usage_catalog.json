@@ -1,5 +1,5 @@
 {
- "build": 60,
+ "build": 61,
  "pages": [
   {
    "page": "ep/r0_culture_a1",
@@ -1390,6 +1390,56 @@
    "page": "scn/pharmacy-cold-01",
    "tier": "free",
    "title": "Pharmacy visit for a cold"
+  },
+  {
+   "page": "l0/day1",
+   "tier": "free",
+   "title": "L0 everyday sentences — day 1"
+  },
+  {
+   "page": "l0/day2",
+   "tier": "free",
+   "title": "L0 everyday sentences — day 2"
+  },
+  {
+   "page": "l0/day3",
+   "tier": "free",
+   "title": "L0 everyday sentences — day 3"
+  },
+  {
+   "page": "l0/day4",
+   "tier": "free",
+   "title": "L0 everyday sentences — day 4"
+  },
+  {
+   "page": "l0/day5",
+   "tier": "free",
+   "title": "L0 everyday sentences — day 5"
+  },
+  {
+   "page": "l0/day6",
+   "tier": "free",
+   "title": "L0 everyday sentences — day 6"
+  },
+  {
+   "page": "l0/day7",
+   "tier": "free",
+   "title": "L0 everyday sentences — day 7"
+  },
+  {
+   "page": "l0/day8",
+   "tier": "free",
+   "title": "L0 everyday sentences — day 8"
+  },
+  {
+   "page": "l0/day9",
+   "tier": "free",
+   "title": "L0 everyday sentences — day 9"
+  },
+  {
+   "page": "l0/day10",
+   "tier": "free",
+   "title": "L0 everyday sentences — day 10"
   },
   {
    "page": "vocab",

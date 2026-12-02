@@ -58,6 +58,8 @@ with open(os.path.join(ROOT, 'data/review/cliff_classify_ko.csv'), 'w', encoding
 
 D = {l: [x for x in eps if x['level'] == l] for l in LV}
 seen = {l: set().union(*[x['words'] for x in D[l]]) if D[l] else set() for l in LV}
+L0S = [x for st in json.load(open(os.path.join(ROOT, 'assets/data/sentences/ko_l0_sentences.json'), encoding='utf-8'))['sets'] for x in st['sentences']]
+for x in L0S: seen['L0'] |= set(toks(x['ko']))   # L0 는 회화가 아니라 「자주 쓰는 문장」으로 만난다
 allseen = set().union(*seen.values()); cum = set(); WS = {}; prev = 0
 for l, end in ENDS:
     ws = keep[prev:end]; prev = end; learn = [r['word'] for r in ws if not excluded(r)]; cum |= seen[l]
@@ -68,13 +70,13 @@ PCT = 95
 meter = lambda a, b, c: f'<div class="mt"><span class="{c}" style="width:{min(a / b * 100 if b else 0, 100):.0f}%"></span></div><span class="mv">{a:,}/{b:,} · {(a / b * 100 if b else 0):.0f}%</span>'
 def drow(l):
     g = GOAL[l]; n = len(D[l])
-    if l == 'L0': return f'<tr><th><span class="dot {col[l]}"></span>L0</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>문장 0개<span class="sub">아직 없음</span></td><td class="m">—</td></tr>'
+    if l == 'L0': return f'<tr><th><span class="dot {col[l]}"></span>L0</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>문장 {len(L0S)}개<span class="sub">앱에 게시 · 음성은 기기 TTS</span></td><td class="m">—</td></tr>'
     goal = meter(0, g[2], col[l]) if g[2] else '—'
     by = ' · '.join(f'{RN[r]} {sum(x["region"] == r for x in D[l])}' for r in RN if any(x['region'] == r for x in D[l]))
     return f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>{n}편<span class="sub">옛 {n} · 새 0{" · " + by if by else ""}</span></td><td class="m">{goal}</td></tr>'
 dr = ''.join(drow(l) for l in LV)
 def wrow(l):
-    w = WS[l]; goal = round(w['learn'] * PCT / 100); left = max(goal - w['upto'], 0); dn = '문장 0개' if l == 'L0' else f'{len(D[l])}편'; pl = '—' if l in ('L0', 'L4') else f'{len(D[l]) + GOAL[l][2]}편<span class="sub">옛 {len(D[l])} + 새 {GOAL[l][2]}</span>'
+    w = WS[l]; goal = round(w['learn'] * PCT / 100); left = max(goal - w['upto'], 0); dn = f'문장 {len(L0S)}개' if l == 'L0' else f'{len(D[l])}편'; pl = '—' if l in ('L0', 'L4') else f'{len(D[l]) + GOAL[l][2]}편<span class="sub">옛 {len(D[l])} + 새 {GOAL[l][2]}</span>'
     if l == 'L4':
         return (f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td>{dn}</td><td>{pl}</td><td>{w["learn"]:,}</td><td>{w["ex"]}</td><td>—</td><td class="m"><span class="mv">{w["upto"]:,}개 · 목표 없음</span></td><td>—</td><td class="m">{meter(w["any"], w["learn"], col[l])}</td></tr>')
     return (f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td>{dn}</td><td>{pl}</td><td>{w["learn"]:,}</td><td>{w["ex"]}</td><td>{goal:,}</td><td class="m">{meter(w["upto"], goal, col[l])}</td><td>{left:,}</td><td class="m">{meter(w["any"], w["learn"], col[l])}</td></tr>')
@@ -134,10 +136,10 @@ summary:focus-visible{{outline:2px solid var(--c3);outline-offset:3px}}
 <p class="mut">{now} 기준입니다. 확정한 절벽구간 다섯 단계(L0 1~84위 · L1 ~417 · L2 ~1,350 · L3 ~1,754 · L4 ~2,503위, 형태소 단위)로 회화와 낱말이 어디까지 됐는지 정리했습니다. 회화는 지금 앱에 있는 {tot}편이고, 새로 쓴 편은 아직 없습니다.</p></header>
 <section><h2>레벨의 뜻과 회화 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th></tr></thead><tbody>{dr}</tbody></table></div>
-<p class="mut">옛 회화 {tot}편을 절벽구간으로 다시 나눴습니다. L1~L3에는 쓸 만한 편만 남겼습니다. 그 레벨까지 낱말의 90% 이상을 알고, 그 레벨 밖 낱말이 4종류 이하이며, 그 구간 낱말을 L2는 3종류 이상, L3는 4종류 이상 쓰는 편입니다. 나머지 {len(D["L4"])}편은 L4에 두고 주제 다섯으로 나눴습니다. L4로 간 편 가운데 낱말 90% 기준만 보면 L1에 {near["L1"]}편, L2에 {near["L2"]}편, L3에 {near["L3"]}편이 들지만, 레벨 밖 낱말이 5종류 이상이라 빠졌습니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐입니다. L0 「자주 쓰는 문장」은 한국어에 아직 없습니다.</p></section>
+<p class="mut">옛 회화 {tot}편을 절벽구간으로 다시 나눴습니다. L1~L3에는 쓸 만한 편만 남겼습니다. 그 레벨까지 낱말의 90% 이상을 알고, 그 레벨 밖 낱말이 4종류 이하이며, 그 구간 낱말을 L2는 3종류 이상, L3는 4종류 이상 쓰는 편입니다. 나머지 {len(D["L4"])}편은 L4에 두고 주제 다섯으로 나눴습니다. L4로 간 편 가운데 낱말 90% 기준만 보면 L1에 {near["L1"]}편, L2에 {near["L2"]}편, L3에 {near["L3"]}편이 들지만, 레벨 밖 낱말이 5종류 이상이라 빠졌습니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐입니다. L0 「자주 쓰는 문장」 {len(L0S)}개는 12월 2일에 써서 검수 없이 바로 앱에 넣었습니다(사용자 지시).</p></section>
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{wr}</tbody></table></div>
-<p class="mut">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L2 줄은, L1과 L2 회화를 모두 공부한 사람이 L2 학습 낱말 {WS["L2"]["learn"]:,}개 가운데 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 95%이고, 「더 넣을 낱말」이 목표까지 남은 수입니다. 오른쪽 칸은 레벨과 상관없이 앱의 어느 회화에든 나오는 낱말 수입니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 낱말은 형태소 단위라 조사와 어미도 한 낱말로 셉니다.</p></section>
+<p class="mut">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L2 줄은, L0 문장과 L1 · L2 회화를 모두 공부한 사람이 L2 학습 낱말 {WS["L2"]["learn"]:,}개 가운데 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 95%이고, 「더 넣을 낱말」이 목표까지 남은 수입니다. 오른쪽 칸은 레벨과 상관없이 앱의 어느 회화에든 나오는 낱말 수입니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 낱말은 형태소 단위라 조사와 어미도 한 낱말로 셉니다.</p></section>
 <section><h2>회화별 절벽구간 낱말 커버율</h2>
 <p class="mut">편마다 대사 낱말이 어느 구간에 속하는지 나눈 것입니다. 숫자는 %입니다. 「밖」은 2,503위 밖 낱말과 이름입니다.</p>{legend}
 <div>{secs}</div></section>

@@ -4,6 +4,7 @@
 page ID 는 lib/data/usage_pages.dart 와 글자까지 같다. tier 는 lib/data/entitlement.dart 의 잠금 기준:
   회화 편 ep/<id>      — R0·R1 free, 그 밖 pro
   언어감각 sense/<id>  — 보이는 급(내용 있는 회차가 있는 급) 순서로 freeSenseLevels 급까지 free, 그 밖 pro
+  L0 자주 쓰는 문장 l0/day<N> — free
   나머지(기본 회화 장면·단어·조사·외래어·한자·한글) — free
 쓰는 법: python3 tools/usage_catalog.py [--build N]   (N 없으면 GitHub latest.json 의 build)
 """
@@ -59,6 +60,9 @@ def main():
         vis += 1
     for s in load('assets/seed/scenarios.json'):
         pages.append({'page': f"scn/{s['id']}", 'tier': 'free', 'title': s.get('title_en') or s.get('title_ko') or s['id']})
+    l0 = load('assets/data/sentences/ko_l0_sentences.json'); nday = -(-sum(len(s['sentences']) for s in l0['sets']) // l0.get('perDay', 20))
+    for d in range(1, nday + 1):
+        pages.append({'page': f'l0/day{d}', 'tier': 'free', 'title': f'L0 everyday sentences — day {d}'})
     for pid, title in (('vocab', 'Cliff words L0A-L3'), ('particles', 'Particles & endings'), ('loanwords', 'Loanwords'),
                        ('loanwords/quiz', 'Loanword quiz'), ('hanja', 'Hanja practice'), ('hangul', 'Hangul & pronunciation')):
         pages.append({'page': pid, 'tier': 'free', 'title': title})

@@ -31,6 +31,7 @@ import 'sense/sense_course_screen.dart';
 import 'profile/profile_screen.dart';
 import 'vocabulary/vocabulary_screen.dart';
 import '../core/level_label.dart';
+import 'l0/l0_course_screen.dart';
 
 /// 메인 — 탭 4개: 배우기 · 복습 · 탐색 · 나. 일본어앱 `main_screen.dart` 와 같은 구조(사용자 지시 2026-11-07).
 /// 넓은 화면(isWide): 레일 + 왼쪽 탭 목록 + 오른쪽 칸(자기 Navigator). 폰: 하단 탭 + 내용 전체 화면.
@@ -302,6 +303,7 @@ class _LearnTabState extends State<LearnTab> {
           _NavRow(seal: '외래', color: DramaColors.ink, title: tr('외래어 익히기'), subtitle: tr('영어가 한국어 소리로 · 3단계 · 퀴즈'), onTap: () => _open((_) => const LoanwordScreen())),
           _NavRow(seal: '漢', color: DramaColors.ink, title: tr('한자 연습'), subtitle: tr('하루 3자 · 소리 부품이 같은 가족부터'), onTap: () => _open((_) => const HanjaPracticeScreen())),
           _section(tr('회화')),
+          _NavRow(seal: 'L0', title: tr('L0 자주 쓰는 문장'), subtitle: tr('하루 20문장 · 누적 복습 · 달성률'), onTap: () => _open((_) => const L0CourseScreen())),
           _NavRow(seal: '회화', title: tr('주제별 회화 L1~L4'), subtitle: tr('모든 문장 듣기 · 그림 카드 · 왕초보/초보'), onTap: () => _open((_) => const SeriesScreen())),
           // AI 회화 작성 — 일본어앱과 같은 화면, 작성기가 켜지고 사용자가 정할 때까지 숨김(CURRICULUM_SPEC §11)
           if (kCustomScriptLive) _NavRow(seal: '✨', title: tr('맞춤 회화 만들기'), subtitle: tr('주제·상황·레벨 → 나만의 1편 · 첫 편 무료'), onTap: () => _open((_) => const CustomScriptScreen())),
@@ -495,6 +497,7 @@ class ExploreTab extends StatelessWidget {
       _NavRow(seal: '외래', color: DramaColors.ink, title: tr('외래어 익히기'), subtitle: tr('영어가 한국어 소리로 · 3단계 · 퀴즈'), onTap: () => openPane(context, (_) => const LoanwordScreen())),
       _NavRow(seal: '漢', color: DramaColors.ink, title: tr('한자 연습'), subtitle: tr('하루 3자 · 소리 부품이 같은 가족부터'), onTap: () => openPane(context, (_) => const HanjaPracticeScreen())),
       _section(tr('회화')),
+      _NavRow(seal: 'L0', title: tr('L0 자주 쓰는 문장'), subtitle: tr('하루 20문장 · 누적 복습 · 달성률'), onTap: () => openPane(context, (_) => const L0CourseScreen())),
       _NavRow(seal: '회화', title: tr('주제별 회화 L1~L4'), subtitle: tr('모든 문장 듣기 · 그림 카드 · 왕초보/초보'), onTap: () => openPane(context, (_) => const SeriesScreen())),
       _NavRow(seal: '기본', color: DramaColors.ink, title: tr('기본 회화 8장면'), subtitle: tr('문법 표시가 달린 짧은 장면'), onTap: () => openPane(context, (_) => const ScenarioListScreen())),
       _section(tr('정보')),
