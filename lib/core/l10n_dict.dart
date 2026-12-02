@@ -4,6 +4,11 @@
 // ignore_for_file: lines_longer_than_80_chars
 
 const Map<String, String> kDictEn = {
+  '내가 학습한 회화 세트 — 탭하면 바로 시작합니다': 'Sets from dialogues you studied — tap to start',
+  '아직 학습한 회화가 없습니다. 회화를 보면 여기에 그 회화의 세트가 생깁니다.': 'No studied dialogues yet. Watch a dialogue and its set appears here.',
+  '회화를 학습하기 전 미리 해 보기': 'Try it before studying a dialogue',
+  '한국어 숨기기': 'Hide Korean',
+  '한국어 보기': 'Show Korean',
   '잘했어요! 👏': 'Well done! 👏',
   '아쉬워요, 다시 해 봐요': 'So close — try again',
   '예시 10문장': '10 sample sentences',
@@ -525,6 +530,11 @@ const Map<String, String> kDictEn = {
 };
 
 const Map<String, String> kDictJa = {
+  '내가 학습한 회화 세트 — 탭하면 바로 시작합니다': '学習した会話セット — タップですぐ開始',
+  '아직 학습한 회화가 없습니다. 회화를 보면 여기에 그 회화의 세트가 생깁니다.': 'まだ学習した会話がありません。会話を見るとここにセットができます。',
+  '회화를 학습하기 전 미리 해 보기': '会話を学ぶ前に試してみる',
+  '한국어 숨기기': '韓国語を隠す',
+  '한국어 보기': '韓国語を表示',
   '잘했어요! 👏': 'よくできました! 👏',
   '아쉬워요, 다시 해 봐요': '惜しい、もう一度',
   '예시 10문장': '例文10',
@@ -1035,6 +1045,11 @@ const Map<String, String> kDictJa = {
 };
 
 const Map<String, String> kDictZh = {
+  '내가 학습한 회화 세트 — 탭하면 바로 시작합니다': '我学过的会话组 — 点按立即开始',
+  '아직 학습한 회화가 없습니다. 회화를 보면 여기에 그 회화의 세트가 생깁니다.': '还没有学过的会话。看完会话后这里会出现该会话的组。',
+  '회화를 학습하기 전 미리 해 보기': '学习会话前先试试',
+  '한국어 숨기기': '隐藏韩语',
+  '한국어 보기': '显示韩语',
   '잘했어요! 👏': '做得好! 👏',
   '아쉬워요, 다시 해 봐요': '差一点，再试一次',
   '예시 10문장': '例句10句',
