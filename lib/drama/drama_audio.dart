@@ -32,6 +32,29 @@ class DramaAudio {
   Future<bool> play(String episodeId, int turn, {double rate = 1.0, DramaTurn? t}) async {
     final l = line(episodeId, turn, t: t);
     if (l == null) return false;
+    return playLine(l, rate: rate, what: '$episodeId/$turn');
+  }
+
+  /// L0 「자주 쓰는 문장」 녹음 — 회화와 같은 음성 목록에서 편 이름이 `l0_` 로 시작하는 줄을 **문장 글자**로 찾는다(uk 2026-12-02, 베트남어앱 방식).
+  /// 고른 목소리 판이 없으면 다른 판. 없으면 null → 기기 TTS.
+  AudioLine? l0Line(String text) {
+    final v = LearnerPrefs.isFemale ? 'f' : 'm';
+    AudioLine? other;
+    for (final e in ContentSync.instance.audioIndex.entries) {
+      if (!e.key.startsWith('l0_')) continue;
+      for (final byVoice in e.value.values) {
+        for (final x in byVoice.entries) {
+          if (x.value.text.trim() != text.trim()) continue;
+          if (x.key == v) return x.value;
+          other ??= x.value;
+        }
+      }
+    }
+    return other;
+  }
+
+  /// 녹음 한 줄을 끝까지 재생한다. 실패하면 false.
+  Future<bool> playLine(AudioLine l, {double rate = 1.0, String what = ''}) async {
     final my = ++_gen;
     try {
       await TtsService.instance.stop();
@@ -55,7 +78,7 @@ class DramaAudio {
       }
       return true;
     } catch (e) {
-      debugPrint('DramaAudio: 재생 실패 $episodeId/$turn $e');
+      debugPrint('DramaAudio: 재생 실패 $what $e');
       return false;
     }
   }
@@ -77,4 +100,11 @@ Future<void> speakTurn(DramaEpisode e, DramaTurn t, {double rate = 1.0}) async {
   // 지문·ㅋㅋ·이모지(어조사 턴에 붙는 감정 이모지)는 소리 내지 않는다
   final s = DramaEpisode.fill(t.ko).replaceAll(RegExp(r'\([^)]*\)'), '').replaceAll(RegExp(r'[ㅋㅎㅠㅜ]+'), '').replaceAll(RegExp(r'[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B50}\u{FE0F}]', unicode: true), '').trim();
   if (s.isNotEmpty) await TtsService.instance.speakAndWait(s, rate: 0.45 * rate);
+}
+
+/// L0 문장 읽기: 녹음이 있으면 녹음, 없으면 기기 음성.
+Future<void> speakL0(String ko) async {
+  final l = DramaAudio.instance.l0Line(ko);
+  if (l != null && await DramaAudio.instance.playLine(l, what: 'l0')) return;
+  await TtsService.instance.speak(ko);
 }

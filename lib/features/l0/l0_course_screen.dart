@@ -12,11 +12,11 @@ import '../../data/usage_pages.dart';
 import '../../drama/drama_theme.dart';
 import '../../drama/roman_toggle.dart';
 import '../../services/learner_prefs.dart';
-import '../../services/tts_service.dart';
+import '../../drama/drama_audio.dart';
 
 /// L0 「자주 쓰는 문장」 — 화자가 정말 많이 쓰는 문장 200개, 하루 20문장 × 10일(uk 공지 2026-12-02, 본보기 = 베트남어앱 L0 과정).
 /// 2일차부터 **맨 위에 누적 복습(필수)**: 뜻을 보고 말해 본 뒤 카드를 뒤집고 아는 문장만 체크한다. 「달성률 보기」로 언제든 끝낸다.
-/// 화면에는 달성률과 칭찬만 보인다 — 꾸짖는 말은 없다. 자료 `assets/data/sentences/ko_l0_sentences.json`(만들기 tools/l0/build_l0_ko.py). 무료.
+/// 화면에는 달성률과 칭찬만 보인다 — 꾸짖는 말은 없다. 자료 `assets/data/sentences/ko_l0_sentences.json`(만들기 tools/l0/build_l0_ko.py). 무료. 소리 = 녹음(음성 목록의 l0_ 줄)이 있으면 녹음, 없으면 기기 TTS.
 class L0Item {
   final String id, ko, rd, en;
   const L0Item(this.id, this.ko, this.rd, this.en);
@@ -298,7 +298,7 @@ class _L0DayScreenState extends State<L0DayScreen> {
                         child: InkWell(
                           key: ValueKey('l0-${x.id}'),
                           borderRadius: BorderRadius.circular(14),
-                          onTap: () => TtsService.instance.speak(x.ko),
+                          onTap: () => speakL0(x.ko),
                           child: Padding(
                             padding: const EdgeInsets.fromLTRB(14, 12, 10, 12),
                             child: Row(children: [
@@ -396,7 +396,7 @@ class _L0ReviewScreenState extends State<L0ReviewScreen> {
               key: const ValueKey('l0-card'),
               onTap: () {
                 setState(() => _open = !_open);
-                if (_open) TtsService.instance.speak(x.ko);
+                if (_open) speakL0(x.ko);
               },
               child: _box(Center(
                 child: Column(mainAxisSize: MainAxisSize.min, children: [
