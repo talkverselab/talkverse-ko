@@ -1,0 +1,169 @@
+{
+ "id": "l0_day3",
+ "title": "L0 자주 쓰는 문장 3일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "시간 있어요?",
+   "rd": "sigan isseoyo?",
+   "en": "Do you have time?",
+   "sid": "s041"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "ko": "시간이 없어요.",
+   "rd": "sigani eopseoyo.",
+   "en": "I don't have time.",
+   "sid": "s042"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "여기 있어요.",
+   "rd": "yeogi isseoyo.",
+   "en": "Here it is.",
+   "sid": "s043"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "ko": "집에 있어.",
+   "rd": "jibe isseo.",
+   "en": "I'm at home.",
+   "sid": "s044"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "아무도 없어요.",
+   "rd": "amudo eopseoyo.",
+   "en": "Nobody's here.",
+   "sid": "s045"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "ko": "돈이 없어.",
+   "rd": "doni eopseo.",
+   "en": "I have no money.",
+   "sid": "s046"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "같이 가요.",
+   "rd": "gachi gayo.",
+   "en": "Let's go together.",
+   "sid": "s047"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "ko": "나 먼저 갈게.",
+   "rd": "na meonjeo galge.",
+   "en": "I'll head out first.",
+   "sid": "s048"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "지금 가고 있어요.",
+   "rd": "jigeum gago isseoyo.",
+   "en": "I'm on my way.",
+   "sid": "s049"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "ko": "빨리 와.",
+   "rd": "ppalli wa.",
+   "en": "Come quickly.",
+   "sid": "s050"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "이리 와 봐.",
+   "rd": "iri wa bwa.",
+   "en": "Come here for a second.",
+   "sid": "s051"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "ko": "어서 오세요.",
+   "rd": "eoseo oseyo.",
+   "en": "Welcome.",
+   "sid": "s052"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "다 왔어요.",
+   "rd": "da wasseoyo.",
+   "en": "We're here.",
+   "sid": "s053"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "ko": "집에 가고 싶어요.",
+   "rd": "jibe gago sipeoyo.",
+   "en": "I want to go home.",
+   "sid": "s054"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "여기서 뭐 해?",
+   "rd": "yeogiseo mwo hae?",
+   "en": "What are you doing here?",
+   "sid": "s055"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "ko": "우리 집에 와.",
+   "rd": "uri jibe wa.",
+   "en": "Come over to my place.",
+   "sid": "s056"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "ko": "내일 봐요.",
+   "rd": "naeil bwayo.",
+   "en": "See you tomorrow.",
+   "sid": "s057"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "ko": "다시 올게요.",
+   "rd": "dasi olgeyo.",
+   "en": "I'll come again.",
+   "sid": "s058"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "ko": "가지 마.",
+   "rd": "gaji ma.",
+   "en": "Don't go.",
+   "sid": "s059"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "ko": "안 가도 돼요.",
+   "rd": "an gado dwaeyo.",
+   "en": "You don't have to go.",
+   "sid": "s060"
+  }
+ ]
+}

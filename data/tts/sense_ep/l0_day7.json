@@ -1,0 +1,169 @@
+{
+ "id": "l0_day7",
+ "title": "L0 자주 쓰는 문장 7일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "처음 뵙겠습니다.",
+   "rd": "cheoeum boepgetseumnida.",
+   "en": "Nice to meet you.",
+   "sid": "s121"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "ko": "안녕히 가세요.",
+   "rd": "annyeonghi gaseyo.",
+   "en": "Goodbye. (to someone leaving)",
+   "sid": "s122"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "안녕히 계세요.",
+   "rd": "annyeonghi gyeseyo.",
+   "en": "Goodbye. (to someone staying)",
+   "sid": "s123"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "ko": "잘 먹겠습니다.",
+   "rd": "jal meokgetseumnida.",
+   "en": "Thank you for the meal. (before eating)",
+   "sid": "s124"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "잘 먹었습니다.",
+   "rd": "jal meogeotseumnida.",
+   "en": "Thank you for the meal. (after eating)",
+   "sid": "s125"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "ko": "수고하셨습니다.",
+   "rd": "sugohasyeotseumnida.",
+   "en": "Thank you for your hard work.",
+   "sid": "s126"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "실례합니다.",
+   "rd": "sillyehamnida.",
+   "en": "Excuse me.",
+   "sid": "s127"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "ko": "여기 앉으세요.",
+   "rd": "yeogi anjeuseyo.",
+   "en": "Please sit here.",
+   "sid": "s128"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "들어오세요.",
+   "rd": "deureooseyo.",
+   "en": "Please come in.",
+   "sid": "s129"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "ko": "조심하세요.",
+   "rd": "josimhaseyo.",
+   "en": "Be careful.",
+   "sid": "s130"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "잘 지내셨어요?",
+   "rd": "jal jinaesyeosseoyo?",
+   "en": "Have you been well?",
+   "sid": "s131"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "ko": "뭐 드시겠어요?",
+   "rd": "mwo deusigesseoyo?",
+   "en": "What would you like to have?",
+   "sid": "s132"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "어디 가세요?",
+   "rd": "eodi gaseyo?",
+   "en": "Where are you going?",
+   "sid": "s133"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "ko": "이쪽으로 오세요.",
+   "rd": "ijjogeuro oseyo.",
+   "en": "Please come this way.",
+   "sid": "s134"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "말씀하세요.",
+   "rd": "malsseumhaseyo.",
+   "en": "Please go ahead.",
+   "sid": "s135"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "ko": "도와드릴까요?",
+   "rd": "dowadeurilkkayo?",
+   "en": "May I help you?",
+   "sid": "s136"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "ko": "다시 한번 말씀해 주세요.",
+   "rd": "dasi hanbeon malsseumhae juseyo.",
+   "en": "Please say that once more.",
+   "sid": "s137"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "ko": "그렇습니다.",
+   "rd": "geureosseumnida.",
+   "en": "That is correct.",
+   "sid": "s138"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "ko": "아닙니다.",
+   "rd": "animnida.",
+   "en": "No, it isn't.",
+   "sid": "s139"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "ko": "알겠습니다, 그렇게 하겠습니다.",
+   "rd": "algetseumnida, geureoke hagetseumnida.",
+   "en": "Understood, I'll do that.",
+   "sid": "s140"
+  }
+ ]
+}

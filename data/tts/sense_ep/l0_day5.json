@@ -1,0 +1,169 @@
+{
+ "id": "l0_day5",
+ "title": "L0 자주 쓰는 문장 5일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "저를 아세요?",
+   "rd": "jeoreul aseyo?",
+   "en": "Do you know me?",
+   "sid": "s081"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "ko": "나도 알아.",
+   "rd": "nado ara.",
+   "en": "I know, too.",
+   "sid": "s082"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그런 줄 몰랐어요.",
+   "rd": "geureon jul mollasseoyo.",
+   "en": "I didn't know that.",
+   "sid": "s083"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "ko": "무슨 말인지 알겠어요.",
+   "rd": "museun marinji algesseoyo.",
+   "en": "I see what you mean.",
+   "sid": "s084"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "내 말 좀 들어 봐.",
+   "rd": "nae mal jom deureo bwa.",
+   "en": "Just listen to me.",
+   "sid": "s085"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "ko": "말도 안 돼.",
+   "rd": "maldo an dwae.",
+   "en": "That makes no sense.",
+   "sid": "s086"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그렇게 말하지 마.",
+   "rd": "geureoke malhaji ma.",
+   "en": "Don't say it like that.",
+   "sid": "s087"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "ko": "잘 생각해 봐.",
+   "rd": "jal saenggakae bwa.",
+   "en": "Think it over.",
+   "sid": "s088"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "내 생각에는 그게 좋은 것 같아요.",
+   "rd": "nae saenggageneun geuge joeun geot gatayo.",
+   "en": "I think that one is good.",
+   "sid": "s089"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "ko": "그런 것 같아요.",
+   "rd": "geureon geot gatayo.",
+   "en": "I think so.",
+   "sid": "s090"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "아닌 것 같은데.",
+   "rd": "anin geot gateunde.",
+   "en": "I don't think so.",
+   "sid": "s091"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "ko": "그럴 수도 있죠.",
+   "rd": "geureol sudo itjyo.",
+   "en": "That could be.",
+   "sid": "s092"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "괜찮다고 했잖아.",
+   "rd": "gwaenchantago haetjana.",
+   "en": "I told you it's fine.",
+   "sid": "s093"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "ko": "다들 그렇게 말해요.",
+   "rd": "dadeul geureoke malhaeyo.",
+   "en": "Everyone says so.",
+   "sid": "s094"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "뭐라고 말해야 할지 모르겠어요.",
+   "rd": "mworago malhaeya halji moreugesseoyo.",
+   "en": "I don't know what to say.",
+   "sid": "s095"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "ko": "그런 말 하지 마세요.",
+   "rd": "geureon mal haji maseyo.",
+   "en": "Please don't say such things.",
+   "sid": "s096"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "ko": "무슨 일 있어?",
+   "rd": "museun il isseo?",
+   "en": "Is something wrong?",
+   "sid": "s097"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "ko": "무슨 일이에요?",
+   "rd": "museun irieyo?",
+   "en": "What's the matter?",
+   "sid": "s098"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "ko": "아무 일도 없어요.",
+   "rd": "amu ildo eopseoyo.",
+   "en": "Nothing's wrong.",
+   "sid": "s099"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "ko": "그게 아니라고.",
+   "rd": "geuge anirago.",
+   "en": "I said that's not it.",
+   "sid": "s100"
+  }
+ ]
+}

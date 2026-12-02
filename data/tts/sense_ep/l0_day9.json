@@ -1,0 +1,169 @@
+{
+ "id": "l0_day9",
+ "title": "L0 자주 쓰는 문장 9일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "내일 할 거예요.",
+   "rd": "naeil hal geoyeyo.",
+   "en": "I'll do it tomorrow.",
+   "sid": "s161"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "ko": "뭐 먹을 거야?",
+   "rd": "mwo meogeul geoya?",
+   "en": "What are you going to eat?",
+   "sid": "s162"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그럴 줄 알았어.",
+   "rd": "geureol jul arasseo.",
+   "en": "I knew it.",
+   "sid": "s163"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "ko": "괜찮을 거야.",
+   "rd": "gwaenchaneul geoya.",
+   "en": "It'll be okay.",
+   "sid": "s164"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "다 잘될 거예요.",
+   "rd": "da jaldoel geoyeyo.",
+   "en": "Everything will work out.",
+   "sid": "s165"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "ko": "이제 어떻게 할 거야?",
+   "rd": "ije eotteoke hal geoya?",
+   "en": "What are you going to do now?",
+   "sid": "s166"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "좋은 일이 있을 거야.",
+   "rd": "joeun iri isseul geoya.",
+   "en": "Something good will happen.",
+   "sid": "s167"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "ko": "그럴 수 있어.",
+   "rd": "geureol su isseo.",
+   "en": "That can happen.",
+   "sid": "s168"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "어쩔 수 없지.",
+   "rd": "eojjeol su eopji.",
+   "en": "It can't be helped.",
+   "sid": "s169"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "ko": "일이 좀 있어서 못 가요.",
+   "rd": "iri jom isseoseo mot gayo.",
+   "en": "Something came up, so I can't go.",
+   "sid": "s170"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "할 일이 많아요.",
+   "rd": "hal iri manayo.",
+   "en": "I have a lot to do.",
+   "sid": "s171"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "ko": "무슨 일 하세요?",
+   "rd": "museun il haseyo?",
+   "en": "What do you do for work?",
+   "sid": "s172"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "먹을 것 좀 있어요?",
+   "rd": "meogeul geot jom isseoyo?",
+   "en": "Is there anything to eat?",
+   "sid": "s173"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "ko": "그건 네 것이 아니야.",
+   "rd": "geugeon ne geosi aniya.",
+   "en": "That's not yours.",
+   "sid": "s174"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "그게 다야?",
+   "rd": "geuge daya?",
+   "en": "Is that all?",
+   "sid": "s175"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "ko": "그런 사람 아니에요.",
+   "rd": "geureon saram anieyo.",
+   "en": "I'm not that kind of person.",
+   "sid": "s176"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "ko": "한 사람만 오면 돼요.",
+   "rd": "han saramman omyeon dwaeyo.",
+   "en": "Just one person needs to come.",
+   "sid": "s177"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "ko": "우리 다 같이 해요.",
+   "rd": "uri da gachi haeyo.",
+   "en": "Let's all do it together.",
+   "sid": "s178"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "ko": "사람들이 다 알아요.",
+   "rd": "saramdeuri da arayo.",
+   "en": "Everybody knows.",
+   "sid": "s179"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "ko": "선생님, 질문 있어요.",
+   "rd": "seonsaengnim, jilmun isseoyo.",
+   "en": "Teacher, I have a question.",
+   "sid": "s180"
+  }
+ ]
+}

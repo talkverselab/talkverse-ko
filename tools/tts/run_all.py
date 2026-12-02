@@ -50,14 +50,15 @@ def fetch(path):
 # 회화 파일에 emotion/segs 가 있는데 계획이 없는 편은 자동 계획(plan_from_dialogue.py)
 sh(sys.executable, f'{HERE}/plan_from_dialogue.py', '--missing')
 done = set(open(f'{work}/done.txt').read().split()) if os.path.exists(f'{work}/done.txt') else set()
-ids = [e for e in L.planned() if e not in done]
+only = os.environ.get('TTS_ONLY', '')   # 편 이름 앞부분으로 거르기(예: TTS_ONLY=l0_)
+ids = [e for e in L.planned() if e not in done and e.startswith(only)]
 log('남은 편', len(ids))
 for i in range(0, len(ids), N):
     eps = ids[i:i + N]
     sh(sys.executable, f'{HERE}/make_jobs.py', f'{work}/job', *eps); pc_run()
     for ep in eps:
         fetch(ep)
-    for rnd in range(3):
+    for rnd in range(int(os.environ.get('TTS_TRIES', '2')) + 1):   # 재생성 2차까지(uk 12-03) + 마지막 한 번은 받아 온 판 고르기만, 그 뒤 미달은 가장 나은 판
         # whisper 가 한 파일에서 멈추는 일이 있어(일본어 7시간) 편별 하위 프로세스 + 600초 제한. 넘기면 그 편 재생성본은 버리고 넘어간다.
         tot = 0
         for ep in eps:

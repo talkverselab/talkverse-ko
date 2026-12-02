@@ -1,0 +1,169 @@
+{
+ "id": "l0_day8",
+ "title": "L0 자주 쓰는 문장 8일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "지금 좀 바쁜데 나중에 얘기하자.",
+   "rd": "jigeum jom bappeunde najunge yaegihaja.",
+   "en": "I'm a bit busy now, so let's talk later.",
+   "sid": "s141"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "ko": "가고 싶은데 시간이 없어요.",
+   "rd": "gago sipeunde sigani eopseoyo.",
+   "en": "I want to go, but I don't have time.",
+   "sid": "s142"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "좋은데 좀 비싸요.",
+   "rd": "joeunde jom bissayo.",
+   "en": "It's nice, but a bit expensive.",
+   "sid": "s143"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "ko": "시간 있으면 같이 가요.",
+   "rd": "sigan isseumyeon gachi gayo.",
+   "en": "If you have time, let's go together.",
+   "sid": "s144"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그러면 안 되는데.",
+   "rd": "geureomyeon an doeneunde.",
+   "en": "That won't do.",
+   "sid": "s145"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "ko": "모르면 물어봐.",
+   "rd": "moreumyeon mureobwa.",
+   "en": "If you don't know, ask.",
+   "sid": "s146"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "늦어서 미안해요.",
+   "rd": "neujeoseo mianhaeyo.",
+   "en": "Sorry I'm late.",
+   "sid": "s147"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "ko": "와 줘서 고마워요.",
+   "rd": "wa jwoseo gomawoyo.",
+   "en": "Thanks for coming.",
+   "sid": "s148"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "만나서 반가워요.",
+   "rd": "mannaseo bangawoyo.",
+   "en": "Nice to meet you.",
+   "sid": "s149"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "ko": "배고파서 죽겠어.",
+   "rd": "baegopaseo jukgesseo.",
+   "en": "I'm starving.",
+   "sid": "s150"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "너무 좋아서 그래.",
+   "rd": "neomu joaseo geurae.",
+   "en": "It's because I'm so happy.",
+   "sid": "s151"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "ko": "알고 있었는데 말 안 했어.",
+   "rd": "algo isseonneunde mal an haesseo.",
+   "en": "I knew, but I didn't say anything.",
+   "sid": "s152"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "그렇게 하면 좋겠어요.",
+   "rd": "geureoke hamyeon jokesseoyo.",
+   "en": "I'd like it that way.",
+   "sid": "s153"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "ko": "가 보니 아무도 없었어요.",
+   "rd": "ga boni amudo eopseosseoyo.",
+   "en": "When I got there, nobody was there.",
+   "sid": "s154"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "지금 가야 돼요.",
+   "rd": "jigeum gaya dwaeyo.",
+   "en": "I have to go now.",
+   "sid": "s155"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "ko": "먼저 먹어야지.",
+   "rd": "meonjeo meogeoyaji.",
+   "en": "We should eat first.",
+   "sid": "s156"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "ko": "말해야 알지.",
+   "rd": "malhaeya alji.",
+   "en": "You have to tell me for me to know.",
+   "sid": "s157"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "ko": "봐야 알아요.",
+   "rd": "bwaya arayo.",
+   "en": "We'll have to see.",
+   "sid": "s158"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "ko": "하고 싶은 거 해.",
+   "rd": "hago sipeun geo hae.",
+   "en": "Do what you want to do.",
+   "sid": "s159"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "ko": "가기 싫어요.",
+   "rd": "gagi sileoyo.",
+   "en": "I don't want to go.",
+   "sid": "s160"
+  }
+ ]
+}

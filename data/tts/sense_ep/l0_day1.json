@@ -1,0 +1,169 @@
+{
+ "id": "l0_day1",
+ "title": "L0 자주 쓰는 문장 1일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "네.",
+   "rd": "ne.",
+   "en": "Yes.",
+   "sid": "s001"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "ko": "아니요.",
+   "rd": "aniyo.",
+   "en": "No.",
+   "sid": "s002"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "안녕하세요.",
+   "rd": "annyeonghaseyo.",
+   "en": "Hello.",
+   "sid": "s003"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "ko": "감사합니다.",
+   "rd": "gamsahamnida.",
+   "en": "Thank you.",
+   "sid": "s004"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "고마워요.",
+   "rd": "gomawoyo.",
+   "en": "Thanks.",
+   "sid": "s005"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "ko": "죄송합니다.",
+   "rd": "joesonghamnida.",
+   "en": "I'm sorry.",
+   "sid": "s006"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "미안해요.",
+   "rd": "mianhaeyo.",
+   "en": "Sorry.",
+   "sid": "s007"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "ko": "괜찮아요.",
+   "rd": "gwaenchanayo.",
+   "en": "It's okay.",
+   "sid": "s008"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "알겠습니다.",
+   "rd": "algetseumnida.",
+   "en": "Understood.",
+   "sid": "s009"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "ko": "알았어.",
+   "rd": "arasseo.",
+   "en": "Got it.",
+   "sid": "s010"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "몰라요.",
+   "rd": "mollayo.",
+   "en": "I don't know.",
+   "sid": "s011"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "ko": "잘 모르겠어요.",
+   "rd": "jal moreugesseoyo.",
+   "en": "I'm not sure.",
+   "sid": "s012"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "그래요?",
+   "rd": "geuraeyo?",
+   "en": "Is that so?",
+   "sid": "s013"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "ko": "진짜?",
+   "rd": "jinjja?",
+   "en": "Really?",
+   "sid": "s014"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "맞아요.",
+   "rd": "majayo.",
+   "en": "That's right.",
+   "sid": "s015"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "ko": "아니야.",
+   "rd": "aniya.",
+   "en": "No, it's not.",
+   "sid": "s016"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "ko": "좋아요.",
+   "rd": "joayo.",
+   "en": "Sounds good.",
+   "sid": "s017"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "ko": "싫어요.",
+   "rd": "sileoyo.",
+   "en": "I don't want to.",
+   "sid": "s018"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "ko": "잠깐만요.",
+   "rd": "jamkkanmanyo.",
+   "en": "Just a moment.",
+   "sid": "s019"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "ko": "여기요.",
+   "rd": "yeogiyo.",
+   "en": "Excuse me! (calling someone over)",
+   "sid": "s020"
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "id": "l0_day2",
+ "title": "L0 자주 쓰는 문장 2일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "이거 뭐예요?",
+   "rd": "igeo mwoyeyo?",
+   "en": "What is this?",
+   "sid": "s021"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "ko": "뭐 해?",
+   "rd": "mwo hae?",
+   "en": "What are you doing?",
+   "sid": "s022"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "지금 뭐 하고 있어요?",
+   "rd": "jigeum mwo hago isseoyo?",
+   "en": "What are you doing right now?",
+   "sid": "s023"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "ko": "왜?",
+   "rd": "wae?",
+   "en": "Why?",
+   "sid": "s024"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "왜 그래?",
+   "rd": "wae geurae?",
+   "en": "What's wrong?",
+   "sid": "s025"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "ko": "왜 안 와?",
+   "rd": "wae an wa?",
+   "en": "Why aren't you coming?",
+   "sid": "s026"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "지은아, 어디 가?",
+   "rd": "jieuna, eodi ga?",
+   "en": "Jieun, where are you going?",
+   "sid": "s027"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "ko": "어디에 있어요?",
+   "rd": "eodie isseoyo?",
+   "en": "Where are you?",
+   "sid": "s028"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "누구세요?",
+   "rd": "nuguseyo?",
+   "en": "Who is it?",
+   "sid": "s029"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "ko": "뭐라고?",
+   "rd": "mworago?",
+   "en": "What did you say?",
+   "sid": "s030"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "뭐라고 했어요?",
+   "rd": "mworago haesseoyo?",
+   "en": "What did you say?",
+   "sid": "s031"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "ko": "무슨 말이야?",
+   "rd": "museun mariya?",
+   "en": "What do you mean?",
+   "sid": "s032"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "그게 뭐야?",
+   "rd": "geuge mwoya?",
+   "en": "What's that?",
+   "sid": "s033"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "ko": "그 사람 누구야?",
+   "rd": "geu saram nuguya?",
+   "en": "Who is this person?",
+   "sid": "s034"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "언제 와요?",
+   "rd": "eonje wayo?",
+   "en": "When are you coming?",
+   "sid": "s035"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "ko": "어떻게 알았어?",
+   "rd": "eotteoke arasseo?",
+   "en": "How did you know?",
+   "sid": "s036"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "ko": "얼마예요?",
+   "rd": "eolmayeyo?",
+   "en": "How much is it?",
+   "sid": "s037"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "ko": "밥은 먹었니?",
+   "rd": "babeun meogeonni?",
+   "en": "Have you eaten?",
+   "sid": "s038"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "ko": "그런 거 아니에요.",
+   "rd": "geureon geo anieyo.",
+   "en": "It's not like that.",
+   "sid": "s039"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "ko": "아무것도 아니야.",
+   "rd": "amugeotdo aniya.",
+   "en": "It's nothing.",
+   "sid": "s040"
+  }
+ ]
+}

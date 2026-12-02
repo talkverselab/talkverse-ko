@@ -1,0 +1,169 @@
+{
+ "id": "l0_day6",
+ "title": "L0 자주 쓰는 문장 6일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "너무 좋아요.",
+   "rd": "neomu joayo.",
+   "en": "I love it.",
+   "sid": "s101"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "ko": "기분이 좋아.",
+   "rd": "gibuni joa.",
+   "en": "I feel good.",
+   "sid": "s102"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "진짜 맛있다.",
+   "rd": "jinjja masitda.",
+   "en": "This is really delicious.",
+   "sid": "s103"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "ko": "보고 싶어.",
+   "rd": "bogo sipeo.",
+   "en": "I miss you.",
+   "sid": "s104"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "사랑해요.",
+   "rd": "saranghaeyo.",
+   "en": "I love you.",
+   "sid": "s105"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "ko": "나는 네가 좋아.",
+   "rd": "naneun nega joa.",
+   "en": "I like you.",
+   "sid": "s106"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "우리 같이 있자.",
+   "rd": "uri gachi itja.",
+   "en": "Let's stay together.",
+   "sid": "s107"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "ko": "힘들어요.",
+   "rd": "himdeureoyo.",
+   "en": "It's tough.",
+   "sid": "s108"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "아파요.",
+   "rd": "apayo.",
+   "en": "It hurts.",
+   "sid": "s109"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "ko": "무서워.",
+   "rd": "museowo.",
+   "en": "I'm scared.",
+   "sid": "s110"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "잘됐다.",
+   "rd": "jaldwaetda.",
+   "en": "That worked out well.",
+   "sid": "s111"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "ko": "다행이다.",
+   "rd": "dahaengida.",
+   "en": "What a relief.",
+   "sid": "s112"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "큰일 났어.",
+   "rd": "keunil nasseo.",
+   "en": "We're in trouble.",
+   "sid": "s113"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "ko": "어떡하지?",
+   "rd": "eotteokaji?",
+   "en": "What should I do?",
+   "sid": "s114"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "재미있어요.",
+   "rd": "jaemiisseoyo.",
+   "en": "It's fun.",
+   "sid": "s115"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "ko": "이상한데.",
+   "rd": "isanghande.",
+   "en": "That's strange.",
+   "sid": "s116"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "ko": "똑같아요.",
+   "rd": "ttokgatayo.",
+   "en": "It's the same.",
+   "sid": "s117"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "ko": "내 거야.",
+   "rd": "nae geoya.",
+   "en": "It's mine.",
+   "sid": "s118"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "ko": "나 같으면 안 해.",
+   "rd": "na gateumyeon an hae.",
+   "en": "If I were you, I wouldn't.",
+   "sid": "s119"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "ko": "그렇지 않아요.",
+   "rd": "geureochi anayo.",
+   "en": "That's not so.",
+   "sid": "s120"
+  }
+ ]
+}

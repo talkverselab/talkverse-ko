@@ -1,0 +1,169 @@
+{
+ "id": "l0_day4",
+ "title": "L0 자주 쓰는 문장 4일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "이거 주세요.",
+   "rd": "igeo juseyo.",
+   "en": "This one, please.",
+   "sid": "s061"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "ko": "물 좀 주세요.",
+   "rd": "mul jom juseyo.",
+   "en": "Some water, please.",
+   "sid": "s062"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "좀 도와주세요.",
+   "rd": "jom dowajuseyo.",
+   "en": "Please help me.",
+   "sid": "s063"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "ko": "한 번만 봐 주세요.",
+   "rd": "han beonman bwa juseyo.",
+   "en": "Please let it slide just this once.",
+   "sid": "s064"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "말해 줘.",
+   "rd": "malhae jwo.",
+   "en": "Tell me.",
+   "sid": "s065"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "ko": "나한테 줘.",
+   "rd": "nahante jwo.",
+   "en": "Give it to me.",
+   "sid": "s066"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "해도 돼요?",
+   "rd": "haedo dwaeyo?",
+   "en": "May I?",
+   "sid": "s067"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "ko": "그렇게 하면 안 돼요.",
+   "rd": "geureoke hamyeon an dwaeyo.",
+   "en": "You can't do it that way.",
+   "sid": "s068"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "이렇게 하면 돼요.",
+   "rd": "ireoke hamyeon dwaeyo.",
+   "en": "You can do it like this.",
+   "sid": "s069"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "ko": "안 돼.",
+   "rd": "an dwae.",
+   "en": "No way.",
+   "sid": "s070"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "할 수 있어요.",
+   "rd": "hal su isseoyo.",
+   "en": "I can do it.",
+   "sid": "s071"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "ko": "할 수 없어요.",
+   "rd": "hal su eopseoyo.",
+   "en": "I can't do it.",
+   "sid": "s072"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "해 볼게요.",
+   "rd": "hae bolgeyo.",
+   "en": "I'll give it a try.",
+   "sid": "s073"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "ko": "하지 마세요.",
+   "rd": "haji maseyo.",
+   "en": "Please don't.",
+   "sid": "s074"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "걱정하지 마.",
+   "rd": "geokjeonghaji ma.",
+   "en": "Don't worry.",
+   "sid": "s075"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "ko": "그만해.",
+   "rd": "geumanhae.",
+   "en": "Stop it.",
+   "sid": "s076"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "ko": "다 했어요.",
+   "rd": "da haesseoyo.",
+   "en": "I'm done.",
+   "sid": "s077"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "ko": "뭐 좀 먹자.",
+   "rd": "mwo jom meokja.",
+   "en": "Let's get something to eat.",
+   "sid": "s078"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "ko": "잘 부탁합니다.",
+   "rd": "jal butakamnida.",
+   "en": "I look forward to working with you.",
+   "sid": "s079"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "ko": "기다려 주세요.",
+   "rd": "gidaryeo juseyo.",
+   "en": "Please wait.",
+   "sid": "s080"
+  }
+ ]
+}

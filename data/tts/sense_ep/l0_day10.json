@@ -1,0 +1,169 @@
+{
+ "id": "l0_day10",
+ "title": "L0 자주 쓰는 문장 10일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "자, 가자.",
+   "rd": "ja, gaja.",
+   "en": "All right, let's go.",
+   "sid": "s181"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "ko": "예, 알겠습니다.",
+   "rd": "ye, algetseumnida.",
+   "en": "Yes, understood.",
+   "sid": "s182"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "아니, 그게 아니고.",
+   "rd": "ani, geuge anigo.",
+   "en": "No, that's not what I mean.",
+   "sid": "s183"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "ko": "네, 맞아요.",
+   "rd": "ne, majayo.",
+   "en": "Yes, that's right.",
+   "sid": "s184"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그래, 알았어.",
+   "rd": "geurae, arasseo.",
+   "en": "Okay, got it.",
+   "sid": "s185"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "ko": "이따 봐.",
+   "rd": "itta bwa.",
+   "en": "See you later.",
+   "sid": "s186"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "잘 자요.",
+   "rd": "jal jayo.",
+   "en": "Good night.",
+   "sid": "s187"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "ko": "잘 가.",
+   "rd": "jal ga.",
+   "en": "Bye.",
+   "sid": "s188"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "밥 먹었어요?",
+   "rd": "bap meogeosseoyo?",
+   "en": "Have you eaten?",
+   "sid": "s189"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "ko": "뭐 하고 싶어?",
+   "rd": "mwo hago sipeo?",
+   "en": "What do you want to do?",
+   "sid": "s190"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "나도 그래.",
+   "rd": "nado geurae.",
+   "en": "Me too.",
+   "sid": "s191"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "ko": "저도요.",
+   "rd": "jeodoyo.",
+   "en": "Me too. (polite)",
+   "sid": "s192"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "너만 알고 있어.",
+   "rd": "neoman algo isseo.",
+   "en": "Keep it to yourself.",
+   "sid": "s193"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "ko": "지영 씨, 지금 어디예요?",
+   "rd": "jiyeong ssi, jigeum eodiyeyo?",
+   "en": "Jiyeong, where are you now?",
+   "sid": "s194"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "이쪽으로 가면 돼요.",
+   "rd": "ijjogeuro gamyeon dwaeyo.",
+   "en": "You can go this way.",
+   "sid": "s195"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "ko": "버스로 가요.",
+   "rd": "beoseuro gayo.",
+   "en": "I'm going by bus.",
+   "sid": "s196"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "ko": "친구한테 들었어요.",
+   "rd": "chinguhante deureosseoyo.",
+   "en": "I heard it from a friend.",
+   "sid": "s197"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "ko": "학교에서 만나요.",
+   "rd": "hakgyoeseo mannayo.",
+   "en": "Let's meet at school.",
+   "sid": "s198"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "ko": "친구의 친구예요.",
+   "rd": "chinguui chinguyeyo.",
+   "en": "He's a friend of a friend.",
+   "sid": "s199"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "ko": "좀 쉬었다 하자.",
+   "rd": "jom swieotda haja.",
+   "en": "Let's take a break and then do it.",
+   "sid": "s200"
+  }
+ ]
+}
