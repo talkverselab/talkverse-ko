@@ -1,0 +1,278 @@
+{
+ "_meta": "회화 앞 「문법 한 장」 문법 사항(베트남어앱 points_vi.json 을 한국어로 옮김). re = 대사(ko)에서 찾는 정규식. {E} = 마디 끝, {ㅆ}{ㄹ}{ㄴ} = 그 받침이 있는 글자 하나. 앱이 편마다 많이 나온 것부터 5개를 보여 준다.",
+ "points": [
+  {
+   "id": "yo",
+   "title": "…요",
+   "re": "[가-힣]요{E}",
+   "ko": "문장 끝에 요를 붙이면 존댓말(해요체)이 돼요. 처음 만난 사람·가게·직장에서 기본으로 써요.",
+   "en": "Adding 요 to the end makes a sentence polite (해요체) — the default with strangers, in shops and at work."
+  },
+  {
+   "id": "formal",
+   "title": "-습니다 / -ㅂ니다",
+   "re": "[가-힣]니다{E}|(?:습|입|합|십|됩|갑|봅|옵)니까",
+   "ko": "가장 격식 있는 끝말이에요. 발표·뉴스·군대·첫인사에서 들려요. 물을 때는 -습니까?",
+   "en": "The most formal ending — speeches, news, the army, very first greetings. Questions end in -습니까?"
+  },
+  {
+   "id": "banmal",
+   "title": "반말 (요 없이)",
+   "re": "[가-힣](?:(?<![국영단외])어|[아해야냐래돼워와봐줘써져쳐켜려겨혀]|거든|잖아)(?<!요){E}",
+   "ko": "요를 빼면 반말이에요. 친구·가족·어린 사람에게 써요. 처음 만난 어른에게 쓰면 무례해요.",
+   "en": "Drop 요 and you get 반말 (casual speech) — for friends, family and younger people. Using it with an older stranger is rude."
+  },
+  {
+   "id": "past",
+   "title": "-았- / -었- (지난 일)",
+   "re": "(?![있겠밌]){ㅆ}(?:어|다|지|는데|네|니|나|습|고|거든|잖|던|대|을|냐)",
+   "ko": "-았/었-이 들어가면 지난 일이에요. 했어요·갔어요·먹었어요.",
+   "en": "-았/었- marks the past: 했어요 (did), 갔어요 (went), 먹었어요 (ate)."
+  },
+  {
+   "id": "future",
+   "title": "-(으)ㄹ 거예요",
+   "re": "{ㄹ} (?:거예요|거에요|거야|겁니다|거라|거지|거니|거냐)",
+   "ko": "앞으로 할 일·짐작을 말해요. 갈 거예요 = 갈 생각이에요.",
+   "en": "-(으)ㄹ 거예요 = will / going to. 갈 거예요 = I'm going to go."
+  },
+  {
+   "id": "want",
+   "title": "-고 싶다",
+   "re": "고 싶",
+   "ko": "하고 싶은 것을 말해요. 먹고 싶어요 = 먹기를 바라요.",
+   "en": "-고 싶어요 = I want to … 먹고 싶어요 = I want to eat."
+  },
+  {
+   "id": "dont",
+   "title": "-지 마(세요)",
+   "re": "지 (?:마|말아|말고|마세요|마요|마라)(?![가-힣])",
+   "ko": "하지 말라는 말이에요. 걱정하지 마 = 걱정 안 해도 돼.",
+   "en": "-지 마(세요) = don't … 걱정하지 마 = don't worry."
+  },
+  {
+   "id": "ill",
+   "title": "-(으)ㄹ게(요)",
+   "re": "{ㄹ}[게께]요?{E}",
+   "ko": "듣는 사람에게 약속하듯 「내가 할게」라고 말해요.",
+   "en": "-(으)ㄹ게(요) = I'll … — a promise to the listener. 갈게요 = I'll go."
+  },
+  {
+   "id": "shall",
+   "title": "-(으)ㄹ까(요)?",
+   "re": "{ㄹ}까",
+   "ko": "같이 하자고 하거나 생각을 물을 때 써요. 갈까요? = 같이 갈래요?",
+   "en": "-(으)ㄹ까요? = shall we …? / do you think …? 갈까요? = shall we go?"
+  },
+  {
+   "id": "janha",
+   "title": "-잖아(요)",
+   "re": "잖아",
+   "ko": "상대도 아는 일을 다시 짚어요. 「너도 알잖아」 느낌.",
+   "en": "-잖아(요) = you know… / come on — points to something the listener already knows."
+  },
+  {
+   "id": "geodeun",
+   "title": "-거든(요)",
+   "re": "거든",
+   "ko": "이유나 사정을 덧붙여요. 「그게 말이야, …」 느낌.",
+   "en": "-거든(요) = you see… — adds the reason or background."
+  },
+  {
+   "id": "ne",
+   "title": "-네(요)",
+   "re": "[가-힣](?<![동너저니])네요?{E}",
+   "ko": "방금 알게 된 것에 놀라거나 감탄할 때 써요.",
+   "en": "-네(요) = oh, …! — surprise at something you just noticed."
+  },
+  {
+   "id": "neunde",
+   "title": "-는데 / -(으)ㄴ데",
+   "re": "는데|{ㄴ}데",
+   "ko": "뒤에 올 말의 배경을 깔거나, 말끝을 부드럽게 흐려요. 「…인데」.",
+   "en": "-는데 = background or a soft 'but…' — sets up what comes next or trails off politely."
+  },
+  {
+   "id": "aseo",
+   "title": "-아서 / -어서",
+   "re": "[가-힣](?<![기디에비산문명과고청순면])서(?![가-힣])",
+   "ko": "이유(그래서)나 순서(그러고 나서)를 이어요. 바빠서 = 바쁘기 때문에.",
+   "en": "-아서/-어서 = because / and then. 바빠서 = because I'm busy."
+  },
+  {
+   "id": "nikka",
+   "title": "-(으)니까",
+   "re": "(?<![습입합십됩갑봅옵])니까",
+   "ko": "이유를 말해요. 특히 상대에게 무엇을 하라고 할 때의 이유.",
+   "en": "-(으)니까 = since / because — often the reason the listener should do something."
+  },
+  {
+   "id": "myeon",
+   "title": "-(으)면",
+   "re": "[가-힣](?<![라장])면(?![가-힣])",
+   "ko": "조건을 말해요. 비 오면 = 비가 오는 경우에.",
+   "en": "-(으)면 = if / when. 비 오면 = if it rains."
+  },
+  {
+   "id": "seyo",
+   "title": "-(으)세요",
+   "re": "세요|십시오|셨|셔",
+   "ko": "상대를 높이거나 공손하게 부탁해요. 앉으세요.",
+   "en": "-(으)세요 = a polite request, or honoring 'you'. 앉으세요 = please sit."
+  },
+  {
+   "id": "juda",
+   "title": "-아/어 주세요",
+   "re": "주세요|줘요|줘(?![가-힣])|줄래|줄게|줄까|주실|주시|드릴|드려|드리",
+   "ko": "동사 뒤의 주다는 「나를 위해 해 줘」예요. 높일 때는 드리다.",
+   "en": "주다 after a verb = do it for me: 도와주세요 = please help me. 드리다 is the humble form."
+  },
+  {
+   "id": "can",
+   "title": "-(으)ㄹ 수 있다 / 없다",
+   "re": "{ㄹ} 수 (?:있|없)",
+   "ko": "할 수 있는지 없는지를 말해요.",
+   "en": "-(으)ㄹ 수 있어요 / 없어요 = can / can't."
+  },
+  {
+   "id": "seem",
+   "title": "-는 것 같다",
+   "re": "(?:것|거) 같",
+   "ko": "짐작하거나 말을 부드럽게 해요. 「…인 것 같아요」.",
+   "en": "-는 것 같아요 = I think / it seems — softens what you say."
+  },
+  {
+   "id": "may",
+   "title": "-아/어도 되다",
+   "re": "도 (?:돼|되|될|됩)",
+   "ko": "해도 괜찮은지 묻거나 허락해요.",
+   "en": "-아/어도 돼요? = may I …? / is it OK if …?"
+  },
+  {
+   "id": "must",
+   "title": "-아/어야 하다",
+   "re": "[아어여해와워봐가줘라서써쳐켜려져]야 ?(?:해|하|돼|되|겠|할|했)",
+   "ko": "꼭 해야 하는 일을 말해요.",
+   "en": "-아/어야 해요 = have to / must."
+  },
+  {
+   "id": "ing",
+   "title": "-고 있다",
+   "re": "고 (?:있|계)",
+   "ko": "지금 하고 있는 중이에요.",
+   "en": "-고 있어요 = be …-ing (in progress)."
+  },
+  {
+   "id": "an",
+   "title": "안 + 동사 · -지 않다",
+   "re": "(?<![가-힣])안 (?=[가-힣])|지 않",
+   "ko": "동사 앞에 안을 놓으면 「하지 않음」이에요.",
+   "en": "안 before a verb = not. 안 가요 = I'm not going. Longer form: -지 않아요."
+  },
+  {
+   "id": "mot",
+   "title": "못 + 동사",
+   "re": "(?<![가-힣])못 (?=[가-힣])|지 못",
+   "ko": "못은 「할 수 없음」이에요. 안(하지 않음)과 달라요.",
+   "en": "못 = can't (unable). 못 가요 = I can't go. Compare 안 = won't / don't."
+  },
+  {
+   "id": "rae",
+   "title": "-(으)ㄹ래(요)",
+   "re": "{ㄹ}래",
+   "ko": "하고 싶은지 묻거나 내 뜻을 말해요(편한 말).",
+   "en": "-(으)ㄹ래? = do you want to …? / I'd rather … (casual)."
+  },
+  {
+   "id": "ja",
+   "title": "-자",
+   "re": "[가-힣](?<![여남의과피모숫왕부감혼])자{E}|ㅂ시다|읍시다",
+   "ko": "같이 하자고 해요(반말). 가자!",
+   "en": "-자 = let's … (casual). 가자! = let's go!"
+  },
+  {
+   "id": "jiman",
+   "title": "-지만",
+   "re": "(?<![까검])지만",
+   "ko": "앞말과 반대되는 말을 이어요.",
+   "en": "-지만 = but / although."
+  },
+  {
+   "id": "quote",
+   "title": "-다고 / -라고 · -대요",
+   "re": "다고|라고|냐고|자고|[가-힣]대요{E}|[다라]며",
+   "ko": "남의 말을 옮겨요. -대요 = …래요(들은 말).",
+   "en": "-다고 / -라고 = (someone) said that … ; -대요 / -래요 = I hear that …"
+  },
+  {
+   "id": "ryeogo",
+   "title": "-(으)려고",
+   "re": "려고",
+   "ko": "하려는 뜻이나 곧 일어날 일을 말해요.",
+   "en": "-(으)려고 = in order to / about to."
+  },
+  {
+   "id": "reo",
+   "title": "-(으)러 가다",
+   "re": "러 (?:가|와|오|갈|왔|갔)",
+   "ko": "무엇을 하려고 가고 오는지 말해요.",
+   "en": "-(으)러 가요 = go (somewhere) to do …"
+  },
+  {
+   "id": "ssi",
+   "title": "씨 · 님",
+   "re": "(?<![가-힣])씨(?![가-힣])|[가-힣]님",
+   "ko": "이름 뒤 씨는 공손한 부름, 님은 더 높여요. 자기 이름에는 씨를 안 붙여요.",
+   "en": "씨 after a name = polite Mr./Ms.; 님 (선생님, 사장님) = respectful title. Never use 씨 on yourself."
+  },
+  {
+   "id": "eseo",
+   "title": "에서",
+   "re": "[가-힣]에서(?![가-힣])",
+   "ko": "일이 일어나는 곳(…에서 먹어요), 또는 출발점(…에서 왔어요).",
+   "en": "에서 = at / in (where an action happens) · from."
+  },
+  {
+   "id": "hante",
+   "title": "한테 / 에게",
+   "re": "한테|에게",
+   "ko": "사람에게 줄 때·말할 때 써요. 한테는 입말, 에게는 글말.",
+   "en": "한테 (spoken) / 에게 (written) = to (a person)."
+  },
+  {
+   "id": "do",
+   "title": "도",
+   "re": "[가-힣](?<![아어여해돼워와봐줘가정온혀려져쳐켜써])도(?![가-힣])",
+   "ko": "「…도」 = 역시, 마저.",
+   "en": "도 = also / too / even."
+  },
+  {
+   "id": "man",
+   "title": "만",
+   "re": "[가-힣](?<![그이얼])만(?![가-힣])",
+   "ko": "「…만」 = 그것뿐.",
+   "en": "만 = only / just."
+  },
+  {
+   "id": "rang",
+   "title": "(이)랑 · 하고",
+   "re": "[가-힣]이?랑(?![가-힣])|[가-힣]하고 ",
+   "ko": "「…와 함께」, 「…와 …」. 편한 말.",
+   "en": "(이)랑 / 하고 = and / with (casual)."
+  },
+  {
+   "id": "ieyo",
+   "title": "이에요 / 예요",
+   "re": "[가-힣](?:이에요|예요|이야)(?![가-힣])",
+   "ko": "「…이다」의 존댓말. 반말은 이야/야.",
+   "en": "이에요/예요 = am / is / are (polite). Casual: 이야/야."
+  },
+  {
+   "id": "ani",
+   "title": "아니에요",
+   "re": "아니(?:에요|야|라|요|잖|고|었)|아닙|아닌",
+   "ko": "「…이 아니다」. 이에요의 반대.",
+   "en": "아니에요 = it's not … (the opposite of 이에요)."
+  }
+ ]
+}

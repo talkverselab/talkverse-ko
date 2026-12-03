@@ -10,6 +10,9 @@ import 'drama_audio.dart';
 import 'drama_service.dart';
 import '../data/entitlement.dart';
 import 'drama_theme.dart';
+import 'episode_grammar_intro.dart';
+import 'episode_word_intro.dart';
+import 'episode_words.dart';
 import 'learner_setup_dialog.dart';
 import 'lemma_chips.dart';
 import 'lemma_text.dart';
@@ -23,10 +26,14 @@ import '../features/speaking/speaking_practice_screen.dart';
 /// 아래 고정 컨트롤 = ▶ · 진행 · 속도 · 자막 칩(한국어/로마자/English). 그림 위에는 말풍선을 얹지 않는다(2026-11-04 사용자 지시 — 그림을 덮음).
 /// 대사는 그림 아래 자막 칸 + 내용어 칩(단어장 연결).
 /// 끝까지 들으면 「다음 회 예고」.
+/// 회화 앞에 「새 단어」(한 칸씩, 소리 자동) → 「문법 한 장」 → 회화(베트남어앱 vi 체크리스트 2-4·2-5). 건너뛰기 가능.
 class EpisodeScreen extends StatefulWidget {
   final DramaEpisode ep;
   final bool autoPlay;
-  const EpisodeScreen({super.key, required this.ep, this.autoPlay = false});
+
+  /// 이용권과 상관없이 여는 편(사용자가 만든 원고). 그 밖에는 어느 길로 열든 잠긴 편이면 [EpisodeLock](uk 공지 — 결제 벽은 여는 길과 상관없이).
+  final bool unlocked;
+  const EpisodeScreen({super.key, required this.ep, this.autoPlay = false, this.unlocked = false});
 
   static Future<void> open(BuildContext context, DramaEpisode ep, {bool autoPlay = false}) async {
     // R2 이상 편은 이용권(PAYWALL_SPEC §2) — 잠겼으면 결제 화면, 사면 그대로 연다
@@ -47,32 +54,41 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
   bool get _rd => LearnerPrefs.roman.value; // 읽기 보조(로마자)는 전역 설정
   int _session = 0;
   bool _done = false;
+  int _stage = 0; // 0 새 단어 → 1 문법 한 장 → 2 회화
   late final List<GlobalKey> _keys = List.generate(widget.ep.turns.length, (_) => GlobalKey());
 
   DramaEpisode get ep => widget.ep;
+  bool get _locked => !widget.unlocked && !Entitlement.canOpenEpisode(ep);
 
   @override
   void initState() {
     super.initState();
+    if (_locked) return; // 잠긴 편 — 열람 기록·그림·이름 묻기 없이 잠금 화면만
     UsagePages.view(UsagePages.episode(ep.id));
     SceneArt.instance.ensureLoaded().then((_) { if (mounted) setState(() {}); });
     LearnerPrefs.roman.addListener(_onRoman);
+    EpisodeWords.loadPref();
     WidgetsBinding.instance.addPostFrameCallback((_) async {
       if (!mounted) return;
       await ensureLearnerName(context, needed: ep.needsName && !DramaAudio.instance.covers(ep));
       if (mounted) setState(() {});
     });
-    if (widget.autoPlay) WidgetsBinding.instance.addPostFrameCallback((_) => _play());
   }
 
-  @override
+  /// 새 단어·문법 한 장을 지나 회화로. 이어 보기(autoPlay)로 열었으면 그때 재생을 시작한다.
+  void _nextStage() {
+    if (!mounted) return;
+    setState(() => _stage++);
+    if (_stage >= 2 && widget.autoPlay) WidgetsBinding.instance.addPostFrameCallback((_) { if (mounted) _play(); });
+  }
+
   void _onRoman() {
     if (mounted) setState(() {});
   }
 
   @override
   void dispose() {
-    LearnerPrefs.roman.removeListener(_onRoman);
+    LearnerPrefs.roman.removeListener(_onRoman); // 붙이지 않았어도(잠긴 편) 떼기는 안전
     _session++;
     DramaAudio.instance.stop();
     super.dispose();
@@ -119,6 +135,16 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
 
   @override
   Widget build(BuildContext context) {
+    if (_locked) return EpisodeLock(title: '${ep.emoji} ${ep.title}');
+    if (_stage < 2) {
+      return Scaffold(
+        backgroundColor: DramaColors.bg,
+        appBar: _appBar(),
+        body: _stage == 0
+            ? EpisodeWordIntro(key: ValueKey('words-${ep.id}'), ep: ep, onDone: _nextStage)
+            : EpisodeGrammarIntro(key: ValueKey('grammar-${ep.id}'), ep: ep, onDone: _nextStage),
+      );
+    }
     final epNo = DramaService.instance.epNumber(ep);
     final script = _Script(ep: ep, current: _i, keys: _keys, ko: _ko, rd: _rd, en: _en, onTap: (i) => _goto(i, speak: true));
     Widget scene({required bool fit}) => _ScenePanel(ep: ep, epNo: epNo, index: _i, ko: _ko, rd: _rd, en: _en, fit: fit);
@@ -131,12 +157,7 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
     );
     return Scaffold(
       backgroundColor: DramaColors.bg,
-      appBar: AppBar(
-        backgroundColor: DramaColors.ink,
-        foregroundColor: Colors.white,
-        title: Text('${ep.emoji}  ${ep.title}', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 17)),
-        actions: [const RomanToggleAction(), IconButton(tooltip: tr('그림 카드'), icon: const Icon(Icons.style_outlined), onPressed: _cards)],
-      ),
+      appBar: _appBar(),
       body: LayoutBuilder(builder: (context, c) {
         final side = c.maxWidth >= 900;
         final body = Column(children: [
@@ -179,6 +200,13 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
       }),
     );
   }
+
+  PreferredSizeWidget _appBar() => AppBar(
+        backgroundColor: DramaColors.ink,
+        foregroundColor: Colors.white,
+        title: Text('${ep.emoji}  ${ep.title}', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 17)),
+        actions: [const RomanToggleAction(), IconButton(tooltip: tr('그림 카드'), icon: const Icon(Icons.style_outlined), onPressed: _cards)],
+      );
 
   void _cards() {
     _pause();
@@ -236,7 +264,7 @@ class _Script extends StatelessWidget {
                     Expanded(
                       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                         Text(ep.speakerName(t.speaker), style: const TextStyle(fontSize: 11, color: DramaColors.muted, fontWeight: FontWeight.w700)),
-                        if (ko) LemmaText(text: DramaEpisode.fill(t.ko), turn: t, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: DramaColors.ink, height: 1.35)),
+                        if (ko) LemmaText(text: DramaEpisode.fill(t.ko), turn: t, region: ep.region, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: DramaColors.ink, height: 1.35)),
                         if (rd) Text(DramaEpisode.fill(t.rd), style: const TextStyle(fontSize: 12.5, color: DramaColors.jade, height: 1.3)),
                         if (en) Text(DramaEpisode.fill(t.en), style: const TextStyle(fontSize: 13, color: DramaColors.body, height: 1.3)),
                       ]),
@@ -276,7 +304,7 @@ class _ScenePanel extends StatelessWidget {
         const SizedBox(width: 10),
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            if (ko) LemmaText(text: DramaEpisode.fill(t.ko), turn: t, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: DramaColors.ink)),
+            if (ko) LemmaText(text: DramaEpisode.fill(t.ko), turn: t, region: ep.region, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: DramaColors.ink)),
             if (rd) Text(DramaEpisode.fill(t.rd), style: const TextStyle(fontSize: 13, color: DramaColors.jade)),
             if (en) Text(DramaEpisode.fill(t.en), style: const TextStyle(fontSize: 14, color: DramaColors.body)),
             if (t.note.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 4), child: Text(t.note, style: const TextStyle(fontSize: 12, color: DramaColors.muted))),
@@ -376,7 +404,30 @@ class _Controls extends StatelessWidget {
           const SizedBox(width: 8),
           OutlinedButton(onPressed: onRate, child: Text('${rate}x')),
         ]),
-        Row(mainAxisSize: MainAxisSize.min, children: [chip('한국어', ko, onKo), chip(tr('로마자'), rd, onRd), chip('English', en, onEn)]),
+        // 칩이 넷이라 좁은 폰에서는 줄을 바꾼다
+        Wrap(crossAxisAlignment: WrapCrossAlignment.center, runSpacing: 4, children: [
+          chip('한국어', ko, onKo),
+          chip(tr('로마자'), rd, onRd),
+          chip('English', en, onEn),
+          // 「누적 단어 포함」 — 켜면 앞 구간 낱말에도 노란 줄(베트남어앱 b00eb08, 자주 쓰는 문장을 건너뛴 사람용)
+          ValueListenableBuilder<bool>(
+            valueListenable: EpisodeWords.showCum,
+            builder: (context, on, _) => Padding(
+              padding: const EdgeInsets.only(left: 6),
+              child: ChoiceChip(
+                key: const ValueKey('cum-words'),
+                label: Text(tr('누적 단어 포함')),
+                selected: on,
+                onSelected: (_) => EpisodeWords.toggleCum(),
+                showCheckmark: false,
+                selectedColor: const Color(0xFFFFF3C4),
+                labelStyle: TextStyle(color: on ? DramaColors.ink : DramaColors.muted, fontWeight: FontWeight.w700, fontSize: 13),
+                side: BorderSide(color: on ? LemmaText.cumColor : DramaColors.line, width: on ? 1.6 : 1),
+                shape: const StadiumBorder(),
+              ),
+            ),
+          ),
+        ]),
       ]),
     );
   }
