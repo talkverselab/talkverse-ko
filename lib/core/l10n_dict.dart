@@ -775,6 +775,9 @@ const Map<String, String> kDictEn = {
   '주제별 회화 전체': 'All conversations by topic',
   '레벨 칩으로 모든 편 · 이어서 보기': 'Every episode by level · continue watching',
   '새 문장 {0}개 · 누르면 들립니다': '{0} new sentences · tap to listen',
+  '이용권 보기': 'See plans',
+  '프로+TOPIK {0} · TOPIK 말하기 포함': 'Pro+TOPIK {0} · includes TOPIK Speaking',
+  '이용권이 있어야 볼 수 있는 회화예요.': 'This dialogue needs a pass.',
 };
 
 const Map<String, String> kDictJa = {
@@ -1538,6 +1541,9 @@ const Map<String, String> kDictJa = {
   '주제별 회화 전체': 'テーマ別会話すべて',
   '레벨 칩으로 모든 편 · 이어서 보기': 'レベル別に全話 · 続きから見る',
   '새 문장 {0}개 · 누르면 들립니다': '新しい文 {0}個 · タップで聞けます',
+  '이용권 보기': 'プランを見る',
+  '프로+TOPIK {0} · TOPIK 말하기 포함': 'プロ+TOPIK {0}・TOPIK スピーキング付き',
+  '이용권이 있어야 볼 수 있는 회화예요.': 'この会話は利用券が必要です。',
 };
 
 const Map<String, String> kDictZh = {
@@ -2301,4 +2307,7 @@ const Map<String, String> kDictZh = {
   '주제별 회화 전체': '全部分主题会话',
   '레벨 칩으로 모든 편 · 이어서 보기': '按级别看全部 · 继续观看',
   '새 문장 {0}개 · 누르면 들립니다': '新句子{0}个 · 点击收听',
+  '이용권 보기': '查看会员',
+  '프로+TOPIK {0} · TOPIK 말하기 포함': '专业+TOPIK {0} · 含 TOPIK 口语',
+  '이용권이 있어야 볼 수 있는 회화예요.': '此会话需要会员。',
 };
