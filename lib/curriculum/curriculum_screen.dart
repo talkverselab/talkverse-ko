@@ -71,13 +71,20 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
   }
 
   Future<void> _practice(DramaEpisode d) async {
+    // 편 잠금은 단계 무료(free)와 따로 — 무료 단계 안이라도 free 표시가 없는 편은 이용권(uk 4753e41f)
+    if (!await Entitlement.gate(context, Entitlement.canOpenEpisode(d)) || !mounted) return;
     await openFull(context, (_) => CurriculumPracticeScreen(dialogue: d));
     if (mounted) setState(() {});
   }
 
   Future<void> _exam() async {
     final c = _st.course!;
-    final ds = [for (final id in c.dialogueIds) DramaService.instance.byId(id)].whereType<DramaEpisode>().toList();
+    // 시험 문제도 열 수 있는 편에서만(잠긴 편 대사가 문제로 새지 않게)
+    final ds = [for (final id in c.dialogueIds) DramaService.instance.byId(id)].whereType<DramaEpisode>().where(Entitlement.canOpenEpisode).toList();
+    if (ds.isEmpty) {
+      await Entitlement.showPaywall(context);
+      return;
+    }
     final per = examPerDialogue(ds.length);
     final seed = DateTime.now().millisecondsSinceEpoch;
     final qs = [for (final d in ds) ...buildQuestions(d, limit: per, pool: ds, seed: seed)]..shuffle();
@@ -489,6 +496,7 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
 
   @override
   Widget build(BuildContext context) {
+    if (!Entitlement.canOpenEpisode(d)) return EpisodeLock(title: '${d.emoji} ${d.title}');
     return Scaffold(
       backgroundColor: DramaColors.bg,
       appBar: AppBar(

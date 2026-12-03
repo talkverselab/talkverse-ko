@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../core/l10n.dart';
 import 'account.dart';
 import 'purchase.dart';
 import '../curriculum/curriculum_service.dart';
@@ -33,4 +34,27 @@ class Entitlement {
     await showPaywall(context);
     return premium;
   }
+}
+
+/// 잠긴 편을 화면에서 열었을 때 — 본문 대신 자물쇠 안내 + 「이용권 보기」(vi episode_screen Locks.episode, uk 4753e41f).
+/// 목록이 아니라 편을 여는 화면에서 막아야 정규과정·이어 보기 등 어느 길로 와도 본문이 안 보인다. 열람 기록도 남기지 않는다.
+class EpisodeLock extends StatelessWidget {
+  final String title;
+  const EpisodeLock({super.key, required this.title});
+  @override
+  Widget build(BuildContext context) => Scaffold(
+        appBar: AppBar(title: Text(title, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15))),
+        body: Center(
+          child: Padding(
+            padding: const EdgeInsets.all(28),
+            child: Column(mainAxisSize: MainAxisSize.min, children: [
+              const Icon(Icons.lock_outline, size: 48),
+              const SizedBox(height: 12),
+              Text(tr('이용권이 있어야 볼 수 있는 회화예요.'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700)),
+              const SizedBox(height: 16),
+              FilledButton(onPressed: () => Entitlement.showPaywall(context), child: Text(tr('이용권 보기'))),
+            ]),
+          ),
+        ),
+      );
 }
