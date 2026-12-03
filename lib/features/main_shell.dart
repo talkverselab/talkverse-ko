@@ -32,6 +32,7 @@ import 'profile/profile_screen.dart';
 import 'vocabulary/vocabulary_screen.dart';
 import '../core/level_label.dart';
 import 'l0/l0_course_screen.dart';
+import 'course/dialogue_level_screen.dart';
 import 'speaking/speaking_practice_screen.dart';
 
 /// 메인 — 탭 4개: 배우기 · 복습 · 탐색 · 나. 일본어앱 `main_screen.dart` 와 같은 구조(사용자 지시 2026-11-07).
@@ -47,6 +48,7 @@ class _MainShellState extends State<MainShell> {
   int _index = 0;
   final _pane = GlobalKey<NavigatorState>();
 
+  // TODO(통합): 「달성률」 탭을 더할 때 여기(_tabs)와 아래 IndexedStack children 에 같은 차례로 한 칸씩 넣는다.
   static List<(IconData, IconData, String)> get _tabs => [
     (Icons.menu_book_outlined, Icons.menu_book, tr('배우기')),
     (Icons.style_outlined, Icons.style, tr('복습')),
@@ -187,12 +189,12 @@ class _NavRow extends StatelessWidget {
   final String seal;
   final Color color;
   final String title, subtitle;
-  final VoidCallback onTap;
-  const _NavRow({required this.seal, this.color = DramaColors.jade, required this.title, required this.subtitle, required this.onTap});
+  final VoidCallback? onTap; // null = 아직 내용 없음(흐리게, 누를 수 없음)
+  const _NavRow({super.key, required this.seal, this.color = DramaColors.jade, required this.title, required this.subtitle, required this.onTap});
   @override
   Widget build(BuildContext context) => Padding(
     padding: const EdgeInsets.only(bottom: 8),
-    child: Material(
+    child: Opacity(opacity: onTap == null ? 0.55 : 1, child: Material(
       color: Colors.white,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(12),
@@ -227,12 +229,12 @@ class _NavRow extends StatelessWidget {
                   ],
                 ),
               ),
-              const Icon(Icons.chevron_right, color: DramaColors.muted, size: 20),
+              Icon(onTap == null ? Icons.hourglass_empty : Icons.chevron_right, color: DramaColors.muted, size: 20),
             ],
           ),
         ),
       ),
-    ),
+    )),
   );
 }
 
@@ -279,6 +281,7 @@ class _LearnTabState extends State<LearnTab> {
     children: [
       const Positioned(top: 0, left: 0, right: 0, height: 260, child: MeshBackdrop()),
       ListView(
+        key: const ValueKey('learn-list'),
         padding: _pad(context),
         children: [
           const SizedBox(height: 4),
@@ -291,25 +294,37 @@ class _LearnTabState extends State<LearnTab> {
             tr('오늘도 한 장면씩 가요'),
             style: const TextStyle(fontSize: 13, color: DramaColors.body, fontWeight: FontWeight.w500),
           ),
-          _section(tr('토크버스 커리큘럼')),
-          const CurriculumHomeCard(),
+          // 정규과정(사용자 12-03 「베트남어 구조로」, vi af2e4ad): 언어감각 익히기(매일 읽기) → L0 → L1~L4 차례로 → 절벽 단어.
+          _section(tr('정규과정')),
+          _NavRow(key: const ValueKey('home-sense'), seal: '감각', title: tr('언어감각 익히기'), subtitle: tr('매일 읽으세요 · 영상 → 대화 통째로 외우기'), onTap: () => _open((_) => const SenseCourseScreen())),
+          _NavRow(key: const ValueKey('home-l0'), seal: 'L0', title: tr('L0 · 자주 쓰는 문장'), subtitle: tr('상황 묶음 12문장씩 · 동네 지도 · 누적 복습'), onTap: () => _open((_) => const L0CourseScreen())),
+          for (final lv in DialogueLevel.all)
+            _NavRow(
+              key: ValueKey('home-${lv.code}'),
+              seal: lv.code,
+              title: tr(lv.title),
+              // 편이 없는 단계(지금 L4)는 흐리게 「준비 중」 — 편이 생기면 저절로 열린다
+              subtitle: !_ready || lv.count > 0 ? (_ready ? '${tr(lv.sub)} · ${trf('{0}편', [lv.count])}' : tr(lv.sub)) : tr('준비 중'),
+              onTap: _ready && lv.count == 0 ? null : () => _open((_) => DialogueLevelScreen(level: lv)),
+            ),
+          _NavRow(key: const ValueKey('home-cliff-words'), seal: '단어', title: tr('절벽 단어 L0~L3'), subtitle: tr('20어 단원 · 타일 · 회화 단어 포함'), onTap: () => _open((_) => const VocabularyScreen())),
+          // ↑ 정규과정 끝. 과정 밖의 메뉴는 아래로(vi 와 같이).
           _section(tr('오늘의 컷')),
           if (_ready) _TodayCut(onBack: () => setState(() {})) else const SizedBox(height: 200),
           _section(tr('기초')),
           _NavRow(seal: '한글', title: tr('한글과 발음'), subtitle: tr('자음·모음·받침 · 탭하면 IPA·입모양'), onTap: () => _open((_) => const HangulChartScreen())),
           _NavRow(seal: '기본', color: DramaColors.ink, title: tr('기본 회화 8장면'), subtitle: tr('문법 표시가 달린 짧은 장면'), onTap: () => _open((_) => const ScenarioListScreen())),
-          _section(tr('문법')),
-          _NavRow(seal: '감각', title: tr('언어감각 익히기'), subtitle: tr('정규과정 · 영상 → 대화 통째로 외우기 → 참고'), onTap: () => _open((_) => const SenseCourseScreen())),
+          _section(tr('더 배우기')),
           _NavRow(seal: '조사', color: DramaColors.ink, title: tr('조사·어미'), subtitle: tr('한국어 말의 63%를 만드는 19개'), onTap: () => _open((_) => const ParticlesScreen())),
           _NavRow(seal: '외래', color: DramaColors.ink, title: tr('외래어 익히기'), subtitle: tr('영어가 한국어 소리로 · 3단계 · 퀴즈'), onTap: () => _open((_) => const LoanwordScreen())),
           _NavRow(seal: '漢', color: DramaColors.ink, title: tr('한자 연습'), subtitle: tr('하루 3자 · 소리 부품이 같은 가족부터'), onTap: () => _open((_) => const HanjaPracticeScreen())),
-          _section(tr('회화')),
-          _NavRow(seal: 'L0', title: tr('L0 자주 쓰는 문장'), subtitle: tr('하루 20문장 · 누적 복습 · 달성률'), onTap: () => _open((_) => const L0CourseScreen())),
-          _NavRow(seal: '회화', title: tr('주제별 회화 L1~L4'), subtitle: tr('모든 문장 듣기 · 그림 카드 · 왕초보/초보'), onTap: () => _open((_) => const SeriesScreen())),
+          _NavRow(seal: '회화', color: DramaColors.ink, title: tr('주제별 회화 전체'), subtitle: tr('레벨 칩으로 모든 편 · 이어서 보기'), onTap: () => _open((_) => const SeriesScreen())),
           // AI 회화 작성 — 일본어앱과 같은 화면, 작성기가 켜지고 사용자가 정할 때까지 숨김(CURRICULUM_SPEC §11)
           if (kCustomScriptLive) _NavRow(seal: '✨', title: tr('맞춤 회화 만들기'), subtitle: tr('주제·상황·레벨 → 나만의 1편 · 첫 편 무료'), onTap: () => _open((_) => const CustomScriptScreen())),
-          _section(tr('단어')),
-          _NavRow(seal: '단어', title: tr('절벽 단어 L0~L3'), subtitle: tr('20어 단원 · 타일 · 회화 단어 포함'), onTap: () => _open((_) => const VocabularyScreen())),
+          // 토크버스 커리큘럼 카드 — 정규과정 차례에서는 빠지고(vi af2e4ad) 여기서 그대로 열 수 있게 둔다
+          _section(tr('토크버스 커리큘럼')),
+          const CurriculumHomeCard(),
+          // TODO(통합): 「부록」 줄(vi 체크리스트 2-13) — 배우기 맨 아래, 이 자리에 _section + _NavRow 를 넣는다.
         ],
       ),
     ],
@@ -499,7 +514,7 @@ class ExploreTab extends StatelessWidget {
       _NavRow(seal: '외래', color: DramaColors.ink, title: tr('외래어 익히기'), subtitle: tr('영어가 한국어 소리로 · 3단계 · 퀴즈'), onTap: () => openPane(context, (_) => const LoanwordScreen())),
       _NavRow(seal: '漢', color: DramaColors.ink, title: tr('한자 연습'), subtitle: tr('하루 3자 · 소리 부품이 같은 가족부터'), onTap: () => openPane(context, (_) => const HanjaPracticeScreen())),
       _section(tr('회화')),
-      _NavRow(seal: 'L0', title: tr('L0 자주 쓰는 문장'), subtitle: tr('하루 20문장 · 누적 복습 · 달성률'), onTap: () => openPane(context, (_) => const L0CourseScreen())),
+      _NavRow(seal: 'L0', title: tr('L0 자주 쓰는 문장'), subtitle: tr('상황 묶음 12문장씩 · 동네 지도 · 누적 복습'), onTap: () => openPane(context, (_) => const L0CourseScreen())),
       _NavRow(seal: '회화', title: tr('주제별 회화 L1~L4'), subtitle: tr('모든 문장 듣기 · 그림 카드 · 왕초보/초보'), onTap: () => openPane(context, (_) => const SeriesScreen())),
       _NavRow(seal: '기본', color: DramaColors.ink, title: tr('기본 회화 8장면'), subtitle: tr('문법 표시가 달린 짧은 장면'), onTap: () => openPane(context, (_) => const ScenarioListScreen())),
       _section(tr('정보')),

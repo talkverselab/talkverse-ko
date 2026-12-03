@@ -15,6 +15,7 @@ import 'package:k_universe/drama/card_screen.dart';
 import 'package:k_universe/features/hangul/hangul_chart_screen.dart';
 import 'package:k_universe/drama/drama_service.dart';
 import 'package:k_universe/drama/episode_screen.dart';
+import 'package:k_universe/features/l0/l0_course_screen.dart';
 import 'package:k_universe/review/review_service.dart';
 import 'package:k_universe/screens/about_screen.dart';
 import 'package:k_universe/state/app_state.dart';
@@ -134,6 +135,38 @@ void main() {
       nav0(t).pop();
       await _settle(t);
       await tap('배우기');
+      // 정규과정 차례(12-03): 언어감각 → L0 → L1~L4 → 절벽 단어, 과정 밖 메뉴는 그 아래
+      for (final k in ['home-sense', 'home-l0', 'home-L1', 'home-L2', 'home-L3', 'home-L4', 'home-cliff-words']) {
+        expect(find.byKey(ValueKey(k), skipOffstage: false), findsOneWidget, reason: k);
+      }
+      expect(t.getTopLeft(find.byKey(const ValueKey('home-sense'))).dy, lessThan(t.getTopLeft(find.byKey(const ValueKey('home-l0'))).dy));
+      expect(t.getTopLeft(find.byKey(const ValueKey('home-L4'))).dy, lessThan(t.getTopLeft(find.byKey(const ValueKey('home-cliff-words'))).dy));
+      await _shot(t, '${e.key}_1b_course');
+      // L0 — 지도 + 상황 목록 → 첫 묶음: 새 단어 → 문법 한 장 → 문장
+      L0Data.clear(); // 앞 시험의 가짜 시계에서 만든 Future 는 이 시험에서 끝나지 않는다
+      await t.tap(find.byKey(const ValueKey('home-l0')));
+      await _settle(t, 15);
+      expect(find.byKey(const ValueKey('l0-map')), findsOneWidget);
+      await _shot(t, '${e.key}_l0_1_map');
+      await t.scrollUntilVisible(find.byKey(const ValueKey('l0-day-1')), 200, scrollable: find.byType(Scrollable).last);
+      await t.tap(find.byKey(const ValueKey('l0-day-1')));
+      await _settle(t, 15);
+      expect(find.byKey(const ValueKey('l0-words')), findsOneWidget);
+      await _shot(t, '${e.key}_l0_2_words');
+      await t.tap(find.byKey(const ValueKey('l0-step-1')));
+      await _settle(t, 15);
+      expect(find.byKey(const ValueKey('l0-grammar')), findsOneWidget);
+      await _shot(t, '${e.key}_l0_3_grammar');
+      await t.tap(find.byKey(const ValueKey('l0-step-2')));
+      await _settle(t, 10);
+      expect(find.text('네.'), findsOneWidget);
+      await _shot(t, '${e.key}_l0_4_sentences');
+      // 묶음 화면(전체 화면)을 닫고, 폰이면 L0 첫 화면도 닫는다(넓은 화면은 오른쪽 칸에 남음)
+      for (var i = 0; i < 3 && find.byKey(const ValueKey('home-sense')).hitTestable().evaluate().isEmpty; i++) {
+        await nav0(t).maybePop();
+        await _settle(t);
+      }
+      await t.scrollUntilVisible(find.text('한글과 발음'), 200, scrollable: find.descendant(of: find.byKey(const ValueKey('learn-list')), matching: find.byType(Scrollable)).first);
       await tap('한글과 발음');
       await _settle(t, 8);
       await _shot(t, '${e.key}_h1_hangul');

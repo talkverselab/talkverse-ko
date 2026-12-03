@@ -1,0 +1,794 @@
+{
+ "_meta": "L0 문장 200개를 상황 묶음으로 나눈 표(사용자 12-03 「베트남어 구조로」, 본보기 = 베트남어앱 L0 상황 지도). 묶음 차례 = 배우는 차례. ids = ko_l0_sentences.json 의 문장 번호(바꾸지 않음), place = map_places.json 의 장소 id, words = 이 묶음에서 처음 나오는 낱말(기본형·영어 뜻). 열람 기록 page id 는 l0/day<묶음 차례>.",
+ "sets": [
+  {
+   "id": "greet",
+   "title": "첫 인사",
+   "place": "park",
+   "ids": [
+    "s001",
+    "s002",
+    "s003",
+    "s004",
+    "s005",
+    "s006",
+    "s007",
+    "s008",
+    "s121",
+    "s149",
+    "s131",
+    "s079"
+   ],
+   "words": [
+    {
+     "w": "네",
+     "en": "yes"
+    },
+    {
+     "w": "아니요",
+     "en": "no"
+    },
+    {
+     "w": "감사하다",
+     "en": "to thank"
+    },
+    {
+     "w": "미안하다",
+     "en": "to be sorry"
+    },
+    {
+     "w": "괜찮다",
+     "en": "to be okay"
+    },
+    {
+     "w": "처음",
+     "en": "the first time"
+    },
+    {
+     "w": "반갑다",
+     "en": "to be glad (to see someone)"
+    },
+    {
+     "w": "부탁하다",
+     "en": "to ask a favor"
+    }
+   ]
+  },
+  {
+   "id": "answer",
+   "title": "짧은 대답",
+   "place": "cafe",
+   "ids": [
+    "s009",
+    "s010",
+    "s013",
+    "s014",
+    "s015",
+    "s016",
+    "s017",
+    "s018",
+    "s184",
+    "s185",
+    "s191",
+    "s192"
+   ],
+   "words": [
+    {
+     "w": "알다",
+     "en": "to know"
+    },
+    {
+     "w": "진짜",
+     "en": "really"
+    },
+    {
+     "w": "맞다",
+     "en": "to be right"
+    },
+    {
+     "w": "좋다",
+     "en": "to be good; to like"
+    },
+    {
+     "w": "싫다",
+     "en": "to dislike"
+    },
+    {
+     "w": "나",
+     "en": "I, me (casual)"
+    },
+    {
+     "w": "저",
+     "en": "I, me (polite)"
+    }
+   ]
+  },
+  {
+   "id": "askback",
+   "title": "다시 묻기",
+   "place": "school",
+   "ids": [
+    "s011",
+    "s012",
+    "s030",
+    "s031",
+    "s032",
+    "s137",
+    "s084",
+    "s083",
+    "s095",
+    "s146",
+    "s180",
+    "s183"
+   ],
+   "words": [
+    {
+     "w": "모르다",
+     "en": "to not know"
+    },
+    {
+     "w": "뭐",
+     "en": "what"
+    },
+    {
+     "w": "말",
+     "en": "words; speech"
+    },
+    {
+     "w": "다시",
+     "en": "again"
+    },
+    {
+     "w": "물어보다",
+     "en": "to ask"
+    },
+    {
+     "w": "선생님",
+     "en": "teacher"
+    },
+    {
+     "w": "질문",
+     "en": "question"
+    }
+   ]
+  },
+  {
+   "id": "what",
+   "title": "이게 뭐예요?",
+   "place": "home",
+   "ids": [
+    "s021",
+    "s033",
+    "s029",
+    "s034",
+    "s024",
+    "s025",
+    "s036",
+    "s097",
+    "s098",
+    "s099",
+    "s040",
+    "s116"
+   ],
+   "words": [
+    {
+     "w": "이거",
+     "en": "this (thing)"
+    },
+    {
+     "w": "그거",
+     "en": "that (thing)"
+    },
+    {
+     "w": "누구",
+     "en": "who"
+    },
+    {
+     "w": "사람",
+     "en": "person"
+    },
+    {
+     "w": "왜",
+     "en": "why"
+    },
+    {
+     "w": "어떻게",
+     "en": "how"
+    },
+    {
+     "w": "일",
+     "en": "matter; work"
+    },
+    {
+     "w": "이상하다",
+     "en": "to be strange"
+    }
+   ]
+  },
+  {
+   "id": "shop",
+   "title": "편의점에서",
+   "place": "store",
+   "ids": [
+    "s019",
+    "s020",
+    "s037",
+    "s061",
+    "s043",
+    "s143",
+    "s046",
+    "s117",
+    "s118",
+    "s174",
+    "s175",
+    "s052"
+   ],
+   "words": [
+    {
+     "w": "여기",
+     "en": "here"
+    },
+    {
+     "w": "얼마",
+     "en": "how much"
+    },
+    {
+     "w": "주다",
+     "en": "to give"
+    },
+    {
+     "w": "비싸다",
+     "en": "to be expensive"
+    },
+    {
+     "w": "돈",
+     "en": "money"
+    },
+    {
+     "w": "없다",
+     "en": "to not have; to not exist"
+    },
+    {
+     "w": "똑같다",
+     "en": "to be exactly the same"
+    }
+   ]
+  },
+  {
+   "id": "eat",
+   "title": "식당에서",
+   "place": "restaurant",
+   "ids": [
+    "s132",
+    "s062",
+    "s124",
+    "s125",
+    "s103",
+    "s078",
+    "s162",
+    "s173",
+    "s150",
+    "s156",
+    "s038",
+    "s189"
+   ],
+   "words": [
+    {
+     "w": "먹다",
+     "en": "to eat"
+    },
+    {
+     "w": "물",
+     "en": "water"
+    },
+    {
+     "w": "밥",
+     "en": "rice; a meal"
+    },
+    {
+     "w": "맛있다",
+     "en": "to be delicious"
+    },
+    {
+     "w": "배고프다",
+     "en": "to be hungry"
+    },
+    {
+     "w": "드시다",
+     "en": "to eat (honorific)"
+    }
+   ]
+  },
+  {
+   "id": "way",
+   "title": "길 찾기",
+   "place": "subway",
+   "ids": [
+    "s028",
+    "s133",
+    "s027",
+    "s194",
+    "s195",
+    "s134",
+    "s196",
+    "s049",
+    "s053",
+    "s127",
+    "s063",
+    "s136"
+   ],
+   "words": [
+    {
+     "w": "어디",
+     "en": "where"
+    },
+    {
+     "w": "가다",
+     "en": "to go"
+    },
+    {
+     "w": "오다",
+     "en": "to come"
+    },
+    {
+     "w": "지금",
+     "en": "now"
+    },
+    {
+     "w": "이쪽",
+     "en": "this way"
+    },
+    {
+     "w": "버스",
+     "en": "bus"
+    },
+    {
+     "w": "돕다",
+     "en": "to help"
+    }
+   ]
+  },
+  {
+   "id": "visit",
+   "title": "집에 놀러 가기",
+   "place": "home",
+   "ids": [
+    "s056",
+    "s129",
+    "s128",
+    "s044",
+    "s045",
+    "s148",
+    "s054",
+    "s055",
+    "s022",
+    "s023",
+    "s187",
+    "s154"
+   ],
+   "words": [
+    {
+     "w": "집",
+     "en": "house; home"
+    },
+    {
+     "w": "우리",
+     "en": "we; our"
+    },
+    {
+     "w": "들어오다",
+     "en": "to come in"
+    },
+    {
+     "w": "앉다",
+     "en": "to sit"
+    },
+    {
+     "w": "있다",
+     "en": "to be (somewhere); to have"
+    },
+    {
+     "w": "아무도",
+     "en": "nobody"
+    },
+    {
+     "w": "자다",
+     "en": "to sleep"
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "title": "약속 잡기",
+   "place": "cafe",
+   "ids": [
+    "s041",
+    "s042",
+    "s144",
+    "s047",
+    "s035",
+    "s026",
+    "s050",
+    "s147",
+    "s142",
+    "s170",
+    "s198",
+    "s190"
+   ],
+   "words": [
+    {
+     "w": "시간",
+     "en": "time"
+    },
+    {
+     "w": "같이",
+     "en": "together"
+    },
+    {
+     "w": "언제",
+     "en": "when"
+    },
+    {
+     "w": "빨리",
+     "en": "quickly"
+    },
+    {
+     "w": "늦다",
+     "en": "to be late"
+    },
+    {
+     "w": "학교",
+     "en": "school"
+    },
+    {
+     "w": "만나다",
+     "en": "to meet"
+    }
+   ]
+  },
+  {
+   "id": "bye",
+   "title": "헤어질 때",
+   "place": "bus",
+   "ids": [
+    "s122",
+    "s123",
+    "s057",
+    "s186",
+    "s188",
+    "s048",
+    "s058",
+    "s059",
+    "s060",
+    "s155",
+    "s160",
+    "s181"
+   ],
+   "words": [
+    {
+     "w": "안녕히",
+     "en": "in peace (in goodbyes)"
+    },
+    {
+     "w": "계시다",
+     "en": "to stay (honorific)"
+    },
+    {
+     "w": "내일",
+     "en": "tomorrow"
+    },
+    {
+     "w": "이따",
+     "en": "a little later"
+    },
+    {
+     "w": "먼저",
+     "en": "first; ahead"
+    },
+    {
+     "w": "자",
+     "en": "well then; come on"
+    }
+   ]
+  },
+  {
+   "id": "ask",
+   "title": "부탁하기",
+   "place": "office",
+   "ids": [
+    "s080",
+    "s065",
+    "s066",
+    "s067",
+    "s064",
+    "s051",
+    "s135",
+    "s074",
+    "s076",
+    "s070",
+    "s068",
+    "s069"
+   ],
+   "words": [
+    {
+     "w": "기다리다",
+     "en": "to wait"
+    },
+    {
+     "w": "말하다",
+     "en": "to say; to tell"
+    },
+    {
+     "w": "되다",
+     "en": "to be allowed; to work out"
+    },
+    {
+     "w": "보다",
+     "en": "to see; to look"
+    },
+    {
+     "w": "그만하다",
+     "en": "to stop"
+    },
+    {
+     "w": "이렇게",
+     "en": "like this"
+    },
+    {
+     "w": "그렇게",
+     "en": "like that"
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "title": "회사에서",
+   "place": "office",
+   "ids": [
+    "s126",
+    "s138",
+    "s139",
+    "s140",
+    "s182",
+    "s171",
+    "s172",
+    "s141",
+    "s077",
+    "s200",
+    "s161",
+    "s071"
+   ],
+   "words": [
+    {
+     "w": "수고하다",
+     "en": "to work hard"
+    },
+    {
+     "w": "바쁘다",
+     "en": "to be busy"
+    },
+    {
+     "w": "나중에",
+     "en": "later"
+    },
+    {
+     "w": "얘기하다",
+     "en": "to talk"
+    },
+    {
+     "w": "다",
+     "en": "all"
+    },
+    {
+     "w": "쉬다",
+     "en": "to rest"
+    },
+    {
+     "w": "많다",
+     "en": "to be many; a lot"
+    }
+   ]
+  },
+  {
+   "id": "cheer",
+   "title": "응원할 때",
+   "place": "park",
+   "ids": [
+    "s072",
+    "s073",
+    "s165",
+    "s167",
+    "s168",
+    "s092",
+    "s159",
+    "s178",
+    "s111",
+    "s101",
+    "s102",
+    "s115"
+   ],
+   "words": [
+    {
+     "w": "잘되다",
+     "en": "to go well"
+    },
+    {
+     "w": "기분",
+     "en": "mood; feeling"
+    },
+    {
+     "w": "재미있다",
+     "en": "to be fun"
+    },
+    {
+     "w": "너무",
+     "en": "so; too"
+    },
+    {
+     "w": "하고 싶다",
+     "en": "to want to do"
+    }
+   ]
+  },
+  {
+   "id": "feel",
+   "title": "아프고 힘들 때",
+   "place": "hospital",
+   "ids": [
+    "s109",
+    "s108",
+    "s110",
+    "s113",
+    "s114",
+    "s130",
+    "s112",
+    "s075",
+    "s164",
+    "s169",
+    "s163",
+    "s166"
+   ],
+   "words": [
+    {
+     "w": "아프다",
+     "en": "to hurt; to be sick"
+    },
+    {
+     "w": "힘들다",
+     "en": "to be hard; to be tiring"
+    },
+    {
+     "w": "무섭다",
+     "en": "to be scary"
+    },
+    {
+     "w": "큰일",
+     "en": "big trouble"
+    },
+    {
+     "w": "조심하다",
+     "en": "to be careful"
+    },
+    {
+     "w": "걱정하다",
+     "en": "to worry"
+    },
+    {
+     "w": "다행",
+     "en": "relief; good luck"
+    }
+   ]
+  },
+  {
+   "id": "heart",
+   "title": "마음 전하기",
+   "place": "park",
+   "ids": [
+    "s104",
+    "s105",
+    "s106",
+    "s107",
+    "s193",
+    "s176",
+    "s039",
+    "s100",
+    "s093",
+    "s152",
+    "s153",
+    "s151"
+   ],
+   "words": [
+    {
+     "w": "보고 싶다",
+     "en": "to miss (someone)"
+    },
+    {
+     "w": "사랑하다",
+     "en": "to love"
+    },
+    {
+     "w": "너",
+     "en": "you (casual)"
+    },
+    {
+     "w": "그런",
+     "en": "such; like that"
+    },
+    {
+     "w": "아니다",
+     "en": "to not be"
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "title": "생각 말하기",
+   "place": "cafe",
+   "ids": [
+    "s089",
+    "s090",
+    "s091",
+    "s088",
+    "s085",
+    "s086",
+    "s087",
+    "s096",
+    "s094",
+    "s119",
+    "s120",
+    "s145"
+   ],
+   "words": [
+    {
+     "w": "생각",
+     "en": "thought"
+    },
+    {
+     "w": "같다",
+     "en": "to be like; to seem"
+    },
+    {
+     "w": "듣다",
+     "en": "to listen; to hear"
+    },
+    {
+     "w": "다들",
+     "en": "everyone"
+    },
+    {
+     "w": "그렇다",
+     "en": "to be so"
+    }
+   ]
+  },
+  {
+   "id": "friends",
+   "title": "아는 사이",
+   "place": "school",
+   "ids": [
+    "s081",
+    "s082",
+    "s157",
+    "s158",
+    "s177",
+    "s179",
+    "s197",
+    "s199"
+   ],
+   "words": [
+    {
+     "w": "친구",
+     "en": "friend"
+    },
+    {
+     "w": "사람들",
+     "en": "people"
+    },
+    {
+     "w": "한",
+     "en": "one (before a counter or noun)"
+    }
+   ]
+  }
+ ]
+}
