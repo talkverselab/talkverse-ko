@@ -7,6 +7,7 @@ import '../../core/platform.dart';
 import '../../data/basic_words.dart';
 import '../../data/usage_pages.dart';
 import '../../drama/drama_theme.dart';
+import '../../services/achievements.dart';
 import '../../services/tts_service.dart';
 import 'hangul_lessons.dart';
 import 'hangul_phonetics.dart';
@@ -40,11 +41,13 @@ class _HangulChartScreenState extends State<HangulChartScreen> {
   /// 다른 글자를 고르면 아래 칸을 맨 위(머리 칸)부터 다시 보인다.
   void _top() {
     if (_scroll.hasClients) _scroll.jumpTo(0);
+    Achieve.mark('hangul', Achieve.jamoId(_unit)); // 달성률 — 본 자모 칸
   }
 
   @override
   void initState() {
     super.initState();
+    Achieve.mark('hangul', Achieve.jamoId(_unit));
     UsagePages.view(UsagePages.hangul);
     BasicWords.load().then((w) {
       if (mounted) setState(() => _words = w);

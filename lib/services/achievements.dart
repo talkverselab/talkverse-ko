@@ -205,7 +205,7 @@ class Achieve {
     final areas = [
       AchArea('hangul', '🔤', tr('한글과 발음'), hangulSeen.length, hangulAll.length, tr('자모')),
       AchArea('sense', '🧠', tr('언어감각 익히기'), senseDone, senseIds.length, tr('회')),
-      AchArea('l0', '🗣️', tr('L0 자주 쓰는 문장'), l0Done, l0Days, tr('일')),
+      AchArea('l0', '🗣️', tr('L0 자주 쓰는 문장'), l0Done, l0Days, tr('묶음')), // L0 는 이제 상황 묶음(12문장) 단위
       for (final lv in ['L1', 'L2', 'L3', 'L4'])
         if (tt(lv) > 0) AchArea('dlg_$lv', '💬', trf('{0} 회화', [lv]), dn(lv), tt(lv), tr('편')),
       AchArea('speak', '🎤', tr('문장 말하기'), medals.clamp(0, speakSets.length * 3), speakSets.length * 3, tr('메달')),

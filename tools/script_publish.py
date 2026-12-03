@@ -34,6 +34,8 @@ def current():
     paths = sorted(glob.glob(str(DATA / 'dialogues/R[0-4]/*/*.json')))
     for d in ('grammar', 'sentences', 'freq', 'vocab', 'hanja', 'topik'):
         paths += sorted(glob.glob(str(DATA / d / '*.json')))
+    if (DATA / 'map_places.json').exists():
+        paths.append(str(DATA / 'map_places.json'))  # L0 동네 지도 핀 자리
     out = {}
     for p in paths:
         b = Path(p).read_bytes()

@@ -89,7 +89,13 @@ void main() {
         await _settle(t);
       }
 
-      await tap('복습');
+      // 아래 탭(폰 NavigationBar · 넓은 화면 NavigationRail) — 달성률 탭 안에도 같은 글자가 있어 탭 막대 안에서만 찾는다
+      Future<void> tab(String s) async {
+        await t.tap(find.descendant(of: find.byWidgetPredicate((w) => w is NavigationBar || w is NavigationRail), matching: find.text(s)).first);
+        await _settle(t);
+      }
+
+      await tab('복습');
       expect(find.textContaining('오늘 할 카드'), findsOneWidget);
       await _shot(t, '${e.key}_2_review');
       await tap('시작');
@@ -101,12 +107,12 @@ void main() {
       t.state<NavigatorState>(find.byType(Navigator).first).pop();
       await _settle(t);
 
-      await tap('탐색');
+      await tab('탐색');
       await _shot(t, '${e.key}_5_explore');
-      await tap('프로필');
+      await tab('프로필');
       await _settle(t, 15);
       await _shot(t, '${e.key}_6_me');
-      await tap('탐색');
+      await tab('탐색');
       await tap('절벽 단어 L0~L3');
       var tries = 0;
       while (find.textContaining('1단원', skipOffstage: false).evaluate().isEmpty && tries++ < 30) {
@@ -134,7 +140,7 @@ void main() {
       await _shot(t, '${e.key}_6d_about');
       nav0(t).pop();
       await _settle(t);
-      await tap('배우기');
+      await tab('배우기');
       // 정규과정 차례(12-03): 언어감각 → L0 → L1~L4 → 절벽 단어, 과정 밖 메뉴는 그 아래
       for (final k in ['home-sense', 'home-l0', 'home-L1', 'home-L2', 'home-L3', 'home-L4', 'home-cliff-words']) {
         expect(find.byKey(ValueKey(k), skipOffstage: false), findsOneWidget, reason: k);
@@ -162,12 +168,16 @@ void main() {
       expect(find.text('네.'), findsOneWidget);
       await _shot(t, '${e.key}_l0_4_sentences');
       // 묶음 화면(전체 화면)을 닫고, 폰이면 L0 첫 화면도 닫는다(넓은 화면은 오른쪽 칸에 남음)
-      for (var i = 0; i < 3 && find.byKey(const ValueKey('home-sense')).hitTestable().evaluate().isEmpty; i++) {
+      for (var i = 0; i < 3 && find.byKey(const ValueKey('learn-list')).hitTestable().evaluate().isEmpty; i++) { // 배우기 목록이 보이면 그만(뒤로 가기가 탭을 바꾸지 않게)
         await nav0(t).maybePop();
         await _settle(t);
       }
-      await t.scrollUntilVisible(find.text('한글과 발음'), 200, scrollable: find.descendant(of: find.byKey(const ValueKey('learn-list')), matching: find.byType(Scrollable)).first);
-      await tap('한글과 발음');
+      // 달성률 탭(IndexedStack)에도 「한글과 발음」 글자가 있어 키로 찾는다
+      await t.scrollUntilVisible(find.byKey(const ValueKey('home-hangul')), 200, scrollable: find.descendant(of: find.byKey(const ValueKey('learn-list')), matching: find.byType(Scrollable)).first);
+      await t.ensureVisible(find.byKey(const ValueKey('home-hangul'))); // 맨 위로 — 아래 탭 막대 밑에 걸리면 탭이 「탐색」에 눌린다
+      await _settle(t, 2);
+      await t.tap(find.byKey(const ValueKey('home-hangul')));
+      await _settle(t);
       await _settle(t, 8);
       await _shot(t, '${e.key}_h1_hangul');
       // 한글과 발음 개편(vi 2-14): 단계 줄 → 글자 띠 → 아래 칸. 음절표는 앱바 버튼.
