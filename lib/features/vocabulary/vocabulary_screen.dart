@@ -80,13 +80,13 @@ class _VocabularyScreenState extends State<VocabularyScreen> {
     final q = _q.trim().toLowerCase();
     if (q.isNotEmpty) return all.where((w) => w.word.contains(q) || w.en.toLowerCase().contains(q) || w.rd.contains(q)).take(200).toList();
     if (_band == '전체') return all;
-    return all.where((w) => w.region == _band).toList();
+    return all.where((w) => w.region == _band || (_band == 'R1' && w.region == 'R2')).toList(); // L0 = R1+R2(옛 L0A·L0B, 12-03)
   }
 
   @override
   Widget build(BuildContext context) {
     final words = _shown;
-    final bands = ['전체', 'R1', 'R2', 'R3', 'R4', 'R5', if (_withConv) '회화'];
+    final bands = ['전체', 'R1', 'R3', 'R4', 'R5', if (_withConv) '회화'];
     return Scaffold(
       backgroundColor: DramaColors.bg,
       appBar: AppBar(backgroundColor: DramaColors.ink, foregroundColor: Colors.white, title: Text(tr('절벽 단어'), style: const TextStyle(fontWeight: FontWeight.w900)), actions: const [RomanToggleAction()]),

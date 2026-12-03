@@ -4,8 +4,8 @@ library;
 
 final _r = RegExp(r'^R(\d)$');
 
-/// 절벽 구간: R1~R5 → L0A·L0B·L1·L2·L3.
-const kCliffNames = ['L0A', 'L0B', 'L1', 'L2', 'L3'];
+/// 절벽 구간: R1~R5 → L0·L0·L1·L2·L3. 옛 L0A·L0B 는 L0 하나로 합침(사용자 12-03, uk 공지 4ce197d8) — 내부 키 R1·R2 는 그대로.
+const kCliffNames = ['L0', 'L0', 'L1', 'L2', 'L3'];
 String cliffLabel(String region) {
   final m = _r.firstMatch(region);
   if (m == null) return region;

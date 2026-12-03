@@ -63,7 +63,7 @@ def main():
     l0 = load('assets/data/sentences/ko_l0_sentences.json'); nday = -(-sum(len(s['sentences']) for s in l0['sets']) // l0.get('perDay', 20))
     for d in range(1, nday + 1):
         pages.append({'page': f'l0/day{d}', 'tier': 'free', 'title': f'L0 everyday sentences — day {d}'})
-    for pid, title in (('vocab', 'Cliff words L0A-L3'), ('particles', 'Particles & endings'), ('loanwords', 'Loanwords'),
+    for pid, title in (('vocab', 'Cliff words L0-L3'), ('particles', 'Particles & endings'), ('loanwords', 'Loanwords'),
                        ('loanwords/quiz', 'Loanword quiz'), ('hanja', 'Hanja practice'), ('hangul', 'Hangul & pronunciation')):
         pages.append({'page': pid, 'tier': 'free', 'title': title})
     bad = [x['page'] for x in pages if not PAGE_RE.match(x['page'])]

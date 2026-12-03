@@ -309,7 +309,7 @@ class _LearnTabState extends State<LearnTab> {
           // AI 회화 작성 — 일본어앱과 같은 화면, 작성기가 켜지고 사용자가 정할 때까지 숨김(CURRICULUM_SPEC §11)
           if (kCustomScriptLive) _NavRow(seal: '✨', title: tr('맞춤 회화 만들기'), subtitle: tr('주제·상황·레벨 → 나만의 1편 · 첫 편 무료'), onTap: () => _open((_) => const CustomScriptScreen())),
           _section(tr('단어')),
-          _NavRow(seal: '단어', title: tr('절벽 단어 L0A~L3'), subtitle: tr('20어 단원 · 타일 · 회화 단어 포함'), onTap: () => _open((_) => const VocabularyScreen())),
+          _NavRow(seal: '단어', title: tr('절벽 단어 L0~L3'), subtitle: tr('20어 단원 · 타일 · 회화 단어 포함'), onTap: () => _open((_) => const VocabularyScreen())),
         ],
       ),
     ],
@@ -492,7 +492,7 @@ class ExploreTab extends StatelessWidget {
         ),
       ),
       _section(tr('단어')),
-      _NavRow(seal: '단어', title: tr('절벽 단어 L0A~L3'), subtitle: tr('20어 단원 · 타일 · 회화 단어 포함'), onTap: () => openPane(context, (_) => const VocabularyScreen())),
+      _NavRow(seal: '단어', title: tr('절벽 단어 L0~L3'), subtitle: tr('20어 단원 · 타일 · 회화 단어 포함'), onTap: () => openPane(context, (_) => const VocabularyScreen())),
       _NavRow(seal: '조사', color: DramaColors.ink, title: tr('조사·어미'), subtitle: tr('한국어 말의 63%를 만드는 19개'), onTap: () => openPane(context, (_) => const ParticlesScreen())),
       _section(tr('문법')),
       _NavRow(seal: '감각', title: tr('언어감각 익히기'), subtitle: tr('정규과정 · 영상 → 대화 통째로 외우기 → 참고'), onTap: () => openPane(context, (_) => const SenseCourseScreen())),

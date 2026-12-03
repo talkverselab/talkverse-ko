@@ -106,7 +106,7 @@ void main() {
       await _settle(t, 15);
       await _shot(t, '${e.key}_6_me');
       await tap('탐색');
-      await tap('절벽 단어 L0A~L3');
+      await tap('절벽 단어 L0~L3');
       var tries = 0;
       while (find.textContaining('1단원', skipOffstage: false).evaluate().isEmpty && tries++ < 30) {
         await _settle(t, 2);

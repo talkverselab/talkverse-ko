@@ -13,7 +13,7 @@ class AboutScreen extends StatelessWidget {
   const AboutScreen({super.key});
 
   // 순위 상한 · 누적 %(2026-11-03 산출, 누적 55/60/70/80% 에 처음 닿는 순위 · R5 = 2,000위)
-  static const _rows = [('R1', 1, 75, 55.0), ('R2', 76, 104, 60.0), ('R3', 105, 215, 70.1), ('R4', 216, 521, 80.0), ('R5', 522, 2000, 90.7)];
+  static const _rows = [('R1', 1, 104, 60.0), /* 옛 L0A·L0B 합침(12-03) */ ('R3', 105, 215, 70.1), ('R4', 216, 521, 80.0), ('R5', 522, 2000, 90.7)];
 
   @override
   Widget build(BuildContext context) {
