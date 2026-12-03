@@ -2,16 +2,47 @@
  "id": "n_l1_02",
  "level": "L1",
  "title": "금요일 술 약속",
+ "scene": "후배가 선배에게 금요일 회식을 알리는 채팅",
+ "register": "polite",
+ "speakers": {
+  "A": "후배",
+  "B": "선배"
+ },
+ "key": [
+  {
+   "expr": "한잔하다",
+   "ko": "가볍게 술을 마시다",
+   "en": "have a drink",
+   "in_text": false
+  },
+  {
+   "expr": "일단",
+   "ko": "지금은 우선",
+   "en": "for now",
+   "in_text": true
+  },
+  {
+   "expr": "먼저 가 있을게요",
+   "ko": "상대보다 먼저 가서 기다리겠다는 말",
+   "en": "we'll go ahead first",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  3,
+  5
+ ],
  "para_model": "gemma4:31b-it-qat",
  "reviewed_by": "claude",
  "lines": [
   {
    "num": 1,
    "speaker": "A",
-   "ko": "선배, 이번 주 금요일에 시간 있으세요?",
+   "ko": "선배, 이번 주 금요일에 시간 되세요?",
+   "from": "gemma",
    "en": "Hey, are you free this Friday?",
+   "draft": "선배, 이번 주 금요일에 시간 있으세요?",
    "alt": [
-    "선배, 이번 주 금요일에 시간 되세요?",
     "선배, 이번 주 금요일에 약속 있으세요?"
    ],
    "dropped": []
@@ -19,10 +50,11 @@
   {
    "num": 2,
    "speaker": "B",
-   "ko": "금요일? 왜, 무슨 일 있어?",
+   "ko": "금요일? 왜, 무슨 일이야?",
+   "from": "gemma",
    "en": "Friday? Why, what's up?",
+   "draft": "금요일? 왜, 무슨 일 있어?",
    "alt": [
-    "금요일? 왜, 무슨 일이야?",
     "금요일에 왜? 무슨 일 있어?"
    ],
    "dropped": []
@@ -30,11 +62,11 @@
   {
    "num": 3,
    "speaker": "A",
-   "ko": "팀 사람들이랑 술 한잔하려고요.",
+   "ko": "팀 분들이랑 술 마시려고 해요.",
+   "from": "gemma",
    "en": "We're going for a drink with the team.",
-   "alt": [
-    "팀 분들이랑 술 마시려고 해요."
-   ],
+   "draft": "팀 사람들이랑 술 한잔하려고요.",
+   "alt": [],
    "dropped": [
     {
      "alt": "팀 사람들이랑 같이 술 한잔해요.",
@@ -45,10 +77,11 @@
   {
    "num": 4,
    "speaker": "B",
-   "ko": "좋지. 몇 시에 어디서 만나?",
+   "ko": "좋아. 어디서 몇 시에 볼까?",
+   "from": "gemma",
    "en": "Sounds good. What time and where?",
+   "draft": "좋지. 몇 시에 어디서 만나?",
    "alt": [
-    "좋아. 어디서 몇 시에 볼까?",
     "좋네. 몇 시에 어디서 봐?"
    ],
    "dropped": []
@@ -56,11 +89,11 @@
   {
    "num": 5,
    "speaker": "A",
-   "ko": "일단 일곱 시쯤 회사 앞에서 보기로 했어요.",
+   "ko": "일단 일곱 시쯤 회사 앞에서 모이기로 했어요.",
+   "from": "gemma",
    "en": "For now, we said around seven in front of the office.",
-   "alt": [
-    "일단 일곱 시쯤 회사 앞에서 모이기로 했어요."
-   ],
+   "draft": "일단 일곱 시쯤 회사 앞에서 보기로 했어요.",
+   "alt": [],
    "dropped": [
     {
      "alt": "우선 일곱 시쯤에 회사 앞에서 만나요.",
@@ -71,10 +104,11 @@
   {
    "num": 6,
    "speaker": "B",
-   "ko": "알았어. 근데 나 조금 늦을 수도 있어.",
+   "ko": "알겠어. 그런데 나 약간 늦을지도 몰라.",
+   "from": "gemma",
    "en": "Got it. But I might be a bit late.",
+   "draft": "알았어. 근데 나 조금 늦을 수도 있어.",
    "alt": [
-    "알겠어. 그런데 나 약간 늦을지도 몰라.",
     "그래. 근데 나 조금 늦을 것 같아."
    ],
    "dropped": []
@@ -82,11 +116,11 @@
   {
    "num": 7,
    "speaker": "A",
-   "ko": "괜찮아요. 저희가 먼저 가 있을게요.",
+   "ko": "괜찮아요. 저희 먼저 가 있을게요.",
+   "from": "gemma",
    "en": "That's fine. We'll go ahead first.",
-   "alt": [
-    "괜찮아요. 저희 먼저 가 있을게요."
-   ],
+   "draft": "괜찮아요. 저희가 먼저 가 있을게요.",
+   "alt": [],
    "dropped": [
     {
      "alt": "상관없어요. 저희가 먼저 가 있을게요.",
@@ -97,10 +131,11 @@
   {
    "num": 8,
    "speaker": "B",
-   "ko": "그래, 이따 연락할게.",
+   "ko": "알았어, 나중에 연락할게.",
+   "from": "gemma",
    "en": "Okay, I'll text you later.",
+   "draft": "그래, 이따 연락할게.",
    "alt": [
-    "알았어, 나중에 연락할게.",
     "그래, 나중에 톡 할게."
    ],
    "dropped": []

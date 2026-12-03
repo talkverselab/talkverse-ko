@@ -1,0 +1,138 @@
+{
+ "id": "n_l1_03",
+ "level": "L1",
+ "title": "역 앞에서",
+ "scene": "친구 둘이 역 앞에서 서로를 찾는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "key": [
+  {
+   "expr": "길을 잘못 찾다",
+   "ko": "가야 할 길이 아닌 다른 길로 가다",
+   "en": "go the wrong way",
+   "in_text": false
+  },
+  {
+   "expr": "거기 서 있어",
+   "ko": "움직이지 말고 그 자리에 있으라는 말",
+   "en": "stay right there",
+   "in_text": true
+  },
+  {
+   "expr": "찾았다!",
+   "ko": "찾던 것을 막 발견했을 때",
+   "en": "found it!",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  2,
+  5
+ ],
+ "para_model": "gemma4:31b-it-qat",
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "나 역 앞에 도착했어. 너 어디쯤이야?",
+   "from": "gemma",
+   "en": "I'm in front of the station now. Where are you?",
+   "draft": "나 지금 역 앞인데, 너 어디야?",
+   "alt": [
+    "나 지금 역 앞이야. 너 어디 있어?"
+   ],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "나도 여기 역 앞이야. 몇 번 출구야?",
+   "from": "gemma",
+   "en": "I'm in front of the station too. Which exit?",
+   "draft": "나도 역 앞이야. 출구 몇 번이야?",
+   "alt": [
+    "나도 역 앞에 있어. 출구 번호가 뭐야?"
+   ],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "3번 출구. 앞에 큰 빵집 있어.",
+   "from": "gemma",
+   "en": "Exit 3. I can see a big bakery in front.",
+   "draft": "3번. 앞에 큰 빵집이 보여.",
+   "alt": [],
+   "dropped": [
+    {
+     "alt": "3번이야. 앞에 큰 빵집 보이지?",
+     "why": "뜻 바뀜(보여→보이지?)"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "어, 나 반대편에 왔나 봐. 길을 잘못 찾았어.",
+   "from": "gemma",
+   "en": "Oh, I guess I'm on the other side. I went the wrong way.",
+   "draft": "아, 나는 반대쪽인가 봐. 길을 잘못 찾았네.",
+   "alt": [
+    "아, 내가 반대로 왔나 봐. 잘못 왔네."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그냥 거기 서 있어. 내가 갈게.",
+   "from": "gemma",
+   "en": "Just stay there. I'll come your way.",
+   "draft": "그냥 거기 서 있어. 내가 그쪽으로 갈게.",
+   "alt": [
+    "움직이지 마. 내가 그쪽으로 갈게."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "고마워. 나 빨간색 모자 쓰고 있어.",
+   "from": "gemma",
+   "en": "Thanks. I'm wearing a red hat.",
+   "draft": "고마워. 나 빨간 모자 썼어.",
+   "alt": [
+    "고마워. 나 빨간 모자 썼으니까 찾아봐."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "아, 찾았다! 저기서 손 흔드는 사람 너지?",
+   "from": "gemma",
+   "en": "Oh, found you! That's you waving over there, right?",
+   "draft": "아, 찾았다! 저기 손 흔드는 사람 너지?",
+   "alt": [
+    "아, 보인다! 저기서 손 흔드는 사람 너지?"
+   ],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "응, 맞아! 진짜 바로 앞에 있구나.",
+   "from": "gemma",
+   "en": "Yep, it's me! You're right in front of me.",
+   "draft": "응, 나야! 바로 앞에 있네.",
+   "alt": [
+    "응, 나 여기 있어! 바로 앞에 있네."
+   ],
+   "dropped": []
+  }
+ ]
+}

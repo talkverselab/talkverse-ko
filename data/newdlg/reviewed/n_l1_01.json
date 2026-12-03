@@ -2,16 +2,47 @@
  "id": "n_l1_01",
  "level": "L1",
  "title": "아빠 연락",
+ "scene": "누나가 동생에게 아빠 소식을 묻는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "누나",
+  "B": "남동생"
+ },
+ "key": [
+  {
+   "expr": "혹시",
+   "ko": "「어쩌면, 만약」처럼 조심스럽게 물을 때",
+   "en": "by any chance",
+   "in_text": true
+  },
+  {
+   "expr": "별일 없을 거야",
+   "ko": "큰일이 아닐 거라고 안심시키는 말",
+   "en": "it'll be fine, nothing's wrong",
+   "in_text": true
+  },
+  {
+   "expr": "바로 말해 줘",
+   "ko": "알게 되면 곧 알려 달라는 말",
+   "en": "tell me right away",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  3,
+  7
+ ],
  "para_model": "gemma4:31b-it-qat",
  "reviewed_by": "claude",
  "lines": [
   {
    "num": 1,
    "speaker": "A",
-   "ko": "혹시 아빠한테 연락 왔어?",
+   "ko": "혹시 아빠한테 연락 온 거 있어?",
+   "from": "gemma",
    "en": "Did Dad happen to get in touch with you?",
+   "draft": "혹시 아빠한테 연락 왔어?",
    "alt": [
-    "아빠한테 연락 온 거 있어?",
     "아빠가 뭐 연락 했어?"
    ],
    "dropped": []
@@ -19,10 +50,11 @@
   {
    "num": 2,
    "speaker": "B",
-   "ko": "아니, 왜? 무슨 일 있어?",
+   "ko": "아니, 왜? 무슨 일이야?",
+   "from": "gemma",
    "en": "No, why? Is something up?",
+   "draft": "아니, 왜? 무슨 일 있어?",
    "alt": [
-    "아니, 왜? 무슨 일이야?",
     "아니, 왜 그래? 무슨 일 있어?"
    ],
    "dropped": []
@@ -30,10 +62,11 @@
   {
    "num": 3,
    "speaker": "A",
-   "ko": "아까부터 계속 전화를 안 받으셔.",
+   "ko": "아까부터 전화를 계속 안 받으셔.",
+   "from": "gemma",
    "en": "He hasn't been picking up since earlier.",
+   "draft": "아까부터 계속 전화를 안 받으셔.",
    "alt": [
-    "아까부터 전화를 계속 안 받으셔.",
     "계속 전화하는데 안 받으셔."
    ],
    "dropped": []
@@ -41,10 +74,11 @@
   {
    "num": 4,
    "speaker": "B",
-   "ko": "아, 오늘 회사에서 회의 있다고 하셨잖아.",
+   "ko": "아, 오늘 회사 회의 있다고 하셨어.",
+   "from": "gemma",
    "en": "Oh, he said he had a meeting at work today.",
+   "draft": "아, 오늘 회사에서 회의 있다고 하셨잖아.",
    "alt": [
-    "아, 오늘 회사 회의 있다고 하셨어.",
     "오늘 회사에서 회의 하신다고 했잖아."
    ],
    "dropped": []
@@ -52,20 +86,21 @@
   {
    "num": 5,
    "speaker": "A",
-   "ko": "그래도 이렇게 오래 안 받으신 적은 없거든.",
+   "ko": "근데 이렇게 오래 안 받으신 적 없어.",
+   "from": "gemma",
    "en": "Still, he's never not answered for this long.",
-   "alt": [
-    "근데 이렇게 오래 안 받으신 적 없어."
-   ],
+   "draft": "그래도 이렇게 오래 안 받으신 적은 없거든.",
+   "alt": [],
    "dropped": []
   },
   {
    "num": 6,
    "speaker": "B",
-   "ko": "조금만 더 기다려 봐. 내가 엄마한테 물어볼게.",
+   "ko": "조금만 더 기다려. 엄마한테 물어볼게.",
+   "from": "gemma",
    "en": "Wait a little longer. I'll ask Mom.",
+   "draft": "조금만 더 기다려 봐. 내가 엄마한테 물어볼게.",
    "alt": [
-    "조금만 더 기다려. 엄마한테 물어볼게.",
     "더 기다려 봐. 내가 엄마한테 물어볼게."
    ],
    "dropped": []
@@ -73,10 +108,11 @@
   {
    "num": 7,
    "speaker": "A",
-   "ko": "응, 알면 바로 말해 줘.",
+   "ko": "응, 알게 되면 바로 말해 줘.",
+   "from": "gemma",
    "en": "Okay, tell me right away if you find out.",
+   "draft": "응, 알면 바로 말해 줘.",
    "alt": [
-    "응, 알게 되면 바로 알려 줘.",
     "응, 알면 바로 얘기해 줘."
    ],
    "dropped": []
@@ -84,10 +120,11 @@
   {
    "num": 8,
    "speaker": "B",
-   "ko": "걱정 마. 별일 없을 거야.",
+   "ko": "걱정하지 마. 별일 없을 거야.",
+   "from": "gemma",
    "en": "Don't worry. It's nothing, I'm sure.",
+   "draft": "걱정 마. 별일 없을 거야.",
    "alt": [
-    "걱정하지 마. 아무 일 없을 거야.",
     "걱정 마. 괜찮을 거야."
    ],
    "dropped": []

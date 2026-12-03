@@ -12,7 +12,9 @@ SYS = ('너는 한국어 원어민 편집자다. 한국어 학습 앱의 회화 
        '출력은 JSON 하나만: {"lines":[{"num":번호,"src":"원문","alt":["변형1","변형2"]}]}')
 def ask(e):
     lines = '\n'.join(f"{t['num']} {t['speaker']}: {t['ko']}" for t in e['turns'])
-    user = f"레벨: {LV.get(e['level'], e['level'])}. 장면: {e['scene']}. 말투: {e['register']}.\n대사:\n{lines}"
+    keys = '·'.join(k['expr'] for k in e.get('key', []))
+    user = (f"레벨: {LV.get(e['level'], e['level'])}. 장면: {e['scene']}. 말투: {e['register']}.\n"
+            f"핵심 표현(이 낱말이 들어 있는 줄에서는 변형에도 그대로 살릴 것): {keys}\n대사:\n{lines}")
     body = {'model': 'gemma4:31b-it-qat', 'stream': False, 'think': False, 'format': 'json',
             'options': {'temperature': 0.7, 'num_ctx': 4096}, 'messages': [{'role': 'system', 'content': SYS}, {'role': 'user', 'content': user}]}
     req = urllib.request.Request(URL, json.dumps(body).encode(), {'Content-Type': 'application/json'})
