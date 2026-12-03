@@ -12,7 +12,7 @@
  ],
  "title": "회식",
  "emoji": "🍖",
- "scene": "첫 회식. 팀장님이 소주를 따라 준다. 잔 받는 법, 고개 돌리는 법, 「원샷」까지 선배 지호가 귓속말로 코치",
+ "scene": "첫 회식, 고깃집. 팀장님이 음료를 따라 주고 고기를 굽는다. 잔 받는 법, 수저 놓는 법까지 선배 지호가 귓속말로 코치",
  "speakers": {
   "A": "{name}",
   "B": "지호 선배",
@@ -20,9 +20,7 @@
  },
  "register": "polite",
  "twist": 8,
- "flags": [
-  "alcohol"
- ],
+ "flags": [],
  "kdrama": "",
  "expressions": [
   "감사합니다",
@@ -35,10 +33,10 @@
   {
    "num": 1,
    "speaker": "C",
-   "ko": "{name} 씨 한 잔 받아요",
-   "rd": "{name} ssi han jan badayo",
-   "en": "{name}, have a drink",
-   "note": "한 잔 받아요 = take a glass",
+   "ko": "{name} 씨 사이다 한 잔 받아요",
+   "rd": "{name} ssi saida han jan badayo",
+   "en": "{name}, have some cider",
+   "note": "한 잔 받아요 = take a glass (polite offer)",
    "tags": [],
    "new": [],
    "art": "scene/ko/r2_work_b1/cut1",
@@ -47,6 +45,11 @@
      "씨",
      "씨",
      "ssi"
+    ],
+    [
+     "사이다",
+     "사이다",
+     "saida"
     ],
     [
      "잔",
@@ -125,28 +128,18 @@
   {
    "num": 5,
    "speaker": "B",
-   "ko": "고개 돌리고 마셔 팀장님 안 보게",
-   "rd": "gogae dolligo masyeo timjangnim an boge",
-   "en": "Turn your head when you drink, don't face the boss",
-   "note": "고개 돌리다 = turn one's head",
+   "ko": "수저는 팀장님 것부터 놔 드려",
+   "rd": "sujeoneun timjangnim geotbuteo nwa deuryeo",
+   "en": "Set out the boss's spoon and chopsticks first",
+   "note": "수저 = spoon and chopsticks · 놔 드려 = set it for (him)",
    "tags": [],
    "new": [],
    "art": "scene/ko/r2_work_b1/cut3",
    "lemmas": [
     [
-     "고개",
-     "고개",
-     "gogae"
-    ],
-    [
-     "돌리",
-     "돌리다",
-     "dollida"
-    ],
-    [
-     "마셔",
-     "마시다",
-     "masida"
+     "수저",
+     "수저",
+     "sujeo"
     ],
     [
      "팀장",
@@ -154,19 +147,19 @@
      "timjang"
     ],
     [
-     "보",
-     "보다",
-     "boda"
+     "놔",
+     "놓다",
+     "nota"
     ]
    ]
   },
   {
    "num": 6,
    "speaker": "A",
-   "ko": "왜? 내 술인데?",
-   "rd": "wae? nae surinde?",
-   "en": "Why? It's my drink",
-   "note": "내 술 = my drink",
+   "ko": "왜? 다들 자기 거 놓는데?",
+   "rd": "wae? dadeul jagi geo nonneunde?",
+   "en": "Why? Everyone sets out their own",
+   "note": "자기 거 = one's own",
    "tags": [],
    "new": [],
    "lemmas": [
@@ -176,9 +169,9 @@
      "wae"
     ],
     [
-     "술",
-     "술",
-     "sul"
+     "놓",
+     "놓다",
+     "nota"
     ]
    ]
   },
@@ -203,35 +196,55 @@
   {
    "num": 8,
    "speaker": "A",
-   "ko": "다 마셨어요… 헐",
-   "rd": "da masyeosseoyo… heol",
-   "en": "I finished it… whoa",
-   "note": "다 마셨어요 = drank it all",
+   "ko": "다 놨어요… 헐 고기 다 탔어요!",
+   "rd": "da nwasseoyo… heol gogi da tasseoyo!",
+   "en": "All set… whoa, the meat's all burnt!",
+   "note": "다 놨어요 = set them all · 타다 = burn",
    "tags": [],
    "new": [],
    "lemmas": [
     [
-     "마셨",
-     "마시다",
-     "masida"
+     "놨",
+     "놓다",
+     "nota"
+    ],
+    [
+     "고기",
+     "고기",
+     "gogi"
+    ],
+    [
+     "탔",
+     "타다",
+     "tada"
     ]
    ]
   },
   {
    "num": 9,
    "speaker": "C",
-   "ko": "오 원샷! {name} 씨 한국 사람 다 됐네 한 잔 더!",
-   "rd": "o wonsyat! {name} ssi hanguk saram da dwaenne han jan deo!",
-   "en": "Oh bottoms up! {name} you've become Korean, one more!",
-   "note": "원샷 = one shot · 다 됐네 = you've fully become",
+   "ko": "괜찮아요 탄 게 맛있지! {name} 씨 한국 사람 다 됐네 한 판 더!",
+   "rd": "gwaenchanayo tan ge masitji! {name} ssi hanguk saram da dwaenne han pan deo!",
+   "en": "It's fine, burnt is tasty! {name}, you've become Korean — one more round!",
+   "note": "한 판 더 = one more round · 다 됐네 = you've fully become",
    "tags": [],
    "new": [],
    "art": "scene/ko/r2_work_b1/cut5",
    "lemmas": [
     [
-     "원샷",
-     "원샷",
-     "wonsyat"
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "탄",
+     "타다",
+     "tada"
+    ],
+    [
+     "맛있",
+     "맛있다",
+     "masitda"
     ],
     [
      "한국",
@@ -244,18 +257,18 @@
      "saram"
     ],
     [
-     "잔",
-     "잔",
-     "jan"
+     "판",
+     "판",
+     "pan"
     ]
    ]
   },
   {
    "num": 10,
    "speaker": "A",
-   "ko": "헐… 지호 선배 저 원샷하라고 한 적 없잖아요 😤",
-   "rd": "heol… jiho seonbae jeo wonsyatharago han jeok eopjanayo",
-   "en": "Whoa… Jiho senior you never told me to one-shot",
+   "ko": "헐… 지호 선배 고기 보라고 한 적 없잖아요 😤",
+   "rd": "heol… jiho seonbae gogi borago han jeok eopjanayo",
+   "en": "Whoa… Jiho, you never told me to watch the meat",
    "note": "-한 적 없다 = never did",
    "tags": [],
    "new": [],
@@ -266,14 +279,14 @@
      "seonbae"
     ],
     [
-     "저",
-     "저",
-     "jeo"
+     "고기",
+     "고기",
+     "gogi"
     ],
     [
-     "원샷",
-     "원샷",
-     "wonsyat"
+     "보",
+     "보다",
+     "boda"
     ]
    ]
   },

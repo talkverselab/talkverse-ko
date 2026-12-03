@@ -12,18 +12,16 @@
  "domain": [
   "love"
  ],
- "title": "어제 클럽",
+ "title": "어제 버스킹",
  "emoji": "🌅",
- "scene": "클럽 다음 날 낮 1시. 인스타 맞팔한 하늘에게서 DM 이 왔다",
+ "scene": "버스킹 다음 날 낮 1시. 인스타 맞팔한 하늘에게서 DM 이 왔다",
  "speakers": {
   "A": "{name}",
   "B": "하늘"
  },
  "register": "chat",
  "twist": 3,
- "flags": [
-  "alcohol"
- ],
+ "flags": [],
  "kdrama": "",
  "expressions": [
   "ㅋㅋ",

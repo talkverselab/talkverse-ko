@@ -14,16 +14,14 @@
  ],
  "title": "춤 출래요?",
  "emoji": "🪩",
- "scene": "금요일 밤 홍대 클럽. 음악이 너무 커서 귀에 대고 말해야 한다. 하늘이 먼저 다가온다",
+ "scene": "금요일 밤 홍대 거리 버스킹 앞. 음악이 너무 커서 귀에 대고 말해야 한다. 하늘이 먼저 다가온다",
  "speakers": {
   "A": "{name}",
   "B": "하늘"
  },
  "register": "casual",
  "twist": 4,
- "flags": [
-  "alcohol"
- ],
+ "flags": [],
  "kdrama": "",
  "expressions": [
   "뭐라고요?",

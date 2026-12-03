@@ -1,0 +1,25 @@
+{
+ "_why": "12세 기준(vi 체크리스트 3-3, 사용자 12-03 「고쳐 쓰고 음성 새로」): 술·클럽 장면을 일상 장면으로. 편 id·턴 번호는 그대로.",
+ "r1_love_a5": {"scene": "금요일 밤 홍대 거리 버스킹 앞. 음악이 너무 커서 귀에 대고 말해야 한다. 하늘이 먼저 다가온다", "turns": {}},
+ "r1_love_c3": {"title": "어제 버스킹", "scene": "버스킹 다음 날 낮 1시. 인스타 맞팔한 하늘에게서 DM 이 왔다", "turns": {}},
+ "r2_love_b2": {"title": "졸려서 그래", "emoji": "🍜",
+   "scene": "썸 석 달째, 밤 12시 한강 편의점 앞. 컵라면을 먹던 유진이 갑자기 진지해진다 — 드라마의 「졸린 척 고백」",
+   "kdrama": "한강 편의점 앞 「졸린 척」 고백", "goal": "Confessing feelings — and the \"I'm just sleepy\" excuse",
+   "turns": {
+     "3": ["밤이라 그래. …아니, 아니야.", "It's because it's late. …No, it's not."],
+     "7": ["아 몰라! 내일 기억 안 날 거야. 졸려서 헛소리하는 거니까. 😳", "Ugh whatever! I won't remember tomorrow. I'm just sleepy and talking nonsense."],
+     "9": ["…진짜? 너도 졸려?", "…Really? Are you sleepy too?"],
+     "10": ["아니. 나 커피 두 잔 마셨어.", "No. I had two coffees."],
+     "12": ["응. 그니까 내일 낮에 다시 말해 줘.", "Yeah. So tell me again tomorrow, in daylight."]}},
+ "r2_work_b1": {"scene": "첫 회식, 고깃집. 팀장님이 음료를 따라 주고 고기를 굽는다. 잔 받는 법, 수저 놓는 법까지 선배 지호가 귓속말로 코치",
+   "turns": {
+     "1": ["{name} 씨 사이다 한 잔 받아요", "{name}, have some cider"],
+     "5": ["수저는 팀장님 것부터 놔 드려", "Set out the boss's spoon and chopsticks first"],
+     "6": ["왜? 다들 자기 거 놓는데?", "Why? Everyone sets out their own"],
+     "8": ["다 놨어요… 헐 고기 다 탔어요!", "All set… whoa, the meat's all burnt!"],
+     "9": ["괜찮아요 탄 게 맛있지! {name} 씨 한국 사람 다 됐네 한 판 더!", "It's fine, burnt is tasty! {name}, you've become Korean — one more round!"],
+     "10": ["헐… 지호 선배 고기 보라고 한 적 없잖아요 😤", "Whoa… Jiho, you never told me to watch the meat"]}},
+ "r3_love_b3": {"scene": "대학 축제 푸드트럭 줄. A 는 인터넷에서 「한국 작업 멘트 TOP 10」을 외워 왔다. 상대는 하늘",
+   "turns": {
+     "10": ["「우리 어디서 본 적 있지?」 비슷한 거지? 😏", "Something like “Haven’t we met before?”"]}}
+}

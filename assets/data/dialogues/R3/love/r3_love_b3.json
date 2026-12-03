@@ -14,16 +14,14 @@
  ],
  "title": "작업 멘트",
  "emoji": "😎",
- "scene": "클럽 바 앞. A 는 인터넷에서 「한국 작업 멘트 TOP 10」을 외워 왔다. 상대는 하늘",
+ "scene": "대학 축제 푸드트럭 줄. A 는 인터넷에서 「한국 작업 멘트 TOP 10」을 외워 왔다. 상대는 하늘",
  "speakers": {
   "A": "{name}",
   "B": "하늘"
  },
  "register": "casual",
  "twist": 11,
- "flags": [
-  "alcohol"
- ],
+ "flags": [],
  "kdrama": "",
  "expressions": [
   "헐",
@@ -235,22 +233,17 @@
   {
    "num": 10,
    "speaker": "B",
-   "ko": "「라면 먹을래」 비슷한 거지? 😏",
-   "rd": "「ramyeon meogeullae」 biseuthan geoji?",
-   "en": "Something like “want some ramyeon”?",
-   "note": "a famous Korean invitation-line cliché",
+   "ko": "「우리 어디서 본 적 있지?」 비슷한 거지? 😏",
+   "rd": "「uri eodiseo bon jeok itji?」 biseuthan geoji?",
+   "en": "Something like “Haven’t we met before?”",
+   "note": "어디서 본 적 있다 = to have seen somewhere",
    "tags": [],
    "new": [],
    "lemmas": [
     [
-     "라면",
-     "라면",
-     "ramyeon"
-    ],
-    [
-     "먹",
-     "먹다",
-     "meokda"
+     "본",
+     "보다",
+     "boda"
     ],
     [
      "비슷",

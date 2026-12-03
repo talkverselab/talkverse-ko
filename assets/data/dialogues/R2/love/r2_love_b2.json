@@ -11,26 +11,24 @@
  "domain": [
   "love"
  ],
- "title": "술김에",
- "emoji": "🍢",
- "scene": "썸 석 달째, 포장마차. 소주 두 잔 마신 유진이 갑자기 진지해진다 — 드라마의 「취한 척 고백」",
+ "title": "졸려서 그래",
+ "emoji": "🍜",
+ "scene": "썸 석 달째, 밤 12시 한강 편의점 앞. 컵라면을 먹던 유진이 갑자기 진지해진다 — 드라마의 「졸린 척 고백」",
  "speakers": {
   "A": "{name}",
   "B": "유진"
  },
  "register": "casual",
  "twist": 10,
- "flags": [
-  "alcohol"
- ],
- "kdrama": "포장마차 소주 뒤 「취한 척」 고백",
+ "flags": [],
+ "kdrama": "한강 편의점 앞 「졸린 척」 고백",
  "expressions": [
   "진짜?",
   "아 몰라",
   "그니까",
   "설마"
  ],
- "goal": "Confessing feelings — and the \"I was drunk\" excuse",
+ "goal": "Confessing feelings — and the \"I'm just sleepy\" excuse",
  "turns": [
   {
    "num": 1,
@@ -80,18 +78,18 @@
   {
    "num": 3,
    "speaker": "B",
-   "ko": "소주 때문이야. …아니, 아니야.",
-   "rd": "soju ttaemuniya. …ani, aniya.",
-   "en": "It's the soju. …No, it's not.",
-   "note": "-때문 = because of",
+   "ko": "밤이라 그래. …아니, 아니야.",
+   "rd": "bamira geurae. …ani, aniya.",
+   "en": "It's because it's late. …No, it's not.",
+   "note": "-이라 그래 = it's because (it's) …",
    "tags": [],
    "new": [],
    "art": "scene/ko/r2_love_b2/cut2",
    "lemmas": [
     [
-     "소주",
-     "소주",
-     "soju"
+     "밤",
+     "밤",
+     "bam"
     ],
     [
      "아니",
@@ -165,10 +163,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "ko": "아 몰라! 내일 기억 안 날 거야. 취했으니까. 😳",
-   "rd": "a molla! naeil gieok an nal geoya. chwihaesseunikka.",
-   "en": "Ugh whatever! I won't remember tomorrow. I'm drunk.",
-   "note": "the classic \"blame the soju\" escape",
+   "ko": "아 몰라! 내일 기억 안 날 거야. 졸려서 헛소리하는 거니까. 😳",
+   "rd": "a molla! naeil gieok an nal geoya. jollyeoseo heotsorihaneun geonikka.",
+   "en": "Ugh whatever! I won't remember tomorrow. I'm just sleepy and talking nonsense.",
+   "note": "the classic \"I'm just sleepy\" escape · 헛소리 = nonsense",
    "tags": [],
    "new": [],
    "art": "scene/ko/r2_love_b2/cut4",
@@ -194,9 +192,14 @@
      "nada"
     ],
     [
-     "취했",
-     "취하다",
-     "chwihada"
+     "졸려",
+     "졸리다",
+     "jollida"
+    ],
+    [
+     "소리",
+     "소리",
+     "sori"
     ]
    ]
   },
@@ -225,9 +228,9 @@
   {
    "num": 9,
    "speaker": "B",
-   "ko": "…진짜? 너도 취했어?",
-   "rd": "…jinjja? neodo chwihaesseo?",
-   "en": "…Really? Are you drunk too?",
+   "ko": "…진짜? 너도 졸려?",
+   "rd": "…jinjja? neodo jollyeo?",
+   "en": "…Really? Are you sleepy too?",
    "note": "echoing her own excuse",
    "tags": [],
    "new": [],
@@ -239,19 +242,19 @@
      "jinjja"
     ],
     [
-     "취했",
-     "취하다",
-     "chwihada"
+     "졸려",
+     "졸리다",
+     "jollida"
     ]
    ]
   },
   {
    "num": 10,
    "speaker": "A",
-   "ko": "아니. 나 계속 콜라 마셨어.",
-   "rd": "ani. na gyesok kolla masyeosseo.",
-   "en": "No. I've been drinking cola the whole time.",
-   "note": "Kick: he was sober — no excuse for him",
+   "ko": "아니. 나 커피 두 잔 마셨어.",
+   "rd": "ani. na keopi du jan masyeosseo.",
+   "en": "No. I had two coffees.",
+   "note": "Kick: he was wide awake — no excuse for him",
    "tags": [],
    "new": [],
    "lemmas": [
@@ -261,14 +264,14 @@
      "ani"
     ],
     [
-     "계속",
-     "계속",
-     "gyesok"
+     "커피",
+     "커피",
+     "keopi"
     ],
     [
-     "콜라",
-     "콜라",
-     "kolla"
+     "잔",
+     "잔",
+     "jan"
     ],
     [
      "마셨",
@@ -298,10 +301,10 @@
   {
    "num": 12,
    "speaker": "A",
-   "ko": "응. 그니까 내일 맨정신으로 다시 말해 줘.",
-   "rd": "eung. geunikka naeil maenjeongsineuro dasi malhae jwo.",
-   "en": "Yeah. So tell me again tomorrow when you're sober.",
-   "note": "맨정신 = sober mind",
+   "ko": "응. 그니까 내일 낮에 다시 말해 줘.",
+   "rd": "eung. geunikka naeil naje dasi malhae jwo.",
+   "en": "Yeah. So tell me again tomorrow, in daylight.",
+   "note": "낮에 = in the daytime",
    "tags": [],
    "new": [],
    "lemmas": [
@@ -311,9 +314,9 @@
      "naeil"
     ],
     [
-     "정신",
-     "정신",
-     "jeongsin"
+     "낮",
+     "낮",
+     "nat"
     ],
     [
      "다시",
