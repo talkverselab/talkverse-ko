@@ -1,0 +1,2751 @@
+{
+"3501": {
+"en": "문 앞 = in front of the door",
+"ko": "잠깐만요! 문 앞이요!"
+},
+"3502": {
+"en": "Okay, I'll leave it at the door.",
+"ko": "네, 문 앞에 둘게요."
+},
+"3503": {
+"en": "둘게요 = I'll leave it",
+"ko": "네, 문 앞에 둘게요."
+},
+"3504": {
+"en": "Thank you! Take care!",
+"ko": "감사합니다! 수고하세요!"
+},
+"3505": {
+"en": "수고하세요 = keep up the work (goodbye to workers)",
+"ko": "감사합니다! 수고하세요!"
+},
+"3506": {
+"en": "Elevator small talk"
+},
+"3507": {
+"en": "(ding) Arrived at 2nd floor.",
+"ko": "(띵) 2층 도착."
+},
+"3508": {
+"en": "안내 방송 = announcement",
+"ko": "(띵) 2층 도착."
+},
+"3509": {
+"en": "Huh? It's the 2nd floor?",
+"ko": "어? 2층이야?"
+},
+"3510": {
+"en": "(ding) 3rd. (ding) Arrived at 4th.",
+"ko": "(띵) 3층. (띵) 4층 도착."
+},
+"3511": {
+"en": "every floor",
+"ko": "(띵) 3층. (띵) 4층 도착."
+},
+"3512": {
+"en": "Whoa, all the buttons are pressed!",
+"ko": "헐 버튼 다 눌렸네! 😱"
+},
+"3513": {
+"en": "Kick: every button — chaos",
+"ko": "헐 버튼 다 눌렸네! 😱"
+},
+"3514": {
+"en": "Hehe, it was me!",
+"ko": "헤헤 나야 나!"
+},
+"3515": {
+"en": "꼬마 = little kid",
+"ko": "헤헤 나야 나!"
+},
+"3516": {
+"en": "Oh dear… I'm on the 20th.",
+"ko": "아이고… 나 20층인데."
+},
+"3517": {
+"en": "층 = floor",
+"ko": "아이고… 나 20층인데."
+},
+"3518": {
+"en": "Let's count together, 5th 6th!",
+"ko": "같이 세자 5층 6층!"
+},
+"3519": {
+"en": "세다 = count",
+"ko": "같이 세자 5층 6층!"
+},
+"3520": {
+"en": "It's fine… I'll practice counting floors...",
+"ko": "괜찮아… 층 세면서 공부하지 뭐..."
+},
+"3521": {
+"en": "A neighbor lends an umbrella"
+},
+"3522": {
+"en": "It's raining, no umbrella?",
+"ko": "비 오는데 우산 없으세요?"
+},
+"3523": {
+"en": "우산 = umbrella",
+"ko": "비 오는데 우산 없으세요?"
+},
+"3524": {
+"en": "Ah it's fine, I'll run.",
+"ko": "아 괜찮아요 뛰어갈게요."
+},
+"3525": {
+"en": "뛰다 = run",
+"ko": "아 괜찮아요 뛰어갈게요."
+},
+"3526": {
+"en": "Use this, you'll get wet.",
+"ko": "이거 쓰세요 비 맞아요."
+},
+"3527": {
+"en": "쓰다 = use",
+"ko": "이거 쓰세요 비 맞아요."
+},
+"3528": {
+"en": "Then what about you, Jian?",
+"ko": "그럼 지안 씨는요?"
+},
+"3529": {
+"en": "-는요? = what about",
+"ko": "그럼 지안 씨는요?"
+},
+"3530": {
+"en": "I like the rain, so...",
+"ko": "저는 비 좋아해서요..."
+},
+"3531": {
+"en": "Really? I'll return it tomorrow.",
+"ko": "진짜요? 내일 돌려드릴게요."
+},
+"3532": {
+"en": "돌려주다 = return",
+"ko": "진짜요? 내일 돌려드릴게요."
+},
+"3533": {
+"en": "Tomorrow with a coffee...",
+"ko": "내일은 커피랑 같이요..."
+},
+"3534": {
+"en": "Yes, thank you...",
+"ko": "네 감사합니다..."
+},
+"3535": {
+"en": "Knocking on a neighbor's door"
+},
+"3536": {
+"en": "Excuse me, did a package come here?",
+"ko": "저기요, 택배 여기 왔나요? 🙂"
+},
+"3537": {
+"en": "택배 = delivery",
+"ko": "저기요, 택배 여기 왔나요? 🙂"
+},
+"3538": {
+"en": "Oh, this one? It’s not ours though.",
+"ko": "아, 이거요? 우리 거 아닌데."
+},
+"3539": {
+"en": "우리 거 = ours",
+"ko": "아, 이거요? 우리 거 아닌데."
+},
+"3540": {
+"en": "Yeah it’s mine. Thanks.",
+"ko": "제 거 맞아요. 감사합니다."
+},
+"3541": {
+"en": "제 거 = mine",
+"ko": "제 거 맞아요. 감사합니다."
+},
+"3542": {
+"en": "But there’s this one too, and that one.",
+"ko": "근데 이것도 있고, 저것도요."
+},
+"3543": {
+"en": "Uh… are they all mine?",
+"ko": "어… 다 제 거예요?"
+},
+"3544": {
+"en": "세 개 = three (things)",
+"ko": "어… 다 제 거예요?"
+},
+"3545": {
+"en": "Over ten already. They keep piling up.",
+"ko": "열 개 넘었어요. 계속 쌓여요."
+},
+"3546": {
+"en": "I’m sorry! The address was wrong…",
+"ko": "죄송합니다! 주소가 잘못…"
+},
+"3547": {
+"en": "주소 = address",
+"ko": "죄송합니다! 주소가 잘못…"
+},
+"3548": {
+"en": "It’s fine. Just share one with me.",
+"ko": "괜찮아요. 하나만 나눠 주세요."
+},
+"3549": {
+"en": "Sharing ramyeon"
+},
+"3550": {
+"en": "You making ramyeon? Just half for me.",
+"ko": "라면 끓이나 봐? 나 반만."
+},
+"3551": {
+"en": "반 개 = half",
+"ko": "라면 끓이나 봐? 나 반만."
+},
+"3552": {
+"en": "Okay. Half.",
+"ko": "좋아. 반 개."
+},
+"3553": {
+"en": "좋아 = okay / good",
+"ko": "좋아. 반 개."
+},
+"3554": {
+"en": "Half for me too! For real?",
+"ko": "나도 반만! 진짜?"
+},
+"3555": {
+"en": "another",
+"ko": "나도 반만! 진짜?"
+},
+"3556": {
+"en": "Me me too!",
+"ko": "나도 나도!"
+},
+"3557": {
+"en": "more",
+"ko": "나도 나도!"
+},
+"3558": {
+"en": "Whoa… half each for four is two.",
+"ko": "헐… 반씩 넷이면 두 개네. 😤"
+},
+"3559": {
+"en": "math",
+"ko": "헐… 반씩 넷이면 두 개네. 😤"
+},
+"3560": {
+"en": "Put some kimchi in too.",
+"ko": "김치도 좀 넣어 줘."
+},
+"3561": {
+"en": "Egg and cheese, rice cakes, even ham!",
+"ko": "계란이랑 치즈 떡 햄까지! 🤩"
+},
+"3562": {
+"en": "Kick: chaos escalates",
+"ko": "계란이랑 치즈 떡 햄까지! 🤩"
+},
+"3563": {
+"en": "This isn’t ramyeon anymore, it’s basically stew.",
+"ko": "이거 라면 아니고 거의 찌개야."
+},
+"3564": {
+"en": "Trash day panic"
+},
+"3565": {
+"en": "Yo, today's trash day!",
+"ko": "야 오늘 쓰레기 날이야!"
+},
+"3566": {
+"en": "쓰레기 날 = trash day",
+"ko": "야 오늘 쓰레기 날이야!"
+},
+"3567": {
+"en": "Whoa, what time is it?",
+"ko": "헐 지금 몇 시야?"
+},
+"3568": {
+"en": "몇 시 = what time",
+"ko": "헐 지금 몇 시야?"
+},
+"3569": {
+"en": "7:59! Truck's coming soon!",
+"ko": "7시 59분! 곧 온다!"
+},
+"3570": {
+"en": "까지 = until",
+"ko": "7시 59분! 곧 온다!"
+},
+"3571": {
+"en": "Wait! Where are my shoes!",
+"ko": "잠깐만! 신발 어디야!"
+},
+"3572": {
+"en": "신발 = shoes",
+"ko": "잠깐만! 신발 어디야!"
+},
+"3573": {
+"en": "I'm coming too!! Bag burst!! Everything spilled!!",
+"ko": "나도 갈게!! 봉투 터졌어!! 다 쏟아졌어!!"
+},
+"3574": {
+"en": "Hurry!! Truck's here!!",
+"ko": "빨리 와!! 차 온다!!"
+},
+"3575": {
+"en": "차 = car, truck",
+"ko": "빨리 와!! 차 온다!!"
+},
+"3576": {
+"en": "Panting… truck left… but there's more…",
+"ko": "헉헉… 차 갔어… 근데 또 있어…"
+},
+"3577": {
+"en": "갔다 = went, left",
+"ko": "헉헉… 차 갔어… 근데 또 있어…"
+},
+"3578": {
+"en": "Ah, guess we'll run again next week…",
+"ko": "아 다음 주도 또 뛰어야겠네… 😒"
+},
+"3579": {
+"en": "Bug panic"
+},
+"3580": {
+"en": "Whoa! It's a cockroach!",
+"ko": "헐! 바퀴벌레야!"
+},
+"3581": {
+"en": "벌레 = bug",
+"ko": "헐! 바퀴벌레야!"
+},
+"3582": {
+"en": "Where is it where?",
+"ko": "어디야 어디?"
+},
+"3583": {
+"en": "Under the fridge!",
+"ko": "냉장고 밑에!"
+},
+"3584": {
+"en": "밑 = under, below",
+"ko": "냉장고 밑에!"
+},
+"3585": {
+"en": "Wait, the slipper!",
+"ko": "잠깐만 슬리퍼!"
+},
+"3586": {
+"en": "휴지 = tissue, toilet paper",
+"ko": "잠깐만 슬리퍼!"
+},
+"3587": {
+"en": "Aaaah!! It's flying around!!",
+"ko": "아악!! 날아다녀!!"
+},
+"3588": {
+"en": "Everyone come out quick!",
+"ko": "다 나와 빨리!"
+},
+"3589": {
+"en": "빨리 = quickly, hurry",
+"ko": "다 나와 빨리!"
+},
+"3590": {
+"en": "(outside) Hey, who's gonna catch it?",
+"ko": "(밖에서) 야 누가 잡을래?"
+},
+"3591": {
+"en": "Let's do rock-paper-scissors.",
+"ko": "가위바위보 하자."
+},
+"3592": {
+"en": "Surprise deliveries"
+},
+"3593": {
+"en": "I left all the boxes by the door!",
+"ko": "문 앞에 상자 다 뒀어요!"
+},
+"3594": {
+"en": "택배 = parcel delivery",
+"ko": "문 앞에 상자 다 뒀어요!"
+},
+"3595": {
+"en": "Yeah, thanks!",
+"ko": "네, 감사합니다!"
+},
+"3596": {
+"en": "Sign here real quick, please.",
+"ko": "사인 여기 좀 해주세요."
+},
+"3597": {
+"en": "사인 = signature",
+"ko": "사인 여기 좀 해주세요."
+},
+"3598": {
+"en": "Wait… there are ten boxes?",
+"ko": "헐… 상자가 열 개예요?"
+},
+"3599": {
+"en": "Yeah. All of them are {name}’s.",
+"ko": "네. {name} 씨 거 전부예요."
+},
+"3600": {
+"en": "I only bought one, though!",
+"ko": "저 하나만 샀거든요! 😳"
+},
+"3601": {
+"en": "Son, I sent kimchi. Auntie's too!",
+"ko": "아들, 나 김치 보냈거든. 이모네 것도!"
+},
+"3602": {
+"en": "What? All ten boxes are kimchi?",
+"ko": "네? 상자 열 개 다 김치예요? 😱"
+},
+"3603": {
+"en": "Short reactions in a sudden-rain moment"
+},
+"3604": {
+"en": "Whoa, is it suddenly raining?",
+"ko": "헐, 갑자기 비야?"
+},
+"3605": {
+"en": "갑자기 = suddenly · 헐 = whoa",
+"ko": "헐, 갑자기 비야?"
+},
+"3606": {
+"en": "I've got one umbrella. Wanna share?",
+"ko": "나 우산 하나 있어. 같이 쓸래?"
+},
+"3607": {
+"en": "같이 쓸래? = want to share (it) with me?",
+"ko": "나 우산 하나 있어. 같이 쓸래?"
+},
+"3608": {
+"en": "Ah, it's fine. I'll just run!",
+"ko": "아 괜찮아. 뛰어갈게!"
+},
+"3609": {
+"en": "괜찮아 = it's fine / no thanks · 뛰어갈게 = I'll run (there)",
+"ko": "아 괜찮아. 뛰어갈게!"
+},
+"3610": {
+"en": "Really? It's pouring though.",
+"ko": "진짜? 비 세게 오는데. 😟"
+},
+"3611": {
+"en": "세게 오는데 = it's coming down hard, though",
+"ko": "진짜? 비 세게 오는데. 😟"
+},
+"3612": {
+"en": "It's okay, I'm pretty fast.",
+"ko": "괜찮아, 나 빠르거든. 😊"
+},
+"3613": {
+"en": "-거든 = because, you see (giving a reason)",
+"ko": "괜찮아, 나 빠르거든. 😊"
+},
+"3614": {
+"en": "Whoa, you've never seen a drama, huh. This is that scene.",
+"ko": "헐, 드라마 안 봤구나. 이 장면인데."
+},
+"3615": {
+"en": "Kick: in every K-drama, this is the umbrella-sharing scene",
+"ko": "헐, 드라마 안 봤구나. 이 장면인데."
+},
+"3616": {
+"en": "Huh? What scene?",
+"ko": "어? 무슨 장면?"
+},
+"3617": {
+"en": "무슨 = what (kind of) · 장면 = scene",
+"ko": "어? 무슨 장면?"
+},
+"3618": {
+"en": "Forget it… get in quick.",
+"ko": "됐어… 빨리 들어와."
+},
+"3619": {
+"en": "됐어 = forget it · 들어와 = come in (under it)",
+"ko": "됐어… 빨리 들어와."
+},
+"3620": {
+"en": "Running into the idol trainee in disguise"
+},
+"3621": {
+"en": "This one's good.",
+"ko": "이거 맛있어."
+},
+"3622": {
+"en": "맛있다 = tasty",
+"ko": "이거 맛있어."
+},
+"3623": {
+"en": "Really? Thanks.",
+"ko": "진짜? 고마워."
+},
+"3624": {
+"en": "Huh that voice?",
+"ko": "어 그 목소리?"
+},
+"3625": {
+"en": "recognition",
+"ko": "어 그 목소리?"
+},
+"3626": {
+"en": "Shh it's a secret.",
+"ko": "쉿 비밀이야."
+},
+"3627": {
+"en": "쉿 = shh",
+"ko": "쉿 비밀이야."
+},
+"3628": {
+"en": "Whoa Taeo?",
+"ko": "헐 태오?"
+},
+"3629": {
+"en": "Snacks are a secret from the manager...",
+"ko": "과자 비밀이야 매니저한테..."
+},
+"3630": {
+"en": "Lol okay I'll buy one too.",
+"ko": "ㅋㅋ 알았어 나도 살게."
+},
+"3631": {
+"en": "살게 = I'll buy",
+"ko": "ㅋㅋ 알았어 나도 살게."
+},
+"3632": {
+"en": "Then let's eat together, partners in crime...",
+"ko": "그럼 같이 먹자 비밀 공범..."
+},
+"3633": {
+"en": "공범 = accomplice",
+"ko": "그럼 같이 먹자 비밀 공범..."
+},
+"3634": {
+"en": "A small touch"
+},
+"3635": {
+"en": "Wait a sec. Just stay still.",
+"ko": "잠깐만. 가만히 있어 봐."
+},
+"3636": {
+"en": "가만히 = still",
+"ko": "잠깐만. 가만히 있어 봐."
+},
+"3637": {
+"en": "Why? Something on me?",
+"ko": "왜? 뭐 묻었어?"
+},
+"3638": {
+"en": "뭐 = something",
+"ko": "왜? 뭐 묻었어?"
+},
+"3639": {
+"en": "There’s a leaf on your head.",
+"ko": "머리 위에 나뭇잎 있어."
+},
+"3640": {
+"en": "잎 = leaf",
+"ko": "머리 위에 나뭇잎 있어."
+},
+"3641": {
+"en": "Oh really? Thanks.",
+"ko": "아 진짜? 고마워."
+},
+"3642": {
+"en": "고마워 = thanks (casual)",
+"ko": "아 진짜? 고마워."
+},
+"3643": {
+"en": "…It was a lie. Just.",
+"ko": "…거짓말이야. 그냥."
+},
+"3644": {
+"en": "Whoa. Why’d you do that?",
+"ko": "헐. 왜 그랬어?"
+},
+"3645": {
+"en": "왜 = why",
+"ko": "헐. 왜 그랬어?"
+},
+"3646": {
+"en": "Just… wanted to touch it.",
+"ko": "그냥… 만지고 싶어서."
+},
+"3647": {
+"en": "…Wish you’d do that again.",
+"ko": "…또 그랬으면 좋겠어."
+},
+"3648": {
+"en": "Reaching for the same book"
+},
+"3649": {
+"en": "Oh? Sorry. You go first.",
+"ko": "어? 죄송합니다. 먼저 하세요."
+},
+"3650": {
+"en": "죄송합니다 = I'm sorry (polite)",
+"ko": "어? 죄송합니다. 먼저 하세요."
+},
+"3651": {
+"en": "It’s fine. You take it.",
+"ko": "괜찮아요. 그쪽이 가져가세요."
+},
+"3652": {
+"en": "먼저 = first",
+"ko": "괜찮아요. 그쪽이 가져가세요."
+},
+"3653": {
+"en": "No, you go first.",
+"ko": "아니에요, 먼저 하세요."
+},
+"3654": {
+"en": "그쪽 = you (polite)",
+"ko": "아니에요, 먼저 하세요."
+},
+"3655": {
+"en": "It's a reserved book. It's the last copy.",
+"ko": "예약된 책인데요. 마지막 한 권이에요."
+},
+"3656": {
+"en": "Whoa… so neither of us can get it?",
+"ko": "헐… 그럼 둘 다 안 돼요?"
+},
+"3657": {
+"en": "Then shall we try ordering it together?",
+"ko": "그럼 같이 주문해 볼까요?"
+},
+"3658": {
+"en": "Sure. Let's go pick it up together next week.",
+"ko": "좋아요. 다음 주에 같이 받으러 가요."
+},
+"3659": {
+"en": "Let’s read that book together. Half each.",
+"ko": "그 책은 같이 읽어요. 반씩요."
+},
+"3660": {
+"en": "Asking someone to ride together"
+},
+"3661": {
+"en": "Excuse me, did you come alone?",
+"ko": "저기요, 혼자 오셨나요? 🙂"
+},
+"3662": {
+"en": "Yes. My friend couldn’t come.",
+"ko": "네. 친구가 못 왔어요."
+},
+"3663": {
+"en": "친구 = friend",
+"ko": "네. 친구가 못 왔어요."
+},
+"3664": {
+"en": "I’m alone too. Want to ride together?",
+"ko": "저도 혼자예요. 같이 탈래요? 😊"
+},
+"3665": {
+"en": "타다 = ride",
+"ko": "저도 혼자예요. 같이 탈래요? 😊"
+},
+"3666": {
+"en": "Really? Sure.",
+"ko": "진짜요? 좋아요."
+},
+"3667": {
+"en": "좋아요 = good / I like it",
+"ko": "진짜요? 좋아요."
+},
+"3668": {
+"en": "Actually… I didn’t invite anyone on purpose.",
+"ko": "사실… 일부러 안 불렀어요."
+},
+"3669": {
+"en": "Whoa. Why?",
+"ko": "헐. 왜요?"
+},
+"3670": {
+"en": "I saw you in the line… from earlier.",
+"ko": "줄에서 봤어요… 아까부터."
+},
+"3671": {
+"en": "…Let’s ride the next one together too.",
+"ko": "…다음 것도 같이 타요."
+},
+"3672": {
+"en": "Sharing a bite"
+},
+"3673": {
+"en": "Yours good?",
+"ko": "너 거 맛있어?"
+},
+"3674": {
+"en": "네 거 = yours",
+"ko": "너 거 맛있어?"
+},
+"3675": {
+"en": "Yeah, really good.",
+"ko": "응, 진짜 맛있어."
+},
+"3676": {
+"en": "맛 = flavor",
+"ko": "응, 진짜 맛있어."
+},
+"3677": {
+"en": "Just one bite.",
+"ko": "한 입만 줘."
+},
+"3678": {
+"en": "Huh? Sure, go ahead.",
+"ko": "어? 응, 먹어."
+},
+"3679": {
+"en": "먹어 = eat (casual)",
+"ko": "어? 응, 먹어."
+},
+"3680": {
+"en": "Whoa… really good.",
+"ko": "헐… 진짜 맛있다."
+},
+"3681": {
+"en": "Whoa, my spoon…",
+"ko": "헐 내 숟가락…"
+},
+"3682": {
+"en": "숟가락 = spoon",
+"ko": "헐 내 숟가락…"
+},
+"3683": {
+"en": "I know… on purpose…",
+"ko": "알아… 일부러야…"
+},
+"3684": {
+"en": "Then me too yours…",
+"ko": "그럼 나도 네 거…"
+},
+"3685": {
+"en": "Stuck in an elevator"
+},
+"3686": {
+"en": "Huh? It suddenly stopped.",
+"ko": "어? 갑자기 멈췄어요."
+},
+"3687": {
+"en": "멈추다 = stop",
+"ko": "어? 갑자기 멈췄어요."
+},
+"3688": {
+"en": "Whoa… the lights went out too.",
+"ko": "헐… 불도 나갔어요."
+},
+"3689": {
+"en": "불 = light",
+"ko": "헐… 불도 나갔어요."
+},
+"3690": {
+"en": "It's okay. I'll try the button.",
+"ko": "괜찮아요. 버튼 눌러볼게요."
+},
+"3691": {
+"en": "버튼 = button",
+"ko": "괜찮아요. 버튼 눌러볼게요."
+},
+"3692": {
+"en": "(speaker) Okay~ it'll take an hour. It's hot.",
+"ko": "(스피커) 네~ 한 시간 걸려요. 더워요."
+},
+"3693": {
+"en": "An hour? I need the bathroom…",
+"ko": "한 시간이요? 저 화장실…"
+},
+"3694": {
+"en": "화장실 = restroom",
+"ko": "한 시간이요? 저 화장실…"
+},
+"3695": {
+"en": "Wait, my stomach too…",
+"ko": "잠깐만요 저도 배가…"
+},
+"3696": {
+"en": "배 = stomach",
+"ko": "잠깐만요 저도 배가…"
+},
+"3697": {
+"en": "Then let's talk. Time goes faster.",
+"ko": "그럼 얘기해요. 시간 빨리 가요."
+},
+"3698": {
+"en": "But my phone died too…",
+"ko": "근데 제 폰도 꺼졌어요…"
+},
+"3699": {
+"en": "He carries your bags"
+},
+"3700": {
+"en": "Ah, it's heavy…",
+"ko": "아 무거워…"
+},
+"3701": {
+"en": "무겁다 = heavy",
+"ko": "아 무거워…"
+},
+"3702": {
+"en": "Give it. I'll carry it.",
+"ko": "줘. 내가 들 게."
+},
+"3703": {
+"en": "들다 = carry",
+"ko": "줘. 내가 들 게."
+},
+"3704": {
+"en": "It's fine. I'm strong.",
+"ko": "괜찮아. 나 힘세."
+},
+"3705": {
+"en": "힘세다 = to be strong",
+"ko": "괜찮아. 나 힘세."
+},
+"3706": {
+"en": "Really? Still, give it.",
+"ko": "진짜? 그래도 줘."
+},
+"3707": {
+"en": "…Thanks.",
+"ko": "…고마워."
+},
+"3708": {
+"en": "But leave your hand free.",
+"ko": "대신 손은 비워 둬."
+},
+"3709": {
+"en": "비우다 = empty",
+"ko": "대신 손은 비워 둬."
+},
+"3710": {
+"en": "So I can hold it…",
+"ko": "잡게…"
+},
+"3711": {
+"en": "Leaning on a shoulder"
+},
+"3712": {
+"en": "Ah, I'm dying of sleepiness…",
+"ko": "아 졸려 죽겠다…"
+},
+"3713": {
+"en": "졸리다 = sleepy",
+"ko": "아 졸려 죽겠다…"
+},
+"3714": {
+"en": "Just sleep. It's fine.",
+"ko": "그냥 자도 돼. 괜찮아."
+},
+"3715": {
+"en": "괜찮아 = it's okay (casual)",
+"ko": "그냥 자도 돼. 괜찮아."
+},
+"3716": {
+"en": "Then can I borrow your shoulder a bit?",
+"ko": "그럼 어깨 좀 빌려도 돼?"
+},
+"3717": {
+"en": "기대다 = lean",
+"ko": "그럼 어깨 좀 빌려도 돼?"
+},
+"3718": {
+"en": "Yeah. Lean comfortably.",
+"ko": "응. 편히 기대."
+},
+"3719": {
+"en": "응 = yeah (casual)",
+"ko": "응. 편히 기대."
+},
+"3720": {
+"en": "…What the, I can totally hear your heartbeat.",
+"ko": "…뭐야, 심장 소리 완전 들린다."
+},
+"3721": {
+"en": "Really? Sounds pretty loud?",
+"ko": "진짜? 큰가 봐?"
+},
+"3722": {
+"en": "진짜? = really?",
+"ko": "진짜? 큰가 봐?"
+},
+"3723": {
+"en": "Yeah. It's racing.",
+"ko": "응. 막 뛰네. 😏"
+},
+"3724": {
+"en": "빠르다 = fast",
+"ko": "응. 막 뛰네. 😏"
+},
+"3725": {
+"en": "…I guess it's because of you.",
+"ko": "…너 때문인가 봐."
+},
+"3726": {
+"en": "Sharing an umbrella — her move"
+},
+"3727": {
+"en": "Oh I didn't bring an umbrella.",
+"ko": "아 우산 안 가져왔어요."
+},
+"3728": {
+"en": "Is it okay if we share?",
+"ko": "같이 써도 괜찮아요?"
+},
+"3729": {
+"en": "같이 = together",
+"ko": "같이 써도 괜찮아요?"
+},
+"3730": {
+"en": "Yes! But actually…",
+"ko": "네! 근데 사실…"
+},
+"3731": {
+"en": "근데 = but, by the way",
+"ko": "네! 근데 사실…"
+},
+"3732": {
+"en": "네 = yes",
+"ko": "진짜요?"
+},
+"3733": {
+"en": "It's in my bag, on purpose.",
+"ko": "가방에 우산 있는데 일부러요."
+},
+"3734": {
+"en": "Whoa… why?",
+"ko": "헐… 왜 그래요? 😮"
+},
+"3735": {
+"en": "왜요 = why? (polite)",
+"ko": "헐… 왜 그래요? 😮"
+},
+"3736": {
+"en": "Because this is better…",
+"ko": "이게 더 좋아서요…"
+},
+"3737": {
+"en": "Rain, don't stop.",
+"ko": "비 그치지 마요."
+},
+"3738": {
+"en": "Diet \"rules\""
+},
+"3739": {
+"en": "Oh I'm on a diet right now.",
+"ko": "아 나 지금 다이어트 중이야."
+},
+"3740": {
+"en": "다이어트 = diet",
+"ko": "아 나 지금 다이어트 중이야."
+},
+"3741": {
+"en": "Really? Then I'll just eat mine.",
+"ko": "진짜? 그럼 나 혼자 먹을게."
+},
+"3742": {
+"en": "나만 = only me",
+"ko": "진짜? 그럼 나 혼자 먹을게."
+},
+"3743": {
+"en": "Just gimme one bite.",
+"ko": "한 입만 줘 봐."
+},
+"3744": {
+"en": "Again? Whoa, you good?",
+"ko": "또? 헐 괜찮아?"
+},
+"3745": {
+"en": "또 = again",
+"ko": "또? 헐 괜찮아?"
+},
+"3746": {
+"en": "Oh this is just a taste test, seriously.",
+"ko": "아 이건 그냥 맛보기야 진짜."
+},
+"3747": {
+"en": "Whoa you ate the whole thing!",
+"ko": "헐 다 먹었네! 😱"
+},
+"3748": {
+"en": "Hey, three of those. One's mine.",
+"ko": "사장님 세 개요. 하나는 내 거."
+},
+"3749": {
+"en": "주문 = order",
+"ko": "사장님 세 개요. 하나는 내 거."
+},
+"3750": {
+"en": "What about the diet though?",
+"ko": "다이어트는 어쩌고?"
+},
+"3751": {
+"en": "Being asked for your number — and what 번호 can mean"
+},
+"3752": {
+"en": "Um… can you give me your number?",
+"ko": "저기… 번호 알려주실래요? ☺️"
+},
+"3753": {
+"en": "번호 = number (phone number, order number…)",
+"ko": "저기… 번호 알려주실래요? ☺️"
+},
+"3754": {
+"en": "Huh? Oh, sure!",
+"ko": "네? 아, 네!"
+},
+"3755": {
+"en": "네? = pardon? · 네! = yes!",
+"ko": "네? 아, 네!"
+},
+"3756": {
+"en": "For real? Thank you!",
+"ko": "진짜요? 감사합니다!"
+},
+"3757": {
+"en": "진짜요? = really? (polite)",
+"ko": "진짜요? 감사합니다!"
+},
+"3758": {
+"en": "It's 37.",
+"ko": "37번이요."
+},
+"3759": {
+"en": "Kick: he reads out his order number from the buzzer",
+"ko": "37번이요."
+},
+"3760": {
+"en": "Wait… that's the order number.",
+"ko": "헐… 그거 주문번호잖아요. 😤"
+},
+"3761": {
+"en": "-잖아요 = you know / come on (polite)",
+"ko": "헐… 그거 주문번호잖아요. 😤"
+},
+"3762": {
+"en": "Oh! You mean phone?",
+"ko": "아! 전화번호요?"
+},
+"3763": {
+"en": "전화번호 = phone number",
+"ko": "아! 전화번호요?"
+},
+"3764": {
+"en": "Yeah. Phone number.",
+"ko": "네. 전화번호요."
+},
+"3765": {
+"en": "echo = patient smile",
+"ko": "네. 전화번호요."
+},
+"3766": {
+"en": "010… oh, 37's ready!",
+"ko": "010… 아, 37번 나왔다!"
+},
+"3767": {
+"en": "잠깐만요 = one moment · 나왔다 = it's ready",
+"ko": "010… 아, 37번 나왔다!"
+},
+"3768": {
+"en": "A selfie with someone famous"
+},
+"3769": {
+"en": "Hey, wanna take a selfie?",
+"ko": "야 셀카 찍을래?"
+},
+"3770": {
+"en": "찍다 = to take (a photo)",
+"ko": "야 셀카 찍을래?"
+},
+"3771": {
+"en": "There are so many people, for real?",
+"ko": "사람 많은데 진짜?"
+},
+"3772": {
+"en": "많다 = to be many, a lot",
+"ko": "사람 많은데 진짜?"
+},
+"3773": {
+"en": "Just put on a mask and it's fine.",
+"ko": "마스크만 쓰면 돼."
+},
+"3774": {
+"en": "마스크 = mask",
+"ko": "마스크만 쓰면 돼."
+},
+"3775": {
+"en": "Whoa, isn't that Taeo over there?!",
+"ko": "헐 저기 태오 아냐?!"
+},
+"3776": {
+"en": "Shh! One, two…",
+"ko": "쉿! 하나 둘…"
+},
+"3777": {
+"en": "Taeo! One photo with us too!",
+"ko": "태오 오빠! 우리도 한 장만!"
+},
+"3778": {
+"en": "Three! Hurry and take it!",
+"ko": "셋! 빨리 찍어!"
+},
+"3779": {
+"en": "셋 = three (counting)",
+"ko": "셋! 빨리 찍어!"
+},
+"3780": {
+"en": "Whoa, there are strangers in our selfie",
+"ko": "헐 우리 셀카에 모르는 애들이네"
+},
+"3781": {
+"en": "Accidental matching outfits"
+},
+"3782": {
+"en": "Wait what, you wore that too",
+"ko": "어 뭐야 너도 그거 입었어"
+},
+"3783": {
+"en": "옷 = clothes",
+"ko": "어 뭐야 너도 그거 입었어"
+},
+"3784": {
+"en": "Whoa, seriously? You too?",
+"ko": "헐 진짜? 너도?"
+},
+"3785": {
+"en": "너도 = you too",
+"ko": "헐 진짜? 너도?"
+},
+"3786": {
+"en": "Totally the same, lol",
+"ko": "완전 똑같네 ㅋㅋ 😄"
+},
+"3787": {
+"en": "똑같다 = to be exactly the same",
+"ko": "완전 똑같네 ㅋㅋ 😄"
+},
+"3788": {
+"en": "No, these aren't couple tees",
+"ko": "아니야 커플티 아니야"
+},
+"3789": {
+"en": "Oh, couple look, so cute lol",
+"ko": "오 커플룩이네 귀엽다 ㅋㅋ"
+},
+"3790": {
+"en": "If you're a couple, I'll give you a discount~",
+"ko": "커플이시면 할인해 드려요~"
+},
+"3791": {
+"en": "Lol, they're giving a discount. Should we just take it? 😏",
+"ko": "ㅋㅋ 할인 해준대. 그냥 받을까? 😏"
+},
+"3792": {
+"en": "Then are we dating from today…?",
+"ko": "그럼 오늘부터 사귀는 거임…?"
+},
+"3793": {
+"en": "A contact-name prank"
+},
+"3794": {
+"en": "What, a call came and it says husband?",
+"ko": "뭐야, 전화 왔는데 남편?"
+},
+"3795": {
+"en": "남편 = husband",
+"ko": "뭐야, 전화 왔는데 남편?"
+},
+"3796": {
+"en": "Lol it's me, me.",
+"ko": "ㅋㅋ 나야 나."
+},
+"3797": {
+"en": "나야 = it's me",
+"ko": "ㅋㅋ 나야 나."
+},
+"3798": {
+"en": "Why'd you save it as husband?",
+"ko": "왜 남편으로 해놓은 거야?"
+},
+"3799": {
+"en": "I saved it ahead. Minjun saw it too.",
+"ko": "미리 저장해뒀지. 민준이도 봤어."
+},
+"3800": {
+"en": "Whoa what, you're married?",
+"ko": "헐 뭐야, 결혼한 거야?"
+},
+"3801": {
+"en": "No, seriously no!",
+"ko": "아니야, 진짜 아니야!"
+},
+"3802": {
+"en": "아니야 = no, it's not",
+"ko": "아니야, 진짜 아니야!"
+},
+"3803": {
+"en": "Not yet.",
+"ko": "아직이야."
+},
+"3804": {
+"en": "…You mean not yet?",
+"ko": "…아직이라고? 😳"
+},
+"3805": {
+"en": "Asking to share a table — and reading the signal"
+},
+"3806": {
+"en": "Excuse me, is this seat okay?",
+"ko": "저기요, 이 자리 괜찮아요?"
+},
+"3807": {
+"en": "자리 있어요? = is this seat taken? (lit. is there a seat?)",
+"ko": "저기요, 이 자리 괜찮아요?"
+},
+"3808": {
+"en": "Yeah, it’s free.",
+"ko": "네, 비어 있어요."
+},
+"3809": {
+"en": "없어요 = there isn't (anyone)",
+"ko": "네, 비어 있어요."
+},
+"3810": {
+"en": "Mind if I sit?",
+"ko": "앉아도 될까요?"
+},
+"3811": {
+"en": "-아도 돼요? = may I…?",
+"ko": "앉아도 될까요?"
+},
+"3812": {
+"en": "Sure, go ahead.",
+"ko": "네, 편하게 앉으세요."
+},
+"3813": {
+"en": "앉으세요 = please sit",
+"ko": "네, 편하게 앉으세요."
+},
+"3814": {
+"en": "Thanks. You here alone?",
+"ko": "감사합니다. 혼자 오셨어요?"
+},
+"3815": {
+"en": "Kick: he asks the obvious flirt question",
+"ko": "감사합니다. 혼자 오셨어요?"
+},
+"3816": {
+"en": "Oh, now there’s two of us though.",
+"ko": "어, 지금은 둘이잖아요. 😏"
+},
+"3817": {
+"en": "-는데요 = (soft) well, actually…",
+"ko": "어, 지금은 둘이잖아요. 😏"
+},
+"3818": {
+"en": "Oh… yeah. It’s two now.",
+"ko": "아… 맞아요. 둘이네요. 😳"
+},
+"3819": {
+"en": "echo = flustered",
+"ko": "아… 맞아요. 둘이네요. 😳"
+},
+"3820": {
+"en": "At least till the coffee’s done.",
+"ko": "커피 다 마실 때까진요."
+},
+"3821": {
+"en": "-ㄹ 때까지 = until — the flirt",
+"ko": "커피 다 마실 때까진요."
+},
+"3822": {
+"en": "Borrowing — the oldest excuse to talk"
+},
+"3823": {
+"en": "Excuse me, can I borrow a pen?",
+"ko": "저기요, 펜 하나 빌려도 돼요?"
+},
+"3824": {
+"en": "저기요 = excuse me (getting attention)",
+"ko": "저기요, 펜 하나 빌려도 돼요?"
+},
+"3825": {
+"en": "Yeah, here you go.",
+"ko": "네, 여기 있어요."
+},
+"3826": {
+"en": "여기요 = here you go",
+"ko": "네, 여기 있어요."
+},
+"3827": {
+"en": "Thanks. I’m done.",
+"ko": "감사합니다. 다 썼네요. 😊"
+},
+"3828": {
+"en": "다 썼어요 = I'm done using it",
+"ko": "감사합니다. 다 썼네요. 😊"
+},
+"3829": {
+"en": "Already done?",
+"ko": "벌써 다 쓰셨어요?"
+},
+"3830": {
+"en": "벌써 = already",
+"ko": "벌써 다 쓰셨어요?"
+},
+"3831": {
+"en": "Yeah, can I borrow it again?",
+"ko": "네, 또 빌리면 안 돼요?"
+},
+"3832": {
+"en": "Again? I just gave it to you.",
+"ko": "또요? 방금 드렸는데요. 😤"
+},
+"3833": {
+"en": "Kick: she only wants an excuse to talk",
+"ko": "또요? 방금 드렸는데요. 😤"
+},
+"3834": {
+"en": "Not the pen. Your name.",
+"ko": "펜이 아니라 이름이요."
+},
+"3835": {
+"en": "말고 = not (this), but…",
+"ko": "펜이 아니라 이름이요."
+},
+"3836": {
+"en": "Oh… {name}. Just keep the pen.",
+"ko": "아… {name}이에요. 펜은 그냥 쓰세요."
+},
+"3837": {
+"en": "가지세요 = keep it",
+"ko": "아… {name}이에요. 펜은 그냥 쓰세요."
+},
+"3838": {
+"en": "Approaching a street performer"
+},
+"3839": {
+"en": "Excuse me, you were really good just now.",
+"ko": "저기요, 방금 진짜 잘하시던데요. 😊"
+},
+"3840": {
+"en": "잘해요 = you're good at it",
+"ko": "저기요, 방금 진짜 잘하시던데요. 😊"
+},
+"3841": {
+"en": "Oh, thank you. Just enjoyed it.",
+"ko": "아, 감사합니다. 그냥 즐긴 거예요."
+},
+"3842": {
+"en": "들어 주셔서 = for listening",
+"ko": "아, 감사합니다. 그냥 즐긴 거예요."
+},
+"3843": {
+"en": "Could you sign this for me?",
+"ko": "사인 좀 해주실래요? 😊"
+},
+"3844": {
+"en": "Autograph? I'm not an idol lol",
+"ko": "사인이요? 저 아이돌 아니에요 ㅋㅋ"
+},
+"3845": {
+"en": "Kick: he's just a busker",
+"ko": "사인이요? 저 아이돌 아니에요 ㅋㅋ"
+},
+"3846": {
+"en": "Not yet. It'll get expensive later.",
+"ko": "아직이요. 나중에 비싸질 거예요."
+},
+"3847": {
+"en": "아직 = not yet · 비싸지다 = become expensive",
+"ko": "아직이요. 나중에 비싸질 거예요."
+},
+"3848": {
+"en": "Really? Haha your name?",
+"ko": "진짜요? ㅋㅋ 이름이요?"
+},
+"3849": {
+"en": "It's {name}. Please do “To. {name}”.",
+"ko": "{name}이에요. 「To. {name}」 해주세요."
+},
+"3850": {
+"en": "To. = Korean autograph convention",
+"ko": "{name}이에요. 「To. {name}」 해주세요."
+},
+"3851": {
+"en": "Yeah… I'm here next week too. Come again.",
+"ko": "네… 다음 주도 여기예요. 또 오세요."
+},
+"3852": {
+"en": "또 와요 = come again — the hook",
+"ko": "네… 다음 주도 여기예요. 또 오세요."
+},
+"3853": {
+"en": "Accepting a compliment"
+},
+"3854": {
+"en": "Ah, that's cute.",
+"ko": "아 그거 귀여워."
+},
+"3855": {
+"en": "귀여워요 = (it's) cute",
+"ko": "아 그거 귀여워."
+},
+"3856": {
+"en": "This? The bag charm?",
+"ko": "이거요? 가방 고리요?"
+},
+"3857": {
+"en": "고리 = keychain/charm",
+"ko": "이거요? 가방 고리요?"
+},
+"3858": {
+"en": "No... your smiling face.",
+"ko": "아니... 웃는 얼굴이요."
+},
+"3859": {
+"en": "Kick: the compliment is for him",
+"ko": "아니... 웃는 얼굴이요."
+},
+"3860": {
+"en": "Huh? Really?",
+"ko": "네? 진짜요?"
+},
+"3861": {
+"en": "Ah never mind! Need a bag?",
+"ko": "아 아니에요! 봉투 드릴까요?"
+},
+"3862": {
+"en": "quick cover",
+"ko": "아 아니에요! 봉투 드릴까요?"
+},
+"3863": {
+"en": "It's fine...",
+"ko": "괜찮아요..."
+},
+"3864": {
+"en": "Shall I write my number on the receipt...",
+"ko": "영수증에 번호 써 드릴까요..."
+},
+"3865": {
+"en": "영수증 = receipt",
+"ko": "영수증에 번호 써 드릴까요..."
+},
+"3866": {
+"en": "A sudden hand-hold"
+},
+"3867": {
+"en": "Hey, cold?",
+"ko": "야 추워?"
+},
+"3868": {
+"en": "추워? = are you cold?",
+"ko": "야 추워?"
+},
+"3869": {
+"en": "Yeah, a little.",
+"ko": "응 조금."
+},
+"3870": {
+"en": "조금 = a little",
+"ko": "응 조금."
+},
+"3871": {
+"en": "Give me your hand.",
+"ko": "손 이리 줘."
+},
+"3872": {
+"en": "줘 봐 = let me see",
+"ko": "손 이리 줘."
+},
+"3873": {
+"en": "My hand? Really?",
+"ko": "손? 진짜?"
+},
+"3874": {
+"en": "Whoa, it's really cold...",
+"ko": "헐 진짜 차갑다..."
+},
+"3875": {
+"en": "It's fine, you can let go.",
+"ko": "괜찮아 놔도 돼."
+},
+"3876": {
+"en": "놓다 = let go",
+"ko": "괜찮아 놔도 돼."
+},
+"3877": {
+"en": "No, until the bus comes...",
+"ko": "싫어 버스 올 때까지... 🙂"
+},
+"3878": {
+"en": "싫어 = no (I don't want to)",
+"ko": "싫어 버스 올 때까지... 🙂"
+},
+"3879": {
+"en": "I hope it comes late...",
+"ko": "늦게 왔으면 좋겠다..."
+},
+"3880": {
+"en": "The coffee-spill meet-cute, gone wrong"
+},
+"3881": {
+"en": "Ah, I'm sorry!",
+"ko": "아 죄송합니다!"
+},
+"3882": {
+"en": "It's okay, like a drama.",
+"ko": "괜찮아요 드라마 같네요. 😄"
+},
+"3883": {
+"en": "드라마 같다 = like a drama",
+"ko": "괜찮아요 드라마 같네요. 😄"
+},
+"3884": {
+"en": "Let me wipe it.",
+"ko": "제가 닦아 드릴게요."
+},
+"3885": {
+"en": "닦다 = wipe",
+"ko": "제가 닦아 드릴게요."
+},
+"3886": {
+"en": "Ah, wait a second...",
+"ko": "아 잠깐만요..."
+},
+"3887": {
+"en": "warning",
+"ko": "아 잠깐만요..."
+},
+"3888": {
+"en": "Whoa, spilled it again...",
+"ko": "헐 또 쏟았네요..."
+},
+"3889": {
+"en": "Here, some napkins!",
+"ko": "여기 휴지 있어요!"
+},
+"3890": {
+"en": "Lol, give me your number. Coffee's fine.",
+"ko": "ㅋㅋ 번호 주세요. 커피는 됐어요."
+},
+"3891": {
+"en": "What? I'll buy the coffee...",
+"ko": "네? 커피 사 드릴게요..."
+},
+"3892": {
+"en": "Saving a number — her way"
+},
+"3893": {
+"en": "Give me your phone a sec.",
+"ko": "폰 좀 줘 봐."
+},
+"3894": {
+"en": "폰 = phone",
+"ko": "폰 좀 줘 봐."
+},
+"3895": {
+"en": "Why give it?",
+"ko": "왜 줘?"
+},
+"3896": {
+"en": "I'll save my number.",
+"ko": "번호 저장해 줄게."
+},
+"3897": {
+"en": "저장 = save",
+"ko": "번호 저장해 줄게."
+},
+"3898": {
+"en": "What name did you put?",
+"ko": "이름 뭐로 했어?"
+},
+"3899": {
+"en": "뭐로 = as what",
+"ko": "이름 뭐로 했어?"
+},
+"3900": {
+"en": "As a heart...",
+"ko": "하트로..."
+},
+"3901": {
+"en": "Whoa really? It's a heart.",
+"ko": "헐 진짜? 하트야."
+},
+"3902": {
+"en": "진짜 = really",
+"ko": "헐 진짜? 하트야."
+},
+"3903": {
+"en": "Don't like it? Want me to change...",
+"ko": "싫어? 바꿔 줄까..."
+},
+"3904": {
+"en": "바꾸다 = change",
+"ko": "싫어? 바꿔 줄까..."
+},
+"3905": {
+"en": "No it's cute, I'll just keep it...",
+"ko": "아니 귀여워 그냥 둘게..."
+},
+"3906": {
+"en": "Late-night texting basics"
+},
+"3907": {
+"en": "You not sleeping?",
+"ko": "안 자?"
+},
+"3908": {
+"en": "안 자? = you up? (lit. not sleeping?) — the classic late-night text",
+"ko": "안 자?"
+},
+"3909": {
+"en": "Nope lol, what’s up?",
+"ko": "아니 ㅋㅋ 뭔데?"
+},
+"3910": {
+"en": "뭔데? = what is it? / what's up?",
+"ko": "아니 ㅋㅋ 뭔데?"
+},
+"3911": {
+"en": "Just bored.",
+"ko": "그냥 심심해서."
+},
+"3912": {
+"en": "심심해 = bored · -해서 = because",
+"ko": "그냥 심심해서."
+},
+"3913": {
+"en": "Bored? lol",
+"ko": "심심해? ㅋㅋ"
+},
+"3914": {
+"en": "repeating the word back = teasing",
+"ko": "심심해? ㅋㅋ"
+},
+"3915": {
+"en": "Ah, sent it by accident.",
+"ko": "아 실수로 보냈어."
+},
+"3916": {
+"en": "실수로 = by mistake",
+"ko": "아 실수로 보냈어."
+},
+"3917": {
+"en": "Oh… really?",
+"ko": "아… 진짜?"
+},
+"3918": {
+"en": "No lol, on purpose.",
+"ko": "아니 ㅋㅋ 일부러야."
+},
+"3919": {
+"en": "Kick: 일부러 = on purpose — she takes it back",
+"ko": "아니 ㅋㅋ 일부러야."
+},
+"3920": {
+"en": "lolol me too… let's save \"good night\" for tomorrow.",
+"ko": "ㅋㅋㅋ 나도… 잘 자는 내일 하자."
+},
+"3921": {
+"en": "잘 자 = good night",
+"ko": "ㅋㅋㅋ 나도… 잘 자는 내일 하자."
+},
+"3922": {
+"en": "Casual texting while getting to know someone"
+},
+"3923": {
+"en": "What're you up to now~",
+"ko": "지금 뭐 하고 있어~"
+},
+"3924": {
+"en": "뭐 해? = what are you up to?",
+"ko": "지금 뭐 하고 있어~"
+},
+"3925": {
+"en": "Just at home lol",
+"ko": "집에 있어 ㅋㅋ"
+},
+"3926": {
+"en": "그냥 = just",
+"ko": "집에 있어 ㅋㅋ"
+},
+"3927": {
+"en": "Send me a pic~",
+"ko": "사진 좀 보내줘~"
+},
+"3928": {
+"en": "-아/어 줘 = (please) do it for me",
+"ko": "사진 좀 보내줘~"
+},
+"3929": {
+"en": "Just a sec~",
+"ko": "잠시만~"
+},
+"3930": {
+"en": "잠깐만 = wait a sec",
+"ko": "잠시만~"
+},
+"3931": {
+"en": "🐱 [photo]",
+"ko": "🐱 [사진]"
+},
+"3932": {
+"en": "Kick: he sends his cat instead of himself",
+"ko": "🐱 [사진]"
+},
+"3933": {
+"en": "lolol what, just a cat?",
+"ko": "ㅋㅋㅋ 뭐야 고양이만?"
+},
+"3934": {
+"en": "뭐야 = what the… · -잖아 = come on, it's…",
+"ko": "ㅋㅋㅋ 뭐야 고양이만?"
+},
+"3935": {
+"en": "Cute though?",
+"ko": "귀여워?"
+},
+"3936": {
+"en": "귀여워 = cute",
+"ko": "귀여워?"
+},
+"3937": {
+"en": "Yeah... but what about your face?",
+"ko": "응... 근데 너 얼굴은?"
+},
+"3938": {
+"en": "근데 = but · 달라고 = (I said) give me",
+"ko": "응... 근데 너 얼굴은?"
+},
+"3939": {
+"en": "Saying \"I miss you\""
+},
+"3940": {
+"en": "What you doing?",
+"ko": "뭐 해?"
+},
+"3941": {
+"en": "뭐 해? = what are you doing?",
+"ko": "뭐 해?"
+},
+"3942": {
+"en": "Just lying down.",
+"ko": "그냥 누워."
+},
+"3943": {
+"en": "눕다 = lie down",
+"ko": "그냥 누워."
+},
+"3944": {
+"en": "Me too lol",
+"ko": "나도 ㅋㅋ"
+},
+"3945": {
+"en": "Lol why?",
+"ko": "ㅋㅋ 왜?"
+},
+"3946": {
+"en": "왜? = why?",
+"ko": "ㅋㅋ 왜?"
+},
+"3947": {
+"en": "Because I miss you...",
+"ko": "보고 싶어서..."
+},
+"3948": {
+"en": "보고 싶다 = miss",
+"ko": "보고 싶어서..."
+},
+"3949": {
+"en": "Yeah a lot...",
+"ko": "응 많이..."
+},
+"3950": {
+"en": "많이 = a lot",
+"ko": "응 많이..."
+},
+"3951": {
+"en": "Me too, let's meet tomorrow...",
+"ko": "나도 내일 보자..."
+},
+"3952": {
+"en": "일찍 = early",
+"ko": "나도 내일 보자..."
+},
+"3953": {
+"en": "Emoji accident in a flirty chat"
+},
+"3954": {
+"en": "Today was fun lol",
+"ko": "오늘 재밌었어 ㅋㅋ"
+},
+"3955": {
+"en": "재밌었어 = it was fun",
+"ko": "오늘 재밌었어 ㅋㅋ"
+},
+"3956": {
+"en": "Kick: too many emojis — chaos",
+"ko": "😊😊😊😊😊😊😊😊"
+},
+"3957": {
+"en": "Whoa lol how many?",
+"ko": "헐 ㅋㅋ 몇 개야?"
+},
+"3958": {
+"en": "몇 개 = how many",
+"ko": "헐 ㅋㅋ 몇 개야?"
+},
+"3959": {
+"en": "Sorry, finger slipped.",
+"ko": "미안 손 미끄러졌어."
+},
+"3960": {
+"en": "미끄러지다 = slip",
+"ko": "미안 손 미끄러졌어."
+},
+"3961": {
+"en": "😊😊😊 slipped again...",
+"ko": "😊😊😊 또 미끄러..."
+},
+"3962": {
+"en": "it happens again",
+"ko": "😊😊😊 또 미끄러..."
+},
+"3963": {
+"en": "Again? lolol",
+"ko": "또야? ㅋㅋㅋ"
+},
+"3964": {
+"en": "I think the phone likes you...",
+"ko": "폰이 좋아하나 봐..."
+},
+"3965": {
+"en": "-나 봐 = seems like",
+"ko": "폰이 좋아하나 봐..."
+},
+"3966": {
+"en": "Only the phone? lol",
+"ko": "폰만? ㅋㅋ"
+},
+"3967": {
+"en": "A late-night summons"
+},
+"3968": {
+"en": "Come out now.",
+"ko": "지금 나와."
+},
+"3969": {
+"en": "나와 = come out",
+"ko": "지금 나와."
+},
+"3970": {
+"en": "Now? Why?",
+"ko": "지금? 왜?"
+},
+"3971": {
+"en": "Just… I’m at your door.",
+"ko": "그냥… 집 앞이야."
+},
+"3972": {
+"en": "집 앞 = front of your house",
+"ko": "그냥… 집 앞이야."
+},
+"3973": {
+"en": "Missed you… so I came.",
+"ko": "보고 싶어서… 왔어."
+},
+"3974": {
+"en": "Wait. I’ll wash my hair and come.",
+"ko": "잠깐만. 머리 감고 갈게."
+},
+"3975": {
+"en": "머리 감다 = wash hair",
+"ko": "잠깐만. 머리 감고 갈게."
+},
+"3976": {
+"en": "Lol just come as is.",
+"ko": "ㅋㅋ 그대로 와."
+},
+"3977": {
+"en": "One minute!",
+"ko": "1분만!"
+},
+"3978": {
+"en": "Checking someone got home"
+},
+"3979": {
+"en": "You home yet?",
+"ko": "집에 도착했어?"
+},
+"3980": {
+"en": "도착하다 = arrive",
+"ko": "집에 도착했어?"
+},
+"3981": {
+"en": "Not yet. On the bus.",
+"ko": "아직. 버스 타고 있어."
+},
+"3982": {
+"en": "아직 = not yet, still",
+"ko": "아직. 버스 타고 있어."
+},
+"3983": {
+"en": "Where are you now?",
+"ko": "지금은 어디야?"
+},
+"3984": {
+"en": "Lol still on the bus.",
+"ko": "ㅋㅋ 아직 버스야."
+},
+"3985": {
+"en": "ㅋㅋ = lol (texting laugh)",
+"ko": "ㅋㅋ 아직 버스야."
+},
+"3986": {
+"en": "…Just missing you again.",
+"ko": "…그냥 보고 싶어서 또."
+},
+"3987": {
+"en": "We just saw each other 10 min ago.",
+"ko": "10분 전에 봤는데. 😏"
+},
+"3988": {
+"en": "-잖아 = you know (reminding)",
+"ko": "10분 전에 봤는데. 😏"
+},
+"3989": {
+"en": "10 minutes feels too long…",
+"ko": "10분이 너무 길어…"
+},
+"3990": {
+"en": "Me too. Good night.",
+"ko": "나도. 잘 자."
+},
+"3991": {
+"en": "A sweet text after a date"
+},
+"3992": {
+"en": "Got home okay?",
+"ko": "집에 잘 들어갔어?"
+},
+"3993": {
+"en": "잘 들어갔어? = did you get home okay?",
+"ko": "집에 잘 들어갔어?"
+},
+"3994": {
+"en": "Yeah, just got in.",
+"ko": "응 방금 도착."
+},
+"3995": {
+"en": "방금 = just now",
+"ko": "응 방금 도착."
+},
+"3996": {
+"en": "Thanks for today.",
+"ko": "오늘 고마워."
+},
+"3997": {
+"en": "고마웠어 = thanks for (earlier)",
+"ko": "오늘 고마워."
+},
+"3998": {
+"en": "Me too. It was really fun.",
+"ko": "나도. 진짜 재밌었어."
+},
+"3999": {
+"en": "재밌다 = to be fun",
+"ko": "나도. 진짜 재밌었어."
+},
+"4000": {
+"en": "And… you looked so pretty today…",
+"ko": "그리고… 오늘 너무 예뻤어…"
+},
+"4001": {
+"en": "…Really?",
+"ko": "…진짜?"
+},
+"4002": {
+"en": "Took you 2 minutes to reply lol",
+"ko": "답장 2분 걸렸네 ㅋㅋ 😏"
+},
+"4003": {
+"en": "teasing",
+"ko": "답장 2분 걸렸네 ㅋㅋ 😏"
+},
+"4004": {
+"en": "My heart was beating too hard…",
+"ko": "심장이 너무 뛰어서…"
+},
+"4005": {
+"en": "A \"mistaken\" heart"
+},
+"4006": {
+"en": "Wait, I sent a heart?",
+"ko": "하트 보냈지 😳"
+},
+"4007": {
+"en": "Yeah, to me?",
+"ko": "응 나한테?"
+},
+"4008": {
+"en": "나한테 = to me",
+"ko": "응 나한테?"
+},
+"4009": {
+"en": "Ah, it's a mistake lol",
+"ko": "아 실수야 ㅋㅋ"
+},
+"4010": {
+"en": "실수 = mistake",
+"ko": "아 실수야 ㅋㅋ"
+},
+"4011": {
+"en": "Oh, really?",
+"ko": "아 진짜?"
+},
+"4012": {
+"en": "그래? = is that so?",
+"ko": "아 진짜?"
+},
+"4013": {
+"en": "…Ah, you caught me. On purpose",
+"ko": "…아 들켰네. 일부러야"
+},
+"4014": {
+"en": "Whoa, no way",
+"ko": "헐 대박"
+},
+"4015": {
+"en": "헐 = whoa / OMG",
+"ko": "헐 대박"
+},
+"4016": {
+"en": "Sleep, I'll tell you tomorrow",
+"ko": "자 내일 말해"
+},
+"4017": {
+"en": "내일 = tomorrow",
+"ko": "자 내일 말해"
+},
+"4018": {
+"en": "Tell me now",
+"ko": "지금 말해 줘"
+},
+"4019": {
+"en": "Late-night hunger texts"
+},
+"4020": {
+"en": "I'm dying of hunger",
+"ko": "배고파 죽겠네 😒"
+},
+"4021": {
+"en": "배고프다 = to be hungry",
+"ko": "배고파 죽겠네 😒"
+},
+"4022": {
+"en": "Me too I'm hungry lol",
+"ko": "나도 배고파 ㅋㅋ"
+},
+"4023": {
+"en": "Wanna eat ramyeon?",
+"ko": "라면 먹을래?"
+},
+"4024": {
+"en": "At this hour?",
+"ko": "지금 이 시간에?"
+},
+"4025": {
+"en": "I'm at the convenience store near your place",
+"ko": "지금 너네 집 근처 편의점이야"
+},
+"4026": {
+"en": "Whoa what seriously??",
+"ko": "헐 뭐야 진짜??"
+},
+"4027": {
+"en": "Bought two cup ramyeon so come out",
+"ko": "컵라면 두 개 사 왔으니까 나와"
+},
+"4028": {
+"en": "I'm in pajamas what do I do...",
+"ko": "잠옷인데 어떡해..."
+},
+"4029": {
+"en": "Answering roll call"
+},
+"4030": {
+"en": "I'll take attendance. Maria?",
+"ko": "출석 부를게요. 마리아 씨?"
+},
+"4031": {
+"en": "출석 = attendance",
+"ko": "출석 부를게요. 마리아 씨?"
+},
+"4032": {
+"en": "Here!",
+"ko": "네!"
+},
+"4033": {
+"en": "네 = here / yes",
+"ko": "네!"
+},
+"4034": {
+"en": "{name}?",
+"ko": "{name} 씨?"
+},
+"4035": {
+"en": "name",
+"ko": "{name} 씨?"
+},
+"4036": {
+"en": "Over here!",
+"ko": "여기요!"
+},
+"4037": {
+"en": "여기요 = here (calling a waiter!)",
+"ko": "여기요!"
+},
+"4038": {
+"en": "Haha, is this a restaurant?",
+"ko": "ㅋㅋ 식당이에요?"
+},
+"4039": {
+"en": "Kick: restaurant word",
+"ko": "ㅋㅋ 식당이에요?"
+},
+"4040": {
+"en": "Oh… sorry. Yes!",
+"ko": "아… 죄송합니다. 네!"
+},
+"4041": {
+"en": "Good. For attendance it's \"네.\"",
+"ko": "좋아요. 출석은 「네」예요."
+},
+"4042": {
+"en": "Yes! Then \"여기요\" is for restaurants!",
+"ko": "네! 그럼 「여기요」는 식당에서!"
+},
+"4043": {
+"en": "learned",
+"ko": "네! 그럼 「여기요」는 식당에서!"
+},
+"4044": {
+"en": "An online presentation that goes wrong"
+},
+"4045": {
+"en": "{name}, please present.",
+"ko": "{name} 씨 발표해 주세요."
+},
+"4046": {
+"en": "발표 = presentation",
+"ko": "{name} 씨 발표해 주세요."
+},
+"4047": {
+"en": "Yes, hello.",
+"ko": "네 안녕하세요."
+},
+"4048": {
+"en": "start",
+"ko": "네 안녕하세요."
+},
+"4049": {
+"en": "Can't hear the sound.",
+"ko": "소리 안 들려요."
+},
+"4050": {
+"en": "안 들려요 = can't hear",
+"ko": "소리 안 들려요."
+},
+"4051": {
+"en": "Can you hear? Meow...",
+"ko": "들려요? 야옹..."
+},
+"4052": {
+"en": "Kick: the cat — chaos",
+"ko": "들려요? 야옹..."
+},
+"4053": {
+"en": "Only the cat is audible.",
+"ko": "고양이만 들려요."
+},
+"4054": {
+"en": "-만 = only",
+"ko": "고양이만 들려요."
+},
+"4055": {
+"en": "Wait, the cat's on the keyboard...",
+"ko": "잠깐만요 키보드에 고양이가..."
+},
+"4056": {
+"en": "Screen went off too lol",
+"ko": "화면도 꺼졌어요 ㅋㅋ"
+},
+"4057": {
+"en": "꺼지다 = turn off",
+"ko": "화면도 꺼졌어요 ㅋㅋ"
+},
+"4058": {
+"en": "Sorry, the cat presented...",
+"ko": "죄송합니다 고양이가 발표했어요..."
+},
+"4059": {
+"en": "Homework excuses"
+},
+"4060": {
+"en": "Hand in your homework.",
+"ko": "숙제 내세요."
+},
+"4061": {
+"en": "숙제 = homework",
+"ko": "숙제 내세요."
+},
+"4062": {
+"en": "Uh… I left it at home.",
+"ko": "어… 집에 두고 왔어요."
+},
+"4063": {
+"en": "집 = home",
+"ko": "어… 집에 두고 왔어요."
+},
+"4064": {
+"en": "Yes, the cat ate it all.",
+"ko": "네, 고양이가 다 먹었어요."
+},
+"4065": {
+"en": "Kick: classic excuse",
+"ko": "네, 고양이가 다 먹었어요."
+},
+"4066": {
+"en": "Me too! The dog took it!",
+"ko": "저도요! 강아지가 물어 갔어요!"
+},
+"4067": {
+"en": "chaos: everyone",
+"ko": "저도요! 강아지가 물어 갔어요!"
+},
+"4068": {
+"en": "Mine, my little brother and older sister tore it!",
+"ko": "저는 동생이랑 언니가 찢었어요!"
+},
+"4069": {
+"en": "…Do you all live in a zoo?",
+"ko": "…다들 동물원 살아요?"
+},
+"4070": {
+"en": "zoo joke",
+"ko": "…다들 동물원 살아요?"
+},
+"4071": {
+"en": "Sorry. I’ll definitely hand it in tomorrow.",
+"ko": "죄송합니다. 내일 꼭 낼게요."
+},
+"4072": {
+"en": "Dictation test"
+},
+"4073": {
+"en": "Write \"dal\".",
+"ko": "「달」이라고 적어 보세요."
+},
+"4074": {
+"en": "달 = moon",
+"ko": "「달」이라고 적어 보세요."
+},
+"4075": {
+"en": "(scribble) …딸?",
+"ko": "(쓱) …딸요?"
+},
+"4076": {
+"en": "spelling",
+"ko": "(쓱) …딸요?"
+},
+"4077": {
+"en": "(whisper) Dal! It's dal!",
+"ko": "(속삭이며) 달! 달이에요!"
+},
+"4078": {
+"en": "help",
+"ko": "(속삭이며) 달! 달이에요!"
+},
+"4079": {
+"en": "Maria, shh! Everyone be quiet!",
+"ko": "마리아 씨 쉿! 다들 조용히!"
+},
+"4080": {
+"en": "I don't know either! I wrote 딸!",
+"ko": "저도 몰라요! 딸로 썼어요!"
+},
+"4081": {
+"en": "Really? We all got it wrong!",
+"ko": "진짜요? 다 같이 틀렸어요!"
+},
+"4082": {
+"en": "Yes, let's all do it again.",
+"ko": "네, 다 같이 다시 해요."
+},
+"4083": {
+"en": "Sorry. This time dal!",
+"ko": "죄송합니다. 이번엔 달!"
+},
+"4084": {
+"en": "Being late to class"
+},
+"4085": {
+"en": "Oh sorry! I'm way too late.",
+"ko": "아 죄송합니다! 너무 늦었어요."
+},
+"4086": {
+"en": "늦다 = to be late",
+"ko": "아 죄송합니다! 너무 늦었어요."
+},
+"4087": {
+"en": "Why are you so late?",
+"ko": "왜 이렇게 늦었어요?"
+},
+"4088": {
+"en": "The bus just wasn't coming for ages.",
+"ko": "버스가 한참동안 안 와서요."
+},
+"4089": {
+"en": "(opens door) Sorry! More behind me!",
+"ko": "(문 열며) 죄송합니다! 뒤에 더 있어요!"
+},
+"4090": {
+"en": "Yeah! I just got here too!",
+"ko": "네! 저도 지금 막 왔어요!"
+},
+"4091": {
+"en": "Huh? All the same bus?",
+"ko": "어? 다 같은 버스예요?"
+},
+"4092": {
+"en": "같은 = the same",
+"ko": "어? 다 같은 버스예요?"
+},
+"4093": {
+"en": "Yeah, we all got on at the same stop.",
+"ko": "네, 다 같은 정류장에서 탔어요."
+},
+"4094": {
+"en": "Haha, so the bus was the late one today.",
+"ko": "ㅋㅋ 그럼 오늘 버스가 늦었네요."
+},
+"4095": {
+"en": "Writing on the board"
+},
+"4096": {
+"en": "{name}, come out and write \"love\".",
+"ko": "{name} 씨, 나와서 사랑 써 봐요."
+},
+"4097": {
+"en": "써 보다 = to try writing",
+"ko": "{name} 씨, 나와서 사랑 써 봐요."
+},
+"4098": {
+"en": "Yes! I wrote \"person\".",
+"ko": "네! 사람 썼어요."
+},
+"4099": {
+"en": "Haha, not \"person\", it's \"love\".",
+"ko": "ㅋㅋ 사람 말고 사랑이에요."
+},
+"4100": {
+"en": "말고 = not ~ but",
+"ko": "ㅋㅋ 사람 말고 사랑이에요."
+},
+"4101": {
+"en": "Ah haha, they're similar so I don't really know.",
+"ko": "아 ㅋㅋ 비슷해서 잘 모르겠어요."
+},
+"4102": {
+"en": "비슷하다 = to be similar",
+"ko": "아 ㅋㅋ 비슷해서 잘 모르겠어요."
+},
+"4103": {
+"en": "Yes, but they're totally different.",
+"ko": "네, 근데 완전 달라요."
+},
+"4104": {
+"en": "다르다 = to be different",
+"ko": "네, 근데 완전 달라요."
+},
+"4105": {
+"en": "No people, no love, right?",
+"ko": "사람 없으면 사랑도 없죠. 🙂"
+},
+"4106": {
+"en": "Kick: wisdom",
+"ko": "사람 없으면 사랑도 없죠. 🙂"
+},
+"4107": {
+"en": "Oh… that line's pretty good.",
+"ko": "오… 그 말 괜찮은데요. 😮"
+},
+"4108": {
+"en": "멋있다 = to be cool",
+"ko": "오… 그 말 괜찮은데요. 😮"
+},
+"4109": {
+"en": "Thank you, it just came out.",
+"ko": "감사합니다, 그냥 나온 말이에요."
+},
+"4110": {
+"en": "Restaurant basics: 물은 셀프"
+},
+"4111": {
+"en": "Excuse me, water please.",
+"ko": "저기요 물 주세요."
+},
+"4112": {
+"en": "물 주세요 = water please",
+"ko": "저기요 물 주세요."
+},
+"4113": {
+"en": "Water is self-serve.",
+"ko": "물은 셀프예요."
+},
+"4114": {
+"en": "셀프 = self-service",
+"ko": "물은 셀프예요."
+},
+"4115": {
+"en": "Self-serve?",
+"ko": "셀프요?"
+},
+"4116": {
+"en": "Over there on the wall.",
+"ko": "저기 벽에 있어요."
+},
+"4117": {
+"en": "Kick: the sign",
+"ko": "저기 벽에 있어요."
+},
+"4118": {
+"en": "Ah I get it, thank you.",
+"ko": "아 알겠어요 감사합니다."
+},
+"4119": {
+"en": "read the sign",
+"ko": "아 알겠어요 감사합니다."
+},
+"4120": {
+"en": "Side dishes too.",
+"ko": "반찬도 셀프예요."
+},
+"4121": {
+"en": "Then rice too?",
+"ko": "그럼 밥도요?"
+},
+"4122": {
+"en": "follow-up",
+"ko": "그럼 밥도요?"
+},
+"4123": {
+"en": "I do the rice lol",
+"ko": "밥은 제가 해요 ㅋㅋ"
+},
+"4124": {
+"en": "Ordering at a kiosk"
+},
+"4125": {
+"en": "Choose a menu.",
+"ko": "메뉴 고르세요."
+},
+"4126": {
+"en": "고르다 = choose",
+"ko": "메뉴 고르세요."
+},
+"4127": {
+"en": "Bulgogi burger.",
+"ko": "불고기 버거요."
+},
+"4128": {
+"en": "이거 = this",
+"ko": "불고기 버거요."
+},
+"4129": {
+"en": "Make it a set?",
+"ko": "세트로 할까요?"
+},
+"4130": {
+"en": "세트 = combo",
+"ko": "세트로 할까요?"
+},
+"4131": {
+"en": "Yes yes yes...",
+"ko": "네 네 네..."
+},
+"4132": {
+"en": "he keeps tapping",
+"ko": "네 네 네..."
+},
+"4133": {
+"en": "6 burgers, pay now?",
+"ko": "버거 6개 결제할까요?"
+},
+"4134": {
+"en": "Kick: six burgers — chaos",
+"ko": "버거 6개 결제할까요?"
+},
+"4135": {
+"en": "Wait, excuse me!",
+"ko": "잠깐만요 저기요!"
+},
+"4136": {
+"en": "저기요 = excuse me",
+"ko": "잠깐만요 저기요!"
+},
+"4137": {
+"en": "I'll cancel it lol",
+"ko": "취소해 드릴게요 ㅋㅋ"
+},
+"4138": {
+"en": "취소 = cancel",
+"ko": "취소해 드릴게요 ㅋㅋ"
+},
+"4139": {
+"en": "Thank you, just one...",
+"ko": "감사합니다 하나만..."
+},
+"4140": {
+"en": "Finding the restroom"
+},
+"4141": {
+"en": "Excuse me, where’s the restroom?",
+"ko": "저기요, 화장실 어디예요?"
+},
+"4142": {
+"en": "Go that way.",
+"ko": "저쪽으로 가세요."
+},
+"4143": {
+"en": "저쪽 = that way",
+"ko": "저쪽으로 가세요."
+},
+"4144": {
+"en": "(that way) Excuse me, is the restroom this way?",
+"ko": "(저쪽) 저기요, 화장실 맞아요?"
+},
+"4145": {
+"en": "No, it’s the other side.",
+"ko": "아니요, 반대쪽이요."
+},
+"4146": {
+"en": "반대쪽 = the other side",
+"ko": "아니요, 반대쪽이요."
+},
+"4147": {
+"en": "(other side) Uh… the restroom?",
+"ko": "(반대쪽) 어… 화장실요?"
+},
+"4148": {
+"en": "Kick: chaos — going in circles",
+"ko": "(반대쪽) 어… 화장실요?"
+},
+"4149": {
+"en": "Oh, the restroom? It's right behind you.",
+"ko": "아, 화장실요? 바로 뒤에 있어요."
+},
+"4150": {
+"en": "Whoa, for real? The spot I first asked at?",
+"ko": "헐 진짜요? 처음 물어본 자리예요?"
+},
+"4151": {
+"en": "Yeah, right next to that staff member. Haha",
+"ko": "네, 저 직원분 옆이에요. ㅎㅎ"
+},
+"4152": {
+"en": "Insufficient balance on the bus"
+},
+"4153": {
+"en": "(beep) Insufficient balance.",
+"ko": "(삑) 잔액이 부족합니다."
+},
+"4154": {
+"en": "잔액 = balance",
+"ko": "(삑) 잔액이 부족합니다."
+},
+"4155": {
+"en": "Huh? One moment…",
+"ko": "어? 잠깐만요…"
+},
+"4156": {
+"en": "잠깐만요 = just a moment (polite)",
+"ko": "어? 잠깐만요…"
+},
+"4157": {
+"en": "Do you have cash?",
+"ko": "현금 있으세요?"
+},
+"4158": {
+"en": "현금 = cash",
+"ko": "현금 있으세요?"
+},
+"4159": {
+"en": "(from behind) Hurry up a bit!",
+"ko": "(뒤에서) 빨리 좀 해요!"
+},
+"4160": {
+"en": "Kick: line behind — chaos",
+"ko": "(뒤에서) 빨리 좀 해요!"
+},
+"4161": {
+"en": "Sorry! The card doesn't work…",
+"ko": "죄송합니다! 카드가 안 돼요…"
+},
+"4162": {
+"en": "I'll tap for you.",
+"ko": "제가 찍어 드릴게요."
+},
+"4163": {
+"en": "찍다 = tap",
+"ko": "제가 찍어 드릴게요."
+},
+"4164": {
+"en": "Thank you!",
+"ko": "감사합니다!"
+},
+"4165": {
+"en": "Buy me a coffee next time.",
+"ko": "다음에 커피 사 주세요."
+},
+"4166": {
+"en": "To go or for here"
+},
+"4167": {
+"en": "Eating here?",
+"ko": "여기서 드실래요? 🙂"
+},
+"4168": {
+"en": "드시고 가세요? = for here? (eating in)",
+"ko": "여기서 드실래요? 🙂"
+},
+"4169": {
+"en": "Huh? What?",
+"ko": "네? 뭐요?"
+},
+"4170": {
+"en": "To go? Or here?",
+"ko": "포장이요? 여기서요?"
+},
+"4171": {
+"en": "포장 = takeout",
+"ko": "포장이요? 여기서요?"
+},
+"4172": {
+"en": "To go? What’s that?",
+"ko": "포장이요? 그게 뭐예요?"
+},
+"4173": {
+"en": "뭐예요 = what is it?",
+"ko": "포장이요? 그게 뭐예요?"
+},
+"4174": {
+"en": "Taking it with you.",
+"ko": "가져가는 거요."
+},
+"4175": {
+"en": "가져가다 = to take away",
+"ko": "가져가는 거요."
+},
+"4176": {
+"en": "Oh! To go! Thanks.",
+"ko": "아! 포장이요! 감사합니다."
+},
+"4177": {
+"en": "포장이요 = to go, please (takeout)",
+"ko": "아! 포장이요! 감사합니다."
+},
+"4178": {
+"en": "Okay, one gimbap to go.",
+"ko": "네, 김밥 하나 포장이요."
+},
+"4179": {
+"en": "김밥 = gimbap (rice rolls)",
+"ko": "네, 김밥 하나 포장이요."
+},
+"4180": {
+"en": "Wait, here. I wanna eat it now.",
+"ko": "아니, 여기서요. 먹고 싶어요."
+},
+"4181": {
+"en": "Numbers at the market"
+},
+"4182": {
+"en": "How much is this one?",
+"ko": "이거는 얼마예요?"
+},
+"4183": {
+"en": "얼마예요? = how much is it?",
+"ko": "이거는 얼마예요?"
+},
+"4184": {
+"en": "Twelve thousand five hundred won!",
+"ko": "만이천오백원이요!"
+},
+"4185": {
+"en": "숫자 = numbers",
+"ko": "만이천오백원이요!"
+},
+"4186": {
+"en": "Ah, slowly please…",
+"ko": "아 천천히요…"
+},
+"4187": {
+"en": "천천히 = slowly",
+"ko": "아 천천히요…"
+},
+"4188": {
+"en": "Ten! Two thousand! Five hundred! Freebie!",
+"ko": "만! 이천! 오백! 서비스요!"
+},
+"4189": {
+"en": "Thanks, twelve thousand five hundred won?",
+"ko": "감사합니다, 만이천오백원요?"
+},
+"4190": {
+"en": "Kick: he got it",
+"ko": "감사합니다, 만이천오백원요?"
+},
+"4191": {
+"en": "Oh my, you're good! I'll give you this extra!",
+"ko": "어머나 잘한다! 이거 더 줄게요!"
+},
+"4192": {
+"en": "덤 = a free extra",
+"ko": "어머나 잘한다! 이거 더 줄게요!"
+},
+"4193": {
+"en": "I come here a lot too, can I get just one more?",
+"ko": "저도 단골인데 하나만 더 주세요~"
+},
+"4194": {
+"en": "Oh no, lots of freebies today haha",
+"ko": "어휴, 오늘은 서비스가 많네요 ㅎㅎ"
+},
+"4195": {
+"en": "Taxi basics"
+},
+"4196": {
+"en": "Where to, sir/ma'am?",
+"ko": "손님 어디 가세요?"
+},
+"4197": {
+"en": "어디 가세요? = where are you going?",
+"ko": "손님 어디 가세요?"
+},
+"4198": {
+"en": "To Myeongdong, please",
+"ko": "명동으로 가 주세요"
+},
+"4199": {
+"en": "-이요 = (place) please",
+"ko": "명동으로 가 주세요"
+},
+"4200": {
+"en": "Which part of Myeongdong?",
+"ko": "명동 어느 쪽이요?"
+}
+}

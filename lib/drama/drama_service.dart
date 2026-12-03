@@ -9,6 +9,7 @@ import '../data/account.dart';
 import '../services/content_sync.dart';
 import '../services/learner_prefs.dart';
 import '../services/script_sync.dart';
+import '../core/l10n.dart';
 
 /// 드라마 회화(R0~R4 · 주제별 JSON) 로더 — 일본어앱 dialogue_service 를 한국어 필드로 옮김(2026-11-03).
 /// 파일 `assets/data/dialogues/R<레벨>/<주제>/<편id>.json`, 구조는 `assets/data/dialogues/README.md`.
@@ -24,17 +25,19 @@ class DramaTurn {
   final String speaker;
   final String ko;
   final String rd;
-  final String en;
-  final String note;
+  /// 원문(영어) 뜻·메모. 화면에는 [en]·[note](고른 화면 언어)를 쓴다.
+  final String enRaw, noteRaw;
+  String get en => gl(enRaw);
+  String get note => gl(noteRaw);
   final String? at;
   final bool bubble;
   final String? art;
   final List<DramaLemma> lemmas;
   /// 녹음 음성이 대사와 일부러 다르게 읽는 판(학습자 성별에 따른 누나/형 등) — 이 문장의 녹음도 「맞는 음성」으로 본다.
   final List<String> voiceAlt;
-  const DramaTurn({required this.num, required this.speaker, required this.ko, required this.rd, required this.en, required this.note, this.at, this.bubble = false, this.art, this.lemmas = const [], this.voiceAlt = const []});
+  const DramaTurn({required this.num, required this.speaker, required this.ko, required this.rd, required String en, required String note, this.at, this.bubble = false, this.art, this.lemmas = const [], this.voiceAlt = const []}) : enRaw = en, noteRaw = note;
   /// 본문만 바꾼 사본(생성 음성이 읽은 판). 영어 뜻·메모는 그대로.
-  DramaTurn withText({String? ko, String? rd}) => DramaTurn(num: num, speaker: speaker, ko: ko ?? this.ko, rd: rd ?? this.rd, en: en, note: note, at: at, bubble: bubble, art: art, lemmas: lemmas, voiceAlt: voiceAlt);
+  DramaTurn withText({String? ko, String? rd}) => DramaTurn(num: num, speaker: speaker, ko: ko ?? this.ko, rd: rd ?? this.rd, en: enRaw, note: noteRaw, at: at, bubble: bubble, art: art, lemmas: lemmas, voiceAlt: voiceAlt);
 
   /// 녹음 문장이 이 대사(또는 [voiceAlt])와 맞는가 — 대사가 바뀌어 옛 음성이 남은 턴은 false → 화면은 지금 대사, 소리는 기기 TTS
   /// (사용자 지시 2026-11-22 「음성이 없는건 TTS로」). 새 음성이 올라오면 문장이 맞아 그때부터 녹음이 먼저 나온다.

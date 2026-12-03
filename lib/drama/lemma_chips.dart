@@ -48,7 +48,7 @@ class LemmaChips extends StatelessWidget {
           for (final l in lemmas)
             _Chip(
               label: l.base,
-              gloss: found[l.base]?.glossEn,
+              gloss: gl(found[l.base]?.glossEn ?? ''),
               compact: compact,
               onTap: found[l.base] == null ? null : () => showWordSheet(context, found[l.base]!, l.rd),
             ),
@@ -88,7 +88,7 @@ void showWordSheet(BuildContext context, VocabEntry v, String rd) {
         ]),
         if (rd.isNotEmpty) Text(rd, style: const TextStyle(fontSize: 14, color: DramaColors.jade)),
         const SizedBox(height: 10),
-        if ((v.glossEn ?? '').isNotEmpty) Text(v.glossEn!, style: const TextStyle(fontSize: 16, color: DramaColors.body)),
+        if ((v.glossEn ?? '').isNotEmpty) Text(gl(v.glossEn!), style: const TextStyle(fontSize: 16, color: DramaColors.body)),
         const SizedBox(height: 10),
         Text(trf('빈도 {0}위', [v.rank]), style: const TextStyle(fontSize: 12, color: DramaColors.muted)),
       ]),

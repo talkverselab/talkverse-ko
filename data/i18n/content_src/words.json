@@ -1,0 +1,6758 @@
+[
+{
+"en": "to do (also forms verbs)",
+"ko": "하다"
+},
+{
+"en": "to be (copula)",
+"ko": "이다"
+},
+{
+"en": "I (casual)",
+"ko": "나"
+},
+{
+"en": "thing (casual)",
+"ko": "거"
+},
+{
+"en": "to exist; to have",
+"ko": "있다"
+},
+{
+"en": "to see; to try (doing)",
+"ko": "보다"
+},
+{
+"en": "to become",
+"ko": "되다"
+},
+{
+"en": "you",
+"ko": "너"
+},
+{
+"en": "not (short negation)",
+"ko": "안"
+},
+{
+"en": "yes / your / wow",
+"ko": "네"
+},
+{
+"en": "I (humble) / that over there",
+"ko": "저"
+},
+{
+"en": "to give; to do for (someone)",
+"ko": "주다"
+},
+{
+"en": "that / he/she",
+"ko": "그"
+},
+{
+"en": "thing / one",
+"ko": "것"
+},
+{
+"en": "honorific suffix (Mr/Madam)",
+"ko": "님"
+},
+{
+"en": "to not exist; to not have",
+"ko": "없다"
+},
+{
+"en": "be so",
+"ko": "그렇다"
+},
+{
+"en": "a little",
+"ko": "좀"
+},
+{
+"en": "we / our / my (group)",
+"ko": "우리"
+},
+{
+"en": "speech / word / horse",
+"ko": "말"
+},
+{
+"en": "Mr./Ms.",
+"ko": "씨"
+},
+{
+"en": "same; like",
+"ko": "같다"
+},
+{
+"en": "let's; okay",
+"ko": "자"
+},
+{
+"en": "way; can (do)",
+"ko": "수"
+},
+{
+"en": "day / work / one",
+"ko": "일"
+},
+{
+"en": "to not (do)",
+"ko": "않다"
+},
+{
+"en": "well",
+"ko": "잘"
+},
+{
+"en": "to stop doing; don't",
+"ko": "말다"
+},
+{
+"en": "one / a (counter prefix)",
+"ko": "한"
+},
+{
+"en": "good",
+"ko": "좋다"
+},
+{
+"en": "this thing",
+"ko": "이거"
+},
+{
+"en": "yes; example",
+"ko": "예"
+},
+{
+"en": "not / no",
+"ko": "아니"
+},
+{
+"en": "cannot (negation)",
+"ko": "못"
+},
+{
+"en": "yeah",
+"ko": "응"
+},
+{
+"en": "not know",
+"ko": "모르다"
+},
+{
+"en": "what (kind of)",
+"ko": "무슨"
+},
+{
+"en": "time / when",
+"ko": "때"
+},
+{
+"en": "but",
+"ko": "근데"
+},
+{
+"en": "then; of course",
+"ko": "그럼"
+},
+{
+"en": "just",
+"ko": "그냥"
+},
+{
+"en": "thought / think",
+"ko": "생각"
+},
+{
+"en": "want to",
+"ko": "싶다"
+},
+{
+"en": "time(s) / number",
+"ko": "번"
+},
+{
+"en": "that thing",
+"ko": "그거"
+},
+{
+"en": "be like this",
+"ko": "이렇다"
+},
+{
+"en": "child",
+"ko": "아이"
+},
+{
+"en": "talk, story",
+"ko": "얘기"
+},
+{
+"en": "to receive",
+"ko": "받다"
+},
+{
+"en": "to die",
+"ko": "죽다"
+},
+{
+"en": "to be right; to fit; to get hit",
+"ko": "맞다"
+},
+{
+"en": "to come out; happen",
+"ko": "나다"
+},
+{
+"en": "do so",
+"ko": "그러다"
+},
+{
+"en": "that kind of",
+"ko": "그런"
+},
+{
+"en": "today",
+"ko": "오늘"
+},
+{
+"en": "It's ok (all right)",
+"ko": "괜찮다"
+},
+{
+"en": "stand / from (contraction)",
+"ko": "서"
+},
+{
+"en": "house",
+"ko": "집"
+},
+{
+"en": "to lose; to fall; to carry",
+"ko": "지다"
+},
+{
+"en": "this",
+"ko": "이것"
+},
+{
+"en": "too, very",
+"ko": "너무"
+},
+{
+"en": "to come out",
+"ko": "나오다"
+},
+{
+"en": "big brother",
+"ko": "형"
+},
+{
+"en": "okay; so",
+"ko": "그래"
+},
+{
+"en": "to live",
+"ko": "살다"
+},
+{
+"en": "baby animal (rude)",
+"ko": "새끼"
+},
+{
+"en": "one",
+"ko": "하나"
+},
+{
+"en": "-ic / -al (suffix)",
+"ko": "적"
+},
+{
+"en": "to put; to let go",
+"ko": "놓다"
+},
+{
+"en": "give (humble)",
+"ko": "드리다"
+},
+{
+"en": "to hear, listen",
+"ko": "듣다"
+},
+{
+"en": "kid",
+"ko": "애"
+},
+{
+"en": "place; but",
+"ko": "데"
+},
+{
+"en": "before / front",
+"ko": "전"
+},
+{
+"en": "minute; person (hon.)",
+"ko": "분"
+},
+{
+"en": "guy (rude)",
+"ko": "놈"
+},
+{
+"en": "to use; to write; bitter",
+"ko": "쓰다"
+},
+{
+"en": "go out",
+"ko": "나가다"
+},
+{
+"en": "to find; to look for",
+"ko": "찾다"
+},
+{
+"en": "you (formal)",
+"ko": "당신"
+},
+{
+"en": "year",
+"ko": "년"
+},
+{
+"en": "this kind of",
+"ko": "이런"
+},
+{
+"en": "have, take",
+"ko": "가지다"
+},
+{
+"en": "to be seen; to show",
+"ko": "보이다"
+},
+{
+"en": "a moment",
+"ko": "잠깐"
+},
+{
+"en": "to buy",
+"ko": "사다"
+},
+{
+"en": "papa",
+"ko": "아빠"
+},
+{
+"en": "ugh, oh dear",
+"ko": "아유"
+},
+{
+"en": "woman",
+"ko": "여자"
+},
+{
+"en": "sound",
+"ko": "소리"
+},
+{
+"en": "to enter",
+"ko": "들어가다"
+},
+{
+"en": "so, therefore",
+"ko": "그래서"
+},
+{
+"en": "way, how to (do)",
+"ko": "줄"
+},
+{
+"en": "oh dear",
+"ko": "아이고"
+},
+{
+"en": "because of",
+"ko": "때문"
+},
+{
+"en": "and",
+"ko": "그리고"
+},
+{
+"en": "over there",
+"ko": "저기"
+},
+{
+"en": "site; about to",
+"ko": "터"
+},
+{
+"en": "to catch, grab",
+"ko": "잡다"
+},
+{
+"en": "kill; amazing",
+"ko": "죽이다"
+},
+{
+"en": "truly; really",
+"ko": "참"
+},
+{
+"en": "yet, still",
+"ko": "아직"
+},
+{
+"en": "to pay; to put out",
+"ko": "내다"
+},
+{
+"en": "sorry (rough)",
+"ko": "미안"
+},
+{
+"en": "older brother (f.)",
+"ko": "오빠"
+},
+{
+"en": "many",
+"ko": "많다"
+},
+{
+"en": "to lift; to enter; to cost",
+"ko": "들다"
+},
+{
+"en": "so",
+"ko": "그러니까"
+},
+{
+"en": "to throw away",
+"ko": "버리다"
+},
+{
+"en": "two",
+"ko": "두"
+},
+{
+"en": "father (formal)",
+"ko": "아버지"
+},
+{
+"en": "middle / among",
+"ko": "중"
+},
+{
+"en": "before",
+"ko": "앞"
+},
+{
+"en": "hand",
+"ko": "손"
+},
+{
+"en": "versus; generation",
+"ko": "대"
+},
+{
+"en": "there",
+"ko": "거기"
+},
+{
+"en": "to make",
+"ko": "만들다"
+},
+{
+"en": "hmm",
+"ko": "음"
+},
+{
+"en": "tea",
+"ko": "차"
+},
+{
+"en": "odd",
+"ko": "이상"
+},
+{
+"en": "words (hon.)",
+"ko": "말씀"
+},
+{
+"en": "a telephone",
+"ko": "전화"
+},
+{
+"en": "thankful",
+"ko": "고맙다"
+},
+{
+"en": "hello; peace",
+"ko": "안녕"
+},
+{
+"en": "two (people/things)",
+"ko": "둘"
+},
+{
+"en": "love",
+"ko": "사랑"
+},
+{
+"en": "to hit; to play (instrument)",
+"ko": "치다"
+},
+{
+"en": "older sister (f.)",
+"ko": "언니"
+},
+{
+"en": "big",
+"ko": "크다"
+},
+{
+"en": "very",
+"ko": "아주"
+},
+{
+"en": "worry",
+"ko": "걱정"
+},
+{
+"en": "gratitude",
+"ko": "감사"
+},
+{
+"en": "to put; to leave",
+"ko": "두다"
+},
+{
+"en": "stop; that much",
+"ko": "그만"
+},
+{
+"en": "sun",
+"ko": "날"
+},
+{
+"en": "oneself",
+"ko": "자기"
+},
+{
+"en": "like",
+"ko": "좋아하다"
+},
+{
+"en": "by any chance",
+"ko": "혹시"
+},
+{
+"en": "to believe",
+"ko": "믿다"
+},
+{
+"en": "dislike",
+"ko": "싫다"
+},
+{
+"en": "to send",
+"ko": "보내다"
+},
+{
+"en": "surely",
+"ko": "꼭"
+},
+{
+"en": "female / open / and",
+"ko": "여"
+},
+{
+"en": "come in",
+"ko": "들어오다"
+},
+{
+"en": "dog",
+"ko": "개"
+},
+{
+"en": "man",
+"ko": "남자"
+},
+{
+"en": "what to do",
+"ko": "어떡하다"
+},
+{
+"en": "other, different",
+"ko": "다른"
+},
+{
+"en": "alone",
+"ko": "혼자"
+},
+{
+"en": "eye(s)",
+"ko": "눈"
+},
+{
+"en": "hurt",
+"ko": "아프다"
+},
+{
+"en": "to continue",
+"ko": "계속"
+},
+{
+"en": "arise",
+"ko": "생기다"
+},
+{
+"en": "to go crazy",
+"ko": "미치다"
+},
+{
+"en": "we (humble)",
+"ko": "저희"
+},
+{
+"en": "that time",
+"ko": "그때"
+},
+{
+"en": "necessary",
+"ko": "필요"
+},
+{
+"en": "do (verb stem)",
+"ko": "하"
+},
+{
+"en": "this time",
+"ko": "이번"
+},
+{
+"en": "any",
+"ko": "아무"
+},
+{
+"en": "just now; roughly",
+"ko": "막"
+},
+{
+"en": "first",
+"ko": "먼저"
+},
+{
+"en": "act like this",
+"ko": "이러다"
+},
+{
+"en": "still, even so",
+"ko": "그래도"
+},
+{
+"en": "how many",
+"ko": "몇"
+},
+{
+"en": "meal (casual)",
+"ko": "밥"
+},
+{
+"en": "hard, tiring",
+"ko": "힘들다"
+},
+{
+"en": "exactly",
+"ko": "딱"
+},
+{
+"en": "this kid",
+"ko": "얘"
+},
+{
+"en": "next",
+"ko": "다음"
+},
+{
+"en": "by chance; how come",
+"ko": "어쩌다"
+},
+{
+"en": "beginning",
+"ko": "처음"
+},
+{
+"en": "middle-aged man",
+"ko": "아저씨"
+},
+{
+"en": "Kim; seaweed; steam",
+"ko": "김"
+},
+{
+"en": "face (body part)",
+"ko": "얼굴"
+},
+{
+"en": "right away; exactly",
+"ko": "바로"
+},
+{
+"en": "degree, about",
+"ko": "정도"
+},
+{
+"en": "representative",
+"ko": "대표"
+},
+{
+"en": "person (counter)",
+"ko": "명"
+},
+{
+"en": "won (currency)",
+"ko": "원"
+},
+{
+"en": "what kind of",
+"ko": "어떤"
+},
+{
+"en": "have",
+"ko": "갖다"
+},
+{
+"en": "fact; actually",
+"ko": "사실"
+},
+{
+"en": "to call; to sing",
+"ko": "부르다"
+},
+{
+"en": "to ride; to burn",
+"ko": "타다"
+},
+{
+"en": "side, page",
+"ko": "쪽"
+},
+{
+"en": "senior (colleague)",
+"ko": "선배"
+},
+{
+"en": "contact",
+"ko": "연락"
+},
+{
+"en": "mistake",
+"ko": "잘못"
+},
+{
+"en": "you (pl.)",
+"ko": "너희"
+},
+{
+"en": "problem",
+"ko": "문제"
+},
+{
+"en": "to bury",
+"ko": "묻다"
+},
+{
+"en": "to do for (the sake of)",
+"ko": "위하다"
+},
+{
+"en": "as, according to",
+"ko": "대로"
+},
+{
+"en": "to start",
+"ko": "시작"
+},
+{
+"en": "chairman",
+"ko": "회장"
+},
+{
+"en": "end, finish",
+"ko": "끝나다"
+},
+{
+"en": "attend, go to",
+"ko": "다니다"
+},
+{
+"en": "sweet; to hang",
+"ko": "달다"
+},
+{
+"en": "to be (honorific)",
+"ko": "계시다"
+},
+{
+"en": "to request",
+"ko": "부탁"
+},
+{
+"en": "first of all",
+"ko": "일단"
+},
+{
+"en": "preparation",
+"ko": "준비"
+},
+{
+"en": "police",
+"ko": "경찰"
+},
+{
+"en": "child; offspring",
+"ko": "자식"
+},
+{
+"en": "delicious",
+"ko": "맛있다"
+},
+{
+"en": "to treat; about",
+"ko": "대하다"
+},
+{
+"en": "son",
+"ko": "아들"
+},
+{
+"en": "to drink",
+"ko": "마시다"
+},
+{
+"en": "suddenly",
+"ko": "갑자기"
+},
+{
+"en": "older sister (m.)",
+"ko": "누나"
+},
+{
+"en": "act; build",
+"ko": "짓"
+},
+{
+"en": "president of a company",
+"ko": "사장"
+},
+{
+"en": "to remain",
+"ko": "남"
+},
+{
+"en": "a little while ago",
+"ko": "아까"
+},
+{
+"en": "world",
+"ko": "세상"
+},
+{
+"en": "hospital",
+"ko": "병원"
+},
+{
+"en": "mother (formal)",
+"ko": "어머니"
+},
+{
+"en": "that kid",
+"ko": "걔"
+},
+{
+"en": "confirmation",
+"ko": "확인"
+},
+{
+"en": "no (casual)",
+"ko": "아니야"
+},
+{
+"en": "a room",
+"ko": "방"
+},
+{
+"en": "give / for the benefit of",
+"ko": "주"
+},
+{
+"en": "without",
+"ko": "없이"
+},
+{
+"en": "to protect, keep",
+"ko": "지키다"
+},
+{
+"en": "long",
+"ko": "길"
+},
+{
+"en": "seat",
+"ko": "자리"
+},
+{
+"en": "reason",
+"ko": "이유"
+},
+{
+"en": "to get up",
+"ko": "일어나다"
+},
+{
+"en": "human being",
+"ko": "인간"
+},
+{
+"en": "marriage (get married)",
+"ko": "결혼"
+},
+{
+"en": "company",
+"ko": "회사"
+},
+{
+"en": "no (polite)",
+"ko": "아니요"
+},
+{
+"en": "mind, spirit",
+"ko": "정신"
+},
+{
+"en": "professor",
+"ko": "교수"
+},
+{
+"en": "save (a life)",
+"ko": "살리다"
+},
+{
+"en": "to put on (shoes)",
+"ko": "신"
+},
+{
+"en": "Park; gourd",
+"ko": "박"
+},
+{
+"en": "tsk",
+"ko": "쯧"
+},
+{
+"en": "body",
+"ko": "몸"
+},
+{
+"en": "take (photo); stamp",
+"ko": "찍다"
+},
+{
+"en": "to deceive",
+"ko": "속"
+},
+{
+"en": "the end",
+"ko": "끝"
+},
+{
+"en": "pretty",
+"ko": "예쁘다"
+},
+{
+"en": "to go back",
+"ko": "돌아가다"
+},
+{
+"en": "scary",
+"ko": "무섭다"
+},
+{
+"en": "sheet (counter); chief",
+"ko": "장"
+},
+{
+"en": "team leader",
+"ko": "팀장"
+},
+{
+"en": "oh my",
+"ko": "어머"
+},
+{
+"en": "please",
+"ko": "제발"
+},
+{
+"en": "absolutely",
+"ko": "절대"
+},
+{
+"en": "every, all",
+"ko": "모든"
+},
+{
+"en": "only",
+"ko": "뿐"
+},
+{
+"en": "place",
+"ko": "곳"
+},
+{
+"en": "belly",
+"ko": "배"
+},
+{
+"en": "to stand",
+"ko": "서다"
+},
+{
+"en": "important",
+"ko": "중요"
+},
+{
+"en": "daughter (humble)",
+"ko": "딸"
+},
+{
+"en": "gate",
+"ko": "문"
+},
+{
+"en": "examination",
+"ko": "검사"
+},
+{
+"en": "to convey",
+"ko": "전하"
+},
+{
+"en": "detective",
+"ko": "형사"
+},
+{
+"en": "repeatedly",
+"ko": "자꾸"
+},
+{
+"en": "my / I (casual)",
+"ko": "내"
+},
+{
+"en": "head",
+"ko": "머리"
+},
+{
+"en": "situation",
+"ko": "상황"
+},
+{
+"en": "relationship",
+"ko": "사이"
+},
+{
+"en": "yesterday",
+"ko": "어제"
+},
+{
+"en": "mouth / enter / be (copula)",
+"ko": "입"
+},
+{
+"en": "back side",
+"ko": "뒤"
+},
+{
+"en": "take (time); be caught",
+"ko": "걸리다"
+},
+{
+"en": "originally",
+"ko": "원래"
+},
+{
+"en": "to differ",
+"ko": "다르다"
+},
+{
+"en": "night",
+"ko": "밤"
+},
+{
+"en": "completely",
+"ko": "완전"
+},
+{
+"en": "to get off",
+"ko": "내리다"
+},
+{
+"en": "during",
+"ko": "동안"
+},
+{
+"en": "take (a person)",
+"ko": "데리다"
+},
+{
+"en": "zero; spirit",
+"ko": "영"
+},
+{
+"en": "these days",
+"ko": "요즘"
+},
+{
+"en": "bad",
+"ko": "나쁘다"
+},
+{
+"en": "accident",
+"ko": "사고"
+},
+{
+"en": "last",
+"ko": "마지막"
+},
+{
+"en": "a dream",
+"ko": "꿈"
+},
+{
+"en": "the best, most",
+"ko": "제일"
+},
+{
+"en": "directly",
+"ko": "직접"
+},
+{
+"en": "photo",
+"ko": "사진"
+},
+{
+"en": "right now",
+"ko": "당장"
+},
+{
+"en": "to cry",
+"ko": "울다"
+},
+{
+"en": "to decide",
+"ko": "정"
+},
+{
+"en": "after",
+"ko": "후"
+},
+{
+"en": "then",
+"ko": "그러면"
+},
+{
+"en": "to rescue",
+"ko": "구하다"
+},
+{
+"en": "fire",
+"ko": "불"
+},
+{
+"en": "lawyer",
+"ko": "변호사"
+},
+{
+"en": "promise",
+"ko": "약속"
+},
+{
+"en": "come on",
+"ko": "에이"
+},
+{
+"en": "strong",
+"ko": "강"
+},
+{
+"en": "to fall",
+"ko": "떨어지다"
+},
+{
+"en": "family",
+"ko": "가족"
+},
+{
+"en": "sweet",
+"ko": "달"
+},
+{
+"en": "grandmother",
+"ko": "할머니"
+},
+{
+"en": "thing; case",
+"ko": "건"
+},
+{
+"en": "to help out",
+"ko": "돕다"
+},
+{
+"en": "to wear",
+"ko": "입다"
+},
+{
+"en": "substitute; on earth",
+"ko": "대체"
+},
+{
+"en": "really (casual)",
+"ko": "되게"
+},
+{
+"en": "clothes",
+"ko": "옷"
+},
+{
+"en": "to return",
+"ko": "돌아오다"
+},
+{
+"en": "to open",
+"ko": "열다"
+},
+{
+"en": "to play, hang out",
+"ko": "놀다"
+},
+{
+"en": "super (slang)",
+"ko": "엄청"
+},
+{
+"en": "life",
+"ko": "인생"
+},
+{
+"en": "take out",
+"ko": "빼다"
+},
+{
+"en": "feeling",
+"ko": "기분"
+},
+{
+"en": "caution",
+"ko": "조심"
+},
+{
+"en": "for a while",
+"ko": "잠시"
+},
+{
+"en": "hello (phone)",
+"ko": "여보세요"
+},
+{
+"en": "anger; fire",
+"ko": "화"
+},
+{
+"en": "hardship, trouble",
+"ko": "고생"
+},
+{
+"en": "to laugh",
+"ko": "웃다"
+},
+{
+"en": "to fall into",
+"ko": "빠지다"
+},
+{
+"en": "number (counter)",
+"ko": "호"
+},
+{
+"en": "strength",
+"ko": "힘"
+},
+{
+"en": "already",
+"ko": "벌써"
+},
+{
+"en": "okay",
+"ko": "오케이"
+},
+{
+"en": "young",
+"ko": "어리다"
+},
+{
+"en": "one day",
+"ko": "하루"
+},
+{
+"en": "busy",
+"ko": "바쁘다"
+},
+{
+"en": "next to",
+"ko": "옆"
+},
+{
+"en": "prepare (a meal)",
+"ko": "차리다"
+},
+{
+"en": "hey (dialect)",
+"ko": "마"
+},
+{
+"en": "follow",
+"ko": "따르다"
+},
+{
+"en": "to put in",
+"ko": "넣다"
+},
+{
+"en": "you (rude)",
+"ko": "인마"
+},
+{
+"en": "nerve; attention",
+"ko": "신경"
+},
+{
+"en": "trillion; group",
+"ko": "조"
+},
+{
+"en": "easy",
+"ko": "쉽다"
+},
+{
+"en": "to get along; to spend time",
+"ko": "지내다"
+},
+{
+"en": "properly",
+"ko": "제대로"
+},
+{
+"en": "get hurt",
+"ko": "다치다"
+},
+{
+"en": "possible",
+"ko": "가능"
+},
+{
+"en": "to let know",
+"ko": "알리다"
+},
+{
+"en": "prize",
+"ko": "상"
+},
+{
+"en": "to become empty",
+"ko": "비"
+},
+{
+"en": "hundred; bag",
+"ko": "백"
+},
+{
+"en": "instead",
+"ko": "대신"
+},
+{
+"en": "sin",
+"ko": "죄"
+},
+{
+"en": "pretend",
+"ko": "척"
+},
+{
+"en": "effort, hard work",
+"ko": "수고"
+},
+{
+"en": "you (to a junior)",
+"ko": "자네"
+},
+{
+"en": "dangerous",
+"ko": "위험"
+},
+{
+"en": "medicine",
+"ko": "약"
+},
+{
+"en": "raise, post",
+"ko": "올리다"
+},
+{
+"en": "method",
+"ko": "방법"
+},
+{
+"en": "to untie; to solve",
+"ko": "풀다"
+},
+{
+"en": "to change",
+"ko": "바꾸다"
+},
+{
+"en": "Seoul",
+"ko": "서울"
+},
+{
+"en": "younger sibling",
+"ko": "동생"
+},
+{
+"en": "blood",
+"ko": "피"
+},
+{
+"en": "ceremony",
+"ko": "식"
+},
+{
+"en": "to move house",
+"ko": "이사"
+},
+{
+"en": "take care of",
+"ko": "챙기다"
+},
+{
+"en": "other",
+"ko": "딴"
+},
+{
+"en": "leave",
+"ko": "떠나다"
+},
+{
+"en": "thousand; cloth",
+"ko": "천"
+},
+{
+"en": "difficult",
+"ko": "어렵다"
+},
+{
+"en": "no way",
+"ko": "설마"
+},
+{
+"en": "eat (honorific)",
+"ko": "드시다"
+},
+{
+"en": "outside",
+"ko": "밖"
+},
+{
+"en": "happiness",
+"ko": "행복"
+},
+{
+"en": "culprit",
+"ko": "범인"
+},
+{
+"en": "Your Majesty",
+"ko": "마마"
+},
+{
+"en": "right away",
+"ko": "곧"
+},
+{
+"en": "glass, cup",
+"ko": "잔"
+},
+{
+"en": "half",
+"ko": "반"
+},
+{
+"en": "seat (counter)",
+"ko": "석"
+},
+{
+"en": "damn",
+"ko": "아이씨"
+},
+{
+"en": "greeting",
+"ko": "인사"
+},
+{
+"en": "writer",
+"ko": "작가"
+},
+{
+"en": "amount",
+"ko": "양"
+},
+{
+"en": "evidence",
+"ko": "증거"
+},
+{
+"en": "to knit",
+"ko": "뜨다"
+},
+{
+"en": "surgery",
+"ko": "수술"
+},
+{
+"en": "old",
+"ko": "오래"
+},
+{
+"en": "to forget",
+"ko": "잊다"
+},
+{
+"en": "to heal",
+"ko": "낫다"
+},
+{
+"en": "patient",
+"ko": "환자"
+},
+{
+"en": "every day",
+"ko": "맨날"
+},
+{
+"en": "lie",
+"ko": "거짓말"
+},
+{
+"en": "up",
+"ko": "위"
+},
+{
+"en": "as expected",
+"ko": "역시"
+},
+{
+"en": "husband",
+"ko": "남편"
+},
+{
+"en": "thick, strong",
+"ko": "진"
+},
+{
+"en": "touch; put",
+"ko": "대다"
+},
+{
+"en": "to put together",
+"ko": "정리"
+},
+{
+"en": "to be surprised",
+"ko": "놀라다"
+},
+{
+"en": "as much as",
+"ko": "만큼"
+},
+{
+"en": "to cut off; to hang up",
+"ko": "끊다"
+},
+{
+"en": "no matter how",
+"ko": "아무리"
+},
+{
+"en": "comfortable",
+"ko": "편하다"
+},
+{
+"en": "to stick",
+"ko": "붙다"
+},
+{
+"en": "the most",
+"ko": "가장"
+},
+{
+"en": "law",
+"ko": "법"
+},
+{
+"en": "understanding",
+"ko": "이해"
+},
+{
+"en": "to fight",
+"ko": "싸우다"
+},
+{
+"en": "find out; recognize",
+"ko": "알아보다"
+},
+{
+"en": "parents",
+"ko": "부모"
+},
+{
+"en": "to want",
+"ko": "원하다"
+},
+{
+"en": "age",
+"ko": "나이"
+},
+{
+"en": "oh",
+"ko": "어유"
+},
+{
+"en": "department head",
+"ko": "부장"
+},
+{
+"en": "everyone (polite)",
+"ko": "여러분"
+},
+{
+"en": "three",
+"ko": "셋"
+},
+{
+"en": "fortunate",
+"ko": "다행"
+},
+{
+"en": "oneself; confidence",
+"ko": "자신"
+},
+{
+"en": "to sell",
+"ko": "팔다"
+},
+{
+"en": "study",
+"ko": "공부"
+},
+{
+"en": "etc. / rank / back",
+"ko": "등"
+},
+{
+"en": "cheap; to wrap",
+"ko": "싸다"
+},
+{
+"en": "anyway",
+"ko": "어차피"
+},
+{
+"en": "on earth",
+"ko": "도대체"
+},
+{
+"en": "to block",
+"ko": "막다"
+},
+{
+"en": "investigation",
+"ko": "수사"
+},
+{
+"en": "each other",
+"ko": "서로"
+},
+{
+"en": "illness",
+"ko": "병"
+},
+{
+"en": "wind",
+"ko": "바람"
+},
+{
+"en": "to wish",
+"ko": "바라다"
+},
+{
+"en": "to disappear",
+"ko": "사라지다"
+},
+{
+"en": "to win",
+"ko": "이기다"
+},
+{
+"en": "hang; call",
+"ko": "걸다"
+},
+{
+"en": "condition (health)",
+"ko": "상태"
+},
+{
+"en": "student",
+"ko": "학생"
+},
+{
+"en": "foot",
+"ko": "발"
+},
+{
+"en": "hit",
+"ko": "때리다"
+},
+{
+"en": "to go up",
+"ko": "올라가다"
+},
+{
+"en": "moment",
+"ko": "순간"
+},
+{
+"en": "to endure, hold back",
+"ko": "참다"
+},
+{
+"en": "come to see",
+"ko": "찾아오다"
+},
+{
+"en": "soon",
+"ko": "금방"
+},
+{
+"en": "ma'am (middle-aged woman)",
+"ko": "아줌마"
+},
+{
+"en": "congratulations",
+"ko": "축하"
+},
+{
+"en": "to be audible",
+"ko": "들리다"
+},
+{
+"en": "to run",
+"ko": "뛰다"
+},
+{
+"en": "to move",
+"ko": "움직이다"
+},
+{
+"en": "fun",
+"ko": "재밌다"
+},
+{
+"en": "to feel",
+"ko": "느끼다"
+},
+{
+"en": "evening",
+"ko": "저녁"
+},
+{
+"en": "to exceed",
+"ko": "넘다"
+},
+{
+"en": "honey (spouse)",
+"ko": "여보"
+},
+{
+"en": "picture",
+"ko": "그림"
+},
+{
+"en": "section chief",
+"ko": "과장"
+},
+{
+"en": "grandfather",
+"ko": "할아버지"
+},
+{
+"en": "hundred million",
+"ko": "억"
+},
+{
+"en": "music",
+"ko": "음악"
+},
+{
+"en": "to answer",
+"ko": "대답"
+},
+{
+"en": "neighborhood",
+"ko": "동네"
+},
+{
+"en": "bird",
+"ko": "새"
+},
+{
+"en": "present",
+"ko": "선물"
+},
+{
+"en": "sleep",
+"ko": "잠"
+},
+{
+"en": "murder",
+"ko": "살인"
+},
+{
+"en": "be like that",
+"ko": "저렇다"
+},
+{
+"en": "with all one's might",
+"ko": "열심히"
+},
+{
+"en": "tiger; (fragment)",
+"ko": "범"
+},
+{
+"en": "just now",
+"ko": "방금"
+},
+{
+"en": "secret",
+"ko": "비밀"
+},
+{
+"en": "movie",
+"ko": "영화"
+},
+{
+"en": "stick; (fragment)",
+"ko": "봉"
+},
+{
+"en": "come back from",
+"ko": "다녀오다"
+},
+{
+"en": "Korea",
+"ko": "한국"
+},
+{
+"en": "eventually",
+"ko": "결국"
+},
+{
+"en": "doctor",
+"ko": "의사"
+},
+{
+"en": "rumor",
+"ko": "소문"
+},
+{
+"en": "article",
+"ko": "기사"
+},
+{
+"en": "long time",
+"ko": "오랜만"
+},
+{
+"en": "to turn",
+"ko": "돌다"
+},
+{
+"en": "chance",
+"ko": "기회"
+},
+{
+"en": "iron; season",
+"ko": "철"
+},
+{
+"en": "report (to police)",
+"ko": "신고"
+},
+{
+"en": "between; liver",
+"ko": "간"
+},
+{
+"en": "step aside",
+"ko": "비키다"
+},
+{
+"en": "serve, escort",
+"ko": "모시다"
+},
+{
+"en": "country",
+"ko": "나라"
+},
+{
+"en": "to shoot",
+"ko": "쏘다"
+},
+{
+"en": "smell",
+"ko": "냄새"
+},
+{
+"en": "to apologize",
+"ko": "사과"
+},
+{
+"en": "king",
+"ko": "왕"
+},
+{
+"en": "doctor's office (surgery)",
+"ko": "의원"
+},
+{
+"en": "decision",
+"ko": "결정"
+},
+{
+"en": "which",
+"ko": "어느"
+},
+{
+"en": "site",
+"ko": "현장"
+},
+{
+"en": "the same",
+"ko": "똑같다"
+},
+{
+"en": "phew",
+"ko": "어휴"
+},
+{
+"en": "lifetime",
+"ko": "평생"
+},
+{
+"en": "book",
+"ko": "책"
+},
+{
+"en": "gun",
+"ko": "총"
+},
+{
+"en": "luck",
+"ko": "복"
+},
+{
+"en": "uproar",
+"ko": "난리"
+},
+{
+"en": "to learn",
+"ko": "배우다"
+},
+{
+"en": "to draw",
+"ko": "그리다"
+},
+{
+"en": "east; building",
+"ko": "동"
+},
+{
+"en": "ask",
+"ko": "물어보다"
+},
+{
+"en": "side; episode",
+"ko": "편"
+},
+{
+"en": "for nothing",
+"ko": "괜히"
+},
+{
+"en": "month / moon",
+"ko": "월"
+},
+{
+"en": "break up",
+"ko": "헤어지다"
+},
+{
+"en": "current",
+"ko": "현"
+},
+{
+"en": "teacher (casual)",
+"ko": "쌤"
+},
+{
+"en": "to build; to make",
+"ko": "짓다"
+},
+{
+"en": "knife",
+"ko": "칼"
+},
+{
+"en": "prank",
+"ko": "장난"
+},
+{
+"en": "dating",
+"ko": "연애"
+},
+{
+"en": "mountain",
+"ko": "산"
+},
+{
+"en": "bridge",
+"ko": "다리"
+},
+{
+"en": "young lady",
+"ko": "아가씨"
+},
+{
+"en": "to raise",
+"ko": "키우다"
+},
+{
+"en": "victim",
+"ko": "피해자"
+},
+{
+"en": "director, coach",
+"ko": "감독"
+},
+{
+"en": "get caught",
+"ko": "잡히다"
+},
+{
+"en": "quietly",
+"ko": "조용히"
+},
+{
+"en": "well…",
+"ko": "글쎄"
+},
+{
+"en": "thread",
+"ko": "실"
+},
+{
+"en": "that side; you",
+"ko": "그쪽"
+},
+{
+"en": "to lose",
+"ko": "잃다"
+},
+{
+"en": "to crawl",
+"ko": "기다"
+},
+{
+"en": "point; dot",
+"ko": "점"
+},
+{
+"en": "father (honorific)",
+"ko": "아버님"
+},
+{
+"en": "appear",
+"ko": "나타나다"
+},
+{
+"en": "solution",
+"ko": "해결"
+},
+{
+"en": "not really",
+"ko": "별로"
+},
+{
+"en": "ghost",
+"ko": "귀신"
+},
+{
+"en": "to read",
+"ko": "읽다"
+},
+{
+"en": "uncle",
+"ko": "삼촌"
+},
+{
+"en": "wound",
+"ko": "상처"
+},
+{
+"en": "peel",
+"ko": "까다"
+},
+{
+"en": "player",
+"ko": "선수"
+},
+{
+"en": "to earn",
+"ko": "벌다"
+},
+{
+"en": "Your Highness",
+"ko": "저하"
+},
+{
+"en": "startled",
+"ko": "깜짝"
+},
+{
+"en": "neck",
+"ko": "목"
+},
+{
+"en": "figure",
+"ko": "모습"
+},
+{
+"en": "date, go out with",
+"ko": "사귀다"
+},
+{
+"en": "still, wait",
+"ko": "가만"
+},
+{
+"en": "handling",
+"ko": "처리"
+},
+{
+"en": "discovery",
+"ko": "발견"
+},
+{
+"en": "shape",
+"ko": "모양"
+},
+{
+"en": "song",
+"ko": "노래"
+},
+{
+"en": "staff member",
+"ko": "직원"
+},
+{
+"en": "tough, strong-willed",
+"ko": "드세다"
+},
+{
+"en": "hide",
+"ko": "숨기다"
+},
+{
+"en": "interest",
+"ko": "관심"
+},
+{
+"en": "you (poetic)",
+"ko": "그대"
+},
+{
+"en": "state, look",
+"ko": "꼴"
+},
+{
+"en": "almost (did)",
+"ko": "뻔"
+},
+{
+"en": "sky",
+"ko": "하늘"
+},
+{
+"en": "old days",
+"ko": "옛날"
+},
+{
+"en": "inconvenience",
+"ko": "불편"
+},
+{
+"en": "if",
+"ko": "만약"
+},
+{
+"en": "probably",
+"ko": "아무래도"
+},
+{
+"en": "flower",
+"ko": "꽃"
+},
+{
+"en": "urgent, in a hurry",
+"ko": "급하다"
+},
+{
+"en": "to match",
+"ko": "맞추다"
+},
+{
+"en": "to kick; cold; full",
+"ko": "차다"
+},
+{
+"en": "close (friends)",
+"ko": "친하다"
+},
+{
+"en": "second (time)",
+"ko": "초"
+},
+{
+"en": "relation; superior",
+"ko": "상관"
+},
+{
+"en": "clearly",
+"ko": "분명히"
+},
+{
+"en": "heart (casual)",
+"ko": "맘"
+},
+{
+"en": "call; currency",
+"ko": "통화"
+},
+{
+"en": "to pull out",
+"ko": "뽑다"
+},
+{
+"en": "hey",
+"ko": "어이"
+},
+{
+"en": "of course",
+"ko": "물론"
+},
+{
+"en": "to doubt",
+"ko": "의심"
+},
+{
+"en": "virtue",
+"ko": "덕"
+},
+{
+"en": "cold",
+"ko": "춥다"
+},
+{
+"en": "to arrive (mail)",
+"ko": "도착"
+},
+{
+"en": "kind; branch",
+"ko": "가지"
+},
+{
+"en": "result",
+"ko": "결과"
+},
+{
+"en": "beauty; US",
+"ko": "미"
+},
+{
+"en": "obtain",
+"ko": "얻다"
+},
+{
+"en": "thanks to",
+"ko": "덕분"
+},
+{
+"en": "to give up",
+"ko": "포기"
+},
+{
+"en": "naturally",
+"ko": "당연히"
+},
+{
+"en": "the best",
+"ko": "최고"
+},
+{
+"en": "bring",
+"ko": "가져오다"
+},
+{
+"en": "sir (historical)",
+"ko": "나리"
+},
+{
+"en": "honestly",
+"ko": "솔직히"
+},
+{
+"en": "that day",
+"ko": "그날"
+},
+{
+"en": "burst",
+"ko": "터지다"
+},
+{
+"en": "pay back",
+"ko": "갚다"
+},
+{
+"en": "small",
+"ko": "작다"
+},
+{
+"en": "chief",
+"ko": "실장"
+},
+{
+"en": "to resemble",
+"ko": "닮다"
+},
+{
+"en": "over here",
+"ko": "일로"
+},
+{
+"en": "acknowledgment",
+"ko": "인정"
+},
+{
+"en": "funny",
+"ko": "웃기다"
+},
+{
+"en": "thing, item",
+"ko": "물건"
+},
+{
+"en": "owner",
+"ko": "주인"
+},
+{
+"en": "not at all",
+"ko": "전혀"
+},
+{
+"en": "be born",
+"ko": "태어나다"
+},
+{
+"en": "to avoid",
+"ko": "피하다"
+},
+{
+"en": "far",
+"ko": "멀다"
+},
+{
+"en": "divorce",
+"ko": "이혼"
+},
+{
+"en": "to advance (something)",
+"ko": "진행"
+},
+{
+"en": "that guy",
+"ko": "그놈"
+},
+{
+"en": "fast",
+"ko": "빠르다"
+},
+{
+"en": "to wake up; to break",
+"ko": "깨다"
+},
+{
+"en": "sincerity",
+"ko": "진심"
+},
+{
+"en": "emotion",
+"ko": "감정"
+},
+{
+"en": "separately",
+"ko": "따로"
+},
+{
+"en": "strong; to count",
+"ko": "세다"
+},
+{
+"en": "information",
+"ko": "정보"
+},
+{
+"en": "to keep in custody",
+"ko": "맡다"
+},
+{
+"en": "finish",
+"ko": "끝내다"
+},
+{
+"en": "divide, share",
+"ko": "나누다"
+},
+{
+"en": "to get drunk; to take",
+"ko": "취하다"
+},
+{
+"en": "slowly",
+"ko": "천천히"
+},
+{
+"en": "misunderstanding",
+"ko": "오해"
+},
+{
+"en": "a few days",
+"ko": "며칠"
+},
+{
+"en": "ball; zero",
+"ko": "공"
+},
+{
+"en": "fool",
+"ko": "바보"
+},
+{
+"en": "attach",
+"ko": "붙이다"
+},
+{
+"en": "take away",
+"ko": "가져가다"
+},
+{
+"en": "change",
+"ko": "변하다"
+},
+{
+"en": "glad to see",
+"ko": "반갑다"
+},
+{
+"en": "subtitles",
+"ko": "자막"
+},
+{
+"en": "endure",
+"ko": "버티다"
+},
+{
+"en": "game",
+"ko": "게임"
+},
+{
+"en": "birthday",
+"ko": "생일"
+},
+{
+"en": "explanation",
+"ko": "설명"
+},
+{
+"en": "as is",
+"ko": "그대로"
+},
+{
+"en": "director",
+"ko": "원장"
+},
+{
+"en": "to increase",
+"ko": "늘"
+},
+{
+"en": "clean up",
+"ko": "치우다"
+},
+{
+"en": "as if",
+"ko": "듯"
+},
+{
+"en": "broadcast",
+"ko": "방송"
+},
+{
+"en": "pass through",
+"ko": "통하다"
+},
+{
+"en": "connection",
+"ko": "연결"
+},
+{
+"en": "see (humble)",
+"ko": "뵈다"
+},
+{
+"en": "this guy",
+"ko": "이놈"
+},
+{
+"en": "cute",
+"ko": "귀엽다"
+},
+{
+"en": "soup; nation",
+"ko": "국"
+},
+{
+"en": "land",
+"ko": "땅"
+},
+{
+"en": "be changed",
+"ko": "바뀌다"
+},
+{
+"en": "America",
+"ko": "미국"
+},
+{
+"en": "truly; calm down",
+"ko": "진정"
+},
+{
+"en": "always",
+"ko": "항상"
+},
+{
+"en": "ordinary",
+"ko": "보통"
+},
+{
+"en": "talk (chat)",
+"ko": "이야기"
+},
+{
+"en": "once",
+"ko": "한번"
+},
+{
+"en": "poop",
+"ko": "똥"
+},
+{
+"en": "do (casual)",
+"ko": "해"
+},
+{
+"en": "huh",
+"ko": "허"
+},
+{
+"en": "nobleman; gentleman",
+"ko": "양반"
+},
+{
+"en": "forgiveness",
+"ko": "용서"
+},
+{
+"en": "go out; get lost",
+"ko": "꺼지다"
+},
+{
+"en": "baby",
+"ko": "아기"
+},
+{
+"en": "relation",
+"ko": "관련"
+},
+{
+"en": "early",
+"ko": "일찍"
+},
+{
+"en": "floor",
+"ko": "층"
+},
+{
+"en": "record",
+"ko": "기록"
+},
+{
+"en": "almost",
+"ko": "거의"
+},
+{
+"en": "pass over",
+"ko": "넘기다"
+},
+{
+"en": "leave behind",
+"ko": "남기다"
+},
+{
+"en": "madam",
+"ko": "사모"
+},
+{
+"en": "assistant manager",
+"ko": "대리"
+},
+{
+"en": "heart (organ)",
+"ko": "심장"
+},
+{
+"en": "Joseon",
+"ko": "조선"
+},
+{
+"en": "unconditionally",
+"ko": "무조건"
+},
+{
+"en": "to stand up (something)",
+"ko": "세우다"
+},
+{
+"en": "cool",
+"ko": "멋있다"
+},
+{
+"en": "doctor (PhD)",
+"ko": "박사"
+},
+{
+"en": "regret",
+"ko": "후회"
+},
+{
+"en": "sorry",
+"ko": "죄송하다"
+},
+{
+"en": "to suit",
+"ko": "어울리다"
+},
+{
+"en": "often",
+"ko": "자주"
+},
+{
+"en": "university",
+"ko": "대학"
+},
+{
+"en": "I know, right",
+"ko": "그러게"
+},
+{
+"en": "store",
+"ko": "가게"
+},
+{
+"en": "go over",
+"ko": "넘어가다"
+},
+{
+"en": "tired",
+"ko": "피곤"
+},
+{
+"en": "pick",
+"ko": "따다"
+},
+{
+"en": "plan",
+"ko": "계획"
+},
+{
+"en": "board; round",
+"ko": "판"
+},
+{
+"en": "terrible",
+"ko": "심하다"
+},
+{
+"en": "curious",
+"ko": "궁금하다"
+},
+{
+"en": "meal",
+"ko": "식사"
+},
+{
+"en": "managing director",
+"ko": "상무"
+},
+{
+"en": "turn off",
+"ko": "끄다"
+},
+{
+"en": "to gather",
+"ko": "모"
+},
+{
+"en": "quite",
+"ko": "꽤"
+},
+{
+"en": "teach",
+"ko": "가르치다"
+},
+{
+"en": "social awareness",
+"ko": "눈치"
+},
+{
+"en": "meet (humble)",
+"ko": "뵙다"
+},
+{
+"en": "dirty",
+"ko": "더럽다"
+},
+{
+"en": "suicide",
+"ko": "자살"
+},
+{
+"en": "gold",
+"ko": "금"
+},
+{
+"en": "kind, good",
+"ko": "착하다"
+},
+{
+"en": "to give birth",
+"ko": "낳다"
+},
+{
+"en": "bucket; whole",
+"ko": "통"
+},
+{
+"en": "use",
+"ko": "이용"
+},
+{
+"en": "treatment",
+"ko": "치료"
+},
+{
+"en": "in advance",
+"ko": "미리"
+},
+{
+"en": "atmosphere",
+"ko": "분위기"
+},
+{
+"en": "departure",
+"ko": "출발"
+},
+{
+"en": "go down",
+"ko": "내려가다"
+},
+{
+"en": "still, quietly",
+"ko": "가만히"
+},
+{
+"en": "move",
+"ko": "옮기다"
+},
+{
+"en": "entrust",
+"ko": "맡기다"
+},
+{
+"en": "documents",
+"ko": "자료"
+},
+{
+"en": "noisy",
+"ko": "시끄럽다"
+},
+{
+"en": "come down",
+"ko": "내려오다"
+},
+{
+"en": "you can do it",
+"ko": "파이팅"
+},
+{
+"en": "going to work",
+"ko": "출근"
+},
+{
+"en": "to hide",
+"ko": "숨다"
+},
+{
+"en": "young master",
+"ko": "도련님"
+},
+{
+"en": "bottom",
+"ko": "밑"
+},
+{
+"en": "answer",
+"ko": "답"
+},
+{
+"en": "case",
+"ko": "경우"
+},
+{
+"en": "management",
+"ko": "관리"
+},
+{
+"en": "safety",
+"ko": "안전"
+},
+{
+"en": "toilet",
+"ko": "화장실"
+},
+{
+"en": "news",
+"ko": "소식"
+},
+{
+"en": "ugh",
+"ko": "아우"
+},
+{
+"en": "chest",
+"ko": "가슴"
+},
+{
+"en": "exercise, movement",
+"ko": "운동"
+},
+{
+"en": "come up",
+"ko": "올라오다"
+},
+{
+"en": "pure; order",
+"ko": "순"
+},
+{
+"en": "fraud",
+"ko": "사기"
+},
+{
+"en": "partner, opponent",
+"ko": "상대"
+},
+{
+"en": "vicinity",
+"ko": "근처"
+},
+{
+"en": "sea",
+"ko": "바"
+},
+{
+"en": "expectation",
+"ko": "기대"
+},
+{
+"en": "revenge",
+"ko": "복수"
+},
+{
+"en": "borrow",
+"ko": "빌리다"
+},
+{
+"en": "leaving work",
+"ko": "퇴근"
+},
+{
+"en": "feed",
+"ko": "먹이다"
+},
+{
+"en": "business",
+"ko": "사업"
+},
+{
+"en": "grand prince",
+"ko": "대군"
+},
+{
+"en": "success",
+"ko": "성공"
+},
+{
+"en": "search; die (rude)",
+"ko": "뒤지다"
+},
+{
+"en": "death",
+"ko": "사망"
+},
+{
+"en": "to wear (ring); to join in",
+"ko": "끼다"
+},
+{
+"en": "hungry",
+"ko": "배고프다"
+},
+{
+"en": "special",
+"ko": "특별"
+},
+{
+"en": "quit",
+"ko": "그만두다"
+},
+{
+"en": "driving",
+"ko": "운전"
+},
+{
+"en": "class president",
+"ko": "반장"
+},
+{
+"en": "meat",
+"ko": "고기"
+},
+{
+"en": "mother (honorific)",
+"ko": "어머님"
+},
+{
+"en": "run away",
+"ko": "도망가다"
+},
+{
+"en": "miss",
+"ko": "놓치다"
+},
+{
+"en": "pull",
+"ko": "끌다"
+},
+{
+"en": "voice",
+"ko": "목소리"
+},
+{
+"en": "individual",
+"ko": "개인"
+},
+{
+"en": "crown prince",
+"ko": "세자"
+},
+{
+"en": "to blow",
+"ko": "불다"
+},
+{
+"en": "adult",
+"ko": "어른"
+},
+{
+"en": "last time",
+"ko": "저번"
+},
+{
+"en": "gather",
+"ko": "모이다"
+},
+{
+"en": "cool, stylish",
+"ko": "멋지다"
+},
+{
+"en": "kind; bell",
+"ko": "종"
+},
+{
+"en": "erase",
+"ko": "지우다"
+},
+{
+"en": "food",
+"ko": "음식"
+},
+{
+"en": "customer",
+"ko": "고객"
+},
+{
+"en": "to let go",
+"ko": "떼다"
+},
+{
+"en": "take responsibility",
+"ko": "책임지다"
+},
+{
+"en": "what brings you",
+"ko": "웬일"
+},
+{
+"en": "straight",
+"ko": "똑바로"
+},
+{
+"en": "text message; letter",
+"ko": "문자"
+},
+{
+"en": "on purpose",
+"ko": "일부러"
+},
+{
+"en": "act; employ",
+"ko": "부리다"
+},
+{
+"en": "take (someone)",
+"ko": "데려가다"
+},
+{
+"en": "luggage",
+"ko": "짐"
+},
+{
+"en": "division head",
+"ko": "본부장"
+},
+{
+"en": "flee",
+"ko": "도망치다"
+},
+{
+"en": "fate",
+"ko": "운명"
+},
+{
+"en": "how dare",
+"ko": "감히"
+},
+{
+"en": "breath",
+"ko": "숨"
+},
+{
+"en": "future",
+"ko": "미래"
+},
+{
+"en": "expensive",
+"ko": "비싸다"
+},
+{
+"en": "location",
+"ko": "위치"
+},
+{
+"en": "dream",
+"ko": "꾸다"
+},
+{
+"en": "position",
+"ko": "입장"
+},
+{
+"en": "pass by",
+"ko": "지나가다"
+},
+{
+"en": "judge",
+"ko": "판사"
+},
+{
+"en": "aunt; ma'am (restaurant)",
+"ko": "이모"
+},
+{
+"en": "to take off",
+"ko": "벗다"
+},
+{
+"en": "such",
+"ko": "따위"
+},
+{
+"en": "responsibility",
+"ko": "책임"
+},
+{
+"en": "truth",
+"ko": "진실"
+},
+{
+"en": "bride; priest",
+"ko": "신부"
+},
+{
+"en": "secretary",
+"ko": "비서"
+},
+{
+"en": "rather",
+"ko": "차라리"
+},
+{
+"en": "much more",
+"ko": "훨씬"
+},
+{
+"en": "party; per",
+"ko": "당"
+},
+{
+"en": "time, round",
+"ko": "회"
+},
+{
+"en": "occasionally",
+"ko": "가끔"
+},
+{
+"en": "value, price",
+"ko": "값"
+},
+{
+"en": "practice",
+"ko": "연습"
+},
+{
+"en": "trial",
+"ko": "재판"
+},
+{
+"en": "collect",
+"ko": "모으다"
+},
+{
+"en": "bag",
+"ko": "가방"
+},
+{
+"en": "annoyance",
+"ko": "짜증"
+},
+{
+"en": "awesome",
+"ko": "대박"
+},
+{
+"en": "throw",
+"ko": "던지다"
+},
+{
+"en": "swear word",
+"ko": "욕"
+},
+{
+"en": "be wrong",
+"ko": "틀리다"
+},
+{
+"en": "ear",
+"ko": "귀"
+},
+{
+"en": "needlessly",
+"ko": "굳이"
+},
+{
+"en": "well, true",
+"ko": "하긴"
+},
+{
+"en": "prosecution",
+"ko": "검찰"
+},
+{
+"en": "ability",
+"ko": "능력"
+},
+{
+"en": "writing, text",
+"ko": "글"
+},
+{
+"en": "effort",
+"ko": "노력"
+},
+{
+"en": "afterwards",
+"ko": "이후"
+},
+{
+"en": "threat",
+"ko": "협박"
+},
+{
+"en": "salty",
+"ko": "짜다"
+},
+{
+"en": "town",
+"ko": "마을"
+},
+{
+"en": "daily life",
+"ko": "생활"
+},
+{
+"en": "facial expression",
+"ko": "표정"
+},
+{
+"en": "circumstances",
+"ko": "사정"
+},
+{
+"en": "to close",
+"ko": "닫다"
+},
+{
+"en": "go up",
+"ko": "오르다"
+},
+{
+"en": "be ruined",
+"ko": "망하다"
+},
+{
+"en": "leave alone",
+"ko": "놔두다"
+},
+{
+"en": "fix",
+"ko": "고치다"
+},
+{
+"en": "tension",
+"ko": "긴장"
+},
+{
+"en": "tears",
+"ko": "눈물"
+},
+{
+"en": "card",
+"ko": "카드"
+},
+{
+"en": "smoke",
+"ko": "피우다"
+},
+{
+"en": "five",
+"ko": "다섯"
+},
+{
+"en": "anxiety",
+"ko": "불안"
+},
+{
+"en": "goodbye (polite)",
+"ko": "안녕히"
+},
+{
+"en": "be blocked",
+"ko": "막히다"
+},
+{
+"en": "journey",
+"ko": "여행"
+},
+{
+"en": "new",
+"ko": "새롭다"
+},
+{
+"en": "finishing",
+"ko": "마무리"
+},
+{
+"en": "step forward",
+"ko": "나서다"
+},
+{
+"en": "newly",
+"ko": "새로"
+},
+{
+"en": "blue; office",
+"ko": "청"
+},
+{
+"en": "to dig",
+"ko": "파다"
+},
+{
+"en": "beautiful",
+"ko": "아름답다"
+},
+{
+"en": "minister (historical)",
+"ko": "대감"
+},
+{
+"en": "stop; dry",
+"ko": "말리다"
+},
+{
+"en": "deceive",
+"ko": "속이다"
+},
+{
+"en": "carelessly",
+"ko": "함부로"
+},
+{
+"en": "hot",
+"ko": "뜨겁다"
+},
+{
+"en": "wash",
+"ko": "씻다"
+},
+{
+"en": "lie down",
+"ko": "눕다"
+},
+{
+"en": "fight",
+"ko": "싸움"
+},
+{
+"en": "meanwhile",
+"ko": "그동안"
+},
+{
+"en": "bread",
+"ko": "빵"
+},
+{
+"en": "elder",
+"ko": "어르신"
+},
+{
+"en": "to try out",
+"ko": "시험"
+},
+{
+"en": "filming",
+"ko": "촬영"
+},
+{
+"en": "content",
+"ko": "내용"
+},
+{
+"en": "to push",
+"ko": "밀다"
+},
+{
+"en": "several",
+"ko": "여러"
+},
+{
+"en": "side",
+"ko": "곁"
+},
+{
+"en": "existence",
+"ko": "존재"
+},
+{
+"en": "wow",
+"ko": "우와"
+},
+{
+"en": "confession",
+"ko": "고백"
+},
+{
+"en": "dawn",
+"ko": "새벽"
+},
+{
+"en": "give a ride; burn",
+"ko": "태우다"
+},
+{
+"en": "ticket; table",
+"ko": "표"
+},
+{
+"en": "by oneself",
+"ko": "스스로"
+},
+{
+"en": "action",
+"ko": "행동"
+},
+{
+"en": "steal",
+"ko": "훔치다"
+},
+{
+"en": "police station",
+"ko": "경찰서"
+},
+{
+"en": "work",
+"ko": "작업"
+},
+{
+"en": "pain",
+"ko": "고통"
+},
+{
+"en": "house (honorific)",
+"ko": "댁"
+},
+{
+"en": "introduction",
+"ko": "소개"
+},
+{
+"en": "permission",
+"ko": "허락"
+},
+{
+"en": "citizens",
+"ko": "국민"
+},
+{
+"en": "barely",
+"ko": "겨우"
+},
+{
+"en": "ignoring",
+"ko": "무시"
+},
+{
+"en": "nose",
+"ko": "코"
+},
+{
+"en": "kite; year",
+"ko": "연"
+},
+{
+"en": "go to see",
+"ko": "찾아가다"
+},
+{
+"en": "altogether",
+"ko": "아예"
+},
+{
+"en": "far away",
+"ko": "멀리"
+},
+{
+"en": "to hug",
+"ko": "안다"
+},
+{
+"en": "man; in-house",
+"ko": "사내"
+},
+{
+"en": "surroundings",
+"ko": "주변"
+},
+{
+"en": "never",
+"ko": "절대로"
+},
+{
+"en": "where is",
+"ko": "어딨다"
+},
+{
+"en": "be used",
+"ko": "쓰이다"
+},
+{
+"en": "watch over",
+"ko": "지켜보다"
+},
+{
+"en": "candidate",
+"ko": "후보"
+},
+{
+"en": "Republic of Korea",
+"ko": "대한민국"
+},
+{
+"en": "sad",
+"ko": "슬프다"
+},
+{
+"en": "coffin; (name)",
+"ko": "관"
+},
+{
+"en": "guy",
+"ko": "녀석"
+},
+{
+"en": "princess",
+"ko": "공주"
+},
+{
+"en": "let in",
+"ko": "들이다"
+},
+{
+"en": "reverse",
+"ko": "반대"
+},
+{
+"en": "touch, mess with",
+"ko": "건드리다"
+},
+{
+"en": "trash",
+"ko": "쓰레기"
+},
+{
+"en": "ten",
+"ko": "십"
+},
+{
+"en": "palace",
+"ko": "궁"
+},
+{
+"en": "kiss",
+"ko": "키스"
+},
+{
+"en": "deep",
+"ko": "깊다"
+},
+{
+"en": "wife (someone's)",
+"ko": "부인"
+},
+{
+"en": "grasp",
+"ko": "파악"
+},
+{
+"en": "so very",
+"ko": "워낙"
+},
+{
+"en": "lunch",
+"ko": "점심"
+},
+{
+"en": "a waste",
+"ko": "아깝다"
+},
+{
+"en": "at that time",
+"ko": "당시"
+},
+{
+"en": "collapse",
+"ko": "쓰러지다"
+},
+{
+"en": "win",
+"ko": "승"
+},
+{
+"en": "tremble",
+"ko": "떨다"
+},
+{
+"en": "fill",
+"ko": "채우다"
+},
+{
+"en": "strategy",
+"ko": "작전"
+},
+{
+"en": "part",
+"ko": "부분"
+},
+{
+"en": "T-shirt; hint",
+"ko": "티"
+},
+{
+"en": "market; mayor",
+"ko": "시장"
+},
+{
+"en": "to write down; few",
+"ko": "적다"
+},
+{
+"en": "comrade",
+"ko": "동무"
+},
+{
+"en": "witness",
+"ko": "증인"
+},
+{
+"en": "be solved",
+"ko": "풀리다"
+},
+{
+"en": "work (art)",
+"ko": "작품"
+},
+{
+"en": "acting; smoke; delay",
+"ko": "연기"
+},
+{
+"en": "lack; tribe",
+"ko": "부족"
+},
+{
+"en": "bring (someone)",
+"ko": "데려오다"
+},
+{
+"en": "as one pleases",
+"ko": "마음대로"
+},
+{
+"en": "heavy",
+"ko": "무겁다"
+},
+{
+"en": "fried chicken",
+"ko": "치킨"
+},
+{
+"en": "personality",
+"ko": "성격"
+},
+{
+"en": "suspect",
+"ko": "용의자"
+},
+{
+"en": "to bounce; to stand out",
+"ko": "튀다"
+},
+{
+"en": "past",
+"ko": "과거"
+},
+{
+"en": "building",
+"ko": "건물"
+},
+{
+"en": "cold; filled",
+"ko": "찬"
+},
+{
+"en": "uh",
+"ko": "어어"
+},
+{
+"en": "fault",
+"ko": "탓"
+},
+{
+"en": "of all things",
+"ko": "하필"
+},
+{
+"en": "wife",
+"ko": "아내"
+},
+{
+"en": "slightly",
+"ko": "약간"
+},
+{
+"en": "hell",
+"ko": "지옥"
+},
+{
+"en": "fear",
+"ko": "겁"
+},
+{
+"en": "ta-da",
+"ko": "짠"
+},
+{
+"en": "at last",
+"ko": "드디어"
+},
+{
+"en": "missing",
+"ko": "실종"
+},
+{
+"en": "wish",
+"ko": "소원"
+},
+{
+"en": "close",
+"ko": "가깝다"
+},
+{
+"en": "autograph; sign",
+"ko": "사인"
+},
+{
+"en": "partner",
+"ko": "짝"
+},
+{
+"en": "step on",
+"ko": "밟다"
+},
+{
+"en": "pray, beg",
+"ko": "빌다"
+},
+{
+"en": "professional",
+"ko": "프로"
+},
+{
+"en": "judgment",
+"ko": "판단"
+},
+{
+"en": "accurate",
+"ko": "정확"
+},
+{
+"en": "enough",
+"ko": "충분히"
+},
+{
+"en": "perfect",
+"ko": "완벽"
+},
+{
+"en": "unreasonable; group",
+"ko": "무리"
+},
+{
+"en": "the people",
+"ko": "백성"
+},
+{
+"en": "classmate; motive",
+"ko": "동기"
+},
+{
+"en": "hurry",
+"ko": "서두르다"
+},
+{
+"en": "a drink",
+"ko": "한잔"
+},
+{
+"en": "famous",
+"ko": "유명"
+},
+{
+"en": "occurrence",
+"ko": "발생"
+},
+{
+"en": "safe; warrior",
+"ko": "무사"
+},
+{
+"en": "preparation; contrast",
+"ko": "대비"
+},
+{
+"en": "calculation",
+"ko": "계산"
+},
+{
+"en": "arrest",
+"ko": "체포"
+},
+{
+"en": "to boil, simmer",
+"ko": "삶"
+},
+{
+"en": "marriage",
+"ko": "혼인"
+},
+{
+"en": "normal; summit",
+"ko": "정상"
+},
+{
+"en": "secretly",
+"ko": "몰래"
+},
+{
+"en": "defendant",
+"ko": "피고인"
+},
+{
+"en": "war",
+"ko": "전쟁"
+},
+{
+"en": "extremely",
+"ko": "굉장히"
+},
+{
+"en": "movement",
+"ko": "이동"
+},
+{
+"en": "concentration",
+"ko": "집중"
+},
+{
+"en": "pay; hold (event)",
+"ko": "치르다"
+},
+{
+"en": "sightseeing",
+"ko": "구경"
+},
+{
+"en": "office",
+"ko": "사무실"
+},
+{
+"en": "grow old",
+"ko": "늙다"
+},
+{
+"en": "apply; straight",
+"ko": "바르다"
+},
+{
+"en": "yell",
+"ko": "지르다"
+},
+{
+"en": "fake",
+"ko": "가짜"
+},
+{
+"en": "weak",
+"ko": "약하다"
+},
+{
+"en": "fate, connection",
+"ko": "인연"
+},
+{
+"en": "protection",
+"ko": "보호"
+},
+{
+"en": "spill",
+"ko": "흘리다"
+},
+{
+"en": "to be proud of",
+"ko": "자랑"
+},
+{
+"en": "shut up",
+"ko": "닥치다"
+},
+{
+"en": "cigarette",
+"ko": "담배"
+},
+{
+"en": "wake up",
+"ko": "깨어나다"
+},
+{
+"en": "conversation",
+"ko": "대화"
+},
+{
+"en": "press",
+"ko": "누르다"
+},
+{
+"en": "cherish, save",
+"ko": "아끼다"
+},
+{
+"en": "series",
+"ko": "시리즈"
+},
+{
+"en": "act like that",
+"ko": "저러다"
+},
+{
+"en": "illegal",
+"ko": "불법"
+},
+{
+"en": "point to",
+"ko": "가리다"
+},
+{
+"en": "crime",
+"ko": "범죄"
+},
+{
+"en": "imagination",
+"ko": "상상"
+},
+{
+"en": "society",
+"ko": "사회"
+},
+{
+"en": "lonely",
+"ko": "외롭다"
+},
+{
+"en": "cleaning",
+"ko": "청소"
+},
+{
+"en": "monster",
+"ko": "괴물"
+},
+{
+"en": "consciousness; ceremony",
+"ko": "의식"
+},
+{
+"en": "close (eyes); wash (hair)",
+"ko": "감다"
+},
+{
+"en": "get rid of",
+"ko": "없애다"
+},
+{
+"en": "all day",
+"ko": "종일"
+},
+{
+"en": "in charge",
+"ko": "담당"
+},
+{
+"en": "academy",
+"ko": "학원"
+},
+{
+"en": "animal (counter)",
+"ko": "마리"
+},
+{
+"en": "a pity",
+"ko": "아쉽다"
+},
+{
+"en": "instruction",
+"ko": "지시"
+},
+{
+"en": "come to mind",
+"ko": "생각나다"
+},
+{
+"en": "argue",
+"ko": "따지다"
+},
+{
+"en": "letter",
+"ko": "편지"
+},
+{
+"en": "Japan",
+"ko": "일본"
+},
+{
+"en": "envious",
+"ko": "부럽다"
+},
+{
+"en": "body (corpse)",
+"ko": "시신"
+},
+{
+"en": "month (counter)",
+"ko": "개월"
+},
+{
+"en": "tree",
+"ko": "나무"
+},
+{
+"en": "qualification",
+"ko": "자격"
+},
+{
+"en": "debt",
+"ko": "빚"
+},
+{
+"en": "to use",
+"ko": "사용"
+},
+{
+"en": "doesn't matter",
+"ko": "상관없다"
+},
+{
+"en": "ah",
+"ko": "아아"
+},
+{
+"en": "bank",
+"ko": "은행"
+},
+{
+"en": "commit",
+"ko": "저지르다"
+},
+{
+"en": "right?",
+"ko": "그치"
+},
+{
+"en": "trouble",
+"ko": "곤란"
+},
+{
+"en": "glass; advantageous",
+"ko": "유리"
+},
+{
+"en": "that way",
+"ko": "저리"
+},
+{
+"en": "short",
+"ko": "짧다"
+},
+{
+"en": "call",
+"ko": "콜"
+},
+{
+"en": "remember",
+"ko": "기억나다"
+},
+{
+"en": "according to",
+"ko": "의하다"
+},
+{
+"en": "skill",
+"ko": "실력"
+},
+{
+"en": "precious",
+"ko": "귀하다"
+},
+{
+"en": "roughly",
+"ko": "대충"
+},
+{
+"en": "spicy",
+"ko": "맵다"
+},
+{
+"en": "origin",
+"ko": "출신"
+},
+{
+"en": "bare; very",
+"ko": "맨"
+},
+{
+"en": "kidnapping",
+"ko": "납치"
+},
+{
+"en": "find out",
+"ko": "알아내다"
+},
+{
+"en": "transaction",
+"ko": "거래"
+},
+{
+"en": "burden",
+"ko": "부담"
+},
+{
+"en": "maybe",
+"ko": "어쩌면"
+},
+{
+"en": "interesting",
+"ko": "재미있다"
+},
+{
+"en": "topic",
+"ko": "주제"
+},
+{
+"en": "to shake off",
+"ko": "털다"
+},
+{
+"en": "stab",
+"ko": "찌르다"
+},
+{
+"en": "delivery",
+"ko": "배달"
+},
+{
+"en": "street",
+"ko": "거리"
+},
+{
+"en": "understand",
+"ko": "알아듣다"
+},
+{
+"en": "afraid",
+"ko": "두렵다"
+},
+{
+"en": "turn on",
+"ko": "켜다"
+},
+{
+"en": "junior",
+"ko": "후배"
+},
+{
+"en": "shoes",
+"ko": "신발"
+},
+{
+"en": "for a long time",
+"ko": "한참"
+},
+{
+"en": "director; possession",
+"ko": "소장"
+},
+{
+"en": "older brother (old style)",
+"ko": "오라버니"
+},
+{
+"en": "weekend",
+"ko": "주말"
+},
+{
+"en": "also",
+"ko": "또한"
+},
+{
+"en": "development",
+"ko": "개발"
+},
+{
+"en": "suspicion",
+"ko": "혐의"
+},
+{
+"en": "experience",
+"ko": "겪다"
+},
+{
+"en": "wipe",
+"ko": "닦다"
+},
+{
+"en": "deputy manager",
+"ko": "차장"
+},
+{
+"en": "as much as possible",
+"ko": "최대한"
+},
+{
+"en": "vehicle",
+"ko": "차량"
+},
+{
+"en": "married couple",
+"ko": "부부"
+},
+{
+"en": "the rest",
+"ko": "나머지"
+},
+{
+"en": "work, duty",
+"ko": "업무"
+},
+{
+"en": "ah!",
+"ko": "악"
+},
+{
+"en": "close by",
+"ko": "가까이"
+},
+{
+"en": "oh (dialect)",
+"ko": "아따"
+},
+{
+"en": "party",
+"ko": "파티"
+},
+{
+"en": "bully",
+"ko": "괴롭히다"
+},
+{
+"en": "word; joint",
+"ko": "마디"
+},
+{
+"en": "itself",
+"ko": "자체"
+},
+{
+"en": "check",
+"ko": "체크"
+},
+{
+"en": "be short of",
+"ko": "모자라다"
+},
+{
+"en": "behave",
+"ko": "굴다"
+},
+{
+"en": "someday",
+"ko": "언젠가"
+},
+{
+"en": "be great",
+"ko": "잘나다"
+},
+{
+"en": "daytime",
+"ko": "낮"
+},
+{
+"en": "grade (school)",
+"ko": "학년"
+},
+{
+"en": "still",
+"ko": "여전히"
+},
+{
+"en": "light; (fragment)",
+"ko": "광"
+},
+{
+"en": "performance",
+"ko": "공연"
+},
+{
+"en": "bothersome",
+"ko": "귀찮다"
+},
+{
+"en": "pig",
+"ko": "돼지"
+},
+{
+"en": "this place",
+"ko": "이곳"
+},
+{
+"en": "general",
+"ko": "장군"
+},
+{
+"en": "request",
+"ko": "요청"
+},
+{
+"en": "proof",
+"ko": "증명"
+},
+{
+"en": "drop by",
+"ko": "들르다"
+},
+{
+"en": "only one",
+"ko": "유일"
+},
+{
+"en": "president",
+"ko": "대통령"
+},
+{
+"en": "look for",
+"ko": "찾아보다"
+},
+{
+"en": "nature",
+"ko": "자연"
+},
+{
+"en": "airplane",
+"ko": "비행기"
+},
+{
+"en": "hindrance",
+"ko": "방해"
+},
+{
+"en": "butler",
+"ko": "집사"
+},
+{
+"en": "especially",
+"ko": "특히"
+},
+{
+"en": "oh my god",
+"ko": "세상에"
+},
+{
+"en": "recently",
+"ko": "최근"
+},
+{
+"en": "boyfriend",
+"ko": "남친"
+},
+{
+"en": "corpse",
+"ko": "시체"
+},
+{
+"en": "director (museum)",
+"ko": "관장"
+},
+{
+"en": "song, tune",
+"ko": "곡"
+},
+{
+"en": "usually",
+"ko": "평소"
+},
+{
+"en": "failure",
+"ko": "실패"
+},
+{
+"en": "securing",
+"ko": "확보"
+},
+{
+"en": "attack",
+"ko": "공격"
+},
+{
+"en": "father",
+"ko": "아비"
+},
+{
+"en": "hot (weather)",
+"ko": "덥다"
+},
+{
+"en": "fly; blow away",
+"ko": "날리다"
+},
+{
+"en": "be photographed",
+"ko": "찍히다"
+},
+{
+"en": "lover",
+"ko": "애인"
+},
+{
+"en": "police officer",
+"ko": "순경"
+},
+{
+"en": "below",
+"ko": "아래"
+},
+{
+"en": "useless",
+"ko": "쓸데없다"
+},
+{
+"en": "gimbap",
+"ko": "김밥"
+},
+{
+"en": "public release",
+"ko": "공개"
+},
+{
+"en": "universe",
+"ko": "우주"
+},
+{
+"en": "illusion, mistake",
+"ko": "착각"
+},
+{
+"en": "happen",
+"ko": "벌어지다"
+},
+{
+"en": "damage",
+"ko": "피해"
+},
+{
+"en": "timing",
+"ko": "타이밍"
+},
+{
+"en": "embarrassing",
+"ko": "쪽팔리다"
+},
+{
+"en": "persimmon; feeling",
+"ko": "감"
+},
+{
+"en": "brain",
+"ko": "뇌"
+},
+{
+"en": "investment",
+"ko": "투자"
+},
+{
+"en": "temple",
+"ko": "절"
+},
+{
+"en": "reaction",
+"ko": "반응"
+},
+{
+"en": "ruin",
+"ko": "망치다"
+},
+{
+"en": "structure",
+"ko": "구조"
+},
+{
+"en": "rot",
+"ko": "썩다"
+},
+{
+"en": "girlfriend",
+"ko": "그녀"
+},
+{
+"en": "green onion; faction",
+"ko": "파"
+},
+{
+"en": "figure, person",
+"ko": "인물"
+},
+{
+"en": "application",
+"ko": "신청"
+},
+{
+"en": "waiting; atmosphere",
+"ko": "대기"
+},
+{
+"en": "shh",
+"ko": "쉿"
+},
+{
+"en": "cancellation",
+"ko": "취소"
+},
+{
+"en": "training",
+"ko": "훈련"
+},
+{
+"en": "stage",
+"ko": "무대"
+},
+{
+"en": "beer",
+"ko": "맥주"
+},
+{
+"en": "snap",
+"ko": "탁"
+},
+{
+"en": "planning",
+"ko": "기획"
+},
+{
+"en": "thief",
+"ko": "도둑"
+},
+{
+"en": "nation",
+"ko": "국가"
+},
+{
+"en": "afternoon",
+"ko": "오후"
+},
+{
+"en": "by the way",
+"ko": "그나저나"
+},
+{
+"en": "weirdo",
+"ko": "또라이"
+},
+{
+"en": "hey now",
+"ko": "어허"
+},
+{
+"en": "tournament",
+"ko": "대회"
+},
+{
+"en": "breath sound",
+"ko": "숨소리"
+},
+{
+"en": "see / look",
+"ko": "보"
+},
+{
+"en": "manipulation",
+"ko": "조작"
+},
+{
+"en": "enormous",
+"ko": "엄청나다"
+},
+{
+"en": "address",
+"ko": "주소"
+},
+{
+"en": "purpose",
+"ko": "목적"
+},
+{
+"en": "greed",
+"ko": "욕심"
+},
+{
+"en": "shy, ashamed",
+"ko": "부끄럽다"
+},
+{
+"en": "escape",
+"ko": "도망"
+},
+{
+"en": "presentation",
+"ko": "발표"
+},
+{
+"en": "lose",
+"ko": "잃어버리다"
+},
+{
+"en": "to refuse",
+"ko": "거절"
+},
+{
+"en": "accept",
+"ko": "받아들이다"
+},
+{
+"en": "last night",
+"ko": "어젯밤"
+},
+{
+"en": "factory",
+"ko": "공장"
+},
+{
+"en": "wedding",
+"ko": "결혼식"
+},
+{
+"en": "two days",
+"ko": "이틀"
+},
+{
+"en": "a week",
+"ko": "일주일"
+},
+{
+"en": "guardian",
+"ko": "보호자"
+},
+{
+"en": "get fired",
+"ko": "잘리다"
+},
+{
+"en": "equally",
+"ko": "똑같이"
+},
+{
+"en": "queen",
+"ko": "중전"
+},
+{
+"en": "to bite",
+"ko": "물다"
+},
+{
+"en": "citizen",
+"ko": "시민"
+},
+{
+"en": "stay",
+"ko": "묵다"
+},
+{
+"en": "chase",
+"ko": "쫓다"
+},
+{
+"en": "tracking",
+"ko": "추적"
+},
+{
+"en": "addition",
+"ko": "추가"
+},
+{
+"en": "warrant",
+"ko": "영장"
+},
+{
+"en": "shock",
+"ko": "충격"
+},
+{
+"en": "reservation",
+"ko": "예약"
+},
+{
+"en": "from the start",
+"ko": "애초"
+},
+{
+"en": "less",
+"ko": "덜"
+},
+{
+"en": "early; tell on",
+"ko": "이르다"
+},
+{
+"en": "to spoil; to be hurt",
+"ko": "상하다"
+},
+{
+"en": "main",
+"ko": "본"
+},
+{
+"en": "boil",
+"ko": "끓이다"
+},
+{
+"en": "weather",
+"ko": "날씨"
+},
+{
+"en": "work (duty)",
+"ko": "근무"
+},
+{
+"en": "to be due to",
+"ko": "인하다"
+},
+{
+"en": "salary",
+"ko": "월급"
+},
+{
+"en": "soju",
+"ko": "소주"
+},
+{
+"en": "fun, joyful",
+"ko": "즐겁다"
+},
+{
+"en": "to grow",
+"ko": "자라다"
+},
+{
+"en": "freedom",
+"ko": "자유"
+},
+{
+"en": "amazing",
+"ko": "대단하다"
+},
+{
+"en": "cooperation",
+"ko": "협조"
+},
+{
+"en": "search",
+"ko": "수색"
+},
+{
+"en": "to sprinkle",
+"ko": "뿌리다"
+},
+{
+"en": "rapidly",
+"ko": "점점"
+},
+{
+"en": "lay out",
+"ko": "깔다"
+},
+{
+"en": "assault",
+"ko": "폭행"
+},
+{
+"en": "prison",
+"ko": "감옥"
+},
+{
+"en": "big deal",
+"ko": "별거"
+},
+{
+"en": "drugs",
+"ko": "마약"
+},
+{
+"en": "disappointment",
+"ko": "실망"
+},
+{
+"en": "flutter",
+"ko": "설레다"
+},
+{
+"en": "to bloom",
+"ko": "피다"
+},
+{
+"en": "start (something)",
+"ko": "벌이다"
+},
+{
+"en": "or else",
+"ko": "아니면"
+},
+{
+"en": "upset",
+"ko": "속상하다"
+},
+{
+"en": "siblings",
+"ko": "형제"
+},
+{
+"en": "producer",
+"ko": "피디"
+},
+{
+"en": "tightly",
+"ko": "꽉"
+},
+{
+"en": "curse",
+"ko": "저주"
+},
+{
+"en": "to finish",
+"ko": "마치다"
+},
+{
+"en": "besides",
+"ko": "게다가"
+},
+{
+"en": "hope",
+"ko": "희망"
+},
+{
+"en": "dark",
+"ko": "어둡다"
+},
+{
+"en": "I mean, right",
+"ko": "그니까"
+},
+{
+"en": "statement",
+"ko": "진술"
+},
+{
+"en": "leader; colon",
+"ko": "대장"
+},
+{
+"en": "beggar",
+"ko": "거지"
+},
+{
+"en": "meal (counter); talent",
+"ko": "끼"
+},
+{
+"en": "region",
+"ko": "지역"
+},
+{
+"en": "true identity",
+"ko": "정체"
+},
+{
+"en": "cooking, dish",
+"ko": "요리"
+},
+{
+"en": "reality",
+"ko": "현실"
+},
+{
+"en": "prayer",
+"ko": "기도"
+},
+{
+"en": "agent",
+"ko": "요원"
+},
+{
+"en": "advertisement",
+"ko": "광고"
+},
+{
+"en": "courage",
+"ko": "용기"
+},
+{
+"en": "to head toward",
+"ko": "향"
+},
+{
+"en": "break",
+"ko": "깨지다"
+},
+{
+"en": "hateful",
+"ko": "밉다"
+},
+{
+"en": "station",
+"ko": "역"
+},
+{
+"en": "tongue",
+"ko": "혀"
+},
+{
+"en": "China",
+"ko": "중국"
+},
+{
+"en": "demon king",
+"ko": "마왕"
+},
+{
+"en": "foundation",
+"ko": "재단"
+},
+{
+"en": "shoulder",
+"ko": "어깨"
+},
+{
+"en": "last year",
+"ko": "작년"
+},
+{
+"en": "knee",
+"ko": "무릎"
+},
+{
+"en": "widely",
+"ko": "쫙"
+},
+{
+"en": "even",
+"ko": "마저"
+},
+{
+"en": "hometown",
+"ko": "고향"
+},
+{
+"en": "so much",
+"ko": "하도"
+},
+{
+"en": "four",
+"ko": "넷"
+},
+{
+"en": "security",
+"ko": "보안"
+},
+{
+"en": "chicken",
+"ko": "닭"
+},
+{
+"en": "game, match",
+"ko": "경기"
+},
+{
+"en": "lawsuit",
+"ko": "소송"
+},
+{
+"en": "trace",
+"ko": "흔적"
+},
+{
+"en": "winter",
+"ko": "겨울"
+},
+{
+"en": "main character",
+"ko": "주인공"
+},
+{
+"en": "prohibition",
+"ko": "금지"
+},
+{
+"en": "direction",
+"ko": "방향"
+},
+{
+"en": "finger",
+"ko": "손가락"
+},
+{
+"en": "novel",
+"ko": "소설"
+},
+{
+"en": "carefully",
+"ko": "조심히"
+},
+{
+"en": "king; wage",
+"ko": "임금"
+},
+{
+"en": "bomb",
+"ko": "폭탄"
+},
+{
+"en": "testimony",
+"ko": "증언"
+},
+{
+"en": "to grip",
+"ko": "쥐"
+},
+{
+"en": "each",
+"ko": "각"
+},
+{
+"en": "intern",
+"ko": "인턴"
+},
+{
+"en": "ring",
+"ko": "반지"
+},
+{
+"en": "stare at",
+"ko": "쳐다보다"
+},
+{
+"en": "hey you",
+"ko": "이봐"
+},
+{
+"en": "only now",
+"ko": "이제야"
+},
+{
+"en": "try hard",
+"ko": "애쓰다"
+},
+{
+"en": "look in one's eyes",
+"ko": "눈빛"
+},
+{
+"en": "rich person",
+"ko": "부자"
+},
+{
+"en": "summer",
+"ko": "여름"
+},
+{
+"en": "watch, clock",
+"ko": "시계"
+},
+{
+"en": "matter",
+"ko": "사항"
+},
+{
+"en": "graduation",
+"ko": "졸업"
+},
+{
+"en": "consultation",
+"ko": "상담"
+},
+{
+"en": "charm",
+"ko": "매력"
+},
+{
+"en": "ring; make cry",
+"ko": "울리다"
+},
+{
+"en": "pick up",
+"ko": "줍다"
+},
+{
+"en": "art",
+"ko": "예술"
+},
+{
+"en": "head (rude)",
+"ko": "대가리"
+},
+{
+"en": "maintenance",
+"ko": "유지"
+},
+{
+"en": "empty",
+"ko": "비우다"
+},
+{
+"en": "tip-off",
+"ko": "제보"
+},
+{
+"en": "poison",
+"ko": "독"
+},
+{
+"en": "this year",
+"ko": "올해"
+},
+{
+"en": "achieve",
+"ko": "이루다"
+},
+{
+"en": "correct answer",
+"ko": "정답"
+},
+{
+"en": "era",
+"ko": "시대"
+},
+{
+"en": "rice cake",
+"ko": "떡"
+},
+{
+"en": "inside",
+"ko": "내부"
+},
+{
+"en": "surveillance",
+"ko": "감시"
+},
+{
+"en": "agreement",
+"ko": "합의"
+},
+{
+"en": "run into",
+"ko": "마주치다"
+},
+{
+"en": "old man; inspiration",
+"ko": "영감"
+},
+{
+"en": "process",
+"ko": "과정"
+},
+{
+"en": "put out",
+"ko": "내놓다"
+},
+{
+"en": "to change; to grind",
+"ko": "갈다"
+},
+{
+"en": "betrayal",
+"ko": "배신"
+},
+{
+"en": "original",
+"ko": "오리지널"
+},
+{
+"en": "soul",
+"ko": "혼"
+},
+{
+"en": "six",
+"ko": "여섯"
+},
+{
+"en": "good, okay",
+"ko": "좋아"
+},
+{
+"en": "hurry hurry",
+"ko": "빨리빨리"
+},
+{
+"en": "chef",
+"ko": "셰프"
+},
+{
+"en": "resentment",
+"ko": "원망"
+},
+{
+"en": "persuasion",
+"ko": "설득"
+},
+{
+"en": "happy",
+"ko": "기쁘다"
+},
+{
+"en": "to make (someone) into",
+"ko": "삼다"
+},
+{
+"en": "offer",
+"ko": "바치다"
+},
+{
+"en": "passing (exam)",
+"ko": "합격"
+},
+{
+"en": "fine, pretty",
+"ko": "곱다"
+},
+{
+"en": "comfort",
+"ko": "위로"
+},
+{
+"en": "dry; thin",
+"ko": "마르다"
+},
+{
+"en": "dig",
+"ko": "캐다"
+},
+{
+"en": "job",
+"ko": "직업"
+},
+{
+"en": "flow",
+"ko": "흐르다"
+},
+{
+"en": "apartment",
+"ko": "아파트"
+},
+{
+"en": "to rely on",
+"ko": "의지"
+},
+{
+"en": "cheer up",
+"ko": "힘내다"
+},
+{
+"en": "bowl",
+"ko": "그릇"
+},
+{
+"en": "moderately",
+"ko": "적당히"
+},
+{
+"en": "forever",
+"ko": "영원히"
+},
+{
+"en": "mother (animal)",
+"ko": "어미"
+},
+{
+"en": "whole",
+"ko": "전체"
+},
+{
+"en": "to touch",
+"ko": "닿다"
+},
+{
+"en": "to hammer in",
+"ko": "박다"
+},
+{
+"en": "level, grade",
+"ko": "급"
+},
+{
+"en": "ma'am",
+"ko": "아주머니"
+},
+{
+"en": "that person (hon.)",
+"ko": "그분"
+},
+{
+"en": "provision",
+"ko": "제공"
+},
+{
+"en": "bank account",
+"ko": "계좌"
+},
+{
+"en": "turning oneself in",
+"ko": "자수"
+},
+{
+"en": "spring",
+"ko": "봄"
+},
+{
+"en": "cat",
+"ko": "고양이"
+},
+{
+"en": "beat up",
+"ko": "패다"
+},
+{
+"en": "expression",
+"ko": "표현"
+},
+{
+"en": "be trapped",
+"ko": "갇히다"
+},
+{
+"en": "puppy",
+"ko": "강아지"
+},
+{
+"en": "concern",
+"ko": "관하다"
+},
+{
+"en": "violence",
+"ko": "폭력"
+},
+{
+"en": "evil spirit",
+"ko": "악귀"
+},
+{
+"en": "sleep (honorific)",
+"ko": "주무시다"
+},
+{
+"en": "proposal",
+"ko": "제안"
+},
+{
+"en": "be scared (slang)",
+"ko": "쫄다"
+},
+{
+"en": "to calm down",
+"ko": "안정"
+},
+{
+"en": "detention",
+"ko": "구속"
+},
+{
+"en": "approach",
+"ko": "접근"
+},
+{
+"en": "raise",
+"ko": "일으키다"
+},
+{
+"en": "study abroad",
+"ko": "유학"
+},
+{
+"en": "army",
+"ko": "군대"
+},
+{
+"en": "technology",
+"ko": "기술"
+},
+{
+"en": "also serving as",
+"ko": "겸"
+},
+{
+"en": "days, era",
+"ko": "시절"
+},
+{
+"en": "experiment",
+"ko": "실험"
+},
+{
+"en": "discharge from hospital",
+"ko": "퇴원"
+},
+{
+"en": "something unusual",
+"ko": "별일"
+},
+{
+"en": "lie (slang)",
+"ko": "뻥"
+},
+{
+"en": "cancer; rock",
+"ko": "암"
+},
+{
+"en": "stay still",
+"ko": "가만있다"
+},
+{
+"en": "punishment",
+"ko": "처벌"
+},
+{
+"en": "cheers",
+"ko": "건배"
+},
+{
+"en": "bright",
+"ko": "밝다"
+},
+{
+"en": "deeply (sleep)",
+"ko": "푹"
+},
+{
+"en": "to enjoy",
+"ko": "즐기다"
+},
+{
+"en": "road",
+"ko": "도로"
+},
+{
+"en": "high school",
+"ko": "고등학교"
+},
+{
+"en": "specially",
+"ko": "특별히"
+},
+{
+"en": "forget for a moment",
+"ko": "깜빡"
+},
+{
+"en": "actually",
+"ko": "실은"
+},
+{
+"en": "zone",
+"ko": "구역"
+},
+{
+"en": "vacation",
+"ko": "휴가"
+},
+{
+"en": "to drive",
+"ko": "몰다"
+},
+{
+"en": "claim",
+"ko": "주장"
+},
+{
+"en": "chew",
+"ko": "씹다"
+},
+{
+"en": "English",
+"ko": "영어"
+},
+{
+"en": "education",
+"ko": "교육"
+},
+{
+"en": "price, cost",
+"ko": "대가"
+},
+{
+"en": "hospitalization",
+"ko": "입원"
+},
+{
+"en": "fall down",
+"ko": "넘어지다"
+},
+{
+"en": "justice; definition",
+"ko": "정의"
+},
+{
+"en": "basic",
+"ko": "기본"
+},
+{
+"en": "excuse",
+"ko": "핑계"
+},
+{
+"en": "dad (dialect)",
+"ko": "아부지"
+},
+{
+"en": "seven",
+"ko": "일곱"
+},
+{
+"en": "send out",
+"ko": "내보내다"
+},
+{
+"en": "model",
+"ko": "모델"
+},
+{
+"en": "wine",
+"ko": "와인"
+},
+{
+"en": "nephew, niece",
+"ko": "조카"
+},
+{
+"en": "turn over",
+"ko": "뒤집다"
+},
+{
+"en": "inspector",
+"ko": "경위"
+},
+{
+"en": "urgent",
+"ko": "긴급"
+},
+{
+"en": "every; hawk",
+"ko": "매"
+},
+{
+"en": "island",
+"ko": "섬"
+},
+{
+"en": "fold",
+"ko": "접다"
+},
+{
+"en": "wife (casual)",
+"ko": "마누라"
+},
+{
+"en": "intention",
+"ko": "작정"
+},
+{
+"en": "girl (rude)",
+"ko": "계집애"
+},
+{
+"en": "nearly",
+"ko": "근"
+},
+{
+"en": "fall asleep",
+"ko": "잠들다"
+},
+{
+"en": "negative; injustice",
+"ko": "부정"
+},
+{
+"en": "get angry",
+"ko": "화나다"
+},
+{
+"en": "middle",
+"ko": "중간"
+},
+{
+"en": "just then",
+"ko": "마침"
+},
+{
+"en": "son (honorific)",
+"ko": "아드님"
+},
+{
+"en": "tie",
+"ko": "묶다"
+},
+{
+"en": "my",
+"ko": "마이"
+},
+{
+"en": "waist",
+"ko": "허리"
+},
+{
+"en": "garden; quota",
+"ko": "정원"
+},
+{
+"en": "hostage",
+"ko": "인질"
+},
+{
+"en": "certainty",
+"ko": "확신"
+},
+{
+"en": "lungs; trouble",
+"ko": "폐"
+},
+{
+"en": "recovery",
+"ko": "회복"
+},
+{
+"en": "wide",
+"ko": "넓다"
+},
+{
+"en": "mobile phone",
+"ko": "휴대폰"
+},
+{
+"en": "scoop",
+"ko": "푸다"
+},
+{
+"en": "manuscript; plaintiff",
+"ko": "원고"
+},
+{
+"en": "property",
+"ko": "재산"
+},
+{
+"en": "daughter (honorific)",
+"ko": "따님"
+},
+{
+"en": "activity",
+"ko": "활동"
+},
+{
+"en": "target, object",
+"ko": "대상"
+},
+{
+"en": "animal",
+"ko": "동물"
+},
+{
+"en": "sales",
+"ko": "영업"
+},
+{
+"en": "all members",
+"ko": "전원"
+},
+{
+"en": "wander",
+"ko": "돌아다니다"
+},
+{
+"en": "to regard as",
+"ko": "여기다"
+},
+{
+"en": "musical performance",
+"ko": "연주"
+},
+{
+"en": "outside; besides",
+"ko": "외"
+},
+{
+"en": "construction work",
+"ko": "공사"
+},
+{
+"en": "formal",
+"ko": "정식"
+},
+{
+"en": "temper",
+"ko": "성질"
+},
+{
+"en": "old, worn",
+"ko": "헌"
+},
+{
+"en": "sister-in-law",
+"ko": "형수"
+},
+{
+"en": "pride",
+"ko": "자존심"
+},
+{
+"en": "the press",
+"ko": "언론"
+},
+{
+"en": "fortunately",
+"ko": "다행히"
+},
+{
+"en": "coincidence",
+"ko": "우연"
+},
+{
+"en": "be taken",
+"ko": "뺏기다"
+},
+{
+"en": "company dinner",
+"ko": "회식"
+},
+{
+"en": "family, home",
+"ko": "가정"
+},
+{
+"en": "connect",
+"ko": "잇다"
+},
+{
+"en": "embrace",
+"ko": "품다"
+},
+{
+"en": "youngest",
+"ko": "막내"
+},
+{
+"en": "honor",
+"ko": "영광"
+},
+{
+"en": "older sister (polite)",
+"ko": "누님"
+},
+{
+"en": "probation; handling",
+"ko": "수습"
+},
+{
+"en": "election",
+"ko": "선거"
+},
+{
+"en": "all night",
+"ko": "밤새"
+},
+{
+"en": "overseas",
+"ko": "해외"
+},
+{
+"en": "demand",
+"ko": "요구"
+},
+{
+"en": "democracy",
+"ko": "민주"
+},
+{
+"en": "over the top",
+"ko": "오버"
+},
+{
+"en": "manners (rude)",
+"ko": "싸가지"
+},
+{
+"en": "thirty",
+"ko": "서른"
+},
+{
+"en": "handsome",
+"ko": "잘생기다"
+},
+{
+"en": "tease",
+"ko": "놀리다"
+},
+{
+"en": "courtroom",
+"ko": "법정"
+},
+{
+"en": "official",
+"ko": "공식"
+},
+{
+"en": "simple",
+"ko": "단순"
+},
+{
+"en": "to leak",
+"ko": "새다"
+},
+{
+"en": "no wonder",
+"ko": "어쩐지"
+},
+{
+"en": "misfortune",
+"ko": "불행"
+},
+{
+"en": "one's lot",
+"ko": "신세"
+},
+{
+"en": "one or two",
+"ko": "한두"
+},
+{
+"en": "cause (trouble)",
+"ko": "끼치다"
+},
+{
+"en": "box; superior",
+"ko": "갑"
+},
+{
+"en": "decorate",
+"ko": "꾸미다"
+},
+{
+"en": "chatter",
+"ko": "떠들다"
+},
+{
+"en": "opinion",
+"ko": "의견"
+},
+{
+"en": "young lady (historical)",
+"ko": "낭자"
+},
+{
+"en": "indeed",
+"ko": "과연"
+},
+{
+"en": "welcome",
+"ko": "환영"
+},
+{
+"en": "praise",
+"ko": "칭찬"
+},
+{
+"en": "be cut off",
+"ko": "끊기다"
+},
+{
+"en": "until now",
+"ko": "여태"
+},
+{
+"en": "cold (illness)",
+"ko": "감기"
+},
+{
+"en": "loan",
+"ko": "대출"
+},
+{
+"en": "loyalty",
+"ko": "충성"
+},
+{
+"en": "arms; bosom",
+"ko": "품"
+},
+{
+"en": "by chance",
+"ko": "우연히"
+},
+{
+"en": "certain",
+"ko": "확실하다"
+},
+{
+"en": "history",
+"ko": "역사"
+},
+{
+"en": "identity",
+"ko": "신원"
+},
+{
+"en": "headquarters",
+"ko": "본부"
+},
+{
+"en": "be sold",
+"ko": "팔리다"
+},
+{
+"en": "suck; wash",
+"ko": "빨다"
+},
+{
+"en": "painful",
+"ko": "괴롭다"
+},
+{
+"en": "every time",
+"ko": "매번"
+},
+{
+"en": "to invite",
+"ko": "초대"
+},
+{
+"en": "resident",
+"ko": "주민"
+},
+{
+"en": "research",
+"ko": "연구"
+},
+{
+"en": "know",
+"ko": "알"
+},
+{
+"en": "injection",
+"ko": "주사"
+},
+{
+"en": "broadcasting station",
+"ko": "방송국"
+},
+{
+"en": "tear off",
+"ko": "뜯다"
+},
+{
+"en": "now (dialect)",
+"ko": "인자"
+},
+{
+"en": "time (passing)",
+"ko": "세월"
+},
+{
+"en": "emperor",
+"ko": "황제"
+},
+{
+"en": "workplace",
+"ko": "직장"
+},
+{
+"en": "fairy",
+"ko": "선녀"
+},
+{
+"en": "at least",
+"ko": "적어도"
+},
+{
+"en": "be exhausted",
+"ko": "지치다"
+},
+{
+"en": "story",
+"ko": "사연"
+},
+{
+"en": "grace, favor",
+"ko": "은혜"
+},
+{
+"en": "overflow",
+"ko": "넘치다"
+},
+{
+"en": "in one's own way",
+"ko": "나름"
+},
+{
+"en": "however",
+"ko": "그렇지만"
+},
+{
+"en": "pregnancy",
+"ko": "임신"
+},
+{
+"en": "pervert",
+"ko": "변태"
+},
+{
+"en": "conscience",
+"ko": "양심"
+},
+{
+"en": "haha",
+"ko": "하하"
+},
+{
+"en": "newspaper",
+"ko": "신문"
+},
+{
+"en": "whoa",
+"ko": "헐"
+},
+{
+"en": "first love",
+"ko": "첫사랑"
+},
+{
+"en": "companions",
+"ko": "동료"
+},
+{
+"en": "laughter",
+"ko": "웃음"
+},
+{
+"en": "teacher, mentor",
+"ko": "스승"
+},
+{
+"en": "operation",
+"ko": "운영"
+},
+{
+"en": "come (honorific)",
+"ko": "오시다"
+},
+{
+"en": "steam; gain weight",
+"ko": "찌다"
+},
+{
+"en": "car accident",
+"ko": "교통사고"
+},
+{
+"en": "key",
+"ko": "열쇠"
+},
+{
+"en": "principle",
+"ko": "원칙"
+},
+{
+"en": "argh",
+"ko": "으아"
+},
+{
+"en": "real culprit",
+"ko": "진범"
+},
+{
+"en": "steel",
+"ko": "강철"
+},
+{
+"en": "gangster",
+"ko": "깡패"
+},
+{
+"en": "village",
+"ko": "촌"
+},
+{
+"en": "coercion",
+"ko": "강요"
+},
+{
+"en": "politics",
+"ko": "정치"
+},
+{
+"en": "warehouse",
+"ko": "창고"
+},
+{
+"en": "ten million",
+"ko": "천만"
+},
+{
+"en": "beep",
+"ko": "삐"
+},
+{
+"en": "look around",
+"ko": "살피다"
+},
+{
+"en": "truly (dialect)",
+"ko": "참말로"
+},
+{
+"en": "just in case",
+"ko": "혹시나"
+},
+{
+"en": "elderly person",
+"ko": "노인"
+},
+{
+"en": "madam (historical)",
+"ko": "마님"
+},
+{
+"en": "sour",
+"ko": "시다"
+},
+{
+"en": "truly",
+"ko": "참으로"
+},
+{
+"en": "tiresome",
+"ko": "지겹다"
+},
+{
+"en": "autopsy",
+"ko": "부검"
+},
+{
+"en": "get scolded",
+"ko": "혼나다"
+},
+{
+"en": "sprout; open up",
+"ko": "트다"
+},
+{
+"en": "genius",
+"ko": "천재"
+},
+{
+"en": "to tie",
+"ko": "매다"
+},
+{
+"en": "analysis",
+"ko": "분석"
+},
+{
+"en": "court",
+"ko": "법원"
+},
+{
+"en": "guess right",
+"ko": "맞히다"
+},
+{
+"en": "miss; mistake",
+"ko": "미스"
+},
+{
+"en": "weapon",
+"ko": "무기"
+},
+{
+"en": "whatever",
+"ko": "아무렇다"
+},
+{
+"en": "red",
+"ko": "빨갛다"
+},
+{
+"en": "space",
+"ko": "공간"
+},
+{
+"en": "bone",
+"ko": "뼈"
+},
+{
+"en": "aunt (father's side)",
+"ko": "고모"
+},
+{
+"en": "obvious",
+"ko": "뻔하다"
+},
+{
+"en": "value",
+"ko": "가치"
+},
+{
+"en": "crazy guy",
+"ko": "미친놈"
+},
+{
+"en": "probability",
+"ko": "확률"
+},
+{
+"en": "refusal",
+"ko": "거부"
+},
+{
+"en": "look at",
+"ko": "바라보다"
+},
+{
+"en": "period",
+"ko": "기간"
+},
+{
+"en": "act up",
+"ko": "까불다"
+},
+{
+"en": "close (mouth)",
+"ko": "다물다"
+},
+{
+"en": "status, identity",
+"ko": "신분"
+},
+{
+"en": "a word",
+"ko": "한마디"
+},
+{
+"en": "affectionate",
+"ko": "다정"
+},
+{
+"en": "news report",
+"ko": "보도"
+},
+{
+"en": "carry on back",
+"ko": "업다"
+},
+{
+"en": "angel",
+"ko": "천사"
+},
+{
+"en": "here and there",
+"ko": "여기저기"
+},
+{
+"en": "cause",
+"ko": "원인"
+},
+{
+"en": "in detail",
+"ko": "자세히"
+},
+{
+"en": "bake, grill",
+"ko": "굽다"
+},
+{
+"en": "hate",
+"ko": "미워하다"
+},
+{
+"en": "swimming",
+"ko": "수영"
+},
+{
+"en": "past life",
+"ko": "전생"
+},
+{
+"en": "ledger",
+"ko": "장부"
+},
+{
+"en": "captain",
+"ko": "대위"
+},
+{
+"en": "be scared",
+"ko": "겁나다"
+},
+{
+"en": "how could",
+"ko": "어쩜"
+},
+{
+"en": "pour; swell",
+"ko": "붓다"
+},
+{
+"en": "insurance",
+"ko": "보험"
+},
+{
+"en": "fist",
+"ko": "주먹"
+},
+{
+"en": "grab",
+"ko": "붙잡다"
+},
+{
+"en": "regrettable",
+"ko": "안타깝다"
+},
+{
+"en": "long-term; organ",
+"ko": "장기"
+},
+{
+"en": "live on",
+"ko": "살아가다"
+},
+{
+"en": "dispatch",
+"ko": "출동"
+},
+{
+"en": "mission",
+"ko": "임무"
+},
+{
+"en": "respect",
+"ko": "존경"
+},
+{
+"en": "passing",
+"ko": "통과"
+},
+{
+"en": "gang; card",
+"ko": "패"
+},
+{
+"en": "daughter-in-law",
+"ko": "며느리"
+},
+{
+"en": "such a trivial",
+"ko": "그깟"
+},
+{
+"en": "unit (military)",
+"ko": "부대"
+},
+{
+"en": "business trip",
+"ko": "출장"
+},
+{
+"en": "bed",
+"ko": "침대"
+},
+{
+"en": "prince",
+"ko": "왕자"
+},
+{
+"en": "control",
+"ko": "통제"
+},
+{
+"en": "emergency",
+"ko": "비상"
+},
+{
+"en": "nationwide",
+"ko": "전국"
+},
+{
+"en": "hmph",
+"ko": "흥"
+},
+{
+"en": "role",
+"ko": "역할"
+},
+{
+"en": "lump; perhaps",
+"ko": "혹"
+},
+{
+"en": "relief",
+"ko": "안심"
+},
+{
+"en": "confession (crime)",
+"ko": "자백"
+},
+{
+"en": "miss, long for",
+"ko": "그립다"
+},
+{
+"en": "news coverage",
+"ko": "취재"
+},
+{
+"en": "ding",
+"ko": "땡"
+},
+{
+"en": "miracle",
+"ko": "기적"
+},
+{
+"en": "resolve",
+"ko": "각오"
+},
+{
+"en": "kneel",
+"ko": "꿇다"
+},
+{
+"en": "well… (polite)",
+"ko": "글쎄요"
+},
+{
+"en": "flight (escape)",
+"ko": "도주"
+},
+{
+"en": "transplant",
+"ko": "이식"
+},
+{
+"en": "change clothes",
+"ko": "갈아입다"
+},
+{
+"en": "tail",
+"ko": "꼬리"
+},
+{
+"en": "postpone",
+"ko": "미루다"
+},
+{
+"en": "funny, ridiculous",
+"ko": "우습다"
+},
+{
+"en": "thug",
+"ko": "양아치"
+},
+{
+"en": "marriage (for a woman)",
+"ko": "시집"
+},
+{
+"en": "disability; obstacle",
+"ko": "장애"
+},
+{
+"en": "installation",
+"ko": "설치"
+},
+{
+"en": "nine",
+"ko": "아홉"
+},
+{
+"en": "sinner",
+"ko": "죄인"
+},
+{
+"en": "falsehood",
+"ko": "거짓"
+},
+{
+"en": "stick in",
+"ko": "꽂다"
+},
+{
+"en": "yard",
+"ko": "마당"
+},
+{
+"en": "minister",
+"ko": "장관"
+},
+{
+"en": "peck, kiss",
+"ko": "뽀뽀"
+},
+{
+"en": "mister",
+"ko": "미스터"
+},
+{
+"en": "lingering attachment",
+"ko": "미련"
+},
+{
+"en": "step back",
+"ko": "물러나다"
+},
+{
+"en": "newcomer",
+"ko": "신입"
+},
+{
+"en": "signal",
+"ko": "신호"
+},
+{
+"en": "nice",
+"ko": "나이스"
+},
+{
+"en": "be tangled up",
+"ko": "엮이다"
+},
+{
+"en": "six; meat",
+"ko": "육"
+},
+{
+"en": "robber",
+"ko": "강도"
+},
+{
+"en": "eight",
+"ko": "여덟"
+},
+{
+"en": "telephone",
+"ko": "전화기"
+},
+{
+"en": "product",
+"ko": "제품"
+},
+{
+"en": "heaven",
+"ko": "천국"
+},
+{
+"en": "standard",
+"ko": "기준"
+},
+{
+"en": "rooftop",
+"ko": "옥상"
+},
+{
+"en": "goods",
+"ko": "상품"
+},
+{
+"en": "bear in mind",
+"ko": "명심"
+},
+{
+"en": "Hanyang (old Seoul)",
+"ko": "한양"
+},
+{
+"en": "indictment",
+"ko": "기소"
+},
+{
+"en": "starve",
+"ko": "굶다"
+},
+{
+"en": "confused",
+"ko": "헷갈리다"
+},
+{
+"en": "symptom",
+"ko": "증상"
+},
+{
+"en": "list of names",
+"ko": "명단"
+},
+{
+"en": "production",
+"ko": "제작"
+},
+{
+"en": "pull off",
+"ko": "해내다"
+},
+{
+"en": "be kicked out",
+"ko": "쫓겨나다"
+},
+{
+"en": "visit (prison/hospital)",
+"ko": "면회"
+},
+{
+"en": "guidance",
+"ko": "안내"
+},
+{
+"en": "let off; look after",
+"ko": "봐주다"
+},
+{
+"en": "woman (rude)",
+"ko": "계집"
+},
+{
+"en": "hit on",
+"ko": "꼬시다"
+},
+{
+"en": "groom",
+"ko": "신랑"
+},
+{
+"en": "monk",
+"ko": "스님"
+},
+{
+"en": "skin",
+"ko": "피부"
+},
+{
+"en": "specialty",
+"ko": "전문"
+},
+{
+"en": "go around (dialect)",
+"ko": "댕기다"
+},
+{
+"en": "crane (bird)",
+"ko": "학"
+},
+{
+"en": "map",
+"ko": "지도"
+},
+{
+"en": "earlier",
+"ko": "진작"
+},
+{
+"en": "air",
+"ko": "공기"
+},
+{
+"en": "recording",
+"ko": "녹음"
+},
+{
+"en": "excitement",
+"ko": "흥분"
+},
+{
+"en": "your (dialect)",
+"ko": "느그"
+},
+{
+"en": "to be bitten",
+"ko": "물리다"
+},
+{
+"en": "region; fat",
+"ko": "지방"
+},
+{
+"en": "wallet",
+"ko": "지갑"
+},
+{
+"en": "doll",
+"ko": "인형"
+}
+]

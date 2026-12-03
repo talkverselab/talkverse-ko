@@ -25,14 +25,16 @@ import 'l0_map.dart';
 /// 자료 `assets/data/sentences/ko_l0_sentences.json`(문장) + `ko_l0_bundles.json`(묶음 표) + `assets/data/map_places.json`(장소). 전부 무료.
 /// 소리 = 녹음(음성 목록의 l0_ 줄)이 있으면 녹음, 없으면 기기 TTS.
 class L0Item {
-  final String id, ko, rd, en;
-  const L0Item(this.id, this.ko, this.rd, this.en);
+  final String id, ko, rd, _en;
+  const L0Item(this.id, this.ko, this.rd, this._en);
+  String get en => gl(_en);
 }
 
 /// 묶음의 새 단어(기본형 + 영어 뜻).
 class L0Word {
-  final String w, en;
-  const L0Word(this.w, this.en);
+  final String w, _en;
+  const L0Word(this.w, this._en);
+  String get en => gl(_en);
 
   /// 문장에서 찾을 앞부분 — 「감사하다」→「감사」, 「먹다」→「먹」.
   String get stem => w.endsWith('하다') && w.length > 2

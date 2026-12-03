@@ -22,17 +22,19 @@ String get _kDone => pk('hanja_practice_done');
 String get _kWrong => pk('hanja_practice_wrong');
 
 class HChar {
-  final String ch, hun, en;
-  const HChar(this.ch, this.hun, this.en);
+  final String ch, hun, _en;
+  const HChar(this.ch, this.hun, this._en);
+  String get en => gl(_en);
 
   /// 음(소리) — 훈음 「붉을 홍」의 마지막 낱말.
   String get sound => hun.trim().split(RegExp(r'\s+')).last;
 }
 
 class HFamily {
-  final String root, hun, en;
+  final String root, hun, _en;
+  String get en => gl(_en);
   final List<HChar> members;
-  const HFamily(this.root, this.hun, this.en, this.members);
+  const HFamily(this.root, this.hun, this._en, this.members);
 }
 
 class HanjaPractice {

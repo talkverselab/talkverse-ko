@@ -3,12 +3,14 @@ import 'dart:convert';
 import 'package:flutter/services.dart' show rootBundle;
 
 import '../core/embed_env.dart';
+import '../core/l10n.dart';
 
 /// 낱말 한 줄(빈도 순위 · 낱말 · 영어 뜻 · 품사).
 class BasicWord {
   final int rank;
-  final String word, en, pos;
-  const BasicWord(this.rank, this.word, this.en, this.pos);
+  final String word, _en, pos;
+  const BasicWord(this.rank, this.word, this._en, this.pos);
+  String get en => gl(_en);
 }
 
 /// 이 앱 자체 빈도 목록(assets/seed/vocab.json)에서 뽑는 기초 낱말 — 부록 「기초 어휘」와 「한글과 발음」 예시 낱말이 같이 쓴다.

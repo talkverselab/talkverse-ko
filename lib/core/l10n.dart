@@ -1,9 +1,11 @@
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../services/script_sync.dart';
+import 'embed_env.dart';
 import 'l10n_dict.dart';
 
 /// 화면 언어(설명 언어) — 출시 43개국에서 쓰는 말 21개(uk 공지 c9ea6be2, vi d0b2495 와 같은 목록).
@@ -92,7 +94,14 @@ class AppLangPrefs {
   static Map<String, String> _bundle = const {};
   static Future<void> _loadBundle(String code) async {
     _bundle = const {};
+    _gloss = const {};
     if (code == 'ko') return;
+    if (code != 'en') {
+      try {
+        final g = json.decode(utf8.decode((await rootBundle.load(assetPath('assets/data/i18n_content/$code.json'))).buffer.asUint8List())) as Map<String, dynamic>;
+        _gloss = (g['s'] as Map<String, dynamic>).cast<String, String>();
+      } catch (_) {/* 뜻풀이 묶음이 없는 언어는 영어 */}
+    }
     try {
       final j = json.decode(await ScriptSync.instance.load('i18n/$code.json')) as Map<String, dynamic>;
       _bundle = {
@@ -102,9 +111,18 @@ class AppLangPrefs {
     } catch (_) {/* 묶음이 없으면 앱 안 사전 → 영어 */}
   }
 
+  /// 뜻풀이 묶음 `i18n_content/<코드>.json` = {"s": {영어: 번역}} — 회화 뜻·메모, 낱말 뜻.
+  static Map<String, String> _gloss = const {};
+
+  @visibleForTesting
+  static void setGlossForTest(Map<String, String> g) => _gloss = g;
+
   @visibleForTesting
   static void setBundleForTest(Map<String, String> b) => _bundle = b;
 }
+
+/// 학습 자료의 영어 뜻풀이 → 고른 화면 언어(없으면 영어 그대로).
+String gl(String en) => AppLangPrefs._gloss[en] ?? en;
 
 String? _lookup(String ko) {
   final l = AppLangPrefs.lang.value;

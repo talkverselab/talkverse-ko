@@ -31,11 +31,13 @@ class _Branch {
 }
 
 class _Word {
-  final String ko, rd, en, meaning;
-  final String? note;
+  final String ko, rd, en, _meaning; // en = 외래어의 영어 원말(옮기지 않음)
+  final String? _note;
   final bool ex;
   final int st;
-  const _Word(this.ko, this.rd, this.en, this.meaning, this.note, this.ex, this.st);
+  const _Word(this.ko, this.rd, this.en, this._meaning, this._note, this.ex, this.st);
+  String get meaning => gl(_meaning);
+  String? get note => _note == null ? null : gl(_note);
 }
 
 class _LoanwordScreenState extends State<LoanwordScreen> {

@@ -32,9 +32,10 @@ class VocabularyScreen extends StatefulWidget {
 
 class _Word {
   final int rank; // 회화 구간은 0
-  final String word, rd, en;
+  final String word, rd, _en;
   final String region; // R1~R5 · 회화
-  const _Word(this.rank, this.word, this.rd, this.en, this.region);
+  const _Word(this.rank, this.word, this.rd, this._en, this.region);
+  String get en => gl(_en);
 }
 
 class _VocabularyScreenState extends State<VocabularyScreen> {

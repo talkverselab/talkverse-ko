@@ -1,3 +1,4 @@
+import 'package:k_universe/drama/drama_service.dart';
 import 'dart:convert';
 import 'dart:io';
 
@@ -32,4 +33,13 @@ void main() {
     AppLangPrefs.lang.value = AppLang.ko;
     expect(tr('배우기'), '배우기');
   });
+  test('뜻풀이 묶음 — 회화 뜻이 번역으로, 없으면 영어', () {
+    final t = DramaTurn.fromJson({'num': 1, 'speaker': 'A', 'ko': '네.', 'en': 'Yes.', 'note': 'x'});
+    AppLangPrefs.setGlossForTest({'Yes.': 'はい。'});
+    expect(t.en, 'はい。');
+    expect(t.note, 'x');
+    AppLangPrefs.setGlossForTest(const {});
+    expect(t.en, 'Yes.');
+  });
+
 }

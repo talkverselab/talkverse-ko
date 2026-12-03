@@ -62,6 +62,15 @@ def main():
         (dst / f'{name}.json').write_text(json.dumps(rows, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
         tot += len(rows)
         print(f'{name}: {len(rows)}문장 · {sum(len(r["en"]) for r in rows):,}글자')
+    # 낱말 뜻풀이: 앱 자체 빈도 단어장(assets/seed/vocab.json 의 gloss_en) — 어미·조사 설명 「(ending)」 은 뺀다
+    rows = []
+    for w in json.loads((ROOT / 'assets/seed/vocab.json').read_text(encoding='utf-8')):
+        en = (w.get('gloss_en') or '').strip()
+        if en and not en.startswith('(') and LAT.search(en) and en not in seen:
+            seen.add(en); rows.append({'en': en, 'ko': w['word']})
+    (dst / 'words.json').write_text(json.dumps(rows, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
+    tot += len(rows)
+    print(f'words: {len(rows)}문장 · {sum(len(r["en"]) for r in rows):,}글자')
     print('합계', tot)
 
 

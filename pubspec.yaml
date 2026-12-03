@@ -100,6 +100,7 @@ flutter:
     - assets/data/hanja/families_ko.json
     - assets/data/topik/
     - assets/data/i18n/
+    - assets/data/i18n_content/
     - assets/images/ipa/
     - assets/data/freq/conv_words_ko.json
     - assets/data/sentences/ko_l0_sentences.json
