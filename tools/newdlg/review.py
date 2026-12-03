@@ -7,6 +7,15 @@
 import csv, glob, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 D = os.path.join(ROOT, 'data/newdlg'); RV = os.path.join(D, 'reviewed'); os.makedirs(RV, exist_ok=True)
+# 절벽구간 낱말(L1~L3 학습 낱말, uk 공지 3f9a82f5 ②): 본문을 고를 때 밑글의 구간 낱말을 더 많이 남긴 변형을 앞에 둔다. kiwi 가 있는 python 으로 돌릴 것.
+try:
+    from kiwipiepy import Kiwi; _k = Kiwi()
+    _nw = json.load(open(os.path.join(ROOT, 'data/newdlg/band_base.json'), encoding='utf-8'))
+    BAND = {w.split('/')[0] for l in ('L1', 'L2', 'L3') for w in _nw[l]['need']}
+    VERB = ('VV', 'VA', 'VX', 'VCP', 'VCN', 'XSV', 'XSA')
+    def btoks(t): return {k.form + '다' if k.tag.split('-')[0] in VERB else k.form for k in _k.tokenize(t.replace('{name}', ' '))} & BAND
+except ImportError:
+    btoks = lambda t: set()
 norm = lambda s: re.sub(r'[\s.,!?~…·"\']', '', s)
 def polite(s):
     s = re.sub(r'[\s.,!?~…"\']+$', '', s.replace('{name}', ''))
@@ -50,7 +59,8 @@ else:
                 else: ok.append(a); tot['ok'] += 1
             fin = M.get((p['id'], t['num'], 0))   # 변형번호 0 + fix = 본문 문장을 직접 고침
             keys = [norm(k['expr']) for k in e.get('key', []) if norm(k['expr']) in norm(t['ko'])]
-            if ok and keys: ok.sort(key=lambda a: -sum(k in norm(a) for k in keys))   # 핵심 표현을 지킨 변형을 본문으로
+            bw = btoks(t['ko'])
+            if ok: ok.sort(key=lambda a: (-sum(k in norm(a) for k in keys), -len(btoks(a) & bw)))   # 핵심 표현 → 구간 낱말을 많이 지킨 변형을 본문으로
             final = fin[1] if fin and fin[0] == 'fix' else (ok[0] if ok else t['ko'])
             lines.append({'num': t['num'], 'speaker': t['speaker'], 'ko': final, 'from': 'gemma' if ok else 'draft', 'en': t['en'],
                           'draft': t['ko'], 'alt': ok[1:], 'dropped': bad})

@@ -1,0 +1,141 @@
+{
+ "id": "n_l1_05",
+ "level": "L1",
+ "title": "병원 다녀온 엄마",
+ "scene": "딸이 병원에 다녀온 엄마에게 보내는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "딸",
+  "B": "엄마"
+ },
+ "key": [
+  {
+   "expr": "다행이다",
+   "ko": "걱정했던 일이 괜찮아서 마음이 놓일 때",
+   "en": "what a relief",
+   "in_text": true
+  },
+  {
+   "expr": "몸은 좀 어때?",
+   "ko": "아픈 사람에게 건강을 묻는 말",
+   "en": "how are you feeling?",
+   "in_text": false
+  },
+  {
+   "expr": "제발",
+   "ko": "정말 부탁한다는 뜻을 세게 말할 때",
+   "en": "please (I beg you)",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  3,
+  7
+ ],
+ "para_model": "gemma4:31b-it-qat",
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "엄마, 아침에 병원 갔다 왔어?",
+   "from": "gemma",
+   "en": "Mom, did you go to the hospital this morning?",
+   "draft": "엄마, 아침에 병원 다녀왔어?",
+   "alt": [
+    "엄마, 아침에 병원 갔어?"
+   ],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "응, 이제 왔어. 선생님이 괜찮다고 하셔.",
+   "from": "gemma",
+   "en": "Yes, just got back. The doctor says I'm fine.",
+   "draft": "응, 방금 왔어. 의사 선생님이 괜찮대.",
+   "alt": [
+    "응, 방금 도착했어. 괜찮다고 하시더라."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "다행이다. 몸은 이제 좀 어때?",
+   "from": "gemma",
+   "en": "What a relief. How are you feeling?",
+   "draft": "다행이다. 몸은 좀 어때?",
+   "alt": [],
+   "dropped": [
+    {
+     "alt": "다행이다. 몸은 좀 어때?",
+     "why": "원문·다른 변형과 같음"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아직 조금 피곤해. 아까 일어날 때 머리가 아팠어.",
+   "from": "gemma",
+   "en": "Still a bit tired. My head hurt when I got up earlier.",
+   "draft": "아직 좀 피곤해. 아까 일어나는데 머리가 아프더라.",
+   "alt": [
+    "여전히 좀 피곤해. 아까 일어날 때 머리가 좀 아프더라고."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "아휴, 오늘은 푹 쉬고 아무것도 하지 마.",
+   "from": "gemma",
+   "en": "Oh dear, don't do anything today. Just rest.",
+   "draft": "아휴, 오늘은 아무것도 하지 말고 쉬어.",
+   "alt": [
+    "휴, 오늘은 그냥 아무것도 하지 말고 쉬어."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그래도 저녁 밥은 해야지.",
+   "from": "gemma",
+   "en": "I still have to make dinner, though.",
+   "draft": "그래도 저녁은 해야지.",
+   "alt": [
+    "그래도 저녁은 만들어야지."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "제발 쉬어. 나 퇴근할 때 뭐 사 갈게.",
+   "from": "gemma",
+   "en": "Please rest. I'll pick something up after work.",
+   "draft": "제발 쉬어. 내가 퇴근하고 뭐 사 갈게.",
+   "alt": [
+    "제발 쉬어. 내가 퇴근하면서 뭐 좀 사 갈게."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "응, 알았어. 고마워 딸.",
+   "from": "gemma",
+   "en": "Okay. Thank you, sweetheart.",
+   "draft": "알았어. 고마워, 우리 딸.",
+   "alt": [],
+   "dropped": [
+    {
+     "alt": "알았어. 고마워, 우리 딸.",
+     "why": "원문·다른 변형과 같음"
+    }
+   ]
+  }
+ ]
+}
