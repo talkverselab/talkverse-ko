@@ -1,0 +1,470 @@
+{
+ "id": "n_l3_23",
+ "region": "R3",
+ "island": "work",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "에어컨 전쟁",
+ "emoji": "💼",
+ "scene": "사무실 에어컨 때문에 동료끼리 부딪히는 대화",
+ "speakers": {
+  "A": "수진",
+  "B": "민호"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "답답하다",
+  "따지다",
+  "몰래"
+ ],
+ "goal": "Sorting out an office AC fight",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "민호 씨, 혹시 에어컨 또 끄셨어요?",
+   "rd": "minho ssi, hoksi eeokeon tto kkeusyeosseoyo?",
+   "en": "Minho, did you turn the AC off again?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "혹시",
+     "혹시",
+     "hoksi"
+    ],
+    [
+     "에어컨",
+     "에어컨",
+     "eeokeon"
+    ],
+    [
+     "끄",
+     "끄다",
+     "kkeuda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 너무 추워서요. 제 자리가 바로 아래라서 바람이 다 저한테 오거든요.",
+   "rd": "ne, neomu chuwoseoyo. je jariga baro araeraseo barami da jeohante ogeodeunyo.",
+   "en": "Yes, it's too cold. My seat is right under it, so all the air hits me.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "자리",
+     "자리",
+     "jari"
+    ],
+    [
+     "바로",
+     "바로",
+     "baro"
+    ],
+    [
+     "아래",
+     "아래",
+     "arae"
+    ],
+    [
+     "바람",
+     "바람",
+     "baram"
+    ],
+    [
+     "오",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "근데 지금 사무실이 너무 덥잖아요. 다들 땀 흘리고 있어요.",
+   "rd": "geunde jigeum samusiri neomu deopjanayo. dadeul ttam heulligo isseoyo.",
+   "en": "But the office is so hot right now. Everyone's sweating.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "사무실",
+     "사무실",
+     "samusil"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "땀",
+     "땀",
+     "ttam"
+    ],
+    [
+     "흘리",
+     "흘리다",
+     "heullida"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "저는 오늘 아침에도 감기약 먹고 왔다니까요.",
+   "rd": "jeoneun oneul achimedo gamgiyak meokgo watdanikkayo.",
+   "en": "I'm telling you, I took cold medicine this morning too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "아침",
+     "아침",
+     "achim"
+    ],
+    [
+     "감기",
+     "감기",
+     "gamgi"
+    ],
+    [
+     "약",
+     "약",
+     "yak"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ],
+    [
+     "왔",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그건 아는데, 말도 없이 끄시니까 좀 답답해서요.",
+   "rd": "geugeon aneunde, maldo eopsi kkeusinikka jom dapdapaeseoyo.",
+   "en": "I know, but it's frustrating when you turn it off without a word.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아",
+     "알다",
+     "alda"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "없이",
+     "없이",
+     "eopsi"
+    ],
+    [
+     "끄",
+     "끄다",
+     "kkeuda"
+    ],
+    [
+     "답답",
+     "답답",
+     "dapdap"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아, 그건 제가 잘못했네요. 미리 말씀드릴 걸 그랬어요.",
+   "rd": "a, geugeon jega jalmothaenneyo. miri malsseumdeuril geol geuraesseoyo.",
+   "en": "Ah, that's on me. I should have said something first.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "잘못",
+     "잘못",
+     "jalmot"
+    ],
+    [
+     "미리",
+     "미리",
+     "miri"
+    ],
+    [
+     "말씀",
+     "말씀",
+     "malsseum"
+    ],
+    [
+     "드릴",
+     "드리다",
+     "deurida"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "아니에요. 따지려는 건 아니고요. 같이 방법을 찾아보자는 거죠.",
+   "rd": "anieyo. ttajiryeoneun geon anigoyo. gachi bangbeobeul chajabojaneun geojyo.",
+   "en": "No, I'm not trying to argue. I just mean let's find a solution together.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "따지",
+     "따지다",
+     "ttajida"
+    ],
+    [
+     "같이",
+     "같이",
+     "gachi"
+    ],
+    [
+     "방법",
+     "방법",
+     "bangbeop"
+    ],
+    [
+     "찾아보",
+     "찾아보다",
+     "chajaboda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그럼 온도를 조금 올려서 켜는 건 어때요?",
+   "rd": "geureom ondoreul jogeum ollyeoseo kyeoneun geon eottaeyo?",
+   "en": "Then how about turning it on with the temperature a bit higher?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "온도",
+     "온도",
+     "ondo"
+    ],
+    [
+     "조금",
+     "조금",
+     "jogeum"
+    ],
+    [
+     "올려",
+     "올리다",
+     "ollida"
+    ],
+    [
+     "켜",
+     "켜다",
+     "kyeoda"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "좋아요. 바람 방향도 창문 쪽으로 돌리면 되겠네요.",
+   "rd": "joayo. baram banghyangdo changmun jjogeuro dollimyeon doegenneyo.",
+   "en": "Good. We can point the air toward the window too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "바람",
+     "바람",
+     "baram"
+    ],
+    [
+     "방향",
+     "방향",
+     "banghyang"
+    ],
+    [
+     "창문",
+     "창문",
+     "changmun"
+    ],
+    [
+     "돌리",
+     "돌리다",
+     "dollida"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "오, 그러면 저도 안 춥겠네요.",
+   "rd": "o, geureomyeon jeodo an chupgenneyo.",
+   "en": "Oh, then I won't be cold either.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "근데 리모컨은 어디 있어요? 아까부터 안 보이던데요.",
+   "rd": "geunde rimokeoneun eodi isseoyo? akkabuteo an boideondeyo.",
+   "en": "But where's the remote? I haven't seen it since earlier.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "리모컨",
+     "리모컨",
+     "rimokeon"
+    ],
+    [
+     "아까",
+     "아까",
+     "akka"
+    ],
+    [
+     "보이",
+     "보이다",
+     "boida"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "아... 그게, 제 서랍에 몰래 넣어 놨어요.",
+   "rd": "a... geuge, je seorabe mollae neoeo nwasseoyo.",
+   "en": "Ah... well, I secretly put it in my drawer.",
+   "note": "몰래 = secretly",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "서랍",
+     "서랍",
+     "seorap"
+    ],
+    [
+     "몰래",
+     "몰래",
+     "mollae"
+    ],
+    [
+     "넣",
+     "넣다",
+     "neota"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "세상에, 그래서 아무도 못 찾았구나!",
+   "rd": "sesange, geuraeseo amudo mot chajatguna!",
+   "en": "Oh my gosh, so that's why no one could find it!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "세상에",
+     "세상에",
+     "sesange"
+    ],
+    [
+     "찾",
+     "찾다",
+     "chatda"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "죄송해요. 오늘 점심은 제가 살게요.",
+   "rd": "joesonghaeyo. oneul jeomsimeun jega salgeyo.",
+   "en": "Sorry. Lunch is on me today.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "죄송",
+     "죄송",
+     "joesong"
+    ],
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "점심",
+     "점심",
+     "jeomsim"
+    ],
+    [
+     "살",
+     "사다",
+     "sada"
+    ]
+   ]
+  }
+ ]
+}

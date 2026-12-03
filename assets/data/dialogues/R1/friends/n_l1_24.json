@@ -1,0 +1,244 @@
+{
+ "id": "n_l1_24",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "너희 집 가도 돼?",
+ "emoji": "🤝",
+ "scene": "친구 집에 놀러 가고 싶은 아이들의 채팅",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "너희 집",
+  "갖고 가다",
+  "최고!"
+ ],
+ "goal": "Can I come over to your place?",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "오늘 학교 끝나고 너희 집 가도 돼?",
+   "rd": "oneul hakgyo kkeunnago neohui jip gado dwae?",
+   "en": "Can I come to your place after school today?",
+   "note": "너희 집 = your place",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "학교",
+     "학교",
+     "hakgyo"
+    ],
+    [
+     "끝나",
+     "끝나다",
+     "kkeunnada"
+    ],
+    [
+     "집",
+     "집",
+     "jip"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "잠깐만, 엄마한테 물어볼게.",
+   "rd": "jamkkanman, eommahante mureobolge.",
+   "en": "Hang on, I'll ask my mom.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "잠깐",
+     "잠깐",
+     "jamkkan"
+    ],
+    [
+     "물어볼",
+     "물어보다",
+     "mureoboda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "응. 게임 하고 싶어서 그래.",
+   "rd": "eung. geim hago sipeoseo geurae.",
+   "en": "Okay. I just want to play games.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "게임",
+     "게임",
+     "geim"
+    ],
+    [
+     "그래",
+     "그러다",
+     "geureoda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "엄마가 숙제 먼저 하면 된대.",
+   "rd": "eommaga sukje meonjeo hamyeon doendae.",
+   "en": "Mom says it's fine if we do homework first.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "숙제",
+     "숙제",
+     "sukje"
+    ],
+    [
+     "먼저",
+     "먼저",
+     "meonjeo"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "아, 숙제... 그럼 숙제 갖고 갈게.",
+   "rd": "a, sukje... geureom sukje gatgo galge.",
+   "en": "Ah, homework... Then I'll bring my homework.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "숙제",
+     "숙제",
+     "sukje"
+    ],
+    [
+     "숙제",
+     "숙제",
+     "sukje"
+    ],
+    [
+     "갖",
+     "갖다",
+     "gatda"
+    ],
+    [
+     "갈",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "같이 하면 빨리 끝나.",
+   "rd": "gachi hamyeon ppalli kkeunna.",
+   "en": "If we do it together, we'll finish fast.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "같이",
+     "같이",
+     "gachi"
+    ],
+    [
+     "빨리",
+     "빨리",
+     "ppalli"
+    ],
+    [
+     "끝나",
+     "끝나다",
+     "kkeunnada"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "좋아. 과자는 내가 사 갈게.",
+   "rd": "joa. gwajaneun naega sa galge.",
+   "en": "Okay. I'll bring the snacks.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "과자",
+     "과자",
+     "gwaja"
+    ],
+    [
+     "사",
+     "사다",
+     "sada"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "최고! 네 시에 보자.",
+   "rd": "choego! ne sie boja.",
+   "en": "You're the best! See you at four.",
+   "note": "최고! = you're the best!",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "최고",
+     "최고",
+     "choego"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ]
+   ]
+  }
+ ]
+}

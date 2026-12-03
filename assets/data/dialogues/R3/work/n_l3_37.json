@@ -1,0 +1,539 @@
+{
+ "id": "n_l3_37",
+ "region": "R3",
+ "island": "work",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "휴가 신청",
+ "emoji": "💼",
+ "scene": "직원이 팀장에게 일주일 휴가를 신청하는 대화",
+ "speakers": {
+  "A": "지수",
+  "B": "팀장"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "휴가를 쓰다",
+  "당겨지다",
+  "맡다"
+ ],
+ "goal": "Asking the boss for vacation",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "팀장님, 잠깐 시간 괜찮으세요?",
+   "rd": "timjangnim, jamkkan sigan gwaenchaneuseyo?",
+   "en": "Do you have a moment?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "잠깐",
+     "잠깐",
+     "jamkkan"
+    ],
+    [
+     "시간",
+     "시간",
+     "sigan"
+    ],
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 지수 씨. 무슨 일이에요?",
+   "rd": "ne, jisu ssi. museun irieyo?",
+   "en": "Sure, Jisu. What's up?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "일",
+     "일",
+     "il"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "다음 달 둘째 주에 휴가를 좀 쓰고 싶어서요.",
+   "rd": "daeum dal duljjae jue hyugareul jom sseugo sipeoseoyo.",
+   "en": "I'd like to take some time off the second week of next month.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "달",
+     "달",
+     "dal"
+    ],
+    [
+     "주",
+     "주",
+     "ju"
+    ],
+    [
+     "휴가",
+     "휴가",
+     "hyuga"
+    ],
+    [
+     "쓰",
+     "쓰다",
+     "sseuda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "둘째 주요? 그때 큰 거래처 미팅 있지 않아요?",
+   "rd": "duljjae juyo? geuttae keun georaecheo miting itji anayo?",
+   "en": "The second week? Don't we have a big client meeting then?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "주",
+     "주",
+     "ju"
+    ],
+    [
+     "그때",
+     "그때",
+     "geuttae"
+    ],
+    [
+     "큰",
+     "크다",
+     "keuda"
+    ],
+    [
+     "거래처",
+     "거래처",
+     "georaecheo"
+    ],
+    [
+     "미팅",
+     "미팅",
+     "miting"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그건 첫째 주로 당겨졌어요. 어제 연락 왔어요.",
+   "rd": "geugeon cheotjjae juro danggyeojyeosseoyo. eoje yeollak wasseoyo.",
+   "en": "That got moved up to the first week. They told us yesterday.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "주",
+     "주",
+     "ju"
+    ],
+    [
+     "당겨",
+     "당기다",
+     "danggida"
+    ],
+    [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "연락",
+     "연락",
+     "yeollak"
+    ],
+    [
+     "왔",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아, 그래요? 다행이네. 며칠이나 쓰려고요?",
+   "rd": "a, geuraeyo? dahaengine. myeochirina sseuryeogoyo?",
+   "en": "Oh, really? Good. How many days are you thinking?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다행",
+     "다행",
+     "dahaeng"
+    ],
+    [
+     "며칠",
+     "며칠",
+     "myeochil"
+    ],
+    [
+     "쓰",
+     "쓰다",
+     "sseuda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "일주일이요. 남편이랑 결혼 10주년 여행을 가기로 해서요.",
+   "rd": "iljuiriyo. nampyeonirang gyeolhon 10junyeon yeohaengeul gagiro haeseoyo.",
+   "en": "A week. My husband and I are taking a tenth-anniversary trip.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "일주일",
+     "일주일",
+     "iljuil"
+    ],
+    [
+     "결혼",
+     "결혼",
+     "gyeolhon"
+    ],
+    [
+     "여행",
+     "여행",
+     "yeohaeng"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "세상에, 벌써 10년이에요? 부부 사이가 참 좋네요.",
+   "rd": "sesange, beolsseo 10nyeonieyo? bubu saiga cham jonneyo.",
+   "en": "Wow, ten years already? You two must get along so well.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "세상에",
+     "세상에",
+     "sesange"
+    ],
+    [
+     "벌써",
+     "벌써",
+     "beolsseo"
+    ],
+    [
+     "부부",
+     "부부",
+     "bubu"
+    ],
+    [
+     "사이",
+     "사이",
+     "sai"
+    ],
+    [
+     "참",
+     "참",
+     "cham"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "하하, 그냥 싸우면 빨리 사과하는 편이에요.",
+   "rd": "haha, geunyang ssaumyeon ppalli sagwahaneun pyeonieyo.",
+   "en": "Haha, we just tend to apologize fast when we fight.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "싸우",
+     "싸우다",
+     "ssauda"
+    ],
+    [
+     "빨리",
+     "빨리",
+     "ppalli"
+    ],
+    [
+     "사과",
+     "사과",
+     "sagwa"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "그게 비결이네요. 업무는 누가 대신 봐 줄 수 있어요?",
+   "rd": "geuge bigyeorineyo. eommuneun nuga daesin bwa jul su isseoyo?",
+   "en": "That's the secret. Who can cover your work?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "비결",
+     "비결",
+     "bigyeol"
+    ],
+    [
+     "업무",
+     "업무",
+     "eommu"
+    ],
+    [
+     "대신",
+     "대신",
+     "daesin"
+    ],
+    [
+     "봐",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "민재 씨가 맡아 주기로 했어요. 인수인계 자료도 만들어 놨어요.",
+   "rd": "minjae ssiga mata jugiro haesseoyo. insuingye jaryodo mandeureo nwasseoyo.",
+   "en": "Minjae agreed to take it. I've already made handover notes.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "민재",
+     "민재",
+     "minjae"
+    ],
+    [
+     "맡",
+     "맡다",
+     "matda"
+    ],
+    [
+     "인수인계",
+     "인수인계",
+     "insuingye"
+    ],
+    [
+     "자료",
+     "자료",
+     "jaryo"
+    ],
+    [
+     "만들",
+     "만들다",
+     "mandeulda"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "완벽하네요. 시스템에 올려요. 바로 승인할게요.",
+   "rd": "wanbyeokaneyo. siseuteme ollyeoyo. baro seunginhalgeyo.",
+   "en": "Perfect. Put it in the system. I'll approve it right away.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "완벽",
+     "완벽",
+     "wanbyeok"
+    ],
+    [
+     "시스템",
+     "시스템",
+     "siseutem"
+    ],
+    [
+     "올려",
+     "올리다",
+     "ollida"
+    ],
+    [
+     "바로",
+     "바로",
+     "baro"
+    ],
+    [
+     "승인",
+     "승인",
+     "seungin"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "감사합니다! 사실 거절하시면 어쩌나 걱정했어요.",
+   "rd": "gamsahamnida! sasil geojeolhasimyeon eojjeona geokjeonghaesseoyo.",
+   "en": "Thank you! Actually, I was worried you'd say no.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "감사",
+     "감사",
+     "gamsa"
+    ],
+    [
+     "사실",
+     "사실",
+     "sasil"
+    ],
+    [
+     "거절",
+     "거절",
+     "geojeol"
+    ],
+    [
+     "어쩌",
+     "어쩌다",
+     "eojjeoda"
+    ],
+    [
+     "걱정",
+     "걱정",
+     "geokjeong"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "내가 그렇게 무서워요? 나도 그때 와이프랑 여행 가는데.",
+   "rd": "naega geureoke museowoyo? nado geuttae waipeurang yeohaeng ganeunde.",
+   "en": "Am I that scary? I'm going on a trip with my wife then too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그때",
+     "그때",
+     "geuttae"
+    ],
+    [
+     "와이프",
+     "와이프",
+     "waipeu"
+    ],
+    [
+     "여행",
+     "여행",
+     "yeohaeng"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "네? 그럼 저희 둘 다 없는 거예요?",
+   "rd": "ne? geureom jeohui dul da eomneun geoyeyo?",
+   "en": "What? Then we'll both be gone?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "그러니까 민재 씨한테 커피 많이 사 줍시다.",
+   "rd": "geureonikka minjae ssihante keopi mani sa jupsida.",
+   "en": "So let's buy Minjae lots of coffee.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "민재",
+     "민재",
+     "minjae"
+    ],
+    [
+     "커피",
+     "커피",
+     "keopi"
+    ],
+    [
+     "많이",
+     "많이",
+     "mani"
+    ],
+    [
+     "사",
+     "사다",
+     "sada"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,531 @@
+{
+ "id": "n_l3_21",
+ "region": "R3",
+ "island": "work",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "면접 날",
+ "emoji": "💼",
+ "scene": "회사 면접에서 지원자가 실수를 들키는 대화",
+ "speakers": {
+  "A": "면접관",
+  "B": "지원자"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "떨리다",
+  "평소에",
+  "서두르다"
+ ],
+ "goal": "Getting through a job interview",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "들어오세요. 편하게 앉으셔도 됩니다.",
+   "rd": "deureooseyo. pyeonhage anjeusyeodo doemnida.",
+   "en": "Come in. Please, have a seat and relax.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "들어오",
+     "들어오다",
+     "deureooda"
+    ],
+    [
+     "편하",
+     "편하다",
+     "pyeonhada"
+    ],
+    [
+     "앉",
+     "앉다",
+     "anda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "감사합니다. 안녕하십니까, 김지호입니다.",
+   "rd": "gamsahamnida. annyeonghasimnikka, gimjihoimnida.",
+   "en": "Thank you. Hello, I'm Kim Jiho.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "감사",
+     "감사",
+     "gamsa"
+    ],
+    [
+     "안녕",
+     "안녕",
+     "annyeong"
+    ],
+    [
+     "김지호",
+     "김지호",
+     "gimjiho"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "많이 떨리시죠? 물 한잔 드시고 천천히 하세요.",
+   "rd": "mani tteollisijyo? mul hanjan deusigo cheoncheonhi haseyo.",
+   "en": "You must be nervous. Have some water and take your time.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "많이",
+     "많이",
+     "mani"
+    ],
+    [
+     "떨리",
+     "떨리다",
+     "tteollida"
+    ],
+    [
+     "물",
+     "물",
+     "mul"
+    ],
+    [
+     "잔",
+     "잔",
+     "jan"
+    ],
+    [
+     "드시",
+     "드시다",
+     "deusida"
+    ],
+    [
+     "천천히",
+     "천천히",
+     "cheoncheonhi"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "네, 솔직히 손이 좀 떨리네요.",
+   "rd": "ne, soljiki soni jom tteollineyo.",
+   "en": "Yes, honestly, my hands are shaking a little.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "솔직히",
+     "솔직히",
+     "soljiki"
+    ],
+    [
+     "손",
+     "손",
+     "son"
+    ],
+    [
+     "떨리",
+     "떨리다",
+     "tteollida"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "괜찮아요. 먼저 우리 회사에 지원한 이유부터 말씀해 주시겠어요?",
+   "rd": "gwaenchanayo. meonjeo uri hoesae jiwonhan iyubuteo malsseumhae jusigesseoyo?",
+   "en": "That's okay. Could you start by telling us why you applied here?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "먼저",
+     "먼저",
+     "meonjeo"
+    ],
+    [
+     "회사",
+     "회사",
+     "hoesa"
+    ],
+    [
+     "지원",
+     "지원",
+     "jiwon"
+    ],
+    [
+     "이유",
+     "이유",
+     "iyu"
+    ],
+    [
+     "말씀",
+     "말씀",
+     "malsseum"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "평소에 이 회사 제품을 아껴 쓰는 팬이었습니다. 직접 만드는 사람이 되고 싶었습니다.",
+   "rd": "pyeongsoe i hoesa jepumeul akkyeo sseuneun paenieotseumnida. jikjeop mandeuneun sarami doego sipeotseumnida.",
+   "en": "I've always been a fan who takes good care of your products. I wanted to be someone who makes them.",
+   "note": "평소에 = usually, normally",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "평소",
+     "평소",
+     "pyeongso"
+    ],
+    [
+     "회사",
+     "회사",
+     "hoesa"
+    ],
+    [
+     "제품",
+     "제품",
+     "jepum"
+    ],
+    [
+     "아껴",
+     "아끼다",
+     "akkida"
+    ],
+    [
+     "쓰",
+     "쓰다",
+     "sseuda"
+    ],
+    [
+     "팬",
+     "팬",
+     "paen"
+    ],
+    [
+     "직접",
+     "직접",
+     "jikjeop"
+    ],
+    [
+     "사람",
+     "사람",
+     "saram"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그렇군요. 그럼 본인의 가장 큰 장점은 뭐라고 생각하세요?",
+   "rd": "geureokunyo. geureom boninui gajang keun jangjeomeun mworago saenggakaseyo?",
+   "en": "I see. Then what would you say is your biggest strength?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "본인",
+     "본인",
+     "bonin"
+    ],
+    [
+     "가장",
+     "가장",
+     "gajang"
+    ],
+    [
+     "큰",
+     "크다",
+     "keuda"
+    ],
+    [
+     "장점",
+     "장점",
+     "jangjeom"
+    ],
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "판단이 빠르고 정확하다는 말을 자주 듣습니다.",
+   "rd": "pandani ppareugo jeonghwakadaneun mareul jaju deutseumnida.",
+   "en": "I often hear that my judgment is quick and accurate.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "판단",
+     "판단",
+     "pandan"
+    ],
+    [
+     "빠르",
+     "빠르다",
+     "ppareuda"
+    ],
+    [
+     "정확",
+     "정확",
+     "jeonghwak"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "자주",
+     "자주",
+     "jaju"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "좋네요. 그런데 이력서 사진이 다른 분 같은데요?",
+   "rd": "jonneyo. geureonde iryeokseo sajini dareun bun gateundeyo?",
+   "en": "Good. But the photo on your resume looks like someone else.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "이력서",
+     "이력서",
+     "iryeokseo"
+    ],
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "네? 아, 어이구... 친형 사진을 잘못 넣었나 봐요.",
+   "rd": "ne? a, eoigu... chinhyeong sajineul jalmot neoeonna bwayo.",
+   "en": "Sorry? Oh no... I must have put in my older brother's photo by mistake.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어이구",
+     "어이구",
+     "eoigu"
+    ],
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "넣",
+     "넣다",
+     "neota"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "하하, 판단이 빠르다고 하셨는데요.",
+   "rd": "haha, pandani ppareudago hasyeonneundeyo.",
+   "en": "Haha, and you said your judgment was quick.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "판단",
+     "판단",
+     "pandan"
+    ],
+    [
+     "빠르",
+     "빠르다",
+     "ppareuda"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "죄송합니다. 이건 확실히 서두르다가 생긴 실수입니다.",
+   "rd": "joesonghamnida. igeon hwaksilhi seodureudaga saenggin silsuimnida.",
+   "en": "I'm sorry. This was definitely a mistake from rushing.",
+   "note": "서두르다 = rush, hurry",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "죄송",
+     "죄송",
+     "joesong"
+    ],
+    [
+     "확실히",
+     "확실히",
+     "hwaksilhi"
+    ],
+    [
+     "서두르",
+     "서두르다",
+     "seodureuda"
+    ],
+    [
+     "생긴",
+     "생기다",
+     "saenggida"
+    ],
+    [
+     "실수",
+     "실수",
+     "silsu"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "형제분이 많이 닮으셨네요. 다음 주까지 수정해서 다시 보내 주세요.",
+   "rd": "hyeongjebuni mani dalmeusyeonneyo. daeum jukkaji sujeonghaeseo dasi bonae juseyo.",
+   "en": "You two really look alike. Please fix it and send it again by next week.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "형제",
+     "형제",
+     "hyeongje"
+    ],
+    [
+     "많이",
+     "많이",
+     "mani"
+    ],
+    [
+     "닮",
+     "닮다",
+     "damda"
+    ],
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "주",
+     "주",
+     "ju"
+    ],
+    [
+     "수정",
+     "수정",
+     "sujeong"
+    ],
+    [
+     "다시",
+     "다시",
+     "dasi"
+    ],
+    [
+     "보내",
+     "보내다",
+     "bonaeda"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "네, 꼭 그러겠습니다. 기회 주셔서 감사합니다.",
+   "rd": "ne, kkok geureogetseumnida. gihoe jusyeoseo gamsahamnida.",
+   "en": "Yes, I definitely will. Thank you for the chance.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "꼭",
+     "꼭",
+     "kkok"
+    ],
+    [
+     "그러",
+     "그러다",
+     "geureoda"
+    ],
+    [
+     "기회",
+     "기회",
+     "gihoe"
+    ],
+    [
+     "주",
+     "주다",
+     "juda"
+    ],
+    [
+     "감사",
+     "감사",
+     "gamsa"
+    ]
+   ]
+  }
+ ]
+}

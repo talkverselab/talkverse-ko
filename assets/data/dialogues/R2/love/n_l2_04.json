@@ -1,0 +1,417 @@
+{
+ "id": "n_l2_04",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "또 못 온다고?",
+ "emoji": "💘",
+ "scene": "데이트를 또 취소한 남자 친구와 다투는 채팅",
+ "speakers": {
+  "A": "하은",
+  "B": "도윤"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "탓",
+  "억울하다",
+  "무조건"
+ ],
+ "goal": "Fighting over a canceled date",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "오늘 또 못 온다고? 이번 달만 세 번째야.",
+   "rd": "oneul tto mot ondago? ibeon dalman se beonjjaeya.",
+   "en": "You can't make it again today? That's the third time this month.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "온",
+     "오다",
+     "oda"
+    ],
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "달",
+     "달",
+     "dal"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "미안해. 본부장님이 갑자기 회의를 잡으셨어.",
+   "rd": "mianhae. bonbujangnimi gapjagi hoeuireul jabeusyeosseo.",
+   "en": "I'm sorry. The division head suddenly called a meeting.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "미안",
+     "미안",
+     "mian"
+    ],
+    [
+     "본부장",
+     "본부장",
+     "bonbujang"
+    ],
+    [
+     "갑자기",
+     "갑자기",
+     "gapjagi"
+    ],
+    [
+     "회의",
+     "회의",
+     "hoeui"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "맨날 회사 탓이잖아. 나는 그럼 뭔데?",
+   "rd": "maennal hoesa tasijana. naneun geureom mwonde?",
+   "en": "It's always the company's fault. Then what am I?",
+   "note": "탓 = fault, blame",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "맨날",
+     "맨날",
+     "maennal"
+    ],
+    [
+     "회사",
+     "회사",
+     "hoesa"
+    ],
+    [
+     "탓",
+     "탓",
+     "tat"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그런 뜻 아니야. 나도 진짜 억울해.",
+   "rd": "geureon tteut aniya. nado jinjja eogulhae.",
+   "en": "That's not what I mean. I feel really wronged too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "뜻",
+     "뜻",
+     "tteut"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "억울",
+     "억울",
+     "eogul"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "억울한 건 나지. 예약까지 다 해 놨는데.",
+   "rd": "eogulhan geon naji. yeyakkkaji da hae nwanneunde.",
+   "en": "I'm the one who should feel wronged. I'd even made the reservation.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "억울",
+     "억울",
+     "eogul"
+    ],
+    [
+     "예약",
+     "예약",
+     "yeyak"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "알아. 무시하려던 거 절대 아니야. 내 말 좀 들어 줘.",
+   "rd": "ara. musiharyeodeon geo jeoldae aniya. nae mal jom deureo jwo.",
+   "en": "I know. I never meant to blow you off. Please just hear me out.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "무시",
+     "무시",
+     "musi"
+    ],
+    [
+     "절대",
+     "절대",
+     "jeoldae"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "알았어. 진정하고 들을게. 말해 봐.",
+   "rd": "arasseo. jinjeonghago deureulge. malhae bwa.",
+   "en": "Fine. I'll calm down and listen. Go ahead.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "진정",
+     "진정",
+     "jinjeong"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "다음 달에 팀을 옮기거든. 그래서 요즘 마무리할 일이 많았어.",
+   "rd": "daeum dare timeul omgigeodeun. geuraeseo yojeum mamurihal iri manasseo.",
+   "en": "I'm moving to another team next month. So I've had a lot to wrap up lately.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "달",
+     "달",
+     "dal"
+    ],
+    [
+     "팀",
+     "팀",
+     "tim"
+    ],
+    [
+     "옮기",
+     "옮기다",
+     "omgida"
+    ],
+    [
+     "요즘",
+     "요즘",
+     "yojeum"
+    ],
+    [
+     "마무리",
+     "마무리",
+     "mamuri"
+    ],
+    [
+     "일",
+     "일",
+     "il"
+    ],
+    [
+     "많",
+     "많다",
+     "manta"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "그걸 왜 이제 말해? 미리 말했으면 이해했지.",
+   "rd": "geugeol wae ije malhae? miri malhaesseumyeon ihaehaetji.",
+   "en": "Why are you only telling me now? I'd have understood if you'd told me earlier.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "이제",
+     "이제",
+     "ije"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "미리",
+     "미리",
+     "miri"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "이해",
+     "이해",
+     "ihae"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "걱정할까 봐 그랬어. 그것도 내 잘못인 거 인정할게.",
+   "rd": "geokjeonghalkka bwa geuraesseo. geugeotdo nae jalmosin geo injeonghalge.",
+   "en": "I didn't want you to worry. I admit that was my fault too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "걱정",
+     "걱정",
+     "geokjeong"
+    ],
+    [
+     "그랬",
+     "그러다",
+     "geureoda"
+    ],
+    [
+     "잘못",
+     "잘못",
+     "jalmot"
+    ],
+    [
+     "인정",
+     "인정",
+     "injeong"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "됐어. 대신 주말은 무조건 내 거야.",
+   "rd": "dwaesseo. daesin jumareun mujogeon nae geoya.",
+   "en": "Fine. But the weekend is mine, no matter what.",
+   "note": "무조건 = no matter what",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "대신",
+     "대신",
+     "daesin"
+    ],
+    [
+     "주말",
+     "주말",
+     "jumal"
+    ],
+    [
+     "무조건",
+     "무조건",
+     "mujogeon"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "당연하지. 주말엔 폰도 꺼 놓을게.",
+   "rd": "dangyeonhaji. jumaren pondo kkeo noeulge.",
+   "en": "Of course. I'll even turn my phone off this weekend.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "당연",
+     "당연",
+     "dangyeon"
+    ],
+    [
+     "주말",
+     "주말",
+     "jumal"
+    ],
+    [
+     "폰",
+     "폰",
+     "pon"
+    ],
+    [
+     "꺼",
+     "끄다",
+     "kkeuda"
+    ]
+   ]
+  }
+ ]
+}

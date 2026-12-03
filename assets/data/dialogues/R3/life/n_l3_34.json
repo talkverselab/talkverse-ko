@@ -1,0 +1,535 @@
+{
+ "id": "n_l3_34",
+ "region": "R3",
+ "island": "life",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "이삿날",
+ "emoji": "🏠",
+ "scene": "형제가 둘이서 이삿짐을 나르는 대화",
+ "speakers": {
+  "A": "형",
+  "B": "동생"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "버리기 아깝다",
+  "엄살 부리다",
+  "떡을 돌리다"
+ ],
+ "goal": "Moving day with your brother",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "야, 이 상자 무거워. 아래 좀 잡아 봐.",
+   "rd": "ya, i sangja mugeowo. arae jom jaba bwa.",
+   "en": "Hey, this box is heavy. Grab the bottom.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "상자",
+     "상자",
+     "sangja"
+    ],
+    [
+     "아래",
+     "아래",
+     "arae"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "형, 도대체 뭘 담았길래 이렇게 무거워?",
+   "rd": "hyeong, dodaeche mwol damatgillae ireoke mugeowo?",
+   "en": "Bro, what on earth did you pack that it's this heavy?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "도대체",
+     "도대체",
+     "dodaeche"
+    ],
+    [
+     "담",
+     "담다",
+     "damda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "책이야. 대학교 때 책 다 버리기 아까워서.",
+   "rd": "chaegiya. daehakgyo ttae chaek da beorigi akkawoseo.",
+   "en": "Books. It felt like a waste to toss all my college books.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "책",
+     "책",
+     "chaek"
+    ],
+    [
+     "대학교",
+     "대학교",
+     "daehakgyo"
+    ],
+    [
+     "때",
+     "때",
+     "ttae"
+    ],
+    [
+     "책",
+     "책",
+     "chaek"
+    ],
+    [
+     "버리",
+     "버리다",
+     "beorida"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "형이 그 책 다시 펼 일은 절대 없을걸.",
+   "rd": "hyeongi geu chaek dasi pyeol ireun jeoldae eopseulgeol.",
+   "en": "You're never going to open those again.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "책",
+     "책",
+     "chaek"
+    ],
+    [
+     "다시",
+     "다시",
+     "dasi"
+    ],
+    [
+     "펼",
+     "펴다",
+     "pyeoda"
+    ],
+    [
+     "일",
+     "일",
+     "il"
+    ],
+    [
+     "절대",
+     "절대",
+     "jeoldae"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그래도 추억이잖아. 조심해, 계단이야.",
+   "rd": "geuraedo chueogijana. josimhae, gyedaniya.",
+   "en": "Still, they're memories. Careful, stairs.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그래",
+     "그러다",
+     "geureoda"
+    ],
+    [
+     "추억",
+     "추억",
+     "chueok"
+    ],
+    [
+     "조심",
+     "조심",
+     "josim"
+    ],
+    [
+     "계단",
+     "계단",
+     "gyedan"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "이삿짐센터 부르자니까 왜 굳이 우리가 해?",
+   "rd": "isatjimsenteo bureujanikka wae guji uriga hae?",
+   "en": "I said call movers, why do we have to do it ourselves?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이삿짐센터",
+     "이삿짐센터",
+     "isatjimsenteo"
+    ],
+    [
+     "부르",
+     "부르다",
+     "bureuda"
+    ],
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "굳이",
+     "굳이",
+     "guji"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그 돈 아껴서 너 고기 사 주려고 그러지.",
+   "rd": "geu don akkyeoseo neo gogi sa juryeogo geureoji.",
+   "en": "I'm saving that money to buy you meat.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그",
+     "그",
+     "geu"
+    ],
+    [
+     "돈",
+     "돈",
+     "don"
+    ],
+    [
+     "아껴",
+     "아끼다",
+     "akkida"
+    ],
+    [
+     "고기",
+     "고기",
+     "gogi"
+    ],
+    [
+     "사",
+     "사다",
+     "sada"
+    ],
+    [
+     "그러",
+     "그러다",
+     "geureoda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "고기 한 번이랑 내 허리를 바꾼 거네.",
+   "rd": "gogi han beonirang nae heorireul bakkun geone.",
+   "en": "So you traded my back for one barbecue.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "고기",
+     "고기",
+     "gogi"
+    ],
+    [
+     "허리",
+     "허리",
+     "heori"
+    ],
+    [
+     "바꾼",
+     "바꾸다",
+     "bakkuda"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "하하, 엄살 부리지 마. 이제 냉장고만 남았어.",
+   "rd": "haha, eomsal buriji ma. ije naengjanggoman namasseo.",
+   "en": "Haha, quit whining. Only the fridge is left.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "엄살",
+     "엄살",
+     "eomsal"
+    ],
+    [
+     "부리",
+     "부리다",
+     "burida"
+    ],
+    [
+     "이제",
+     "이제",
+     "ije"
+    ],
+    [
+     "냉장고",
+     "냉장고",
+     "naengjanggo"
+    ],
+    [
+     "남",
+     "남다",
+     "namda"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "냉장고? 그건 진짜 둘이서 못 들어.",
+   "rd": "naengjanggo? geugeon jinjja duriseo mot deureo.",
+   "en": "The fridge? We seriously can't lift that with two people.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "냉장고",
+     "냉장고",
+     "naengjanggo"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "걱정 마. 옆집 아저씨가 도와주시기로 했어.",
+   "rd": "geokjeong ma. yeopjip ajeossiga dowajusigiro haesseo.",
+   "en": "Don't worry. The guy next door said he'd help.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "걱정",
+     "걱정",
+     "geokjeong"
+    ],
+    [
+     "옆집",
+     "옆집",
+     "yeopjip"
+    ],
+    [
+     "도와주",
+     "도와주다",
+     "dowajuda"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "언제 그렇게 친해졌어? 어제 이사 왔잖아.",
+   "rd": "eonje geureoke chinhaejyeosseo? eoje isa watjana.",
+   "en": "When did you get so close? You moved in yesterday.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "언제",
+     "언제",
+     "eonje"
+    ],
+    [
+     "친해",
+     "친하다",
+     "chinhada"
+    ],
+    [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "이사",
+     "이사",
+     "isa"
+    ],
+    [
+     "왔",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "어제 떡 돌리면서 인사했거든. 아저씨가 원래 이삿짐센터 사장님이래.",
+   "rd": "eoje tteok dollimyeonseo insahaetgeodeun. ajeossiga wollae isatjimsenteo sajangnimirae.",
+   "en": "I said hi when I handed out rice cakes. Turns out he runs a moving company.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "떡",
+     "떡",
+     "tteok"
+    ],
+    [
+     "돌리",
+     "돌리다",
+     "dollida"
+    ],
+    [
+     "인사",
+     "인사",
+     "insa"
+    ],
+    [
+     "원래",
+     "원래",
+     "wollae"
+    ],
+    [
+     "이삿짐센터",
+     "이삿짐센터",
+     "isatjimsenteo"
+    ],
+    [
+     "사장",
+     "사장",
+     "sajang"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "뭐? 그럼 처음부터 그분한테 부탁하지!",
+   "rd": "mwo? geureom cheoeumbuteo geubunhante butakaji!",
+   "en": "What? Then you should've asked him from the start!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "뭐",
+     "뭐",
+     "mwo"
+    ],
+    [
+     "처음",
+     "처음",
+     "cheoeum"
+    ],
+    [
+     "부탁",
+     "부탁",
+     "butak"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "그러게... 그 생각을 못 했네.",
+   "rd": "geureoge... geu saenggageul mot haenne.",
+   "en": "Yeah... didn't think of that.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그러게",
+     "그러게",
+     "geureoge"
+    ],
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "형, 오늘 고기는 두 번 사야 돼.",
+   "rd": "hyeong, oneul gogineun du beon saya dwae.",
+   "en": "Bro, you owe me meat twice today.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "고기",
+     "고기",
+     "gogi"
+    ],
+    [
+     "사",
+     "사다",
+     "sada"
+    ]
+   ]
+  }
+ ]
+}

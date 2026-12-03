@@ -1,0 +1,309 @@
+{
+ "id": "n_l1_15",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "새 방 구하기",
+ "emoji": "🏠",
+ "scene": "친구에게 이사할 방 이야기를 하는 채팅",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "좋다며",
+  "잘됐다",
+  "도와줄래?"
+ ],
+ "goal": "Hunting for a new room",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "나 다음 달에 이사 가.",
+   "rd": "na daeum dare isa ga.",
+   "en": "I'm moving next month.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "달",
+     "달",
+     "dal"
+    ],
+    [
+     "이사",
+     "이사",
+     "isa"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "갑자기? 왜? 지금 사는 곳 좋다며.",
+   "rd": "gapjagi? wae? jigeum saneun got jotamyeo.",
+   "en": "Suddenly? Why? You said you liked where you live now.",
+   "note": "좋다며 = you said it was good",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "갑자기",
+     "갑자기",
+     "gapjagi"
+    ],
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "사",
+     "사다",
+     "sada"
+    ],
+    [
+     "곳",
+     "곳",
+     "got"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "회사가 너무 멀어서. 매일 한 시간 반이야.",
+   "rd": "hoesaga neomu meoreoseo. maeil han sigan baniya.",
+   "en": "Work is too far. It's an hour and a half every day.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "회사",
+     "회사",
+     "hoesa"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "멀",
+     "멀다",
+     "meolda"
+    ],
+    [
+     "매일",
+     "매일",
+     "maeil"
+    ],
+    [
+     "시간",
+     "시간",
+     "sigan"
+    ],
+    [
+     "반",
+     "반",
+     "ban"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아이고, 그건 힘들지. 어떤 데로 가?",
+   "rd": "aigo, geugeon himdeulji. eotteon dero ga?",
+   "en": "Oh man, that's rough. Where are you moving to?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아이고",
+     "아이고",
+     "aigo"
+    ],
+    [
+     "힘들",
+     "힘들다",
+     "himdeulda"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "회사 근처에 작은 방 하나 찾았어.",
+   "rd": "hoesa geuncheoe jageun bang hana chajasseo.",
+   "en": "I found a small room near the office.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "회사",
+     "회사",
+     "hoesa"
+    ],
+    [
+     "근처",
+     "근처",
+     "geuncheo"
+    ],
+    [
+     "작",
+     "작다",
+     "jakda"
+    ],
+    [
+     "방",
+     "방",
+     "bang"
+    ],
+    [
+     "찾",
+     "찾다",
+     "chatda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "잘됐다. 방이 작아도 가까운 게 제일 중요해.",
+   "rd": "jaldwaetda. bangi jagado gakkaun ge jeil jungyohae.",
+   "en": "Good for you. Even if it's small, being close is what matters most.",
+   "note": "잘됐다 = good for you",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "방",
+     "방",
+     "bang"
+    ],
+    [
+     "작",
+     "작다",
+     "jakda"
+    ],
+    [
+     "제일",
+     "제일",
+     "jeil"
+    ],
+    [
+     "중요",
+     "중요",
+     "jungyo"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그렇지? 이사하는 날 와서 좀 도와줄래?",
+   "rd": "geureochi? isahaneun nal waseo jom dowajullae?",
+   "en": "Right? Can you come help on moving day?",
+   "note": "도와줄래? = will you help me?",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그렇지",
+     "그렇지",
+     "geureochi"
+    ],
+    [
+     "이사",
+     "이사",
+     "isa"
+    ],
+    [
+     "날",
+     "날",
+     "nal"
+    ],
+    [
+     "와",
+     "오다",
+     "oda"
+    ],
+    [
+     "도와줄",
+     "도와주다",
+     "dowajuda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "짜장면 사 주면 갈게.",
+   "rd": "jjajangmyeon sa jumyeon galge.",
+   "en": "I'll come if you buy me jajangmyeon.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "짜장면",
+     "짜장면",
+     "jjajangmyeon"
+    ],
+    [
+     "사",
+     "사다",
+     "sada"
+    ],
+    [
+     "갈",
+     "가다",
+     "gada"
+    ]
+   ]
+  }
+ ]
+}

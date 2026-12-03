@@ -1,0 +1,476 @@
+{
+ "id": "n_l3_06",
+ "region": "R3",
+ "island": "life",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "걸어서 오 분",
+ "emoji": "🏠",
+ "scene": "집을 구하는 손님이 중개사와 원룸을 보러 간 대화",
+ "speakers": {
+  "A": "중개사",
+  "B": "손님"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "햇빛이 잘 들다",
+  "금방 나가다",
+  "타이밍"
+ ],
+ "goal": "Viewing an apartment",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "이 집이에요. 지은 지 오 년밖에 안 돼서 굉장히 깨끗해요.",
+   "rd": "i jibieyo. jieun ji o nyeonbakke an dwaeseo goengjanghi kkaekkeuthaeyo.",
+   "en": "This is the place. It's only five years old, so it's really clean.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "집",
+     "집",
+     "jip"
+    ],
+    [
+     "굉장히",
+     "굉장히",
+     "goengjanghi"
+    ],
+    [
+     "깨끗해",
+     "깨끗하다",
+     "kkaekkeuthada"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "와, 사진보다 넓네요. 햇빛도 잘 들고요.",
+   "rd": "wa, sajinboda neolleyo. haetbitdo jal deulgoyo.",
+   "en": "Wow, it's bigger than in the photos. And it gets good sunlight.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "넓",
+     "넓다",
+     "neolda"
+    ],
+    [
+     "햇빛",
+     "햇빛",
+     "haetbit"
+    ],
+    [
+     "들",
+     "들다",
+     "deulda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그렇죠? 남향이라 겨울에도 따뜻해요.",
+   "rd": "geureochyo? namhyangira gyeouredo ttatteuthaeyo.",
+   "en": "Right? It faces south, so it's warm even in winter.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "남향",
+     "남향",
+     "namhyang"
+    ],
+    [
+     "겨울",
+     "겨울",
+     "gyeoul"
+    ],
+    [
+     "따뜻",
+     "따뜻",
+     "ttatteut"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "근데 역까지 거리는 얼마나 돼요?",
+   "rd": "geunde yeokkkaji georineun eolmana dwaeyo?",
+   "en": "But how far is it to the station?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "역",
+     "역",
+     "yeok"
+    ],
+    [
+     "거리",
+     "거리",
+     "geori"
+    ],
+    [
+     "얼마나",
+     "얼마나",
+     "eolmana"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "걸어서 십 분이요. 버스 정류장은 바로 앞이고요.",
+   "rd": "georeoseo sip buniyo. beoseu jeongnyujangeun baro apigoyo.",
+   "en": "Ten minutes on foot. And the bus stop's right out front.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "버스",
+     "버스",
+     "beoseu"
+    ],
+    [
+     "정류장",
+     "정류장",
+     "jeongnyujang"
+    ],
+    [
+     "바로",
+     "바로",
+     "baro"
+    ],
+    [
+     "앞",
+     "앞",
+     "ap"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "광고에는 오 분이라고 돼 있던데요?",
+   "rd": "gwanggoeneun o bunirago dwae itdeondeyo?",
+   "en": "The ad said five minutes, though?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "광고",
+     "광고",
+     "gwanggo"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "아, 그건 제가 걸었을 때고요. 제가 걸음이 좀 빨라요.",
+   "rd": "a, geugeon jega georeosseul ttaegoyo. jega georeumi jom ppallayo.",
+   "en": "Oh, that's when I walked it. I walk kind of fast.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "때",
+     "때",
+     "ttae"
+    ],
+    [
+     "걸음",
+     "걸음",
+     "georeum"
+    ],
+    [
+     "빨",
+     "빠르다",
+     "ppareuda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "하하, 그럼 저는 십오 분이겠네요. 수납공간은 충분해요?",
+   "rd": "haha, geureom jeoneun sibo bunigenneyo. sunapgongganeun chungbunhaeyo?",
+   "en": "Haha, then for me it'll be fifteen. Is there enough storage?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "그럼",
+     "그럼",
+     "geureom"
+    ],
+    [
+     "수납",
+     "수납",
+     "sunap"
+    ],
+    [
+     "공간",
+     "공간",
+     "gonggan"
+    ],
+    [
+     "충분",
+     "충분",
+     "chungbun"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "네, 붙박이장 있고 베란다도 따로 있어요.",
+   "rd": "ne, butbagijang itgo berandado ttaro isseoyo.",
+   "en": "Yes, there's a built-in closet and a separate balcony.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "붙박이장",
+     "붙박이장",
+     "butbagijang"
+    ],
+    [
+     "베란다",
+     "베란다",
+     "beranda"
+    ],
+    [
+     "따로",
+     "따로",
+     "ttaro"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "관리비는 한 달에 어느 정도 나와요?",
+   "rd": "gwallibineun han dare eoneu jeongdo nawayo?",
+   "en": "How much is the maintenance fee each month?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "관리비",
+     "관리비",
+     "gwallibi"
+    ],
+    [
+     "달",
+     "달",
+     "dal"
+    ],
+    [
+     "정도",
+     "정도",
+     "jeongdo"
+    ],
+    [
+     "나와",
+     "나오다",
+     "naoda"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "평균 십오만 원 정도예요. 겨울엔 조금 더 나오고요.",
+   "rd": "pyeonggyun siboman won jeongdoyeyo. gyeouren jogeum deo naogoyo.",
+   "en": "About 150,000 won on average. A bit more in winter.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "평균",
+     "평균",
+     "pyeonggyun"
+    ],
+    [
+     "정도",
+     "정도",
+     "jeongdo"
+    ],
+    [
+     "겨울",
+     "겨울",
+     "gyeoul"
+    ],
+    [
+     "조금",
+     "조금",
+     "jogeum"
+    ],
+    [
+     "나오",
+     "나오다",
+     "naoda"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "생각보다 괜찮네요. 이 정도면 금방 나가겠죠?",
+   "rd": "saenggakboda gwaenchanneyo. i jeongdomyeon geumbang nagagetjyo?",
+   "en": "Better than I thought. At this price it'll go fast, right?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ],
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "정도",
+     "정도",
+     "jeongdo"
+    ],
+    [
+     "금방",
+     "금방",
+     "geumbang"
+    ],
+    [
+     "나가",
+     "나가다",
+     "nagada"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "네, 오늘만 세 팀 더 보러 와요. 타이밍이 중요해요.",
+   "rd": "ne, oneulman se tim deo boreo wayo. taimingi jungyohaeyo.",
+   "en": "Yes, three more people are coming to see it today. Timing matters.",
+   "note": "타이밍 = timing",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "팀",
+     "팀",
+     "tim"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ],
+    [
+     "와",
+     "오다",
+     "oda"
+    ],
+    [
+     "타이밍",
+     "타이밍",
+     "taiming"
+    ],
+    [
+     "중요",
+     "중요",
+     "jungyo"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "그럼 저녁까지 연락드릴게요. 역까지 직접 걸어 보고요.",
+   "rd": "geureom jeonyeokkkaji yeollakdeurilgeyo. yeokkkaji jikjeop georeo bogoyo.",
+   "en": "Then I'll call you by this evening. After I walk to the station myself.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "저녁",
+     "저녁",
+     "jeonyeok"
+    ],
+    [
+     "연락",
+     "연락",
+     "yeollak"
+    ],
+    [
+     "드릴",
+     "드리다",
+     "deurida"
+    ],
+    [
+     "역",
+     "역",
+     "yeok"
+    ],
+    [
+     "직접",
+     "직접",
+     "jikjeop"
+    ],
+    [
+     "걸",
+     "걸다",
+     "geolda"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,397 @@
+{
+ "id": "n_l2_05",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "화해의 떡볶이",
+ "emoji": "💘",
+ "scene": "다툰 다음 날 밤 연인이 먼저 화해를 청하는 채팅",
+ "speakers": {
+  "A": "태오",
+  "B": "유나"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "너무 심했어",
+  "싫으면 말고",
+  "당장"
+ ],
+ "goal": "Making up the night after a fight",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "자? 어제 일은 내가 너무 심했어.",
+   "rd": "ja? eoje ireun naega neomu simhaesseo.",
+   "en": "Asleep? I went too far yesterday.",
+   "note": "너무 심했어 = I went too far",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "일",
+     "일",
+     "il"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "심했",
+     "심하다",
+     "simhada"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "안 자. 나도 괜히 소리 질러서 미안해.",
+   "rd": "an ja. nado gwaenhi sori jilleoseo mianhae.",
+   "en": "Not asleep. I'm sorry I yelled for no reason, too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "자",
+     "자다",
+     "jada"
+    ],
+    [
+     "괜히",
+     "괜히",
+     "gwaenhi"
+    ],
+    [
+     "소리",
+     "소리",
+     "sori"
+    ],
+    [
+     "질",
+     "지르다",
+     "jireuda"
+    ],
+    [
+     "미안",
+     "미안",
+     "mian"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "아니야, 네 말 다 맞았어. 밤새 생각해 봤어.",
+   "rd": "aniya, ne mal da majasseo. bamsae saenggakae bwasseo.",
+   "en": "No, you were right about everything. I thought about it all night.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아니야",
+     "아니야",
+     "aniya"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ],
+    [
+     "밤새",
+     "밤새",
+     "bamsae"
+    ],
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "굳이 밤까지 새울 필요는 없었는데.",
+   "rd": "guji bamkkaji saeul piryoneun eopseonneunde.",
+   "en": "You didn't have to stay up all night over it.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "굳이",
+     "굳이",
+     "guji"
+    ],
+    [
+     "밤",
+     "밤",
+     "bam"
+    ],
+    [
+     "새울",
+     "새우다",
+     "saeuda"
+    ],
+    [
+     "필요",
+     "필요",
+     "piryo"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그만큼 신경 쓰였어. 용서해 줄 거야?",
+   "rd": "geumankeum singyeong sseuyeosseo. yongseohae jul geoya?",
+   "en": "That's how much it bothered me. Will you forgive me?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그만큼",
+     "그만큼",
+     "geumankeum"
+    ],
+    [
+     "신경",
+     "신경",
+     "singyeong"
+    ],
+    [
+     "쓰였",
+     "쓰이다",
+     "sseuida"
+    ],
+    [
+     "용서",
+     "용서",
+     "yongseo"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "음... 조건이 하나 있어.",
+   "rd": "eum... jogeoni hana isseo.",
+   "en": "Hmm... on one condition.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "조건",
+     "조건",
+     "jogeon"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "뭐든지 말해. 최선을 다할게.",
+   "rd": "mwodeunji malhae. choeseoneul dahalge.",
+   "en": "Name it. I'll do my best.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "최선",
+     "최선",
+     "choeseon"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "지금 떡볶이 사 와. 제일 매운 걸로.",
+   "rd": "jigeum tteokbokki sa wa. jeil maeun geollo.",
+   "en": "Bring me tteokbokki right now. The spiciest one.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "떡볶이",
+     "떡볶이",
+     "tteokbokki"
+    ],
+    [
+     "사",
+     "사다",
+     "sada"
+    ],
+    [
+     "와",
+     "오다",
+     "oda"
+    ],
+    [
+     "제일",
+     "제일",
+     "jeil"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "지금? 밤 열두 시인데?",
+   "rd": "jigeum? bam yeoldu siinde?",
+   "en": "Now? It's midnight.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "밤",
+     "밤",
+     "bam"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "싫으면 말고. 화해는 내일 하든지.",
+   "rd": "sileumyeon malgo. hwahaeneun naeil hadeunji.",
+   "en": "If you don't want to, never mind. We can make up tomorrow or whatever.",
+   "note": "싫으면 말고 = if not, never mind",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "싫",
+     "싫다",
+     "silta"
+    ],
+    [
+     "말",
+     "말다",
+     "malda"
+    ],
+    [
+     "화해",
+     "화해",
+     "hwahae"
+    ],
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "아니야, 당장 나갈게! 십 분만 기다려.",
+   "rd": "aniya, dangjang nagalge! sip bunman gidaryeo.",
+   "en": "No, I'm heading out right now! Give me ten minutes.",
+   "note": "당장 = right now",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아니야",
+     "아니야",
+     "aniya"
+    ],
+    [
+     "당장",
+     "당장",
+     "dangjang"
+    ],
+    [
+     "나갈",
+     "나가다",
+     "nagada"
+    ],
+    [
+     "기다려",
+     "기다리다",
+     "gidarida"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "으이그, 이래서 내가 너한테 화를 못 내. 조심해서 와.",
+   "rd": "euigeu, iraeseo naega neohante hwareul mot nae. josimhaeseo wa.",
+   "en": "Well, this is why I can never stay mad at you. Get here safe.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "으이그",
+     "으이그",
+     "euigeu"
+    ],
+    [
+     "화",
+     "화",
+     "hwa"
+    ],
+    [
+     "내",
+     "내다",
+     "naeda"
+    ],
+    [
+     "조심",
+     "조심",
+     "josim"
+    ]
+   ]
+  }
+ ]
+}

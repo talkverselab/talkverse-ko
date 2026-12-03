@@ -1,0 +1,387 @@
+{
+ "id": "n_l2_08",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "첫 데이트 코스",
+ "emoji": "💘",
+ "scene": "첫 데이트 장소를 함께 정하는 두 사람의 채팅",
+ "speakers": {
+  "A": "건우",
+  "B": "다은"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "아무 데나",
+  "알아보다",
+  "마음만으로도"
+ ],
+ "goal": "Planning a first date",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "다은 씨, 토요일에 가고 싶은 데 있어요?",
+   "rd": "daeun ssi, toyoire gago sipeun de isseoyo?",
+   "en": "Daeun, is there anywhere you'd like to go on Saturday?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "토요일",
+     "토요일",
+     "toyoil"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "음, 건우 씨는요? 저는 아무 데나 좋아요.",
+   "rd": "eum, geonu ssineunyo? jeoneun amu dena joayo.",
+   "en": "Hmm, what about you, Geonu? Anywhere is fine with me.",
+   "note": "아무 데나 = anywhere at all",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그럼 우선 미술관에서 작품 보고, 저녁 먹는 거 어때요?",
+   "rd": "geureom useon misulgwaneseo jakpum bogo, jeonyeok meongneun geo eottaeyo?",
+   "en": "Then how about seeing some art at a museum first, and then dinner?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "우선",
+     "우선",
+     "useon"
+    ],
+    [
+     "미술관",
+     "미술관",
+     "misulgwan"
+    ],
+    [
+     "작품",
+     "작품",
+     "jakpum"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ],
+    [
+     "저녁",
+     "저녁",
+     "jeonyeok"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "좋아요! 사실 저 그림 보는 거 진짜 좋아하거든요.",
+   "rd": "joayo! sasil jeo geurim boneun geo jinjja joahageodeunyo.",
+   "en": "Sounds great! Actually, I really love looking at paintings.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "사실",
+     "사실",
+     "sasil"
+    ],
+    [
+     "그림",
+     "그림",
+     "geurim"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "좋아하",
+     "좋아하다",
+     "joahada"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "다행이네요. 제가 어제 밤새 알아봤어요.",
+   "rd": "dahaengineyo. jega eoje bamsae arabwasseoyo.",
+   "en": "Phew. I spent all last night looking into it.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다행",
+     "다행",
+     "dahaeng"
+    ],
+    [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "밤새",
+     "밤새",
+     "bamsae"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "밤새요? 데이트 하나에 그렇게까지요?",
+   "rd": "bamsaeyo? deiteu hanae geureokekkajiyo?",
+   "en": "All night? For one date?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "밤",
+     "밤",
+     "bam"
+    ],
+    [
+     "새",
+     "새다",
+     "saeda"
+    ],
+    [
+     "데이트",
+     "데이트",
+     "deiteu"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "첫 데이트잖아요. 분위기 좋은 식당도 찾아 놨어요.",
+   "rd": "cheot deiteujanayo. bunwigi joeun sikdangdo chaja nwasseoyo.",
+   "en": "It's our first date. I even found a restaurant with a nice vibe.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "데이트",
+     "데이트",
+     "deiteu"
+    ],
+    [
+     "분위기",
+     "분위기",
+     "bunwigi"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "식당",
+     "식당",
+     "sikdang"
+    ],
+    [
+     "찾",
+     "찾다",
+     "chatda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "와, 기대돼요. 근데 저 매운 건 잘 못 먹어요.",
+   "rd": "wa, gidaedwaeyo. geunde jeo maeun geon jal mot meogeoyo.",
+   "en": "Wow, I can't wait. But I can't really handle spicy food.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "기대",
+     "기대",
+     "gidae"
+    ],
+    [
+     "저",
+     "저",
+     "jeo"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "아... 거기 매운 갈비찜 집인데요.",
+   "rd": "a... geogi maeun galbijjim jibindeyo.",
+   "en": "Oh... it's a spicy braised short rib place.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "갈비찜",
+     "갈비찜",
+     "galbijjim"
+    ],
+    [
+     "집",
+     "집",
+     "jip"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "하하, 괜찮아요. 안 매운 메뉴도 있겠죠.",
+   "rd": "haha, gwaenchanayo. an maeun menyudo itgetjyo.",
+   "en": "Haha, it's fine. They must have something that's not spicy.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "메뉴",
+     "메뉴",
+     "menyu"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "아니에요, 다시 찾을게요. 이번엔 무조건 안 매운 걸로요.",
+   "rd": "anieyo, dasi chajeulgeyo. ibeonen mujogeon an maeun geolloyo.",
+   "en": "No, I'll look again. Definitely something not spicy this time.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다시",
+     "다시",
+     "dasi"
+    ],
+    [
+     "찾",
+     "찾다",
+     "chatda"
+    ],
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "무조건",
+     "무조건",
+     "mujogeon"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "그 마음만으로도 벌써 멋진데요?",
+   "rd": "geu maeummaneurodo beolsseo meotjindeyo?",
+   "en": "Just that thought is already pretty sweet, you know?",
+   "note": "마음만으로도 = just the thought alone",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "마음",
+     "마음",
+     "maeum"
+    ],
+    [
+     "벌써",
+     "벌써",
+     "beolsseo"
+    ],
+    [
+     "멋진",
+     "멋지다",
+     "meotjida"
+    ]
+   ]
+  }
+ ]
+}

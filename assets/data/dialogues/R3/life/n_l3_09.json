@@ -1,0 +1,504 @@
+{
+ "id": "n_l3_09",
+ "region": "R3",
+ "island": "life",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "깜짝 파티 예약",
+ "emoji": "🏠",
+ "scene": "부모님 결혼기념일 저녁을 식당에 예약하는 전화",
+ "speakers": {
+  "A": "식당 직원",
+  "B": "손님"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "가리다",
+  "우기다",
+  "큰일 날 뻔했다"
+ ],
+ "goal": "Booking a surprise dinner",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "네, 한식당 소담입니다.",
+   "rd": "ne, hansikdang sodamimnida.",
+   "en": "Hello, Sodam Korean restaurant.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "식당",
+     "식당",
+     "sikdang"
+    ],
+    [
+     "소담",
+     "소담",
+     "sodam"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "안녕하세요. 이번 주 토요일 저녁에 예약 좀 하려고요.",
+   "rd": "annyeonghaseyo. ibeon ju toyoil jeonyeoge yeyak jom haryeogoyo.",
+   "en": "Hi. I'd like to make a reservation for this Saturday evening.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "안녕",
+     "안녕",
+     "annyeong"
+    ],
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "주",
+     "주",
+     "ju"
+    ],
+    [
+     "토요일",
+     "토요일",
+     "toyoil"
+    ],
+    [
+     "저녁",
+     "저녁",
+     "jeonyeok"
+    ],
+    [
+     "예약",
+     "예약",
+     "yeyak"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "몇 분이세요?",
+   "rd": "myeot buniseyo?",
+   "en": "For how many?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "열두 명이요. 부모님 결혼 사십 주년이라서요.",
+   "rd": "yeoldu myeongiyo. bumonim gyeolhon sasip junyeoniraseoyo.",
+   "en": "Twelve. It's my parents' fortieth anniversary.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "부모",
+     "부모",
+     "bumo"
+    ],
+    [
+     "결혼",
+     "결혼",
+     "gyeolhon"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "축하드려요. 그럼 룸으로 해 드릴까요?",
+   "rd": "chukadeuryeoyo. geureom rumeuro hae deurilkkayo?",
+   "en": "Congratulations. Shall I give you a private room?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "축하",
+     "축하",
+     "chuka"
+    ],
+    [
+     "드려",
+     "드리다",
+     "deurida"
+    ],
+    [
+     "룸",
+     "룸",
+     "rum"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "네, 좋아요. 그리고 식구 중에 해산물 못 드시는 분이 있어요.",
+   "rd": "ne, joayo. geurigo sikgu junge haesanmul mot deusineun buni isseoyo.",
+   "en": "Yes, great. And someone in the family can't eat seafood.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "식구",
+     "식구",
+     "sikgu"
+    ],
+    [
+     "해산물",
+     "해산물",
+     "haesanmul"
+    ],
+    [
+     "드시",
+     "드시다",
+     "deusida"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "네, 따로 메모해 둘게요. 혹시 또 가리시는 거 있으세요?",
+   "rd": "ne, ttaro memohae dulgeyo. hoksi tto garisineun geo isseuseyo?",
+   "en": "Sure, I'll note that. Anything else anyone avoids?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "따로",
+     "따로",
+     "ttaro"
+    ],
+    [
+     "메모",
+     "메모",
+     "memo"
+    ],
+    [
+     "혹시",
+     "혹시",
+     "hoksi"
+    ],
+    [
+     "가리",
+     "가리다",
+     "garida"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "아버지가 매운 걸 못 드세요. 근데 본인은 잘 드신다고 우기세요.",
+   "rd": "abeojiga maeun geol mot deuseyo. geunde bonineun jal deusindago ugiseyo.",
+   "en": "My dad can't handle spicy food. But he insists he can.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아버지",
+     "아버지",
+     "abeoji"
+    ],
+    [
+     "드세",
+     "드세다",
+     "deuseda"
+    ],
+    [
+     "본인",
+     "본인",
+     "bonin"
+    ],
+    [
+     "드신",
+     "드시다",
+     "deusida"
+    ],
+    [
+     "우기",
+     "우기다",
+     "ugida"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "하하, 그럼 모르시게 덜 맵게 해 드릴게요.",
+   "rd": "haha, geureom moreusige deol maepge hae deurilgeyo.",
+   "en": "Haha, then we'll make it less spicy without him noticing.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "모르",
+     "모르다",
+     "moreuda"
+    ],
+    [
+     "덜",
+     "덜",
+     "deol"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "감사해요. 그리고 케이크 가져가도 될까요?",
+   "rd": "gamsahaeyo. geurigo keikeu gajyeogado doelkkayo?",
+   "en": "Thank you. And can we bring a cake?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "감사",
+     "감사",
+     "gamsa"
+    ],
+    [
+     "케이크",
+     "케이크",
+     "keikeu"
+    ],
+    [
+     "가져가",
+     "가져가다",
+     "gajyeogada"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그럼요. 촛불은 저희가 준비해 드릴게요.",
+   "rd": "geureomyo. chotbureun jeohuiga junbihae deurilgeyo.",
+   "en": "Of course. We'll have candles ready.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그럼요",
+     "그럼요",
+     "geureomyo"
+    ],
+    [
+     "촛불",
+     "촛불",
+     "chotbul"
+    ],
+    [
+     "준비",
+     "준비",
+     "junbi"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "아, 그리고 아버지는 모르는 깜짝 파티예요.",
+   "rd": "a, geurigo abeojineun moreuneun kkamjjak patiyeyo.",
+   "en": "Oh, and it's a surprise party. Dad doesn't know.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아버지",
+     "아버지",
+     "abeoji"
+    ],
+    [
+     "모르",
+     "모르다",
+     "moreuda"
+    ],
+    [
+     "깜짝",
+     "깜짝",
+     "kkamjjak"
+    ],
+    [
+     "파티",
+     "파티",
+     "pati"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "네, 비밀 꼭 지킬게요. 예약자 성함은요?",
+   "rd": "ne, bimil kkok jikilgeyo. yeyakja seonghameunyo?",
+   "en": "Got it, we'll keep it secret. And the name for the reservation?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "비밀",
+     "비밀",
+     "bimil"
+    ],
+    [
+     "꼭",
+     "꼭",
+     "kkok"
+    ],
+    [
+     "지킬",
+     "지키다",
+     "jikida"
+    ],
+    [
+     "예약",
+     "예약",
+     "yeyak"
+    ],
+    [
+     "성함",
+     "성함",
+     "seongham"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "아버지 성함으로 해 주세요. 그게 편해서요.",
+   "rd": "abeoji seonghameuro hae juseyo. geuge pyeonhaeseoyo.",
+   "en": "Put it under my dad's name. That's easier.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아버지",
+     "아버지",
+     "abeoji"
+    ],
+    [
+     "성함",
+     "성함",
+     "seongham"
+    ],
+    [
+     "편해",
+     "편하다",
+     "pyeonhada"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "그럼 확인 문자가 아버님 휴대폰으로 가는데 괜찮으세요?",
+   "rd": "geureom hwagin munjaga abeonim hyudaeponeuro ganeunde gwaenchaneuseyo?",
+   "en": "Then the confirmation text will go to your father's phone. Is that okay?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "확인",
+     "확인",
+     "hwagin"
+    ],
+    [
+     "문자",
+     "문자",
+     "munja"
+    ],
+    [
+     "아버님",
+     "아버님",
+     "abeonim"
+    ],
+    [
+     "휴대폰",
+     "휴대폰",
+     "hyudaepon"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ],
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "아, 안 돼요! 제 이름으로 해 주세요. 큰일 날 뻔했네요.",
+   "rd": "a, an dwaeyo! je ireumeuro hae juseyo. keunil nal ppeonhaenneyo.",
+   "en": "Oh, no! Put it under my name. That was a close one.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이름",
+     "이름",
+     "ireum"
+    ],
+    [
+     "큰일",
+     "큰일",
+     "keunil"
+    ],
+    [
+     "날",
+     "나다",
+     "nada"
+    ]
+   ]
+  }
+ ]
+}

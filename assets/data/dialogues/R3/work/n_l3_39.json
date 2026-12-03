@@ -1,0 +1,534 @@
+{
+ "id": "n_l3_39",
+ "region": "R3",
+ "island": "work",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "잘못 보낸 메일",
+ "emoji": "💼",
+ "scene": "인턴이 실수로 보낸 메일 때문에 선배에게 도움을 청하는 대화",
+ "speakers": {
+  "A": "인턴",
+  "B": "대리"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "큰일 났어요",
+  "진정하다",
+  "솔직하게"
+ ],
+ "goal": "Fixing an email mistake at work",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "대리님, 큰일 났어요. 제가 메일을 잘못 보냈어요.",
+   "rd": "daerinim, keunil nasseoyo. jega meireul jalmot bonaesseoyo.",
+   "en": "Big trouble. I sent an email to the wrong people.",
+   "note": "큰일 났어요 = I'm in big trouble",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "큰일",
+     "큰일",
+     "keunil"
+    ],
+    [
+     "났",
+     "나다",
+     "nada"
+    ],
+    [
+     "메일",
+     "메일",
+     "meil"
+    ],
+    [
+     "보냈",
+     "보내다",
+     "bonaeda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "일단 진정하고요. 누구한테 뭘 보냈는데요?",
+   "rd": "ildan jinjeonghagoyo. nuguhante mwol bonaenneundeyo?",
+   "en": "First, calm down. What did you send to whom?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "일단",
+     "일단",
+     "ildan"
+    ],
+    [
+     "진정",
+     "진정",
+     "jinjeong"
+    ],
+    [
+     "보냈",
+     "보내다",
+     "bonaeda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "거래처에 보낼 견적서를 팀 전체에 보냈어요.",
+   "rd": "georaecheoe bonael gyeonjeokseoreul tim jeonchee bonaesseoyo.",
+   "en": "I sent the quote meant for the client to the whole team.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "거래처",
+     "거래처",
+     "georaecheo"
+    ],
+    [
+     "보낼",
+     "보내다",
+     "bonaeda"
+    ],
+    [
+     "견적서",
+     "견적서",
+     "gyeonjeokseo"
+    ],
+    [
+     "팀",
+     "팀",
+     "tim"
+    ],
+    [
+     "전체",
+     "전체",
+     "jeonche"
+    ],
+    [
+     "보냈",
+     "보내다",
+     "bonaeda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아, 그 정도면 괜찮아요. 피해는 없잖아요.",
+   "rd": "a, geu jeongdomyeon gwaenchanayo. pihaeneun eopjanayo.",
+   "en": "Ah, that's fine. No harm done.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "정도",
+     "정도",
+     "jeongdo"
+    ],
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "피해",
+     "피해",
+     "pihae"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "근데 끝에 쓴 한 마디가 문제예요. 또 수정이래요, 힘들어요, 라고 썼거든요.",
+   "rd": "geunde kkeute sseun han madiga munjeyeyo. tto sujeongiraeyo, himdeureoyo, rago sseotgeodeunyo.",
+   "en": "But the problem is one line at the end. I wrote, \"Another revision, I'm so tired.\"",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "끝",
+     "끝",
+     "kkeut"
+    ],
+    [
+     "쓴",
+     "쓰다",
+     "sseuda"
+    ],
+    [
+     "마디",
+     "마디",
+     "madi"
+    ],
+    [
+     "문제",
+     "문제",
+     "munje"
+    ],
+    [
+     "수정",
+     "수정",
+     "sujeong"
+    ],
+    [
+     "힘들",
+     "힘들다",
+     "himdeulda"
+    ],
+    [
+     "썼",
+     "쓰다",
+     "sseuda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아... 부장님도 받으셨겠네요.",
+   "rd": "a... bujangnimdo badeusyeotgenneyo.",
+   "en": "Ah... so the department head got it too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "부장",
+     "부장",
+     "bujang"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "네. 메일 취소할 방법 없을까요?",
+   "rd": "ne. meil chwisohal bangbeop eopseulkkayo?",
+   "en": "Yes. Is there any way to cancel it?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "메일",
+     "메일",
+     "meil"
+    ],
+    [
+     "취소",
+     "취소",
+     "chwiso"
+    ],
+    [
+     "방법",
+     "방법",
+     "bangbeop"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "회사 메일이니까 회수 기능을 써 봐요. 아직 안 읽었으면 돼요.",
+   "rd": "hoesa meirinikka hoesu gineungeul sseo bwayo. ajik an ilgeosseumyeon dwaeyo.",
+   "en": "It's company mail, so try the recall feature. It works if it's still unread.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "회사",
+     "회사",
+     "hoesa"
+    ],
+    [
+     "메일",
+     "메일",
+     "meil"
+    ],
+    [
+     "회수",
+     "회수",
+     "hoesu"
+    ],
+    [
+     "기능",
+     "기능",
+     "gineung"
+    ],
+    [
+     "써",
+     "쓰다",
+     "sseuda"
+    ],
+    [
+     "아직",
+     "아직",
+     "ajik"
+    ],
+    [
+     "읽",
+     "읽다",
+     "ikda"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "잠시만요... 부장님은 벌써 읽음으로 떠 있어요.",
+   "rd": "jamsimanyo... bujangnimeun beolsseo ilgeumeuro tteo isseoyo.",
+   "en": "One moment... it already shows he's read it.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "잠시",
+     "잠시",
+     "jamsi"
+    ],
+    [
+     "부장",
+     "부장",
+     "bujang"
+    ],
+    [
+     "벌써",
+     "벌써",
+     "beolsseo"
+    ],
+    [
+     "읽",
+     "읽다",
+     "ikda"
+    ],
+    [
+     "떠",
+     "뜨다",
+     "tteuda"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "음... 그럼 먼저 가서 솔직하게 말씀드리는 게 나아요.",
+   "rd": "eum... geureom meonjeo gaseo soljikage malsseumdeurineun ge naayo.",
+   "en": "Hmm... then it's better to go first and be honest.",
+   "note": "솔직하게 = honestly",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "먼저",
+     "먼저",
+     "meonjeo"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ],
+    [
+     "솔직",
+     "솔직",
+     "soljik"
+    ],
+    [
+     "말씀",
+     "말씀",
+     "malsseum"
+    ],
+    [
+     "드리",
+     "드리다",
+     "deurida"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "너무 무서워요. 혼나겠죠?",
+   "rd": "neomu museowoyo. honnagetjyo?",
+   "en": "I'm so scared. I'll get chewed out, right?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "혼나",
+     "혼나다",
+     "honnada"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "부장님은 평소에 그런 걸로 화내는 분 아니에요. 같이 가 줄게요.",
+   "rd": "bujangnimeun pyeongsoe geureon geollo hwanaeneun bun anieyo. gachi ga julgeyo.",
+   "en": "He's not the type to get angry over that. I'll come with you.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "부장",
+     "부장",
+     "bujang"
+    ],
+    [
+     "평소",
+     "평소",
+     "pyeongso"
+    ],
+    [
+     "화내",
+     "화내다",
+     "hwanaeda"
+    ],
+    [
+     "같이",
+     "같이",
+     "gachi"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "어? 부장님한테 답장 왔어요.",
+   "rd": "eo? bujangnimhante dapjang wasseoyo.",
+   "en": "Huh? He replied.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "부장",
+     "부장",
+     "bujang"
+    ],
+    [
+     "답장",
+     "답장",
+     "dapjang"
+    ],
+    [
+     "왔",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "뭐라고 하셨어요?",
+   "rd": "mworago hasyeosseoyo?",
+   "en": "What did he say?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "고생했어요, 근데 이번 것도 수정할 거 있어요, 라고요.",
+   "rd": "gosaenghaesseoyo, geunde ibeon geotdo sujeonghal geo isseoyo, ragoyo.",
+   "en": "\"Good work. But this one needs revising too.\"",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "고생",
+     "고생",
+     "gosaeng"
+    ],
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "수정",
+     "수정",
+     "sujeong"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "하하, 역시 부장님이네요. 같이 고쳐 봅시다.",
+   "rd": "haha, yeoksi bujangnimineyo. gachi gochyeo bopsida.",
+   "en": "Haha, classic him. Let's fix it together.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "역시",
+     "역시",
+     "yeoksi"
+    ],
+    [
+     "부장",
+     "부장",
+     "bujang"
+    ],
+    [
+     "같이",
+     "같이",
+     "gachi"
+    ],
+    [
+     "고쳐",
+     "고치다",
+     "gochida"
+    ]
+   ]
+  }
+ ]
+}

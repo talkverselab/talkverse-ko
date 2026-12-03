@@ -1,0 +1,476 @@
+{
+ "id": "n_l3_10",
+ "region": "R3",
+ "island": "survival",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "title": "볶음밥이 더 유명해요",
+ "emoji": "🆘",
+ "scene": "주문과 다른 음식이 나와 손님이 직원을 부르는 대화",
+ "speakers": {
+  "A": "손님",
+  "B": "직원"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "시키다",
+  "전달이 잘못되다",
+  "둘 다 먹죠, 뭐"
+ ],
+ "goal": "Complaining about a wrong order",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "저기요, 이거 제가 시킨 게 아닌 것 같은데요.",
+   "rd": "jeogiyo, igeo jega sikin ge anin geot gateundeyo.",
+   "en": "Excuse me, I don't think this is what I ordered.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "저기요",
+     "저기요",
+     "jeogiyo"
+    ],
+    [
+     "시킨",
+     "시키다",
+     "sikida"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아, 그래요? 뭘 시키셨죠?",
+   "rd": "a, geuraeyo? mwol sikisyeotjyo?",
+   "en": "Oh, really? What did you order?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "시키",
+     "시키다",
+     "sikida"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "비빔밥이요. 근데 이건 볶음밥이잖아요.",
+   "rd": "bibimbabiyo. geunde igeon bokkeumbabijanayo.",
+   "en": "Bibimbap. But this is fried rice.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "비빔밥",
+     "비빔밥",
+     "bibimbap"
+    ],
+    [
+     "볶음밥",
+     "볶음밥",
+     "bokkeumbap"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "정말 죄송합니다. 주방에 전달이 잘못됐나 봐요.",
+   "rd": "jeongmal joesonghamnida. jubange jeondari jalmotdwaenna bwayo.",
+   "en": "I'm so sorry. The order must have gotten mixed up in the kitchen.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "정말",
+     "정말",
+     "jeongmal"
+    ],
+    [
+     "죄송",
+     "죄송",
+     "joesong"
+    ],
+    [
+     "주방",
+     "주방",
+     "jubang"
+    ],
+    [
+     "전달",
+     "전달",
+     "jeondal"
+    ],
+    [
+     "잘못",
+     "잘못",
+     "jalmot"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그리고 아까 물도 부탁드렸는데 아직 안 왔어요.",
+   "rd": "geurigo akka muldo butakdeuryeonneunde ajik an wasseoyo.",
+   "en": "And I asked for water earlier, and it still hasn't come.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아까",
+     "아까",
+     "akka"
+    ],
+    [
+     "물",
+     "물",
+     "mul"
+    ],
+    [
+     "부탁",
+     "부탁",
+     "butak"
+    ],
+    [
+     "드렸",
+     "드리다",
+     "deurida"
+    ],
+    [
+     "아직",
+     "아직",
+     "ajik"
+    ],
+    [
+     "왔",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아이구, 바로 갖다드릴게요. 오늘 손님이 너무 많아서요.",
+   "rd": "aigu, baro gatdadeurilgeyo. oneul sonnimi neomu manaseoyo.",
+   "en": "Oh dear, I'll bring it right away. We're really busy today.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아이구",
+     "아이구",
+     "aigu"
+    ],
+    [
+     "바로",
+     "바로",
+     "baro"
+    ],
+    [
+     "갖",
+     "갖다",
+     "gatda"
+    ],
+    [
+     "드릴",
+     "드리다",
+     "deurida"
+    ],
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "손",
+     "손",
+     "son"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "많",
+     "많다",
+     "manta"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "바쁘신 건 아는데, 이십 분째 기다렸거든요.",
+   "rd": "bappeusin geon aneunde, isip bunjjae gidaryeotgeodeunyo.",
+   "en": "I know you're busy, but I've been waiting twenty minutes.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "바쁘",
+     "바쁘다",
+     "bappeuda"
+    ],
+    [
+     "아",
+     "알다",
+     "alda"
+    ],
+    [
+     "기다렸",
+     "기다리다",
+     "gidarida"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "네, 최대한 빨리 다시 해 드릴게요. 볶음밥은 그냥 드셔도 돼요.",
+   "rd": "ne, choedaehan ppalli dasi hae deurilgeyo. bokkeumbabeun geunyang deusyeodo dwaeyo.",
+   "en": "Yes, I'll get it redone as fast as I can. You can have the fried rice on us.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "최대한",
+     "최대한",
+     "choedaehan"
+    ],
+    [
+     "빨리",
+     "빨리",
+     "ppalli"
+    ],
+    [
+     "다시",
+     "다시",
+     "dasi"
+    ],
+    [
+     "볶음밥",
+     "볶음밥",
+     "bokkeumbap"
+    ],
+    [
+     "드셔",
+     "드시다",
+     "deusida"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "아, 그럼… 사실 볶음밥도 맛있어 보이긴 하네요.",
+   "rd": "a, geureom… sasil bokkeumbapdo masisseo boigin haneyo.",
+   "en": "Oh, well... actually the fried rice does look good.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "사실",
+     "사실",
+     "sasil"
+    ],
+    [
+     "볶음밥",
+     "볶음밥",
+     "bokkeumbap"
+    ],
+    [
+     "맛있",
+     "맛있다",
+     "masitda"
+    ],
+    [
+     "보이",
+     "보이다",
+     "boida"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "저희 집은 볶음밥이 비빔밥보다 더 유명해요.",
+   "rd": "jeohui jibeun bokkeumbabi bibimbapboda deo yumyeonghaeyo.",
+   "en": "Our fried rice is actually more famous than our bibimbap.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "집",
+     "집",
+     "jip"
+    ],
+    [
+     "볶음밥",
+     "볶음밥",
+     "bokkeumbap"
+    ],
+    [
+     "비빔밥",
+     "비빔밥",
+     "bibimbap"
+    ],
+    [
+     "유명",
+     "유명",
+     "yumyeong"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그래요? 그럼 비빔밥 취소하고 이거 먹을게요.",
+   "rd": "geuraeyo? geureom bibimbap chwisohago igeo meogeulgeyo.",
+   "en": "Really? Then cancel the bibimbap and I'll eat this.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "비빔밥",
+     "비빔밥",
+     "bibimbap"
+    ],
+    [
+     "취소",
+     "취소",
+     "chwiso"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "아, 비빔밥은 벌써 들어갔는데요.",
+   "rd": "a, bibimbabeun beolsseo deureoganneundeyo.",
+   "en": "Oh, the bibimbap's already being made.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "비빔밥",
+     "비빔밥",
+     "bibimbap"
+    ],
+    [
+     "벌써",
+     "벌써",
+     "beolsseo"
+    ],
+    [
+     "들어갔",
+     "들어가다",
+     "deureogada"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "그럼 둘 다 먹죠, 뭐. 대신 물은 꼭 두 잔이요.",
+   "rd": "geureom dul da meokjyo, mwo. daesin mureun kkok du janiyo.",
+   "en": "Then I'll just eat both. But definitely two glasses of water.",
+   "note": "둘 다 먹죠, 뭐 = I'll just have both, then",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ],
+    [
+     "뭐",
+     "뭐",
+     "mwo"
+    ],
+    [
+     "대신",
+     "대신",
+     "daesin"
+    ],
+    [
+     "물",
+     "물",
+     "mul"
+    ],
+    [
+     "꼭",
+     "꼭",
+     "kkok"
+    ],
+    [
+     "잔",
+     "잔",
+     "jan"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "네! 볶음밥 값은 안 받을게요.",
+   "rd": "ne! bokkeumbap gapseun an badeulgeyo.",
+   "en": "Yes! We won't charge for the fried rice.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "볶음",
+     "볶음",
+     "bokkeum"
+    ],
+    [
+     "밥",
+     "밥",
+     "bap"
+    ],
+    [
+     "값",
+     "값",
+     "gap"
+    ]
+   ]
+  }
+ ]
+}

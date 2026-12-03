@@ -1,0 +1,520 @@
+{
+ "id": "n_l3_25",
+ "region": "R3",
+ "island": "study",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "조별 과제",
+ "emoji": "🎓",
+ "scene": "발표를 일주일 앞두고 주제가 바뀐 조원끼리의 대화",
+ "speakers": {
+  "A": "지은",
+  "B": "태현"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "잠수 타다",
+  "게다가",
+  "맡기다"
+ ],
+ "goal": "Rescuing a group project",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "태현아, 발표 자료 어디까지 했어?",
+   "rd": "taehyeona, balpyo jaryo eodikkaji haesseo?",
+   "en": "Taehyun, how far did you get on the slides?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "발표",
+     "발표",
+     "balpyo"
+    ],
+    [
+     "자료",
+     "자료",
+     "jaryo"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아직 시작 못 했어. 주제부터 다시 정해야 할 것 같아서.",
+   "rd": "ajik sijak mot haesseo. jujebuteo dasi jeonghaeya hal geot gataseo.",
+   "en": "Haven't started. I think we need to pick the topic again.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아직",
+     "아직",
+     "ajik"
+    ],
+    [
+     "시작",
+     "시작",
+     "sijak"
+    ],
+    [
+     "주제",
+     "주제",
+     "juje"
+    ],
+    [
+     "다시",
+     "다시",
+     "dasi"
+    ],
+    [
+     "정해",
+     "정하다",
+     "jeonghada"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "뭐? 주제는 지난주에 다 같이 정했잖아.",
+   "rd": "mwo? jujeneun jinanjue da gachi jeonghaetjana.",
+   "en": "What? We all decided the topic last week.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "뭐",
+     "뭐",
+     "mwo"
+    ],
+    [
+     "주제",
+     "주제",
+     "juje"
+    ],
+    [
+     "지난",
+     "지나다",
+     "jinada"
+    ],
+    [
+     "주",
+     "주",
+     "ju"
+    ],
+    [
+     "같이",
+     "같이",
+     "gachi"
+    ],
+    [
+     "정했",
+     "정하다",
+     "jeonghada"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그게, 교수님이 다른 조랑 겹친다고 하셨대.",
+   "rd": "geuge, gyosunimi dareun jorang gyeopchindago hasyeotdae.",
+   "en": "Well, apparently the professor said it overlaps with another group.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "조",
+     "조",
+     "jo"
+    ],
+    [
+     "겹친",
+     "겹치다",
+     "gyeopchida"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "세상에, 발표가 일주일밖에 안 남았는데.",
+   "rd": "sesange, balpyoga iljuilbakke an namanneunde.",
+   "en": "Oh my god, the presentation's only a week away.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "세상에",
+     "세상에",
+     "sesange"
+    ],
+    [
+     "발표",
+     "발표",
+     "balpyo"
+    ],
+    [
+     "일주일",
+     "일주일",
+     "iljuil"
+    ],
+    [
+     "남",
+     "남다",
+     "namda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그러니까. 게다가 민수는 연락도 안 돼.",
+   "rd": "geureonikka. gedaga minsuneun yeollakdo an dwae.",
+   "en": "I know. Plus, Minsu isn't even answering.",
+   "note": "게다가 = on top of that",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "게다가",
+     "게다가",
+     "gedaga"
+    ],
+    [
+     "연락",
+     "연락",
+     "yeollak"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "걔 또 잠수 탔어? 하여튼 매번 그래.",
+   "rd": "gyae tto jamsu tasseo? hayeoteun maebeon geurae.",
+   "en": "He went MIA again? Seriously, every single time.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "잠수",
+     "잠수",
+     "jamsu"
+    ],
+    [
+     "탔",
+     "타다",
+     "tada"
+    ],
+    [
+     "하여튼",
+     "하여튼",
+     "hayeoteun"
+    ],
+    [
+     "매번",
+     "매번",
+     "maebeon"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그래도 조건은 하나야. 이번 주 안에 자료 조사 끝내기.",
+   "rd": "geuraedo jogeoneun hanaya. ibeon ju ane jaryo josa kkeunnaegi.",
+   "en": "Still, there's one condition. Finish the research this week.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "조건",
+     "조건",
+     "jogeon"
+    ],
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "주",
+     "주",
+     "ju"
+    ],
+    [
+     "자료",
+     "자료",
+     "jaryo"
+    ],
+    [
+     "조사",
+     "조사",
+     "josa"
+    ],
+    [
+     "끝내",
+     "끝내다",
+     "kkeunnaeda"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "좋아. 그럼 주제는 대학생과 배달 음식 어때?",
+   "rd": "joa. geureom jujeneun daehaksaenggwa baedal eumsik eottae?",
+   "en": "Okay. Then how about college students and delivery food?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "주제",
+     "주제",
+     "juje"
+    ],
+    [
+     "대학",
+     "대학",
+     "daehak"
+    ],
+    [
+     "배달",
+     "배달",
+     "baedal"
+    ],
+    [
+     "음식",
+     "음식",
+     "eumsik"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "오, 재미있겠다. 우리 둘 다 전문가잖아.",
+   "rd": "o, jaemiitgetda. uri dul da jeonmungajana.",
+   "en": "Oh, that'd be fun. We're both experts.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "재미있",
+     "재미있다",
+     "jaemiitda"
+    ],
+    [
+     "전문가",
+     "전문가",
+     "jeonmunga"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "하하, 맞아. 나 어제도 떡볶이 시켰거든.",
+   "rd": "haha, maja. na eojedo tteokbokki sikyeotgeodeun.",
+   "en": "Haha, true. I ordered tteokbokki yesterday too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ],
+    [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "떡볶이",
+     "떡볶이",
+     "tteokbokki"
+    ],
+    [
+     "시켰",
+     "시키다",
+     "sikida"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "그럼 민수한테는 사진이랑 표 만드는 거 맡기자.",
+   "rd": "geureom minsuhanteneun sajinirang pyo mandeuneun geo matgija.",
+   "en": "Then let's give Minsu the photos and charts.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "표",
+     "표",
+     "pyo"
+    ],
+    [
+     "맡기",
+     "맡기다",
+     "matgida"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "어? 마침 민수한테 문자 왔다.",
+   "rd": "eo? machim minsuhante munja watda.",
+   "en": "Oh? Minsu just texted.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "마침",
+     "마침",
+     "machim"
+    ],
+    [
+     "문자",
+     "문자",
+     "munja"
+    ],
+    [
+     "왔",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "뭐래? 또 아프대?",
+   "rd": "mworae? tto apeudae?",
+   "en": "What'd he say? Sick again?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아프",
+     "아프다",
+     "apeuda"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "아니, 주제를 배달 음식으로 하면 좋겠대.",
+   "rd": "ani, jujereul baedal eumsigeuro hamyeon joketdae.",
+   "en": "No, he says delivery food would make a good topic.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아니",
+     "아니",
+     "ani"
+    ],
+    [
+     "주제",
+     "주제",
+     "juje"
+    ],
+    [
+     "배달",
+     "배달",
+     "baedal"
+    ],
+    [
+     "음식",
+     "음식",
+     "eumsik"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "하하, 이번엔 걔가 제일 빠르네.",
+   "rd": "haha, ibeonen gyaega jeil ppareune.",
+   "en": "Haha, this time he's the fastest one.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "제일",
+     "제일",
+     "jeil"
+    ],
+    [
+     "빠르",
+     "빠르다",
+     "ppareuda"
+    ]
+   ]
+  }
+ ]
+}

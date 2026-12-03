@@ -1,0 +1,258 @@
+{
+ "id": "n_l1_26",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "우산 없이",
+ "emoji": "🤝",
+ "scene": "비 오는 날 우산이 없는 친구를 데리러 가는 채팅",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "없이",
+  "비 맞다",
+  "알면 됐어"
+ ],
+ "goal": "Caught in the rain without an umbrella",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "밖에 비 와? 나 우산 없이 나왔어.",
+   "rd": "bakke bi wa? na usan eopsi nawasseo.",
+   "en": "Is it raining out? I left without an umbrella.",
+   "note": "없이 = without",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "밖",
+     "밖",
+     "bak"
+    ],
+    [
+     "비",
+     "비",
+     "bi"
+    ],
+    [
+     "와",
+     "오다",
+     "oda"
+    ],
+    [
+     "우산",
+     "우산",
+     "usan"
+    ],
+    [
+     "없이",
+     "없이",
+     "eopsi"
+    ],
+    [
+     "나왔",
+     "나오다",
+     "naoda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "응, 엄청 와. 지금 어딘데?",
+   "rd": "eung, eomcheong wa. jigeum eodinde?",
+   "en": "Yeah, it's pouring. Where are you now?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "엄청",
+     "엄청",
+     "eomcheong"
+    ],
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "지하철역. 집까지 걸어서 십 분이야.",
+   "rd": "jihacheoryeok. jipkkaji georeoseo sip buniya.",
+   "en": "At the subway station. It's ten minutes' walk home.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지하철",
+     "지하철",
+     "jihacheol"
+    ],
+    [
+     "역",
+     "역",
+     "yeok"
+    ],
+    [
+     "집",
+     "집",
+     "jip"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그럼 거기 있어. 내가 우산 갖고 갈게.",
+   "rd": "geureom geogi isseo. naega usan gatgo galge.",
+   "en": "Then stay there. I'll bring you an umbrella.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "우산",
+     "우산",
+     "usan"
+    ],
+    [
+     "갖",
+     "갖다",
+     "gatda"
+    ],
+    [
+     "갈",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "진짜? 너 지금 쉬는 중 아니었어?",
+   "rd": "jinjja? neo jigeum swineun jung anieosseo?",
+   "en": "Really? Weren't you resting?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "쉬",
+     "쉬다",
+     "swida"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "괜찮아. 너 비 맞으면 감기 걸리잖아.",
+   "rd": "gwaenchana. neo bi majeumyeon gamgi geollijana.",
+   "en": "It's fine. You'll catch a cold if you get rained on.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "비",
+     "비",
+     "bi"
+    ],
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ],
+    [
+     "감기",
+     "감기",
+     "gamgi"
+    ],
+    [
+     "걸리",
+     "걸리다",
+     "geollida"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "고마워. 너 같은 친구 없다.",
+   "rd": "gomawo. neo gateun chingu eopda.",
+   "en": "Thanks. There's no friend like you.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "알면 됐어. 다음에 커피 사.",
+   "rd": "almyeon dwaesseo. daeume keopi sa.",
+   "en": "As long as you know. Buy me coffee next time.",
+   "note": "알면 됐어 = as long as you know",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "커피",
+     "커피",
+     "keopi"
+    ],
+    [
+     "사",
+     "사다",
+     "sada"
+    ]
+   ]
+  }
+ ]
+}

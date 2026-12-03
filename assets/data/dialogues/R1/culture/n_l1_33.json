@@ -1,0 +1,269 @@
+{
+ "id": "n_l1_33",
+ "region": "R1",
+ "island": "culture",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "할머니 댁",
+ "emoji": "🎬",
+ "scene": "명절에 할머니 댁에 내려가는 길에 보내는 채팅",
+ "speakers": {
+  "A": "손녀",
+  "B": "엄마"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "댁",
+  "길이 막히다",
+  "쉬었다 가자"
+ ],
+ "goal": "On the way to Grandma's",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "엄마, 할머니 댁 몇 시쯤 도착해?",
+   "rd": "eomma, halmeoni daek myeot sijjeum dochakae?",
+   "en": "Mom, what time do we get to Grandma's?",
+   "note": "댁 = home (honorific)",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "댁",
+     "댁",
+     "daek"
+    ],
+    [
+     "도착",
+     "도착",
+     "dochak"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "길이 막혀서 두 시간은 더 걸릴 것 같아.",
+   "rd": "giri makyeoseo du siganeun deo geollil geot gata.",
+   "en": "Traffic's bad, so it'll take two more hours.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "길",
+     "길",
+     "gil"
+    ],
+    [
+     "막혀",
+     "막히다",
+     "makida"
+    ],
+    [
+     "시간",
+     "시간",
+     "sigan"
+    ],
+    [
+     "걸릴",
+     "걸리다",
+     "geollida"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "아, 배고픈데. 휴게소 들르면 안 돼?",
+   "rd": "a, baegopeunde. hyugeso deulleumyeon an dwae?",
+   "en": "Ah, I'm hungry. Can't we stop at a rest area?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "배고픈",
+     "배고프다",
+     "baegopeuda"
+    ],
+    [
+     "휴게소",
+     "휴게소",
+     "hyugeso"
+    ],
+    [
+     "들르",
+     "들르다",
+     "deulleuda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "다음 휴게소에서 쉬었다 가자.",
+   "rd": "daeum hyugesoeseo swieotda gaja.",
+   "en": "Let's take a break at the next rest area.",
+   "note": "쉬었다 가자 = let's take a break and go",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "휴게소",
+     "휴게소",
+     "hyugeso"
+    ],
+    [
+     "쉬",
+     "쉬다",
+     "swida"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "좋아! 호두과자 사 줘.",
+   "rd": "joa! hodugwaja sa jwo.",
+   "en": "Yay! Buy me walnut cakes.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "호두",
+     "호두",
+     "hodu"
+    ],
+    [
+     "과자",
+     "과자",
+     "gwaja"
+    ],
+    [
+     "사",
+     "사다",
+     "sada"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "할머니가 맛있는 거 많이 해 놓으셨대. 조금만 먹어.",
+   "rd": "halmeoniga masinneun geo mani hae noeusyeotdae. jogeumman meogeo.",
+   "en": "Grandma made lots of good food. Just eat a little.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "맛있",
+     "맛있다",
+     "masitda"
+    ],
+    [
+     "많이",
+     "많이",
+     "mani"
+    ],
+    [
+     "조금",
+     "조금",
+     "jogeum"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "알았어. 할머니 음식이 세상에서 제일 맛있지.",
+   "rd": "arasseo. halmeoni eumsigi sesangeseo jeil masitji.",
+   "en": "Okay. Grandma's food is the best in the world.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "음식",
+     "음식",
+     "eumsik"
+    ],
+    [
+     "세상",
+     "세상",
+     "sesang"
+    ],
+    [
+     "맛있",
+     "맛있다",
+     "masitda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "할머니한테 그 말 꼭 해 드려. 좋아하실 거야.",
+   "rd": "halmeonihante geu mal kkok hae deuryeo. joahasil geoya.",
+   "en": "Make sure to tell Grandma that. She'll love it.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "꼭",
+     "꼭",
+     "kkok"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ]
+   ]
+  }
+ ]
+}

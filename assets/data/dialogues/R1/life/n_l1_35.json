@@ -1,0 +1,229 @@
+{
+ "id": "n_l1_35",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "비밀번호를 까먹었어",
+ "emoji": "🏠",
+ "scene": "동생이 언니에게 와이파이 비밀번호를 묻는 채팅",
+ "speakers": {
+  "A": "동생",
+  "B": "언니"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "써 붙이다",
+  "덕분에",
+  "살았어"
+ ],
+ "goal": "Forgot the Wi-Fi password",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "언니, 집 와이파이 비밀번호 뭐였지?",
+   "rd": "eonni, jip waipai bimilbeonho mwoyeotji?",
+   "en": "What was the home Wi-Fi password again?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "집",
+     "집",
+     "jip"
+    ],
+    [
+     "와이파이",
+     "와이파이",
+     "waipai"
+    ],
+    [
+     "비밀번호",
+     "비밀번호",
+     "bimilbeonho"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "냉장고 옆에 써 붙여 놨잖아.",
+   "rd": "naengjanggo yeope sseo butyeo nwatjana.",
+   "en": "I stuck it on the wall next to the fridge.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "냉장고",
+     "냉장고",
+     "naengjanggo"
+    ],
+    [
+     "옆",
+     "옆",
+     "yeop"
+    ],
+    [
+     "써",
+     "쓰다",
+     "sseuda"
+    ],
+    [
+     "붙여",
+     "붙이다",
+     "buchida"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그거 떨어졌나 봐. 안 보여.",
+   "rd": "geugeo tteoreojyeonna bwa. an boyeo.",
+   "en": "It must have fallen off. I can't see it.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "떨어졌",
+     "떨어지다",
+     "tteoreojida"
+    ],
+    [
+     "보여",
+     "보이다",
+     "boida"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아휴, 내가 몇 번을 말해 줘야 돼?",
+   "rd": "ahyu, naega myeot beoneul malhae jwoya dwae?",
+   "en": "Ugh, how many times do I have to tell you?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아휴",
+     "아휴",
+     "ahyu"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "마지막이야. 진짜로.",
+   "rd": "majimagiya. jinjjaro.",
+   "en": "Last time. For real.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "마지막",
+     "마지막",
+     "majimak"
+    ],
+    [
+     "진짜로",
+     "진짜로",
+     "jinjjaro"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "우리 집 주소에 1234야.",
+   "rd": "uri jip jusoe 1234ya.",
+   "en": "It's our address plus 1234.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "집",
+     "집",
+     "jip"
+    ],
+    [
+     "주소",
+     "주소",
+     "juso"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "됐다! 언니 덕분에 살았어.",
+   "rd": "dwaetda! eonni deokbune sarasseo.",
+   "en": "It works! You saved me.",
+   "note": "덕분에 = thanks to · 살았어 = you saved me",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "덕분",
+     "덕분",
+     "deokbun"
+    ],
+    [
+     "살",
+     "살다",
+     "salda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "이번엔 핸드폰에 적어 놔라.",
+   "rd": "ibeonen haendeupone jeogeo nwara.",
+   "en": "This time, write it in your phone.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "핸드폰",
+     "핸드폰",
+     "haendeupon"
+    ],
+    [
+     "적",
+     "적다",
+     "jeokda"
+    ]
+   ]
+  }
+ ]
+}

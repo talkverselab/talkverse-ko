@@ -1,0 +1,269 @@
+{
+ "id": "n_l1_03",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "역 앞에서",
+ "emoji": "🤝",
+ "scene": "친구 둘이 역 앞에서 서로를 찾는 채팅",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "길을 잘못 찾다",
+  "거기 서 있어",
+  "찾았다!"
+ ],
+ "goal": "Finding each other at the station",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "나 역 앞에 도착했어. 너 어디쯤이야?",
+   "rd": "na yeok ape dochakaesseo. neo eodijjeumiya?",
+   "en": "I'm in front of the station now. Where are you?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "역",
+     "역",
+     "yeok"
+    ],
+    [
+     "앞",
+     "앞",
+     "ap"
+    ],
+    [
+     "도착",
+     "도착",
+     "dochak"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "나도 여기 역 앞이야. 몇 번 출구야?",
+   "rd": "nado yeogi yeok apiya. myeot beon chulguya?",
+   "en": "I'm in front of the station too. Which exit?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "역",
+     "역",
+     "yeok"
+    ],
+    [
+     "앞",
+     "앞",
+     "ap"
+    ],
+    [
+     "출구",
+     "출구",
+     "chulgu"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "3번 출구. 앞에 큰 빵집 있어.",
+   "rd": "3beon chulgu. ape keun ppangjip isseo.",
+   "en": "Exit 3. I can see a big bakery in front.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "출구",
+     "출구",
+     "chulgu"
+    ],
+    [
+     "앞",
+     "앞",
+     "ap"
+    ],
+    [
+     "큰",
+     "크다",
+     "keuda"
+    ],
+    [
+     "빵집",
+     "빵집",
+     "ppangjip"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "어, 나 반대편에 왔나 봐. 길을 잘못 찾았어.",
+   "rd": "eo, na bandaepyeone wanna bwa. gireul jalmot chajasseo.",
+   "en": "Oh, I guess I'm on the other side. I went the wrong way.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "반대편",
+     "반대편",
+     "bandaepyeon"
+    ],
+    [
+     "왔",
+     "오다",
+     "oda"
+    ],
+    [
+     "길",
+     "길",
+     "gil"
+    ],
+    [
+     "잘못",
+     "잘못",
+     "jalmot"
+    ],
+    [
+     "찾",
+     "찾다",
+     "chatda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그냥 거기 서 있어. 내가 갈게.",
+   "rd": "geunyang geogi seo isseo. naega galge.",
+   "en": "Just stay there. I'll come your way.",
+   "note": "거기 서 있어 = stay right there",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "서",
+     "서다",
+     "seoda"
+    ],
+    [
+     "갈",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "고마워. 나 빨간색 모자 쓰고 있어.",
+   "rd": "gomawo. na ppalgansaek moja sseugo isseo.",
+   "en": "Thanks. I'm wearing a red hat.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "빨간색",
+     "빨간색",
+     "ppalgansaek"
+    ],
+    [
+     "모자",
+     "모자",
+     "moja"
+    ],
+    [
+     "쓰",
+     "쓰다",
+     "sseuda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "아, 찾았다! 저기서 손 흔드는 사람 너지?",
+   "rd": "a, chajatda! jeogiseo son heundeuneun saram neoji?",
+   "en": "Oh, found you! That's you waving over there, right?",
+   "note": "찾았다! = found it!",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "찾",
+     "찾다",
+     "chatda"
+    ],
+    [
+     "손",
+     "손",
+     "son"
+    ],
+    [
+     "흔드",
+     "흔들다",
+     "heundeulda"
+    ],
+    [
+     "사람",
+     "사람",
+     "saram"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "응, 맞아! 진짜 바로 앞에 있구나.",
+   "rd": "eung, maja! jinjja baro ape itguna.",
+   "en": "Yep, it's me! You're right in front of me.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "바로",
+     "바로",
+     "baro"
+    ],
+    [
+     "앞",
+     "앞",
+     "ap"
+    ]
+   ]
+  }
+ ]
+}

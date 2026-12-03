@@ -1,0 +1,269 @@
+{
+ "id": "n_l1_04",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "새 강아지",
+ "emoji": "🤝",
+ "scene": "친구에게 새로 생긴 강아지를 자랑하는 채팅",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "생기다",
+  "그렇지?",
+  "당연하지"
+ ],
+ "goal": "Showing off a new puppy",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "나 강아지 생겼어! 사진 보내 줄게.",
+   "rd": "na gangaji saenggyeosseo! sajin bonae julge.",
+   "en": "I got a puppy! I'll send a photo.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "생겼",
+     "생기다",
+     "saenggida"
+    ],
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "보내",
+     "보내다",
+     "bonaeda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "우와, 정말 귀엽다! 눈이 진짜 크다.",
+   "rd": "uwa, jeongmal gwiyeopda! nuni jinjja keuda.",
+   "en": "Wow, so pretty! Its eyes are really big.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "우와",
+     "우와",
+     "uwa"
+    ],
+    [
+     "정말",
+     "정말",
+     "jeongmal"
+    ],
+    [
+     "눈",
+     "눈",
+     "nun"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "크",
+     "크다",
+     "keuda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그렇지? 그런데 이름을 아직 못 정했어.",
+   "rd": "geureochi? geureonde ireumeul ajik mot jeonghaesseo.",
+   "en": "Right? But I haven't picked a name yet.",
+   "note": "그렇지? = right?",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그렇지",
+     "그렇지",
+     "geureochi"
+    ],
+    [
+     "이름",
+     "이름",
+     "ireum"
+    ],
+    [
+     "아직",
+     "아직",
+     "ajik"
+    ],
+    [
+     "정했",
+     "정하다",
+     "jeonghada"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "하얘서 \"구름\"이라고 하면 어때?",
+   "rd": "hayaeseo \"gureum\"irago hamyeon eottae?",
+   "en": "It's white, so how about \"Gureum\" (Cloud)?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "구름",
+     "구름",
+     "gureum"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "오, 괜찮다. 근데 아빠는 \"콩이\"가 좋으시대.",
+   "rd": "o, gwaenchanta. geunde appaneun \"kongi\"ga joeusidae.",
+   "en": "Ooh, nice. But my dad likes \"Kongi.\"",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "콩이",
+     "콩이",
+     "kongi"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "콩이도 귀엽다. 둘 다 불러 봐봐.",
+   "rd": "kongido gwiyeopda. dul da bulleo bwabwa.",
+   "en": "Kongi's cute too. Try calling it both.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "콩",
+     "콩",
+     "kong"
+    ],
+    [
+     "불",
+     "부르다",
+     "bureuda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "하하, 그럼 다음 주에 꼭 놀러 와.",
+   "rd": "haha, geureom daeum jue kkok nolleo wa.",
+   "en": "Haha, then you have to come see it next week.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "주",
+     "주",
+     "ju"
+    ],
+    [
+     "꼭",
+     "꼭",
+     "kkok"
+    ],
+    [
+     "놀",
+     "놀다",
+     "nolda"
+    ],
+    [
+     "와",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "당연하지! 강아지 간식 사 갈게.",
+   "rd": "dangyeonhaji! gangaji gansik sa galge.",
+   "en": "Of course! I'll bring treats.",
+   "note": "당연하지 = of course",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "당연",
+     "당연",
+     "dangyeon"
+    ],
+    [
+     "간식",
+     "간식",
+     "gansik"
+    ],
+    [
+     "사",
+     "사다",
+     "sada"
+    ],
+    [
+     "갈",
+     "가다",
+     "gada"
+    ]
+   ]
+  }
+ ]
+}

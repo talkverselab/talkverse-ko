@@ -1,0 +1,264 @@
+{
+ "id": "n_l1_12",
+ "region": "R1",
+ "island": "survival",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "title": "지갑을 잃어버렸어요",
+ "emoji": "🆘",
+ "scene": "지갑을 잃어버린 학생과 경찰의 대화",
+ "speakers": {
+  "A": "학생",
+  "B": "경찰"
+ },
+ "register": "polite",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "잃어버리다",
+  "기억나세요?",
+  "찾는 대로"
+ ],
+ "goal": "Reporting a lost wallet",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "저기, 지갑을 잃어버렸어요.",
+   "rd": "jeogi, jigabeul ileobeoryeosseoyo.",
+   "en": "Um, I lost my wallet.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "저기",
+     "저기",
+     "jeogi"
+    ],
+    [
+     "지갑",
+     "지갑",
+     "jigap"
+    ],
+    [
+     "잃어버렸",
+     "잃어버리다",
+     "ileobeorida"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "언제 어디서 잃어버렸는지 기억나세요?",
+   "rd": "eonje eodiseo ileobeoryeonneunji gieongnaseyo?",
+   "en": "Do you remember when and where you lost it?",
+   "note": "기억나세요? = do you remember?",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "언제",
+     "언제",
+     "eonje"
+    ],
+    [
+     "잃어버렸",
+     "잃어버리다",
+     "ileobeorida"
+    ],
+    [
+     "기억나",
+     "기억나다",
+     "gieongnada"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "버스에서 내렸을 때 보니까 없더라고요.",
+   "rd": "beoseueseo naeryeosseul ttae bonikka eopdeoragoyo.",
+   "en": "When I got off the bus and looked, it was gone.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "버스",
+     "버스",
+     "beoseu"
+    ],
+    [
+     "내렸",
+     "내리다",
+     "naerida"
+    ],
+    [
+     "때",
+     "때",
+     "ttae"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "어떤 버스를 타셨어요?",
+   "rd": "eotteon beoseureul tasyeosseoyo?",
+   "en": "Which bus number was it?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "버스",
+     "버스",
+     "beoseu"
+    ],
+    [
+     "타",
+     "타다",
+     "tada"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "사실 번호가 잘 생각 안 나요.",
+   "rd": "sasil beonhoga jal saenggak an nayo.",
+   "en": "Actually, I don't really remember the number.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "사실",
+     "사실",
+     "sasil"
+    ],
+    [
+     "번호",
+     "번호",
+     "beonho"
+    ],
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ],
+    [
+     "나",
+     "나다",
+     "nada"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "괜찮습니다. 여기 이름하고 전화번호 좀 적어 주세요.",
+   "rd": "gwaenchansseumnida. yeogi ireumhago jeonhwabeonho jom jeogeo juseyo.",
+   "en": "That's okay. Write your name and phone number here.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "이름",
+     "이름",
+     "ireum"
+    ],
+    [
+     "전화",
+     "전화",
+     "jeonhwa"
+    ],
+    [
+     "번호",
+     "번호",
+     "beonho"
+    ],
+    [
+     "적",
+     "적다",
+     "jeokda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "네. 찾게 되면 바로 알려 주시는 거죠?",
+   "rd": "ne. chatge doemyeon baro allyeo jusineun geojyo?",
+   "en": "Okay. You'll call me right away if you find it, right?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "찾",
+     "찾다",
+     "chatda"
+    ],
+    [
+     "바로",
+     "바로",
+     "baro"
+    ],
+    [
+     "알려",
+     "알리다",
+     "allida"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "네, 찾는 대로 바로 연락할게요.",
+   "rd": "ne, channeun daero baro yeollakalgeyo.",
+   "en": "Yes, we'll contact you as soon as we find it.",
+   "note": "찾는 대로 = as soon as (we) find it",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "찾",
+     "찾다",
+     "chatda"
+    ],
+    [
+     "바로",
+     "바로",
+     "baro"
+    ],
+    [
+     "연락",
+     "연락",
+     "yeollak"
+    ]
+   ]
+  }
+ ]
+}

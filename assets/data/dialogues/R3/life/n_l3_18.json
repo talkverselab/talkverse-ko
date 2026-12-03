@@ -1,0 +1,461 @@
+{
+ "id": "n_l3_18",
+ "region": "R3",
+ "island": "life",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "비싸야 나와요",
+ "emoji": "🏠",
+ "scene": "운동을 처음 하는 손님이 헬스장에서 등록 상담을 받는 대화",
+ "speakers": {
+  "A": "트레이너",
+  "B": "손님"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "숨이 차다",
+  "끊다",
+  "그것도 방법이네요"
+ ],
+ "goal": "Signing up at a gym",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "안녕하세요. 상담 받으러 오셨어요?",
+   "rd": "annyeonghaseyo. sangdam badeureo osyeosseoyo?",
+   "en": "Hello. Here for a consultation?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "안녕",
+     "안녕",
+     "annyeong"
+    ],
+    [
+     "상담",
+     "상담",
+     "sangdam"
+    ],
+    [
+     "오",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 등록하려고요. 근데 운동은 거의 처음이에요.",
+   "rd": "ne, deungnokaryeogoyo. geunde undongeun geoui cheoeumieyo.",
+   "en": "Yes, I want to sign up. But I'm pretty much new to working out.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "등록",
+     "등록",
+     "deungnok"
+    ],
+    [
+     "운동",
+     "운동",
+     "undong"
+    ],
+    [
+     "거의",
+     "거의",
+     "geoui"
+    ],
+    [
+     "처음",
+     "처음",
+     "cheoeum"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "괜찮아요. 운동하시는 목적이 있으세요? 살 빼기나 근육 키우기 같은 거요.",
+   "rd": "gwaenchanayo. undonghasineun mokjeogi isseuseyo? sal ppaegina geunyuk kiugi gateun geoyo.",
+   "en": "That's fine. Do you have a goal? Like losing weight or building muscle.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "운동",
+     "운동",
+     "undong"
+    ],
+    [
+     "목적",
+     "목적",
+     "mokjeok"
+    ],
+    [
+     "살",
+     "살",
+     "sal"
+    ],
+    [
+     "빼",
+     "빼다",
+     "ppaeda"
+    ],
+    [
+     "근육",
+     "근육",
+     "geunyuk"
+    ],
+    [
+     "키우",
+     "키우다",
+     "kiuda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "솔직히 계단 오를 때 숨이 너무 차서요. 체력이 약해요.",
+   "rd": "soljiki gyedan oreul ttae sumi neomu chaseoyo. cheryeogi yakaeyo.",
+   "en": "Honestly, I get really out of breath on stairs. My stamina is weak.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "솔직히",
+     "솔직히",
+     "soljiki"
+    ],
+    [
+     "계단",
+     "계단",
+     "gyedan"
+    ],
+    [
+     "오를",
+     "오르다",
+     "oreuda"
+    ],
+    [
+     "때",
+     "때",
+     "ttae"
+    ],
+    [
+     "숨",
+     "숨",
+     "sum"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "차",
+     "차다",
+     "chada"
+    ],
+    [
+     "체력",
+     "체력",
+     "cheryeok"
+    ],
+    [
+     "약해",
+     "약하다",
+     "yakada"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그럼 체력부터 기르면 되겠네요. 몇 개월 생각하세요?",
+   "rd": "geureom cheryeokbuteo gireumyeon doegenneyo. myeot gaewol saenggakaseyo?",
+   "en": "Then let's start with stamina. How many months are you thinking?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "체력",
+     "체력",
+     "cheryeok"
+    ],
+    [
+     "기르",
+     "기르다",
+     "gireuda"
+    ],
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "일단 한 달만 해 보려고요.",
+   "rd": "ildan han dalman hae boryeogoyo.",
+   "en": "Just one month for now.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "일단",
+     "일단",
+     "ildan"
+    ],
+    [
+     "달",
+     "달",
+     "dal"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "한 달은 십만 원이고요, 육 개월 하시면 반값이에요.",
+   "rd": "han dareun simman wonigoyo, yuk gaewol hasimyeon bangapsieyo.",
+   "en": "One month is 100,000 won, and if you do six months, it's half price.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "반값",
+     "반값",
+     "bangap"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "와, 육 개월짜리가 훨씬 싸네요.",
+   "rd": "wa, yuk gaewoljjariga hwolssin ssaneyo.",
+   "en": "Wow, the six-month one is way cheaper.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "훨씬",
+     "훨씬",
+     "hwolssin"
+    ],
+    [
+     "싸",
+     "싸다",
+     "ssada"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "네, 대신 환불은 안 돼요.",
+   "rd": "ne, daesin hwanbureun an dwaeyo.",
+   "en": "Yes, but there are no refunds.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "대신",
+     "대신",
+     "daesin"
+    ],
+    [
+     "환불",
+     "환불",
+     "hwanbul"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "음, 제가 작년에도 일 년짜리 끊고 세 번 왔거든요.",
+   "rd": "eum, jega jangnyeonedo il nyeonjjari kkeunko se beon watgeodeunyo.",
+   "en": "Hmm, last year I signed up for a year and came three times.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "작년",
+     "작년",
+     "jangnyeon"
+    ],
+    [
+     "끊",
+     "끊다",
+     "kkeunta"
+    ],
+    [
+     "왔",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "하하, 솔직하시네요. 그런 분 많아요.",
+   "rd": "haha, soljikasineyo. geureon bun manayo.",
+   "en": "Haha, you're honest. A lot of people are like that.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "솔직",
+     "솔직",
+     "soljik"
+    ],
+    [
+     "많",
+     "많다",
+     "manta"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "그래서 이번엔 매달 끊으려고요. 비싸야 나와요, 제가.",
+   "rd": "geuraeseo ibeonen maedal kkeuneuryeogoyo. bissaya nawayo, jega.",
+   "en": "So this time I'll pay month to month. I only show up if it's expensive.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "매달",
+     "매달",
+     "maedal"
+    ],
+    [
+     "끊",
+     "끊다",
+     "kkeunta"
+    ],
+    [
+     "비싸",
+     "비싸다",
+     "bissada"
+    ],
+    [
+     "나와",
+     "나오다",
+     "naoda"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "그것도 방법이네요. 그럼 오늘 바로 해 보실래요?",
+   "rd": "geugeotdo bangbeobineyo. geureom oneul baro hae bosillaeyo?",
+   "en": "That's one way to do it. Want to start today, then?",
+   "note": "그것도 방법이네요 = that's one way to do it",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "방법",
+     "방법",
+     "bangbeop"
+    ],
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "바로",
+     "바로",
+     "baro"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "오늘은 상담만… 아, 이게 바로 문제인가 봐요. 지금 할게요!",
+   "rd": "oneureun sangdamman… a, ige baro munjeinga bwayo. jigeum halgeyo!",
+   "en": "Just the consultation today... oh, I guess this is exactly the problem. I'll do it now!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "상담",
+     "상담",
+     "sangdam"
+    ],
+    [
+     "바로",
+     "바로",
+     "baro"
+    ],
+    [
+     "문제",
+     "문제",
+     "munje"
+    ],
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "id": "n_l1_21",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "아버지 생신 선물",
+ "emoji": "🏠",
+ "scene": "남매가 아버지 생신 선물을 정하는 채팅",
+ "speakers": {
+  "A": "누나",
+  "B": "남동생"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "드리다",
+  "반반 내자",
+  "비밀이야"
+ ],
+ "goal": "Choosing Dad's birthday gift",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "다음 주 아빠 생신인데 선물 뭐 할까?",
+   "rd": "daeum ju appa saengsininde seonmul mwo halkka?",
+   "en": "Dad's birthday is next week. What should we get him?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "주",
+     "주",
+     "ju"
+    ],
+    [
+     "생신",
+     "생신",
+     "saengsin"
+    ],
+    [
+     "선물",
+     "선물",
+     "seonmul"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "작년엔 지갑 드렸잖아. 이번엔 다른 거 하자.",
+   "rd": "jangnyeonen jigap deuryeotjana. ibeonen dareun geo haja.",
+   "en": "We gave him a wallet last year. Let's do something else.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "작년",
+     "작년",
+     "jangnyeon"
+    ],
+    [
+     "지갑",
+     "지갑",
+     "jigap"
+    ],
+    [
+     "드렸",
+     "드리다",
+     "deurida"
+    ],
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "요즘 산에 자주 다니시니까 등산화 어때?",
+   "rd": "yojeum sane jaju danisinikka deungsanhwa eottae?",
+   "en": "He's been hiking a lot lately, so how about hiking boots?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "요즘",
+     "요즘",
+     "yojeum"
+    ],
+    [
+     "산",
+     "산",
+     "san"
+    ],
+    [
+     "자주",
+     "자주",
+     "jaju"
+    ],
+    [
+     "다니",
+     "다니다",
+     "danida"
+    ],
+    [
+     "등산화",
+     "등산화",
+     "deungsanhwa"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "좋다. 근데 얼마 정도 해?",
+   "rd": "jota. geunde eolma jeongdo hae?",
+   "en": "Nice. But how much are they?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "얼마",
+     "얼마",
+     "eolma"
+    ],
+    [
+     "정도",
+     "정도",
+     "jeongdo"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "괜찮은 건 십만 원 넘어.",
+   "rd": "gwaenchaneun geon simman won neomeo.",
+   "en": "Decent ones are over 100,000 won.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "넘",
+     "넘다",
+     "neomda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "반반 내자. 나 오만 원 보낼게.",
+   "rd": "banban naeja. na oman won bonaelge.",
+   "en": "Let's split it. I'll send 50,000 won.",
+   "note": "반반 내자 = let's split it",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "반반",
+     "반반",
+     "banban"
+    ],
+    [
+     "내",
+     "내다",
+     "naeda"
+    ],
+    [
+     "보낼",
+     "보내다",
+     "bonaeda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "오케이. 그리고 엄마한테는 비밀이야.",
+   "rd": "okei. geurigo eommahanteneun bimiriya.",
+   "en": "Okay. And it's a secret from Mom.",
+   "note": "비밀이야 = it's a secret",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오케이",
+     "오케이",
+     "okei"
+    ],
+    [
+     "비밀",
+     "비밀",
+     "bimil"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "왜? 엄마는 말해도 되잖아.",
+   "rd": "wae? eommaneun malhaedo doejana.",
+   "en": "Why? We can tell Mom.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ]
+   ]
+  }
+ ]
+}

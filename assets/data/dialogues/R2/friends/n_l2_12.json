@@ -1,0 +1,407 @@
+{
+ "id": "n_l2_12",
+ "region": "R2",
+ "island": "friends",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "친구의 가게",
+ "emoji": "🤝",
+ "scene": "작은 카페를 여는 친구를 응원하는 채팅",
+ "speakers": {
+  "A": "민지",
+  "B": "하린"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "고생 많았어",
+  "어쩔 뻔했니",
+  "제값"
+ ],
+ "goal": "Cheering on a friend's new café",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "드디어 내일 가게 문 열어! 너무 떨려.",
+   "rd": "deudieo naeil gage mun yeoreo! neomu tteollyeo.",
+   "en": "I'm finally opening the shop tomorrow! I'm so nervous.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "드디어",
+     "드디어",
+     "deudieo"
+    ],
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ],
+    [
+     "가게",
+     "가게",
+     "gage"
+    ],
+    [
+     "문",
+     "문",
+     "mun"
+    ],
+    [
+     "열",
+     "열다",
+     "yeolda"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "떨려",
+     "떨리다",
+     "tteollida"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "와, 축하해! 그동안 준비하느라 고생 많았어.",
+   "rd": "wa, chukahae! geudongan junbihaneura gosaeng manasseo.",
+   "en": "Wow, congrats! You worked so hard getting ready.",
+   "note": "고생 많았어 = you worked so hard",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "축하",
+     "축하",
+     "chuka"
+    ],
+    [
+     "그동안",
+     "그동안",
+     "geudongan"
+    ],
+    [
+     "준비",
+     "준비",
+     "junbi"
+    ],
+    [
+     "고생",
+     "고생",
+     "gosaeng"
+    ],
+    [
+     "많",
+     "많다",
+     "manta"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "고마워. 근데 손님이 하나도 안 오면 어떡하지?",
+   "rd": "gomawo. geunde sonnimi hanado an omyeon eotteokaji?",
+   "en": "Thanks. But what if not a single customer comes?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "손",
+     "손",
+     "son"
+    ],
+    [
+     "오",
+     "오다",
+     "oda"
+    ],
+    [
+     "어떡하",
+     "어떡하다",
+     "eotteokada"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "걱정 마. 내가 첫 손님 할게. 회사 사람들도 데려갈게.",
+   "rd": "geokjeong ma. naega cheot sonnim halge. hoesa saramdeuldo deryeogalge.",
+   "en": "Don't worry. I'll be your first customer. I'll bring people from work too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "걱정",
+     "걱정",
+     "geokjeong"
+    ],
+    [
+     "손",
+     "손",
+     "son"
+    ],
+    [
+     "회사",
+     "회사",
+     "hoesa"
+    ],
+    [
+     "사람",
+     "사람",
+     "saram"
+    ],
+    [
+     "데려갈",
+     "데려가다",
+     "deryeogada"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "진짜? 너 없었으면 어쩔 뻔했니.",
+   "rd": "jinjja? neo eopseosseumyeon eojjeol ppeonhaenni.",
+   "en": "Really? What would I do without you?",
+   "note": "어쩔 뻔했니 = what would I have done",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "어쩔",
+     "어쩌다",
+     "eojjeoda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "대신 커피 값은 싸게 해 주는 거지?",
+   "rd": "daesin keopi gapseun ssage hae juneun geoji?",
+   "en": "But you'll give me a discount on coffee, right?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "대신",
+     "대신",
+     "daesin"
+    ],
+    [
+     "커피",
+     "커피",
+     "keopi"
+    ],
+    [
+     "값",
+     "값",
+     "gap"
+    ],
+    [
+     "싸",
+     "싸다",
+     "ssada"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "무슨 소리야. 친구끼리는 제값 내야지.",
+   "rd": "museun soriya. chingukkirineun jegap naeyaji.",
+   "en": "What are you talking about? Friends pay full price.",
+   "note": "제값 = full price",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "소리",
+     "소리",
+     "sori"
+    ],
+    [
+     "제값",
+     "제값",
+     "jegap"
+    ],
+    [
+     "내",
+     "내다",
+     "naeda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "와, 벌써 사장님 다 됐네.",
+   "rd": "wa, beolsseo sajangnim da dwaenne.",
+   "en": "Wow, you've already turned into a real boss.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "벌써",
+     "벌써",
+     "beolsseo"
+    ],
+    [
+     "사장",
+     "사장",
+     "sajang"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "농담이야. 대신 케이크는 공짜로 줄게.",
+   "rd": "nongdamiya. daesin keikeuneun gongjjaro julge.",
+   "en": "Just kidding. The cake's on the house.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "농담",
+     "농담",
+     "nongdam"
+    ],
+    [
+     "대신",
+     "대신",
+     "daesin"
+    ],
+    [
+     "케이크",
+     "케이크",
+     "keikeu"
+    ],
+    [
+     "공짜",
+     "공짜",
+     "gongjja"
+    ],
+    [
+     "줄",
+     "주다",
+     "juda"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "좋아. 그럼 내가 사진 찍어서 많이 올려 줄게.",
+   "rd": "joa. geureom naega sajin jjigeoseo mani ollyeo julge.",
+   "en": "Great. Then I'll take lots of pictures and post them.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "찍",
+     "찍다",
+     "jjikda"
+    ],
+    [
+     "많이",
+     "많이",
+     "mani"
+    ],
+    [
+     "올려",
+     "올리다",
+     "ollida"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "고마워. 꼭 성공해서 다 갚을게.",
+   "rd": "gomawo. kkok seonggonghaeseo da gapeulge.",
+   "en": "Thanks. I'll make it big and pay you back for everything.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "꼭",
+     "꼭",
+     "kkok"
+    ],
+    [
+     "성공",
+     "성공",
+     "seonggong"
+    ],
+    [
+     "갚",
+     "갚다",
+     "gapda"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "성공 안 해도 돼. 행복하기만 하면 돼.",
+   "rd": "seonggong an haedo dwae. haengbokagiman hamyeon dwae.",
+   "en": "You don't have to make it big. Just be happy.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "성공",
+     "성공",
+     "seonggong"
+    ],
+    [
+     "행복",
+     "행복",
+     "haengbok"
+    ]
+   ]
+  }
+ ]
+}

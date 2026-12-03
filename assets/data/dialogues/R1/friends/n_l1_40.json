@@ -1,0 +1,239 @@
+{
+ "id": "n_l1_40",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "속았다",
+ "emoji": "🤝",
+ "scene": "거짓말 같은 할인에 당한 친구의 채팅",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "당하다",
+  "설마",
+  "속이 상하다"
+ ],
+ "goal": "Fell for a \"too good to be true\" deal",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "아, 나 인터넷에서 당했어.",
+   "rd": "a, na inteoneseseo danghaesseo.",
+   "en": "Ugh, I got scammed online.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "인터넷",
+     "인터넷",
+     "inteonet"
+    ],
+    [
+     "당했",
+     "당하다",
+     "danghada"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "뭐? 무슨 일인데?",
+   "rd": "mwo? museun irinde?",
+   "en": "What? What happened?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "뭐",
+     "뭐",
+     "mwo"
+    ],
+    [
+     "일",
+     "일",
+     "il"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "운동화를 90% 할인한다는 광고를 봤거든.",
+   "rd": "undonghwareul 90% harinhandaneun gwanggoreul bwatgeodeun.",
+   "en": "I saw an ad saying sneakers were 90% off.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "운동화",
+     "운동화",
+     "undonghwa"
+    ],
+    [
+     "할인",
+     "할인",
+     "harin"
+    ],
+    [
+     "광고",
+     "광고",
+     "gwanggo"
+    ],
+    [
+     "봤",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "설마 돈 보냈어?",
+   "rd": "seolma don bonaesseo?",
+   "en": "Don't tell me you sent money.",
+   "note": "설마 = don't tell me",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "설마",
+     "설마",
+     "seolma"
+    ],
+    [
+     "돈",
+     "돈",
+     "don"
+    ],
+    [
+     "보냈",
+     "보내다",
+     "bonaeda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "응... 근데 연락이 안 돼.",
+   "rd": "eung... geunde yeollagi an dwae.",
+   "en": "Yeah... and now I can't reach them.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "연락",
+     "연락",
+     "yeollak"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아이고. 그런 건 다 가짜야. 경찰에 신고해.",
+   "rd": "aigo. geureon geon da gajjaya. gyeongchare singohae.",
+   "en": "Oh no. Those are all fake. Report it to the police.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아이고",
+     "아이고",
+     "aigo"
+    ],
+    [
+     "가짜",
+     "가짜",
+     "gajja"
+    ],
+    [
+     "신고",
+     "신고",
+     "singo"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "응, 지금 하려고. 속이 너무 상해.",
+   "rd": "eung, jigeum haryeogo. sogi neomu sanghae.",
+   "en": "Yeah, I'm about to. I'm so upset.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "속",
+     "속",
+     "sok"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "상해",
+     "상하다",
+     "sanghada"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "비싼 공부 했다고 생각해.",
+   "rd": "bissan gongbu haetdago saenggakae.",
+   "en": "Think of it as an expensive lesson.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "비싼",
+     "비싸다",
+     "bissada"
+    ],
+    [
+     "공부",
+     "공부",
+     "gongbu"
+    ],
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ]
+   ]
+  }
+ ]
+}

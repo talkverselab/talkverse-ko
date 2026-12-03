@@ -1,0 +1,264 @@
+{
+ "id": "n_l1_20",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "정신없는 날",
+ "emoji": "🤝",
+ "scene": "퇴근길에 하루를 털어놓는 채팅",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "정신이 없다",
+  "고생했다",
+  "그래야 살지"
+ ],
+ "goal": "A crazy day at work",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "오늘 하루 종일 정신이 하나도 없었어.",
+   "rd": "oneul haru jongil jeongsini hanado eopseosseo.",
+   "en": "I was totally swamped all day today.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "하루",
+     "하루",
+     "haru"
+    ],
+    [
+     "종일",
+     "종일",
+     "jongil"
+    ],
+    [
+     "정신",
+     "정신",
+     "jeongsin"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "왜? 무슨 일 있었어?",
+   "rd": "wae? museun il isseosseo?",
+   "en": "Why? What happened?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "일",
+     "일",
+     "il"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "아침부터 막 전화 오고, 점심도 못 먹었어.",
+   "rd": "achimbuteo mak jeonhwa ogo, jeomsimdo mot meogeosseo.",
+   "en": "Calls nonstop from the morning, and I couldn't even eat lunch.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아침",
+     "아침",
+     "achim"
+    ],
+    [
+     "전화",
+     "전화",
+     "jeonhwa"
+    ],
+    [
+     "오",
+     "오다",
+     "oda"
+    ],
+    [
+     "점심",
+     "점심",
+     "jeomsim"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아유, 고생했다. 지금은 끝났어?",
+   "rd": "ayu, gosaenghaetda. jigeumeun kkeunnasseo?",
+   "en": "Aw, you've had a long day. Are you done now?",
+   "note": "고생했다 = you've had a rough time",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아유",
+     "아유",
+     "ayu"
+    ],
+    [
+     "고생",
+     "고생",
+     "gosaeng"
+    ],
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "끝났",
+     "끝나다",
+     "kkeunnada"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "응, 방금 회사에서 나왔어.",
+   "rd": "eung, banggeum hoesaeseo nawasseo.",
+   "en": "Yeah, I just left the office.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "방금",
+     "방금",
+     "banggeum"
+    ],
+    [
+     "회사",
+     "회사",
+     "hoesa"
+    ],
+    [
+     "나왔",
+     "나오다",
+     "naoda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그럼 맛있는 거 먹어. 그래야 살지.",
+   "rd": "geureom masinneun geo meogeo. geuraeya salji.",
+   "en": "Then eat something good. That's how you survive.",
+   "note": "그래야 살지 = that's how you survive",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "맛있",
+     "맛있다",
+     "masitda"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ],
+    [
+     "살",
+     "살다",
+     "salda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그래서 지금 떡볶이 먹으러 가.",
+   "rd": "geuraeseo jigeum tteokbokki meogeureo ga.",
+   "en": "That's why I'm going for tteokbokki now.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "떡볶이",
+     "떡볶이",
+     "tteokbokki"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "좋다! 나도 갈래. 어디야?",
+   "rd": "jota! nado gallae. eodiya?",
+   "en": "Nice! I'm coming too. Where are you?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "갈",
+     "가다",
+     "gada"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,444 @@
+{
+ "id": "n_l3_22",
+ "region": "R3",
+ "island": "work",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "보고서 숫자",
+ "emoji": "💼",
+ "scene": "회의 전에 대리가 차장에게 보고서를 보고하는 대화",
+ "speakers": {
+  "A": "차장",
+  "B": "박 대리"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "말이 안 되다",
+  "하여튼",
+  "대비하다"
+ ],
+ "goal": "Reporting before a meeting",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "박 대리, 어제 말한 보고서 다 됐어요?",
+   "rd": "bak daeri, eoje malhan bogoseo da dwaesseoyo?",
+   "en": "Mr. Park, is the report I mentioned yesterday done?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "박",
+     "박",
+     "bak"
+    ],
+    [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "보고서",
+     "보고서",
+     "bogoseo"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 차장님. 근데 숫자 하나가 좀 이상해서 다시 체크하고 있었어요.",
+   "rd": "ne, chajangnim. geunde sutja hanaga jom isanghaeseo dasi chekeuhago isseosseoyo.",
+   "en": "Yes, sir. But one number looked off, so I was checking it again.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "숫자",
+     "숫자",
+     "sutja"
+    ],
+    [
+     "이상",
+     "이상",
+     "isang"
+    ],
+    [
+     "다시",
+     "다시",
+     "dasi"
+    ],
+    [
+     "체크",
+     "체크",
+     "chekeu"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "어떤 숫자요? 회의가 두 시인데.",
+   "rd": "eotteon sutjayo? hoeuiga du siinde.",
+   "en": "Which number? The meeting's at two.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "숫자",
+     "숫자",
+     "sutja"
+    ],
+    [
+     "회의",
+     "회의",
+     "hoeui"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "지난달 배달 주문이 갑자기 세 배로 뛰었더라고요.",
+   "rd": "jinandal baedal jumuni gapjagi se baero ttwieotdeoragoyo.",
+   "en": "Last month's delivery orders suddenly tripled.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지난달",
+     "지난달",
+     "jinandal"
+    ],
+    [
+     "배달",
+     "배달",
+     "baedal"
+    ],
+    [
+     "주문",
+     "주문",
+     "jumun"
+    ],
+    [
+     "갑자기",
+     "갑자기",
+     "gapjagi"
+    ],
+    [
+     "배",
+     "배",
+     "bae"
+    ],
+    [
+     "뛰",
+     "뛰다",
+     "ttwida"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "세 배요? 그건 좀 말이 안 되는데요.",
+   "rd": "se baeyo? geugeon jom mari an doeneundeyo.",
+   "en": "Triple? That doesn't really make sense.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "배",
+     "배",
+     "bae"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그렇죠? 그래서 시스템 오류인지 확인하고 있어요.",
+   "rd": "geureochyo? geuraeseo siseutem oryuinji hwaginhago isseoyo.",
+   "en": "Right? So I'm checking whether there was a system error.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "시스템",
+     "시스템",
+     "siseutem"
+    ],
+    [
+     "오류",
+     "오류",
+     "oryu"
+    ],
+    [
+     "확인",
+     "확인",
+     "hwagin"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "잘했어요. 이상한 숫자를 그대로 올리면 곤란하잖아요.",
+   "rd": "jalhaesseoyo. isanghan sutjareul geudaero ollimyeon gollanhajanayo.",
+   "en": "Good call. We'd be in trouble if we put up a weird number as is.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이상",
+     "이상",
+     "isang"
+    ],
+    [
+     "숫자",
+     "숫자",
+     "sutja"
+    ],
+    [
+     "그대로",
+     "그대로",
+     "geudaero"
+    ],
+    [
+     "올리",
+     "올리다",
+     "ollida"
+    ],
+    [
+     "곤란",
+     "곤란",
+     "gollan"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "아, 찾았어요! 누가 영을 하나 더 쳤네요.",
+   "rd": "a, chajasseoyo! nuga yeongeul hana deo chyeonneyo.",
+   "en": "Oh, found it! Someone typed an extra zero.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "찾",
+     "찾다",
+     "chatda"
+    ],
+    [
+     "쳤",
+     "치다",
+     "chida"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "누가요?",
+   "rd": "nugayo?",
+   "en": "Who?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "음... 그게... 저네요.",
+   "rd": "eum... geuge... jeoneyo.",
+   "en": "Um... well... it was me.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "하하, 하여튼 본인이 찾았으니까 다행이에요.",
+   "rd": "haha, hayeoteun bonini chajasseunikka dahaengieyo.",
+   "en": "Haha, anyway, good thing you caught it yourself.",
+   "note": "하여튼 = anyway",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "하여튼",
+     "하여튼",
+     "hayeoteun"
+    ],
+    [
+     "본인",
+     "본인",
+     "bonin"
+    ],
+    [
+     "찾",
+     "찾다",
+     "chatda"
+    ],
+    [
+     "다행",
+     "다행",
+     "dahaeng"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "지금 바로 수정해서 열두 시 전까지 보내 드릴게요.",
+   "rd": "jigeum baro sujeonghaeseo yeoldu si jeonkkaji bonae deurilgeyo.",
+   "en": "I'll fix it right now and send it before twelve.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "바로",
+     "바로",
+     "baro"
+    ],
+    [
+     "수정",
+     "수정",
+     "sujeong"
+    ],
+    [
+     "전",
+     "전",
+     "jeon"
+    ],
+    [
+     "보내",
+     "보내다",
+     "bonaeda"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "그래요. 회의 때 질문 나올 거 대비해서 자료도 하나 더 챙기고요.",
+   "rd": "geuraeyo. hoeui ttae jilmun naol geo daebihaeseo jaryodo hana deo chaenggigoyo.",
+   "en": "Okay. And bring one more document in case questions come up.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "회의",
+     "회의",
+     "hoeui"
+    ],
+    [
+     "때",
+     "때",
+     "ttae"
+    ],
+    [
+     "질문",
+     "질문",
+     "jilmun"
+    ],
+    [
+     "나올",
+     "나오다",
+     "naoda"
+    ],
+    [
+     "대비",
+     "대비",
+     "daebi"
+    ],
+    [
+     "자료",
+     "자료",
+     "jaryo"
+    ],
+    [
+     "챙기",
+     "챙기다",
+     "chaenggida"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "네, 알겠습니다. 이번엔 영 개수부터 셀게요.",
+   "rd": "ne, algetseumnida. ibeonen yeong gaesubuteo selgeyo.",
+   "en": "Yes, got it. This time I'll count the zeros first.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "개수",
+     "개수",
+     "gaesu"
+    ],
+    [
+     "셀",
+     "세다",
+     "seda"
+    ]
+   ]
+  }
+ ]
+}

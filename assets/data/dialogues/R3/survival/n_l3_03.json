@@ -1,0 +1,486 @@
+{
+ "id": "n_l3_03",
+ "region": "R3",
+ "island": "survival",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "title": "시럽 커피",
+ "emoji": "🆘",
+ "scene": "이가 시린 직장인이 치과에서 진료를 받는 대화",
+ "speakers": {
+  "A": "치과 의사",
+  "B": "환자"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "그럴 리가요",
+  "꼬박꼬박",
+  "무리예요"
+ ],
+ "goal": "Finding out about a cavity",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "아, 하고 입 크게 벌려 보세요.",
+   "rd": "a, hago ip keuge beollyeo boseyo.",
+   "en": "Say \"ah\" and open wide.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "입",
+     "입",
+     "ip"
+    ],
+    [
+     "크",
+     "크다",
+     "keuda"
+    ],
+    [
+     "벌려",
+     "벌리다",
+     "beollida"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아. 왼쪽 위가 찬 거 먹을 때마다 찌르듯이 아파요.",
+   "rd": "a. oenjjok wiga chan geo meogeul ttaemada jjireudeusi apayo.",
+   "en": "Ah. The upper left hurts like a stab every time I eat something cold.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "왼쪽",
+     "왼쪽",
+     "oenjjok"
+    ],
+    [
+     "위",
+     "위",
+     "wi"
+    ],
+    [
+     "찬",
+     "차다",
+     "chada"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ],
+    [
+     "때",
+     "때",
+     "ttae"
+    ],
+    [
+     "찌르",
+     "찌르다",
+     "jjireuda"
+    ],
+    [
+     "아파",
+     "아프다",
+     "apeuda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "네, 여기 하나 썩었네요. 꽤 오래된 것 같은데요.",
+   "rd": "ne, yeogi hana sseogeonneyo. kkwae oraedoen geot gateundeyo.",
+   "en": "Yes, there's a cavity here. Looks like it's been a while.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "썩",
+     "썩다",
+     "sseokda"
+    ],
+    [
+     "꽤",
+     "꽤",
+     "kkwae"
+    ],
+    [
+     "오래",
+     "오래",
+     "orae"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그럴 리가요. 저 하루에 세 번 꼬박꼬박 닦거든요.",
+   "rd": "geureol rigayo. jeo harue se beon kkobakkkobak dakgeodeunyo.",
+   "en": "That can't be. I brush three times a day without fail.",
+   "note": "그럴 리가요 = no way, that can't be · 꼬박꼬박 = without fail",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "저",
+     "저",
+     "jeo"
+    ],
+    [
+     "하루",
+     "하루",
+     "haru"
+    ],
+    [
+     "꼬박꼬박",
+     "꼬박꼬박",
+     "kkobakkkobak"
+    ],
+    [
+     "닦",
+     "닦다",
+     "dakda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "혹시 단 음료 자주 드세요?",
+   "rd": "hoksi dan eumnyo jaju deuseyo?",
+   "en": "Do you drink sugary drinks often?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "혹시",
+     "혹시",
+     "hoksi"
+    ],
+    [
+     "단",
+     "달다",
+     "dalda"
+    ],
+    [
+     "음료",
+     "음료",
+     "eumnyo"
+    ],
+    [
+     "자주",
+     "자주",
+     "jaju"
+    ],
+    [
+     "드세",
+     "드세다",
+     "deuseda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "음, 커피에 시럽은 좀 넣어요. 하루 네 잔 정도?",
+   "rd": "eum, keopie sireobeun jom neoeoyo. haru ne jan jeongdo?",
+   "en": "Hmm, I put some syrup in my coffee. About four cups a day?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "커피",
+     "커피",
+     "keopi"
+    ],
+    [
+     "시럽",
+     "시럽",
+     "sireop"
+    ],
+    [
+     "넣",
+     "넣다",
+     "neota"
+    ],
+    [
+     "하루",
+     "하루",
+     "haru"
+    ],
+    [
+     "잔",
+     "잔",
+     "jan"
+    ],
+    [
+     "정도",
+     "정도",
+     "jeongdo"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "아, 그게 원인이네요. 솔직히 네 잔은 좀 무리예요.",
+   "rd": "a, geuge woninineyo. soljiki ne janeun jom muriyeyo.",
+   "en": "Ah, that's the cause. Honestly, four cups is a bit much.",
+   "note": "무리예요 = it's too much",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "원인",
+     "원인",
+     "wonin"
+    ],
+    [
+     "솔직히",
+     "솔직히",
+     "soljiki"
+    ],
+    [
+     "잔",
+     "잔",
+     "jan"
+    ],
+    [
+     "무리",
+     "무리",
+     "muri"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "회사 다니면 그 정도는 마셔야 집중이 되잖아요.",
+   "rd": "hoesa danimyeon geu jeongdoneun masyeoya jipjungi doejanayo.",
+   "en": "When you work at a company, you need that much to focus, you know.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "회사",
+     "회사",
+     "hoesa"
+    ],
+    [
+     "다니",
+     "다니다",
+     "danida"
+    ],
+    [
+     "정도",
+     "정도",
+     "jeongdo"
+    ],
+    [
+     "마셔",
+     "마시다",
+     "masida"
+    ],
+    [
+     "집중",
+     "집중",
+     "jipjung"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "이해는 하는데요, 이가 못 버텨요.",
+   "rd": "ihaeneun haneundeyo, iga mot beotyeoyo.",
+   "en": "I get it, but your teeth can't take it.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이해",
+     "이해",
+     "ihae"
+    ],
+    [
+     "버텨",
+     "버티다",
+     "beotida"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "그럼 오늘 바로 치료할 수 있어요?",
+   "rd": "geureom oneul baro chiryohal su isseoyo?",
+   "en": "Then can you treat it today?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "바로",
+     "바로",
+     "baro"
+    ],
+    [
+     "치료",
+     "치료",
+     "chiryo"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "네, 금방 끝나요. 마취하면 덜 아프실 거예요.",
+   "rd": "ne, geumbang kkeunnayo. machwihamyeon deol apeusil geoyeyo.",
+   "en": "Yes, it'll be quick. With anesthesia it'll hurt less.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "금방",
+     "금방",
+     "geumbang"
+    ],
+    [
+     "끝나",
+     "끝나다",
+     "kkeunnada"
+    ],
+    [
+     "마취",
+     "마취",
+     "machwi"
+    ],
+    [
+     "덜",
+     "덜",
+     "deol"
+    ],
+    [
+     "아프",
+     "아프다",
+     "apeuda"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "끝나고 커피 마셔도 되죠?",
+   "rd": "kkeunnago keopi masyeodo doejyo?",
+   "en": "I can drink coffee afterward, right?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "끝나",
+     "끝나다",
+     "kkeunnada"
+    ],
+    [
+     "커피",
+     "커피",
+     "keopi"
+    ],
+    [
+     "마셔",
+     "마시다",
+     "masida"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "두 시간은 참으세요. 그리고 시럽은 빼시고요.",
+   "rd": "du siganeun chameuseyo. geurigo sireobeun ppaesigoyo.",
+   "en": "Hold off for two hours. And skip the syrup.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "시간",
+     "시간",
+     "sigan"
+    ],
+    [
+     "참",
+     "참다",
+     "chamda"
+    ],
+    [
+     "시럽",
+     "시럽",
+     "sireop"
+    ],
+    [
+     "빼",
+     "빼다",
+     "ppaeda"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "시럽 없는 커피는 커피가 아닌데요.",
+   "rd": "sireop eomneun keopineun keopiga anindeyo.",
+   "en": "Coffee without syrup isn't coffee, though.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "시럽",
+     "시럽",
+     "sireop"
+    ],
+    [
+     "커피",
+     "커피",
+     "keopi"
+    ],
+    [
+     "커피",
+     "커피",
+     "keopi"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,422 @@
+{
+ "id": "n_l2_10",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "백일",
+ "emoji": "💘",
+ "scene": "사귄 지 백일을 깜빡한 남자 친구와 여자 친구의 채팅",
+ "speakers": {
+  "A": "여자 친구",
+  "B": "남자 친구"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "장난하지 마",
+  "서운하다",
+  "어떻게든"
+ ],
+ "goal": "Forgetting the 100-day anniversary",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "오늘 무슨 날인지 알지?",
+   "rd": "oneul museun narinji alji?",
+   "en": "You know what day it is today, right?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "날",
+     "날",
+     "nal"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "당연히 알지. 오늘... 목요일?",
+   "rd": "dangyeonhi alji. oneul... mogyoil?",
+   "en": "Of course I do. Today is... Thursday?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "당연히",
+     "당연히",
+     "dangyeonhi"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "목요일",
+     "목요일",
+     "mogyoil"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "장난하지 마. 진짜 몰라?",
+   "rd": "jangnanhaji ma. jinjja molla?",
+   "en": "Don't mess with me. You really don't know?",
+   "note": "장난하지 마 = don't mess with me",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "장난",
+     "장난",
+     "jangnan"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "몰",
+     "모르다",
+     "moreuda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "잠깐만, 힌트 하나만 줘. 아주 작은 걸로.",
+   "rd": "jamkkanman, hinteu hanaman jwo. aju jageun geollo.",
+   "en": "Wait, give me one hint. Just a tiny one.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "잠깐",
+     "잠깐",
+     "jamkkan"
+    ],
+    [
+     "힌트",
+     "힌트",
+     "hinteu"
+    ],
+    [
+     "줘",
+     "주다",
+     "juda"
+    ],
+    [
+     "아주",
+     "아주",
+     "aju"
+    ],
+    [
+     "작",
+     "작다",
+     "jakda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "우리가 사귄 지 딱... 이제 알겠어?",
+   "rd": "uriga sagwin ji ttak... ije algesseo?",
+   "en": "It's been exactly... since we started dating. Get it now?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "사귄",
+     "사귀다",
+     "sagwida"
+    ],
+    [
+     "딱",
+     "딱",
+     "ttak"
+    ],
+    [
+     "이제",
+     "이제",
+     "ije"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아, 백일! 분명히 달력에 적어 놨는데.",
+   "rd": "a, baegil! bunmyeonghi dallyeoge jeogeo nwanneunde.",
+   "en": "Oh, our hundred days! I definitely wrote it on my calendar.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "분명히",
+     "분명히",
+     "bunmyeonghi"
+    ],
+    [
+     "달력",
+     "달력",
+     "dallyeok"
+    ],
+    [
+     "적",
+     "적다",
+     "jeokda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "적어 놓기만 하면 뭐 해. 나 좀 서운하다.",
+   "rd": "jeogeo nokiman hamyeon mwo hae. na jom seounhada.",
+   "en": "What's the point of just writing it down? I'm kind of hurt.",
+   "note": "서운하다 = feel hurt, let down",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "적",
+     "적다",
+     "jeokda"
+    ],
+    [
+     "서운",
+     "서운",
+     "seoun"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "미안해. 대신 지금 당장 회사 앞으로 갈게.",
+   "rd": "mianhae. daesin jigeum dangjang hoesa apeuro galge.",
+   "en": "I'm sorry. To make up for it, I'll come to your office right now.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "미안",
+     "미안",
+     "mian"
+    ],
+    [
+     "대신",
+     "대신",
+     "daesin"
+    ],
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "당장",
+     "당장",
+     "dangjang"
+    ],
+    [
+     "회사",
+     "회사",
+     "hoesa"
+    ],
+    [
+     "앞",
+     "앞",
+     "ap"
+    ],
+    [
+     "갈",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "됐어, 오늘 야근이야. 늦게 끝나.",
+   "rd": "dwaesseo, oneul yageuniya. neutge kkeunna.",
+   "en": "Forget it, I'm working late tonight. I'll get off late.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "야근",
+     "야근",
+     "yageun"
+    ],
+    [
+     "늦",
+     "늦다",
+     "neutda"
+    ],
+    [
+     "끝나",
+     "끝나다",
+     "kkeunnada"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "그럼 끝날 때까지 건물 밑에서 기다릴게. 꽃 들고.",
+   "rd": "geureom kkeunnal ttaekkaji geonmul miteseo gidarilge. kkot deulgo.",
+   "en": "Then I'll wait downstairs until you're done. With flowers.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "끝",
+     "끝",
+     "kkeut"
+    ],
+    [
+     "날",
+     "나다",
+     "nada"
+    ],
+    [
+     "때",
+     "때",
+     "ttae"
+    ],
+    [
+     "건물",
+     "건물",
+     "geonmul"
+    ],
+    [
+     "밑",
+     "밑",
+     "mit"
+    ],
+    [
+     "기다릴",
+     "기다리다",
+     "gidarida"
+    ],
+    [
+     "꽃",
+     "꽃",
+     "kkot"
+    ],
+    [
+     "들",
+     "들다",
+     "deulda"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "꽃집은 벌써 다 닫았을걸?",
+   "rd": "kkotjibeun beolsseo da dadasseulgeol?",
+   "en": "The flower shops are probably all closed already.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "꽃",
+     "꽃",
+     "kkot"
+    ],
+    [
+     "집",
+     "집",
+     "jip"
+    ],
+    [
+     "벌써",
+     "벌써",
+     "beolsseo"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "어떻게든 구할게. 우리 백일인데 그 정도 노력은 해야지.",
+   "rd": "eotteokedeun guhalge. uri baegirinde geu jeongdo noryeogeun haeyaji.",
+   "en": "I'll find some somehow. It's our hundredth day, the least I can do is try.",
+   "note": "어떻게든 = somehow",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "구할",
+     "구하다",
+     "guhada"
+    ],
+    [
+     "정도",
+     "정도",
+     "jeongdo"
+    ],
+    [
+     "노력",
+     "노력",
+     "noryeok"
+    ]
+   ]
+  }
+ ]
+}

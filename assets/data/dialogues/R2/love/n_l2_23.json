@@ -1,0 +1,416 @@
+{
+ "id": "n_l2_23",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "영수증 수사",
+ "emoji": "💘",
+ "scene": "남자 친구 바지 주머니에서 반지 가게 영수증을 찾은 여자 친구의 대화",
+ "speakers": {
+  "A": "지민",
+  "B": "준호"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "의심하다",
+  "어떡해",
+  "처음 보는 척"
+ ],
+ "goal": "The receipt in his pocket",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "준호야, 잠깐 앉아 봐. 물어볼 게 있어.",
+   "rd": "junhoya, jamkkan anja bwa. mureobol ge isseo.",
+   "en": "Junho, sit down for a sec. I need to ask you something.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "잠깐",
+     "잠깐",
+     "jamkkan"
+    ],
+    [
+     "앉",
+     "앉다",
+     "anda"
+    ],
+    [
+     "물어볼",
+     "물어보다",
+     "mureoboda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "왜 이렇게 무섭게 그래? 형사 같아.",
+   "rd": "wae ireoke museopge geurae? hyeongsa gata.",
+   "en": "Why are you being so scary? You're like a detective.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "그래",
+     "그래",
+     "geurae"
+    ],
+    [
+     "형사",
+     "형사",
+     "hyeongsa"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "네 바지 주머니에서 이게 나왔어. 반지 가게 영수증.",
+   "rd": "ne baji jumeonieseo ige nawasseo. banji gage yeongsujeung.",
+   "en": "This came out of your pants pocket. A receipt from a ring shop.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "바지",
+     "바지",
+     "baji"
+    ],
+    [
+     "주머니",
+     "주머니",
+     "jumeoni"
+    ],
+    [
+     "나왔",
+     "나오다",
+     "naoda"
+    ],
+    [
+     "반지",
+     "반지",
+     "banji"
+    ],
+    [
+     "가게",
+     "가게",
+     "gage"
+    ],
+    [
+     "영수증",
+     "영수증",
+     "yeongsujeung"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아, 그게 그러니까.",
+   "rd": "a, geuge geureonikka.",
+   "en": "Oh, that's, um, well.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "날짜는 지난주 토요일. 그날 너 친구 만난다고 했잖아.",
+   "rd": "naljjaneun jinanju toyoil. geunal neo chingu mannandago haetjana.",
+   "en": "The date's last Saturday. You said you were meeting a friend that day.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "날짜",
+     "날짜",
+     "naljja"
+    ],
+    [
+     "지난",
+     "지나다",
+     "jinada"
+    ],
+    [
+     "주",
+     "주",
+     "ju"
+    ],
+    [
+     "토요일",
+     "토요일",
+     "toyoil"
+    ],
+    [
+     "그날",
+     "그날",
+     "geunal"
+    ],
+    [
+     "만난",
+     "만나다",
+     "mannada"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "만났어! 그 친구랑 같이 간 거야. 의심하지 마.",
+   "rd": "mannasseo! geu chingurang gachi gan geoya. uisimhaji ma.",
+   "en": "I did! I went with that friend. Don't be suspicious.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "만났",
+     "만나다",
+     "mannada"
+    ],
+    [
+     "같이",
+     "같이",
+     "gachi"
+    ],
+    [
+     "간",
+     "가다",
+     "gada"
+    ],
+    [
+     "의심",
+     "의심",
+     "uisim"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그럼 그 반지는 누구 건데? 솔직하게 말해.",
+   "rd": "geureom geu banjineun nugu geonde? soljikage malhae.",
+   "en": "Then who's the ring for? Tell me the truth.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "반지",
+     "반지",
+     "banji"
+    ],
+    [
+     "솔직",
+     "솔직",
+     "soljik"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "아, 진짜 다음 달 기념일까지 숨기려고 했는데.",
+   "rd": "a, jinjja daeum dal ginyeomilkkaji sumgiryeogo haenneunde.",
+   "en": "Ugh, I really wanted to keep it hidden until our anniversary next month.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "달",
+     "달",
+     "dal"
+    ],
+    [
+     "기념일",
+     "기념일",
+     "ginyeomil"
+    ],
+    [
+     "숨기",
+     "숨기다",
+     "sumgida"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "어? 기념일?",
+   "rd": "eo? ginyeomil?",
+   "en": "Huh? Our anniversary?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "기념일",
+     "기념일",
+     "ginyeomil"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "응. 네 거야. 반지 사이즈를 몰라서 손이 너랑 비슷한 친구랑 간 거야.",
+   "rd": "eung. ne geoya. banji saijeureul mollaseo soni neorang biseuthan chingurang gan geoya.",
+   "en": "Yeah. It's yours. I didn't know your ring size, so I went with a friend whose hands are like yours.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "반지",
+     "반지",
+     "banji"
+    ],
+    [
+     "사이즈",
+     "사이즈",
+     "saijeu"
+    ],
+    [
+     "몰",
+     "모르다",
+     "moreuda"
+    ],
+    [
+     "손",
+     "손",
+     "son"
+    ],
+    [
+     "비슷",
+     "비슷",
+     "biseut"
+    ],
+    [
+     "간",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "어떡해. 나 완전 나쁜 사람 됐네.",
+   "rd": "eotteokae. na wanjeon nappeun saram dwaenne.",
+   "en": "Oh no. I totally became the bad guy.",
+   "note": "어떡해 = oh no, what do I do",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어떡해",
+     "어떡하다",
+     "eotteokada"
+    ],
+    [
+     "완전",
+     "완전",
+     "wanjeon"
+    ],
+    [
+     "나쁜",
+     "나쁘다",
+     "nappeuda"
+    ],
+    [
+     "사람",
+     "사람",
+     "saram"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "괜찮아. 대신 기념일에는 처음 보는 척 깜짝 놀라 줘야 돼.",
+   "rd": "gwaenchana. daesin ginyeomireneun cheoeum boneun cheok kkamjjak nolla jwoya dwae.",
+   "en": "It's okay. But on our anniversary you have to act surprised, like you've never seen it.",
+   "note": "처음 보는 척 = act like it's the first time you see it",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "대신",
+     "대신",
+     "daesin"
+    ],
+    [
+     "기념일",
+     "기념일",
+     "ginyeomil"
+    ],
+    [
+     "처음",
+     "처음",
+     "cheoeum"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ],
+    [
+     "깜짝",
+     "깜짝",
+     "kkamjjak"
+    ],
+    [
+     "놀라",
+     "놀라다",
+     "nollada"
+    ]
+   ]
+  }
+ ]
+}

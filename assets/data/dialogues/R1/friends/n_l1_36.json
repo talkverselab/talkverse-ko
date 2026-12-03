@@ -1,0 +1,234 @@
+{
+ "id": "n_l1_36",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "왜 전화 안 받았냐고",
+ "emoji": "🤝",
+ "scene": "연락이 안 된 친구에게 따지는 채팅",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "폰이 꺼지다",
+  "아깝다",
+  "보고 싶다던"
+ ],
+ "goal": "\"Why didn't you answer?\"",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "야, 어제 왜 전화 안 받았어?",
+   "rd": "ya, eoje wae jeonhwa an badasseo?",
+   "en": "Hey, why didn't you answer yesterday?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "전화",
+     "전화",
+     "jeonhwa"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "미안. 폰이 꺼져 있었어.",
+   "rd": "mian. poni kkeojyeo isseosseo.",
+   "en": "Sorry. My phone was dead.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "미안",
+     "미안",
+     "mian"
+    ],
+    [
+     "폰",
+     "폰",
+     "pon"
+    ],
+    [
+     "꺼져",
+     "꺼지다",
+     "kkeojida"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "내가 몇 번 전화했는지 알아? 열 번이야.",
+   "rd": "naega myeot beon jeonhwahaenneunji ara? yeol beoniya.",
+   "en": "Do you know how many times I called? Ten times.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "전화",
+     "전화",
+     "jeonhwa"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "진짜? 무슨 일 있었어?",
+   "rd": "jinjja? museun il isseosseo?",
+   "en": "Really? Did something happen?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "일",
+     "일",
+     "il"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "너 줄 영화표 생겼었는데, 다른 친구 줬어.",
+   "rd": "neo jul yeonghwapyo saenggyeosseonneunde, dareun chingu jwosseo.",
+   "en": "I had a movie ticket for you, but I gave it to another friend.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "줄",
+     "주다",
+     "juda"
+    ],
+    [
+     "영화",
+     "영화",
+     "yeonghwa"
+    ],
+    [
+     "표",
+     "표",
+     "pyo"
+    ],
+    [
+     "생겼",
+     "생기다",
+     "saenggida"
+    ],
+    [
+     "줬",
+     "주다",
+     "juda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아, 아깝다! 무슨 영화였는데?",
+   "rd": "a, akkapda! museun yeonghwayeonneunde?",
+   "en": "Aw, what a waste! What movie was it?",
+   "note": "아깝다 = what a waste",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "영화",
+     "영화",
+     "yeonghwa"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "네가 보고 싶다던 그 영화.",
+   "rd": "nega bogo sipdadeon geu yeonghwa.",
+   "en": "That movie you said you wanted to see.",
+   "note": "보고 싶다던 = that you said you wanted to see",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "보",
+     "보다",
+     "boda"
+    ],
+    [
+     "영화",
+     "영화",
+     "yeonghwa"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "아... 오늘부터 폰 충전 잘할게.",
+   "rd": "a... oneulbuteo pon chungjeon jalhalge.",
+   "en": "Ah... From today, I'll keep my phone charged.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "폰",
+     "폰",
+     "pon"
+    ],
+    [
+     "충전",
+     "충전",
+     "chungjeon"
+    ]
+   ]
+  }
+ ]
+}

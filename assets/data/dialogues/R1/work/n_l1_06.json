@@ -1,0 +1,264 @@
+{
+ "id": "n_l1_06",
+ "region": "R1",
+ "island": "work",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "회의 자료",
+ "emoji": "💼",
+ "scene": "팀장이 내일 회의 자료를 확인하는 업무 채팅",
+ "speakers": {
+  "A": "팀장",
+  "B": "민수"
+ },
+ "register": "polite",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "준비됐어요?",
+  "말씀해 주세요",
+  "뵙겠습니다"
+ ],
+ "goal": "Checking meeting materials",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "민수 씨, 내일 회의 자료 준비됐어요?",
+   "rd": "minsu ssi, naeil hoeui jaryo junbidwaesseoyo?",
+   "en": "Minsu, are the materials for tomorrow's meeting ready?",
+   "note": "준비됐어요? = is it ready?",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ],
+    [
+     "회의",
+     "회의",
+     "hoeui"
+    ],
+    [
+     "자료",
+     "자료",
+     "jaryo"
+    ],
+    [
+     "준비",
+     "준비",
+     "junbi"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 거의 다 됐어요. 지금 보내 드릴까요?",
+   "rd": "ne, geoui da dwaesseoyo. jigeum bonae deurilkkayo?",
+   "en": "Yes, almost done. Shall I send them now?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "거의",
+     "거의",
+     "geoui"
+    ],
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "보내",
+     "보내다",
+     "bonaeda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "네, 보내 주세요. 제가 한번 볼게요.",
+   "rd": "ne, bonae juseyo. jega hanbeon bolgeyo.",
+   "en": "Yes, please send them. I'll take a look.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "보내",
+     "보내다",
+     "bonaeda"
+    ],
+    [
+     "볼",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "지금 보냈어요, 팀장님. 이상한 점 있으면 말씀해 주세요.",
+   "rd": "jigeum bonaesseoyo, timjangnim. isanghan jeom isseumyeon malsseumhae juseyo.",
+   "en": "Just sent them. Let me know if there's any problem.",
+   "note": "말씀해 주세요 = please let me know",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "보냈",
+     "보내다",
+     "bonaeda"
+    ],
+    [
+     "이상",
+     "이상",
+     "isang"
+    ],
+    [
+     "점",
+     "점",
+     "jeom"
+    ],
+    [
+     "말씀",
+     "말씀",
+     "malsseum"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "잘 했네요. 그런데 사장님도 오신다고 해요.",
+   "rd": "jal haenneyo. geureonde sajangnimdo osindago haeyo.",
+   "en": "Looks good. By the way, the CEO is coming too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "사장",
+     "사장",
+     "sajang"
+    ],
+    [
+     "오",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "진짜요? 그럼 조금 더 준비해야겠어요.",
+   "rd": "jinjjayo? geureom jogeum deo junbihaeyagesseoyo.",
+   "en": "Really? Then I should prepare a bit more.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "조금",
+     "조금",
+     "jogeum"
+    ],
+    [
+     "준비",
+     "준비",
+     "junbi"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "일단 지금 그대로도 좋아요. 너무 걱정하지 마세요.",
+   "rd": "ildan jigeum geudaerodo joayo. neomu geokjeonghaji maseyo.",
+   "en": "It's fine as it is for now. Don't worry too much.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "일단",
+     "일단",
+     "ildan"
+    ],
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "그대로",
+     "그대로",
+     "geudaero"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "걱정",
+     "걱정",
+     "geokjeong"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "네, 고맙습니다. 내일 아침에 뵙겠습니다.",
+   "rd": "ne, gomapseumnida. naeil achime boepgetseumnida.",
+   "en": "Okay, thank you. See you tomorrow morning.",
+   "note": "뵙겠습니다 = I'll see you",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ],
+    [
+     "아침",
+     "아침",
+     "achim"
+    ]
+   ]
+  }
+ ]
+}

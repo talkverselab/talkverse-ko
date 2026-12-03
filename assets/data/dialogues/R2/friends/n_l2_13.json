@@ -1,0 +1,467 @@
+{
+ "id": "n_l2_13",
+ "region": "R2",
+ "island": "friends",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "서먹해진 친구",
+ "emoji": "🤝",
+ "scene": "오해로 멀어진 친구에게 먼저 연락하는 채팅",
+ "speakers": {
+  "A": "유진",
+  "B": "세영"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "마음이 불편하다",
+  "삐지다",
+  "날리다"
+ ],
+ "goal": "Reaching out after a misunderstanding",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "세영아, 잘 지내? 갑자기 연락해서 미안.",
+   "rd": "seyeonga, jal jinae? gapjagi yeollakaeseo mian.",
+   "en": "Seyoung, how are you? Sorry to message out of nowhere.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "영",
+     "영",
+     "yeong"
+    ],
+    [
+     "지내",
+     "지내다",
+     "jinaeda"
+    ],
+    [
+     "갑자기",
+     "갑자기",
+     "gapjagi"
+    ],
+    [
+     "연락",
+     "연락",
+     "yeollak"
+    ],
+    [
+     "미안",
+     "미안",
+     "mian"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "유진이네. 웬일이야, 몇 달 만이지?",
+   "rd": "yujinine. weniriya, myeot dal maniji?",
+   "en": "Oh, Yujin. What's up? It's been months, right?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "유진이",
+     "유진이",
+     "yujini"
+    ],
+    [
+     "웬일",
+     "웬일",
+     "wenil"
+    ],
+    [
+     "달",
+     "달",
+     "dal"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "응. 그때 생일 파티 일 때문에 계속 마음이 불편했어.",
+   "rd": "eung. geuttae saengil pati il ttaemune gyesok maeumi bulpyeonhaesseo.",
+   "en": "Yeah. I've felt uneasy ever since the birthday party thing.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그때",
+     "그때",
+     "geuttae"
+    ],
+    [
+     "생일",
+     "생일",
+     "saengil"
+    ],
+    [
+     "파티",
+     "파티",
+     "pati"
+    ],
+    [
+     "일",
+     "일",
+     "il"
+    ],
+    [
+     "계속",
+     "계속",
+     "gyesok"
+    ],
+    [
+     "마음",
+     "마음",
+     "maeum"
+    ],
+    [
+     "불편",
+     "불편",
+     "bulpyeon"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아... 내가 너 안 불러서 서운했지?",
+   "rd": "a... naega neo an bulleoseo seounhaetji?",
+   "en": "Ah... you were hurt that I didn't invite you, right?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "불",
+     "부르다",
+     "bureuda"
+    ],
+    [
+     "서운",
+     "서운",
+     "seoun"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "솔직히 좀. 일부러 뺀 줄 알았거든.",
+   "rd": "soljiki jom. ilbureo ppaen jul aratgeodeun.",
+   "en": "Honestly, a little. I thought you left me out on purpose.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "솔직히",
+     "솔직히",
+     "soljiki"
+    ],
+    [
+     "일부러",
+     "일부러",
+     "ilbureo"
+    ],
+    [
+     "뺀",
+     "빼다",
+     "ppaeda"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아니야, 그거 오해야. 초대 문자가 너한테만 안 갔어.",
+   "rd": "aniya, geugeo ohaeya. chodae munjaga neohanteman an gasseo.",
+   "en": "No, that's a misunderstanding. The invite text just never got to you.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아니야",
+     "아니야",
+     "aniya"
+    ],
+    [
+     "오해",
+     "오해",
+     "ohae"
+    ],
+    [
+     "초대",
+     "초대",
+     "chodae"
+    ],
+    [
+     "문자",
+     "문자",
+     "munja"
+    ],
+    [
+     "갔",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "진짜? 나 그동안 혼자 엄청 삐져 있었는데.",
+   "rd": "jinjja? na geudongan honja eomcheong ppijyeo isseonneunde.",
+   "en": "Really? I've been sulking all by myself this whole time.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "동안",
+     "동안",
+     "dongan"
+    ],
+    [
+     "혼자",
+     "혼자",
+     "honja"
+    ],
+    [
+     "엄청",
+     "엄청",
+     "eomcheong"
+    ],
+    [
+     "삐져",
+     "삐지다",
+     "ppijida"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "나도 네가 답이 없길래 화난 줄 알았어. 서로 바보였네.",
+   "rd": "nado nega dabi eopgillae hwanan jul arasseo. seoro baboyeonne.",
+   "en": "And I thought you were mad because you didn't reply. We were both idiots.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "답",
+     "답",
+     "dap"
+    ],
+    [
+     "화",
+     "화",
+     "hwa"
+    ],
+    [
+     "난",
+     "나다",
+     "nada"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "서로",
+     "서로",
+     "seoro"
+    ],
+    [
+     "바보",
+     "바보",
+     "babo"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "하하, 그러게. 괜히 몇 달을 날렸다.",
+   "rd": "haha, geureoge. gwaenhi myeot dareul nallyeotda.",
+   "en": "Haha, I know. We wasted months for nothing.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "그러게",
+     "그러게",
+     "geureoge"
+    ],
+    [
+     "괜히",
+     "괜히",
+     "gwaenhi"
+    ],
+    [
+     "달",
+     "달",
+     "dal"
+    ],
+    [
+     "날렸",
+     "날리다",
+     "nallida"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "그러니까. 이번 주말에 밥 먹자. 내가 살게.",
+   "rd": "geureonikka. ibeon jumare bap meokja. naega salge.",
+   "en": "Seriously. Let's eat this weekend. My treat.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "주말",
+     "주말",
+     "jumal"
+    ],
+    [
+     "밥",
+     "밥",
+     "bap"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ],
+    [
+     "살",
+     "사다",
+     "sada"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "아니야, 이번엔 내가 살게. 오해한 값이야.",
+   "rd": "aniya, ibeonen naega salge. ohaehan gapsiya.",
+   "en": "No, this one's on me. Call it the price of my misunderstanding.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아니야",
+     "아니야",
+     "aniya"
+    ],
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "살",
+     "사다",
+     "sada"
+    ],
+    [
+     "오해",
+     "오해",
+     "ohae"
+    ],
+    [
+     "값",
+     "값",
+     "gap"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "좋아. 대신 이번엔 문자 꼭 확인해.",
+   "rd": "joa. daesin ibeonen munja kkok hwaginhae.",
+   "en": "Deal. But this time, make sure you check your texts.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "대신",
+     "대신",
+     "daesin"
+    ],
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "문자",
+     "문자",
+     "munja"
+    ],
+    [
+     "꼭",
+     "꼭",
+     "kkok"
+    ],
+    [
+     "확인",
+     "확인",
+     "hwagin"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,462 @@
+{
+ "id": "n_l2_17",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "새벽 한 시 영상 통화",
+ "emoji": "💘",
+ "scene": "호주에 있는 남자 친구와 장거리 연애 중인 커플의 영상 통화",
+ "speakers": {
+  "A": "서연",
+  "B": "태오"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "몸 버리다",
+  "하필",
+  "자존심은 무슨"
+ ],
+ "goal": "A late-night long-distance video call",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "자기야, 거기 지금 몇 시야? 목소리가 왜 이렇게 졸려?",
+   "rd": "jagiya, geogi jigeum myeot siya? moksoriga wae ireoke jollyeo?",
+   "en": "Babe, what time is it there? Why do you sound so sleepy?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "목소리",
+     "목소리",
+     "moksori"
+    ],
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "이렇게",
+     "이렇게",
+     "ireoke"
+    ],
+    [
+     "졸려",
+     "졸리다",
+     "jollida"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "새벽 한 시. 알바 끝나고 이제 들어왔어.",
+   "rd": "saebyeok han si. alba kkeunnago ije deureowasseo.",
+   "en": "One a.m. I just got in after my part-time job.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "새벽",
+     "새벽",
+     "saebyeok"
+    ],
+    [
+     "알바",
+     "알바",
+     "alba"
+    ],
+    [
+     "끝나",
+     "끝나다",
+     "kkeunnada"
+    ],
+    [
+     "이제",
+     "이제",
+     "ije"
+    ],
+    [
+     "들어왔",
+     "들어오다",
+     "deureooda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "어휴, 맨날 이렇게 늦게 끝나면 몸 버리겠다.",
+   "rd": "eohyu, maennal ireoke neutge kkeunnamyeon mom beorigetda.",
+   "en": "Ugh, if you finish this late every day, you're going to wreck your health.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어휴",
+     "어휴",
+     "eohyu"
+    ],
+    [
+     "맨날",
+     "맨날",
+     "maennal"
+    ],
+    [
+     "늦",
+     "늦다",
+     "neutda"
+    ],
+    [
+     "끝나",
+     "끝나다",
+     "kkeunnada"
+    ],
+    [
+     "몸",
+     "몸",
+     "mom"
+    ],
+    [
+     "버리",
+     "버리다",
+     "beorida"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "괜찮아. 돈 모아서 다음 달에 한국 가려고 버티는 거야.",
+   "rd": "gwaenchana. don moaseo daeum dare hanguk garyeogo beotineun geoya.",
+   "en": "It's fine. I'm sticking it out so I can save up and come to Korea next month.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "돈",
+     "돈",
+     "don"
+    ],
+    [
+     "모아",
+     "모으다",
+     "moeuda"
+    ],
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "달",
+     "달",
+     "dal"
+    ],
+    [
+     "한국",
+     "한국",
+     "hanguk"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ],
+    [
+     "버티",
+     "버티다",
+     "beotida"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "진짜? 비행기 표 샀어?",
+   "rd": "jinjja? bihaenggi pyo sasseo?",
+   "en": "Really? Did you get your plane ticket?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "비행기",
+     "비행기",
+     "bihaenggi"
+    ],
+    [
+     "표",
+     "표",
+     "pyo"
+    ],
+    [
+     "샀",
+     "사다",
+     "sada"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아직. 근데 하필 그때 표값이 훨씬 올랐더라.",
+   "rd": "ajik. geunde hapil geuttae pyogapsi hwolssin ollatdeora.",
+   "en": "Not yet. But of all times, ticket prices went way up then.",
+   "note": "하필 = of all times",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아직",
+     "아직",
+     "ajik"
+    ],
+    [
+     "하필",
+     "하필",
+     "hapil"
+    ],
+    [
+     "그때",
+     "그때",
+     "geuttae"
+    ],
+    [
+     "표",
+     "표",
+     "pyo"
+    ],
+    [
+     "값",
+     "값",
+     "gap"
+    ],
+    [
+     "훨씬",
+     "훨씬",
+     "hwolssin"
+    ],
+    [
+     "올",
+     "오르다",
+     "oreuda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그럼 내가 반 낼게. 이건 너 혼자 책임질 일 아니잖아.",
+   "rd": "geureom naega ban naelge. igeon neo honja chaegimjil il anijana.",
+   "en": "Then I'll pay half. This isn't something you should have to carry alone.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "반",
+     "반",
+     "ban"
+    ],
+    [
+     "낼",
+     "내다",
+     "naeda"
+    ],
+    [
+     "혼자",
+     "혼자",
+     "honja"
+    ],
+    [
+     "책임질",
+     "책임지다",
+     "chaegimjida"
+    ],
+    [
+     "일",
+     "일",
+     "il"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "됐어. 그건 내 자존심 문제야.",
+   "rd": "dwaesseo. geugeon nae jajonsim munjeya.",
+   "en": "No way. That's a matter of pride for me.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "자존심",
+     "자존심",
+     "jajonsim"
+    ],
+    [
+     "문제",
+     "문제",
+     "munje"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "자존심은 무슨. 나 요새 너 보고 싶어서 잠도 잘 못 자.",
+   "rd": "jajonsimeun museun. na yosae neo bogo sipeoseo jamdo jal mot ja.",
+   "en": "Pride, my foot. Lately I miss you so much I can't even sleep.",
+   "note": "자존심은 무슨 = pride, my foot",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "자존심",
+     "자존심",
+     "jajonsim"
+    ],
+    [
+     "요새",
+     "요새",
+     "yosae"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ],
+    [
+     "잠",
+     "잠",
+     "jam"
+    ],
+    [
+     "자",
+     "자다",
+     "jada"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "나도. 화면으로 보니까 더 보고 싶다.",
+   "rd": "nado. hwamyeoneuro bonikka deo bogo sipda.",
+   "en": "Me too. Seeing you on screen just makes me miss you more.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "화면",
+     "화면",
+     "hwamyeon"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그럼 얼른 자. 내일 또 통화하자.",
+   "rd": "geureom eolleun ja. naeil tto tonghwahaja.",
+   "en": "Then hurry up and sleep. Let's talk again tomorrow.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "얼른",
+     "얼른",
+     "eolleun"
+    ],
+    [
+     "자",
+     "자다",
+     "jada"
+    ],
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ],
+    [
+     "통화",
+     "통화",
+     "tonghwa"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "응. 근데 끊기 싫다. 일 분만 더 보자.",
+   "rd": "eung. geunde kkeunki silta. il bunman deo boja.",
+   "en": "Okay. But I don't want to hang up. Just one more minute.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "끊",
+     "끊다",
+     "kkeunta"
+    ],
+    [
+     "싫",
+     "싫다",
+     "silta"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ]
+   ]
+  }
+ ]
+}

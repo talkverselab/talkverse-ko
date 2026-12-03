@@ -1,0 +1,490 @@
+{
+ "id": "n_l3_32",
+ "region": "R3",
+ "island": "friends",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "친구 결혼식",
+ "emoji": "🤝",
+ "scene": "대학 동기의 결혼식장에서 만난 두 친구의 대화",
+ "speakers": {
+  "A": "준호",
+  "B": "하은"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "깜빡하다",
+  "웃고 넘어가다",
+  "인연"
+ ],
+ "goal": "Catching up at a friend's wedding",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "하은아, 여기! 너도 신부 쪽 손님이지?",
+   "rd": "haeuna, yeogi! neodo sinbu jjok sonnimiji?",
+   "en": "Haeun, over here! You're on the bride's side too, right?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하",
+     "하",
+     "ha"
+    ],
+    [
+     "은",
+     "은",
+     "eun"
+    ],
+    [
+     "신부",
+     "신부",
+     "sinbu"
+    ],
+    [
+     "손",
+     "손",
+     "son"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "응, 준호야 오랜만이다. 축의금 냈어?",
+   "rd": "eung, junhoya oraenmanida. chuguigeum naesseo?",
+   "en": "Yeah, Junho, long time no see. Did you give your gift money?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오랜만",
+     "오랜만",
+     "oraenman"
+    ],
+    [
+     "축의금",
+     "축의금",
+     "chuguigeum"
+    ],
+    [
+     "냈",
+     "내다",
+     "naeda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "방금 냈어. 근데 봉투에 이름 쓰는 걸 깜빡했어.",
+   "rd": "banggeum naesseo. geunde bongtue ireum sseuneun geol kkamppakaesseo.",
+   "en": "Just did. But I forgot to write my name on the envelope.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "방금",
+     "방금",
+     "banggeum"
+    ],
+    [
+     "냈",
+     "내다",
+     "naeda"
+    ],
+    [
+     "봉투",
+     "봉투",
+     "bongtu"
+    ],
+    [
+     "이름",
+     "이름",
+     "ireum"
+    ],
+    [
+     "쓰",
+     "쓰다",
+     "sseuda"
+    ],
+    [
+     "깜빡",
+     "깜빡",
+     "kkamppak"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "뭐? 그럼 누가 냈는지 모르잖아.",
+   "rd": "mwo? geureom nuga naenneunji moreujana.",
+   "en": "What? Then they won't know who gave it.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "뭐",
+     "뭐",
+     "mwo"
+    ],
+    [
+     "냈",
+     "내다",
+     "naeda"
+    ],
+    [
+     "모르",
+     "모르다",
+     "moreuda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그러니까. 지금 가서 말하기도 좀 그렇고.",
+   "rd": "geureonikka. jigeum gaseo malhagido jom geureoko.",
+   "en": "I know. It's kind of awkward to go say something now.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "나중에 수정이한테 몰래 말해. 걔는 웃고 넘어갈 거야.",
+   "rd": "najunge sujeongihante mollae malhae. gyaeneun utgo neomeogal geoya.",
+   "en": "Tell Sujeong quietly later. She'll laugh it off.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "나중",
+     "나중",
+     "najung"
+    ],
+    [
+     "수정",
+     "수정",
+     "sujeong"
+    ],
+    [
+     "몰래",
+     "몰래",
+     "mollae"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "넘어갈",
+     "넘어가다",
+     "neomeogada"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그래야겠다. 근데 신랑은 어떻게 만났대?",
+   "rd": "geuraeyagetda. geunde sillangeun eotteoke mannatdae?",
+   "en": "Guess I'll have to. So how did she meet the groom?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그래",
+     "그러다",
+     "geureoda"
+    ],
+    [
+     "신랑",
+     "신랑",
+     "sillang"
+    ],
+    [
+     "만났",
+     "만나다",
+     "mannada"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "비행기에서 옆자리였대. 진짜 인연이지.",
+   "rd": "bihaenggieseo yeopjariyeotdae. jinjja inyeoniji.",
+   "en": "They sat next to each other on a plane. Real destiny.",
+   "note": "인연 = fate, destined connection",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "비행기",
+     "비행기",
+     "bihaenggi"
+    ],
+    [
+     "옆",
+     "옆",
+     "yeop"
+    ],
+    [
+     "자리",
+     "자리",
+     "jari"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "인연",
+     "인연",
+     "inyeon"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "와, 드라마 같다. 나는 비행기 타면 옆에 아저씨만 앉던데.",
+   "rd": "wa, deurama gatda. naneun bihaenggi tamyeon yeope ajeossiman andeonde.",
+   "en": "Wow, like a drama. Whenever I fly, some middle-aged guy sits next to me.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "드라마",
+     "드라마",
+     "deurama"
+    ],
+    [
+     "비행기",
+     "비행기",
+     "bihaenggi"
+    ],
+    [
+     "타",
+     "타다",
+     "tada"
+    ],
+    [
+     "옆",
+     "옆",
+     "yeop"
+    ],
+    [
+     "앉",
+     "앉다",
+     "anda"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "하하, 그 아저씨도 너랑 똑같이 생각했을걸.",
+   "rd": "haha, geu ajeossido neorang ttokgachi saenggakaesseulgeol.",
+   "en": "Haha, I bet he thought the same about you.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "똑같이",
+     "똑같이",
+     "ttokgachi"
+    ],
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "야! 아, 신부 입장한다. 와, 진짜 예쁘다.",
+   "rd": "ya! a, sinbu ipjanghanda. wa, jinjja yeppeuda.",
+   "en": "Hey! Oh, here comes the bride. Wow, she's gorgeous.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "신부",
+     "신부",
+     "sinbu"
+    ],
+    [
+     "입장",
+     "입장",
+     "ipjang"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "예쁘",
+     "예쁘다",
+     "yeppeuda"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "그러게. 수정이 저렇게 웃는 거 처음 봐.",
+   "rd": "geureoge. sujeongi jeoreoke unneun geo cheoeum bwa.",
+   "en": "Right. I've never seen Sujeong smile like that.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그러게",
+     "그러게",
+     "geureoge"
+    ],
+    [
+     "수정",
+     "수정",
+     "sujeong"
+    ],
+    [
+     "처음",
+     "처음",
+     "cheoeum"
+    ],
+    [
+     "봐",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "근데 부케는 누가 받아?",
+   "rd": "geunde bukeneun nuga bada?",
+   "en": "So who's catching the bouquet?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "부케",
+     "부케",
+     "buke"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "나. 수정이가 나한테 꼭 받으래.",
+   "rd": "na. sujeongiga nahante kkok badeurae.",
+   "en": "Me. Sujeong said I have to catch it.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "수정",
+     "수정",
+     "sujeong"
+    ],
+    [
+     "꼭",
+     "꼭",
+     "kkok"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "남친도 없으면서?",
+   "rd": "namchindo eopseumyeonseo?",
+   "en": "You don't even have a boyfriend.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "남친",
+     "남친",
+     "namchin"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "그러니까 받는 거지. 받으면 6개월 안에 생긴대.",
+   "rd": "geureonikka banneun geoji. badeumyeon 6gaewol ane saenggindae.",
+   "en": "That's exactly why. They say you get one within six months.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "생긴",
+     "생기다",
+     "saenggida"
+    ]
+   ]
+  }
+ ]
+}

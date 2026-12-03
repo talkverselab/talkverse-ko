@@ -1,0 +1,259 @@
+{
+ "id": "n_l1_02",
+ "region": "R1",
+ "island": "work",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "금요일 술 약속",
+ "emoji": "💼",
+ "scene": "후배가 선배에게 금요일 회식을 알리는 채팅",
+ "speakers": {
+  "A": "후배",
+  "B": "선배"
+ },
+ "register": "polite",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "한잔하다",
+  "일단",
+  "먼저 가 있을게요"
+ ],
+ "goal": "Inviting a senior for drinks",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "선배, 이번 주 금요일에 시간 되세요?",
+   "rd": "seonbae, ibeon ju geumyoire sigan doeseyo?",
+   "en": "Hey, are you free this Friday?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "주",
+     "주",
+     "ju"
+    ],
+    [
+     "금요일",
+     "금요일",
+     "geumyoil"
+    ],
+    [
+     "시간",
+     "시간",
+     "sigan"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "금요일? 왜, 무슨 일이야?",
+   "rd": "geumyoil? wae, museun iriya?",
+   "en": "Friday? Why, what's up?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "금요일",
+     "금요일",
+     "geumyoil"
+    ],
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "일",
+     "일",
+     "il"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "팀 분들이랑 술 마시려고 해요.",
+   "rd": "tim bundeurirang sul masiryeogo haeyo.",
+   "en": "We're going for a drink with the team.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "팀",
+     "팀",
+     "tim"
+    ],
+    [
+     "술",
+     "술",
+     "sul"
+    ],
+    [
+     "마시",
+     "마시다",
+     "masida"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "좋아. 어디서 몇 시에 볼까?",
+   "rd": "joa. eodiseo myeot sie bolkka?",
+   "en": "Sounds good. What time and where?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "볼",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "일단 일곱 시쯤 회사 앞에서 모이기로 했어요.",
+   "rd": "ildan ilgop sijjeum hoesa apeseo moigiro haesseoyo.",
+   "en": "For now, we said around seven in front of the office.",
+   "note": "일단 = for now",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "일단",
+     "일단",
+     "ildan"
+    ],
+    [
+     "회사",
+     "회사",
+     "hoesa"
+    ],
+    [
+     "앞",
+     "앞",
+     "ap"
+    ],
+    [
+     "모이",
+     "모이다",
+     "moida"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "알겠어. 그런데 나 약간 늦을지도 몰라.",
+   "rd": "algesseo. geureonde na yakgan neujeuljido molla.",
+   "en": "Got it. But I might be a bit late.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "약간",
+     "약간",
+     "yakgan"
+    ],
+    [
+     "늦",
+     "늦다",
+     "neutda"
+    ],
+    [
+     "몰",
+     "모르다",
+     "moreuda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "괜찮아요. 저희 먼저 가 있을게요.",
+   "rd": "gwaenchanayo. jeohui meonjeo ga isseulgeyo.",
+   "en": "That's fine. We'll go ahead first.",
+   "note": "먼저 가 있을게요 = we'll go ahead first",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "먼저",
+     "먼저",
+     "meonjeo"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "알았어, 나중에 연락할게.",
+   "rd": "arasseo, najunge yeollakalge.",
+   "en": "Okay, I'll text you later.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "나중",
+     "나중",
+     "najung"
+    ],
+    [
+     "연락",
+     "연락",
+     "yeollak"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "id": "n_l1_16",
+ "region": "R1",
+ "island": "survival",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "title": "주차장에서",
+ "emoji": "🆘",
+ "scene": "차를 살짝 박은 운전자와 차 주인의 대화",
+ "speakers": {
+  "A": "운전자",
+  "B": "차 주인"
+ },
+ "register": "polite",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "차를 빼다",
+  "살짝",
+  "생각보다"
+ ],
+ "goal": "A small scrape in the parking lot",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "저, 이 차 주인이세요? 정말 죄송합니다.",
+   "rd": "jeo, i cha juiniseyo? jeongmal joesonghamnida.",
+   "en": "Excuse me, is this your car? I'm really sorry.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "저",
+     "저",
+     "jeo"
+    ],
+    [
+     "차",
+     "차",
+     "cha"
+    ],
+    [
+     "주인",
+     "주인",
+     "juin"
+    ],
+    [
+     "정말",
+     "정말",
+     "jeongmal"
+    ],
+    [
+     "죄송",
+     "죄송",
+     "joesong"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 무슨 일이세요?",
+   "rd": "ne, museun iriseyo?",
+   "en": "Yes, what happened?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "일",
+     "일",
+     "il"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "제가 차를 빼다가 뒤를 살짝 쳤어요.",
+   "rd": "jega chareul ppaedaga dwireul saljjak chyeosseoyo.",
+   "en": "I lightly hit the back while pulling out.",
+   "note": "차를 빼다 = pull the car out · 살짝 = lightly",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "차",
+     "차",
+     "cha"
+    ],
+    [
+     "빼",
+     "빼다",
+     "ppaeda"
+    ],
+    [
+     "뒤",
+     "뒤",
+     "dwi"
+    ],
+    [
+     "살짝",
+     "살짝",
+     "saljjak"
+    ],
+    [
+     "쳤",
+     "치다",
+     "chida"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아이고... 어디요? 한번 볼게요.",
+   "rd": "aigo... eodiyo? hanbeon bolgeyo.",
+   "en": "Oh no... Where? Let me see.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아이고",
+     "아이고",
+     "aigo"
+    ],
+    [
+     "볼",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "여기요. 다친 사람은 없어요.",
+   "rd": "yeogiyo. dachin sarameun eopseoyo.",
+   "en": "Right here. Nobody got hurt.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다친",
+     "다치다",
+     "dachida"
+    ],
+    [
+     "사람",
+     "사람",
+     "saram"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "음, 생각보다 괜찮네요.",
+   "rd": "eum, saenggakboda gwaenchanneyo.",
+   "en": "Hmm, it's not as bad as I thought.",
+   "note": "생각보다 = than I expected",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ],
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그래도 제 번호 드릴게요. 고치시면 연락 주세요.",
+   "rd": "geuraedo je beonho deurilgeyo. gochisimyeon yeollak juseyo.",
+   "en": "Still, I'll give you my number. Get it fixed and call me.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그래",
+     "그러다",
+     "geureoda"
+    ],
+    [
+     "번호",
+     "번호",
+     "beonho"
+    ],
+    [
+     "드릴",
+     "드리다",
+     "deurida"
+    ],
+    [
+     "고치",
+     "고치다",
+     "gochida"
+    ],
+    [
+     "연락",
+     "연락",
+     "yeollak"
+    ],
+    [
+     "주",
+     "주다",
+     "juda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "네, 먼저 말해 주셔서 고마워요.",
+   "rd": "ne, meonjeo malhae jusyeoseo gomawoyo.",
+   "en": "Okay. Thanks for being honest about it.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "먼저",
+     "먼저",
+     "meonjeo"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ]
+   ]
+  }
+ ]
+}

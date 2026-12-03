@@ -1,0 +1,264 @@
+{
+ "id": "n_l1_10",
+ "region": "R1",
+ "island": "travel",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "사진 부탁",
+ "emoji": "✈️",
+ "scene": "여행지에서 모르는 사람에게 사진을 부탁하는 대화",
+ "speakers": {
+  "A": "여행자",
+  "B": "지나가는 사람"
+ },
+ "register": "polite",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "저기요",
+  "한 번만 더요",
+  "별말씀을요"
+ ],
+ "goal": "Asking a stranger for a photo",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "저기요, 사진 좀 찍어 주실 수 있나요?",
+   "rd": "jeogiyo, sajin jom jjigeo jusil su innayo?",
+   "en": "Excuse me, could you take a photo for me?",
+   "note": "저기요 = excuse me",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "저기요",
+     "저기요",
+     "jeogiyo"
+    ],
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "찍",
+     "찍다",
+     "jjikda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 좋아요. 여기 누르면 될까요?",
+   "rd": "ne, joayo. yeogi nureumyeon doelkkayo?",
+   "en": "Sure. Do I press here?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "누르",
+     "누르다",
+     "nureuda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "네, 그 동그란 버튼요. 바다도 같이 나오게 해주세요.",
+   "rd": "ne, geu donggeuran beoteunyo. badado gachi naoge haejuseyo.",
+   "en": "Yes, the round one. Please get the sea in the back too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그",
+     "그",
+     "geu"
+    ],
+    [
+     "버튼",
+     "버튼",
+     "beoteun"
+    ],
+    [
+     "요",
+     "요",
+     "yo"
+    ],
+    [
+     "바다",
+     "바다",
+     "bada"
+    ],
+    [
+     "같이",
+     "같이",
+     "gachi"
+    ],
+    [
+     "나오",
+     "나오다",
+     "naoda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "하나, 둘, 셋! 찍었습니다. 확인해 보세요.",
+   "rd": "hana, dul, set! jjigeotseumnida. hwaginhae boseyo.",
+   "en": "One, two, three! Done. Take a look.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "찍",
+     "찍다",
+     "jjikda"
+    ],
+    [
+     "확인",
+     "확인",
+     "hwagin"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "아, 눈을 감았어요. 미안하지만 한 번만 더요.",
+   "rd": "a, nuneul gamasseoyo. mianhajiman han beonman deoyo.",
+   "en": "Oh, I closed my eyes. Sorry, just one more.",
+   "note": "한 번만 더요 = just one more time",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "눈",
+     "눈",
+     "nun"
+    ],
+    [
+     "감",
+     "감다",
+     "gamda"
+    ],
+    [
+     "미안",
+     "미안",
+     "mian"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "괜찮습니다. 이번에는 조금 더 가까이 와 보세요.",
+   "rd": "gwaenchansseumnida. ibeoneneun jogeum deo gakkai wa boseyo.",
+   "en": "No problem. Stand a little closer this time.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "조금",
+     "조금",
+     "jogeum"
+    ],
+    [
+     "가까이",
+     "가까이",
+     "gakkai"
+    ],
+    [
+     "와",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "와, 이번 사진 정말 잘 나왔어요. 고맙습니다!",
+   "rd": "wa, ibeon sajin jeongmal jal nawasseoyo. gomapseumnida!",
+   "en": "Wow, this one came out really nice. Thank you!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "정말",
+     "정말",
+     "jeongmal"
+    ],
+    [
+     "나왔",
+     "나오다",
+     "naoda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "별말씀을요. 즐거운 여행 되세요.",
+   "rd": "byeolmalsseumeuryo. jeulgeoun yeohaeng doeseyo.",
+   "en": "Not at all. Have a great trip.",
+   "note": "별말씀을요 = don't mention it",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "말씀",
+     "말씀",
+     "malsseum"
+    ],
+    [
+     "여행",
+     "여행",
+     "yeohaeng"
+    ]
+   ]
+  }
+ ]
+}

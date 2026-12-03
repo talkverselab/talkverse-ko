@@ -1,0 +1,264 @@
+{
+ "id": "n_l1_23",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "경찰이 왔대",
+ "emoji": "🏠",
+ "scene": "아파트 이웃끼리 밤에 있었던 일을 묻는 채팅",
+ "speakers": {
+  "A": "이웃1",
+  "B": "이웃2"
+ },
+ "register": "polite",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "들으셨어요?",
+  "그러니까요",
+  "다행이네요"
+ ],
+ "goal": "Police came last night?",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "어젯밤에 우리 아파트에 경찰 왔었다는 거 들으셨어요?",
+   "rd": "eojetbame uri apateue gyeongchal wasseotdaneun geo deureusyeosseoyo?",
+   "en": "Did you hear the police came to our apartment last night?",
+   "note": "들으셨어요? = did you hear?",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어젯밤",
+     "어젯밤",
+     "eojetbam"
+    ],
+    [
+     "아파트",
+     "아파트",
+     "apateu"
+    ],
+    [
+     "왔",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네? 무슨 일 있었어요?",
+   "rd": "ne? museun il isseosseoyo?",
+   "en": "What? Did something happen?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "일",
+     "일",
+     "il"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "큰일은 아니고, 위층 개가 너무 짖어서 신고가 들어갔대요.",
+   "rd": "keunireun anigo, wicheung gaega neomu jijeoseo singoga deureogatdaeyo.",
+   "en": "Nothing big. Someone called because the upstairs dog barked too much.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "큰일",
+     "큰일",
+     "keunil"
+    ],
+    [
+     "위층",
+     "위층",
+     "wicheung"
+    ],
+    [
+     "개",
+     "개",
+     "gae"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "짖",
+     "짖다",
+     "jitda"
+    ],
+    [
+     "신고",
+     "신고",
+     "singo"
+    ],
+    [
+     "들어갔",
+     "들어가다",
+     "deureogada"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아, 그 개요? 저도 밤마다 그 소리 들었어요.",
+   "rd": "a, geu gaeyo? jeodo bammada geu sori deureosseoyo.",
+   "en": "Oh, that dog? I hear it every night too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "개",
+     "개",
+     "gae"
+    ],
+    [
+     "밤",
+     "밤",
+     "bam"
+    ],
+    [
+     "소리",
+     "소리",
+     "sori"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "주인이 며칠 집에 없었대요.",
+   "rd": "juini myeochil jibe eopseotdaeyo.",
+   "en": "Apparently the owner wasn't home for a few days.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "주인",
+     "주인",
+     "juin"
+    ],
+    [
+     "며칠",
+     "며칠",
+     "myeochil"
+    ],
+    [
+     "집",
+     "집",
+     "jip"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아이고, 개가 무서웠겠네요.",
+   "rd": "aigo, gaega museowotgenneyo.",
+   "en": "Oh no, the dog must have been scared.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아이고",
+     "아이고",
+     "aigo"
+    ],
+    [
+     "개",
+     "개",
+     "gae"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그러니까요. 지금은 주인이 돌아왔대요.",
+   "rd": "geureonikkayo. jigeumeun juini dorawatdaeyo.",
+   "en": "Exactly. They say the owner's back now.",
+   "note": "그러니까요 = exactly, I know",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "주인",
+     "주인",
+     "juin"
+    ],
+    [
+     "돌아왔",
+     "돌아오다",
+     "doraoda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "다행이네요. 그래도 오늘 밤은 조용하겠어요.",
+   "rd": "dahaengineyo. geuraedo oneul bameun joyonghagesseoyo.",
+   "en": "That's a relief. At least tonight will be quiet.",
+   "note": "다행이네요 = that's a relief",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다행",
+     "다행",
+     "dahaeng"
+    ],
+    [
+     "그래",
+     "그러다",
+     "geureoda"
+    ],
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "밤",
+     "밤",
+     "bam"
+    ],
+    [
+     "조용",
+     "조용",
+     "joyong"
+    ]
+   ]
+  }
+ ]
+}

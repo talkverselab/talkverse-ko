@@ -1,0 +1,570 @@
+{
+ "id": "n_l3_30",
+ "region": "R3",
+ "island": "travel",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "김치는 못 버려요",
+ "emoji": "✈️",
+ "scene": "공항에서 짐 무게가 넘은 승객과 직원의 대화",
+ "speakers": {
+  "A": "직원",
+  "B": "승객"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "곤란하다",
+  "눈치채다",
+  "-든지 -든지"
+ ],
+ "goal": "Overweight luggage at the airport",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "다음 분 오세요. 여권 보여 주시겠어요?",
+   "rd": "daeum bun oseyo. yeogwon boyeo jusigesseoyo?",
+   "en": "Next, please. May I see your passport?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "오",
+     "오다",
+     "oda"
+    ],
+    [
+     "여권",
+     "여권",
+     "yeogwon"
+    ],
+    [
+     "보여",
+     "보이다",
+     "boida"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 여기요. 짐은 이 가방 하나예요.",
+   "rd": "ne, yeogiyo. jimeun i gabang hanayeyo.",
+   "en": "Here you go. I just have this one bag.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "짐",
+     "짐",
+     "jim"
+    ],
+    [
+     "가방",
+     "가방",
+     "gabang"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "저울 위에 올려 주세요. 음... 무게가 좀 넘네요.",
+   "rd": "jeoul wie ollyeo juseyo. eum... mugega jom neomneyo.",
+   "en": "Please put it on the scale. Hmm... it's a bit overweight.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "저울",
+     "저울",
+     "jeoul"
+    ],
+    [
+     "위",
+     "위",
+     "wi"
+    ],
+    [
+     "올려",
+     "올리다",
+     "ollida"
+    ],
+    [
+     "무게",
+     "무게",
+     "muge"
+    ],
+    [
+     "넘",
+     "넘다",
+     "neomda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "네? 얼마나요? 집에서 쟀을 땐 괜찮았거든요.",
+   "rd": "ne? eolmanayo? jibeseo jaesseul ttaen gwaenchanatgeodeunyo.",
+   "en": "What? By how much? It was fine when I weighed it at home.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "얼마나",
+     "얼마나",
+     "eolmana"
+    ],
+    [
+     "집",
+     "집",
+     "jip"
+    ],
+    [
+     "쟀",
+     "재다",
+     "jaeda"
+    ],
+    [
+     "땐",
+     "때",
+     "ttae"
+    ],
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "3킬로 넘어요. 추가 요금을 내셔야 해요.",
+   "rd": "3killo neomeoyo. chuga yogeumeul naesyeoya haeyo.",
+   "en": "Three kilos over. You'll have to pay an extra fee.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "넘",
+     "넘다",
+     "neomda"
+    ],
+    [
+     "추가",
+     "추가",
+     "chuga"
+    ],
+    [
+     "요금",
+     "요금",
+     "yogeum"
+    ],
+    [
+     "내",
+     "내다",
+     "naeda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아, 곤란한데요. 혹시 짐을 좀 빼도 될까요?",
+   "rd": "a, gollanhandeyo. hoksi jimeul jom ppaedo doelkkayo?",
+   "en": "Oh, that's a problem. Could I take some things out?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "곤란",
+     "곤란",
+     "gollan"
+    ],
+    [
+     "혹시",
+     "혹시",
+     "hoksi"
+    ],
+    [
+     "짐",
+     "짐",
+     "jim"
+    ],
+    [
+     "빼",
+     "빼다",
+     "ppaeda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "네, 옆에서 정리하고 다시 오세요.",
+   "rd": "ne, yeopeseo jeongnihago dasi oseyo.",
+   "en": "Sure, sort it out to the side and come back.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "옆",
+     "옆",
+     "yeop"
+    ],
+    [
+     "정리",
+     "정리",
+     "jeongni"
+    ],
+    [
+     "다시",
+     "다시",
+     "dasi"
+    ],
+    [
+     "오",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "다 뺐어요. 이번엔 괜찮을까요?",
+   "rd": "da ppaesseoyo. ibeonen gwaenchaneulkkayo?",
+   "en": "I took it all out. Is it okay this time?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "뺐",
+     "빼다",
+     "ppaeda"
+    ],
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "네, 딱 맞네요. 근데 들고 계신 가방이 아까보다 훨씬 커졌는데요.",
+   "rd": "ne, ttak manneyo. geunde deulgo gyesin gabangi akkaboda hwolssin keojyeonneundeyo.",
+   "en": "Yes, just right. But the bag you're holding got a lot bigger.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "딱",
+     "딱",
+     "ttak"
+    ],
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ],
+    [
+     "들",
+     "들다",
+     "deulda"
+    ],
+    [
+     "가방",
+     "가방",
+     "gabang"
+    ],
+    [
+     "아까",
+     "아까",
+     "akka"
+    ],
+    [
+     "훨씬",
+     "훨씬",
+     "hwolssin"
+    ],
+    [
+     "커졌",
+     "커지다",
+     "keojida"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "하하, 눈치채셨어요? 엄마가 싸 준 반찬이 다 여기 들어 있어요.",
+   "rd": "haha, nunchichaesyeosseoyo? eommaga ssa jun banchani da yeogi deureo isseoyo.",
+   "en": "Haha, you noticed? All the side dishes my mom packed are in here.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "눈치",
+     "눈치",
+     "nunchi"
+    ],
+    [
+     "채",
+     "채다",
+     "chaeda"
+    ],
+    [
+     "싸",
+     "싸다",
+     "ssada"
+    ],
+    [
+     "반찬",
+     "반찬",
+     "banchan"
+    ],
+    [
+     "들",
+     "들다",
+     "deulda"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "반찬이요? 국물 있는 건 기내에 못 가지고 타세요.",
+   "rd": "banchaniyo? gungmul inneun geon ginaee mot gajigo taseyo.",
+   "en": "Side dishes? You can't take anything with liquid on board.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "반찬",
+     "반찬",
+     "banchan"
+    ],
+    [
+     "국물",
+     "국물",
+     "gungmul"
+    ],
+    [
+     "기내",
+     "기내",
+     "ginae"
+    ],
+    [
+     "가지",
+     "가지다",
+     "gajida"
+    ],
+    [
+     "타",
+     "타다",
+     "tada"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "세상에, 김치도 안 돼요?",
+   "rd": "sesange, gimchido an dwaeyo?",
+   "en": "Oh no, not even kimchi?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "세상에",
+     "세상에",
+     "sesange"
+    ],
+    [
+     "김치",
+     "김치",
+     "gimchi"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "네, 김치도 액체로 봐요. 아까 그 가방에 다시 담으셔야 돼요.",
+   "rd": "ne, gimchido aekchero bwayo. akka geu gabange dasi dameusyeoya dwaeyo.",
+   "en": "No, kimchi counts as liquid. You'll have to put it back in the other bag.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "김치",
+     "김치",
+     "gimchi"
+    ],
+    [
+     "액체",
+     "액체",
+     "aekche"
+    ],
+    [
+     "봐",
+     "보다",
+     "boda"
+    ],
+    [
+     "아까",
+     "아까",
+     "akka"
+    ],
+    [
+     "가방",
+     "가방",
+     "gabang"
+    ],
+    [
+     "다시",
+     "다시",
+     "dasi"
+    ],
+    [
+     "담",
+     "담다",
+     "damda"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "그럼 또 무게가 넘잖아요.",
+   "rd": "geureom tto mugega neomjanayo.",
+   "en": "But then it'll be overweight again.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "무게",
+     "무게",
+     "muge"
+    ],
+    [
+     "넘",
+     "넘다",
+     "neomda"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "그러게요. 김치를 포기하시든지 요금을 내시든지요.",
+   "rd": "geureogeyo. gimchireul pogihasideunji yogeumeul naesideunjiyo.",
+   "en": "Exactly. Either give up the kimchi or pay the fee.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그러게",
+     "그러게",
+     "geureoge"
+    ],
+    [
+     "김치",
+     "김치",
+     "gimchi"
+    ],
+    [
+     "포기",
+     "포기",
+     "pogi"
+    ],
+    [
+     "요금",
+     "요금",
+     "yogeum"
+    ],
+    [
+     "내",
+     "내다",
+     "naeda"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "김치는 못 버려요. 그냥 요금 낼게요.",
+   "rd": "gimchineun mot beoryeoyo. geunyang yogeum naelgeyo.",
+   "en": "I can't throw away the kimchi. I'll just pay.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "김치",
+     "김치",
+     "gimchi"
+    ],
+    [
+     "버려",
+     "버리다",
+     "beorida"
+    ],
+    [
+     "요금",
+     "요금",
+     "yogeum"
+    ],
+    [
+     "낼",
+     "내다",
+     "naeda"
+    ]
+   ]
+  }
+ ]
+}

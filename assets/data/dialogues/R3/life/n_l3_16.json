@@ -1,0 +1,533 @@
+{
+ "id": "n_l3_16",
+ "region": "R3",
+ "island": "life",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "십 년 전 사진",
+ "emoji": "🏠",
+ "scene": "주민센터에서 등본을 떼는 민원인과 직원의 대화",
+ "speakers": {
+  "A": "주민센터 직원",
+  "B": "민원인"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "등본을 떼다",
+  "번거롭다",
+  "있는 그대로"
+ ],
+ "goal": "Getting a certificate at the community center",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "칠십삼 번 고객님, 이쪽으로 오세요.",
+   "rd": "chilsipsam beon gogaengnim, ijjogeuro oseyo.",
+   "en": "Number seventy-three, this way, please.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "고객",
+     "고객",
+     "gogaek"
+    ],
+    [
+     "오",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "안녕하세요. 주민 등록 등본 한 통 떼려고요.",
+   "rd": "annyeonghaseyo. jumin deungnok deungbon han tong tteryeogoyo.",
+   "en": "Hello. I'd like a copy of my resident registration.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "안녕",
+     "안녕",
+     "annyeong"
+    ],
+    [
+     "등록",
+     "등록",
+     "deungnok"
+    ],
+    [
+     "등본",
+     "등본",
+     "deungbon"
+    ],
+    [
+     "통",
+     "통",
+     "tong"
+    ],
+    [
+     "떼",
+     "떼다",
+     "tteda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "네, 신분증 주시겠어요?",
+   "rd": "ne, sinbunjeung jusigesseoyo?",
+   "en": "Sure, may I have your ID?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "신분증",
+     "신분증",
+     "sinbunjeung"
+    ],
+    [
+     "주",
+     "주다",
+     "juda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "여기요. 사진이 좀 오래된 거라서요.",
+   "rd": "yeogiyo. sajini jom oraedoen georaseoyo.",
+   "en": "Here. The photo's a bit old.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "오래",
+     "오래",
+     "orae"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "음, 본인 맞으시죠? 머리 스타일이 많이 다르시네요.",
+   "rd": "eum, bonin majeusijyo? meori seutairi mani dareusineyo.",
+   "en": "Hmm, this is you, right? Your hairstyle's really different.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "본인",
+     "본인",
+     "bonin"
+    ],
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ],
+    [
+     "머리",
+     "머리",
+     "meori"
+    ],
+    [
+     "스타일",
+     "스타일",
+     "seutail"
+    ],
+    [
+     "많이",
+     "많이",
+     "mani"
+    ],
+    [
+     "다르",
+     "다르다",
+     "dareuda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "네, 십 년 전 거예요. 그땐 머리숱이 좀 있었죠.",
+   "rd": "ne, sip nyeon jeon geoyeyo. geuttaen meorisuchi jom isseotjyo.",
+   "en": "Yes, it's from ten years ago. I had a bit more hair back then.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "전",
+     "전",
+     "jeon"
+    ],
+    [
+     "그땐",
+     "그때",
+     "geuttae"
+    ],
+    [
+     "머리",
+     "머리",
+     "meori"
+    ],
+    [
+     "숱",
+     "숱",
+     "sut"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "하하, 얼굴은 그대로세요. 등본은 어디 내실 거예요?",
+   "rd": "haha, eolgureun geudaeroseyo. deungboneun eodi naesil geoyeyo?",
+   "en": "Haha, your face is the same. Where are you submitting it?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "얼굴",
+     "얼굴",
+     "eolgul"
+    ],
+    [
+     "그대로",
+     "그대로",
+     "geudaero"
+    ],
+    [
+     "등본",
+     "등본",
+     "deungbon"
+    ],
+    [
+     "내",
+     "내다",
+     "naeda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "은행이요. 대출 서류에 필요하대요.",
+   "rd": "eunhaengiyo. daechul seoryue piryohadaeyo.",
+   "en": "The bank. They need it for loan paperwork.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "은행",
+     "은행",
+     "eunhaeng"
+    ],
+    [
+     "대출",
+     "대출",
+     "daechul"
+    ],
+    [
+     "서류",
+     "서류",
+     "seoryu"
+    ],
+    [
+     "필요",
+     "필요",
+     "piryo"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "그럼 주소 변동 내역까지 나오게 해 드릴까요?",
+   "rd": "geureom juso byeondong naeyeokkkaji naoge hae deurilkkayo?",
+   "en": "Then should I include your address history?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "주소",
+     "주소",
+     "juso"
+    ],
+    [
+     "변동",
+     "변동",
+     "byeondong"
+    ],
+    [
+     "내역",
+     "내역",
+     "naeyeok"
+    ],
+    [
+     "나오",
+     "나오다",
+     "naoda"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "아, 그런 게 필요한지는 모르겠는데요.",
+   "rd": "a, geureon ge piryohanjineun moreugenneundeyo.",
+   "en": "Oh, I'm not sure if I need that.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "필요",
+     "필요",
+     "piryo"
+    ],
+    [
+     "모르",
+     "모르다",
+     "moreuda"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "은행은 보통 요청해요. 다시 오시면 번거로우니까 넣어 드릴게요.",
+   "rd": "eunhaengeun botong yocheonghaeyo. dasi osimyeon beongeorounikka neoeo deurilgeyo.",
+   "en": "Banks usually ask for it. Coming back would be a hassle, so I'll include it.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "은행",
+     "은행",
+     "eunhaeng"
+    ],
+    [
+     "보통",
+     "보통",
+     "botong"
+    ],
+    [
+     "요청",
+     "요청",
+     "yocheong"
+    ],
+    [
+     "다시",
+     "다시",
+     "dasi"
+    ],
+    [
+     "오",
+     "오다",
+     "oda"
+    ],
+    [
+     "넣",
+     "넣다",
+     "neota"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "감사해요. 그리고 신분증 사진도 바꿀 수 있어요?",
+   "rd": "gamsahaeyo. geurigo sinbunjeung sajindo bakkul su isseoyo?",
+   "en": "Thanks. And can I change my ID photo too?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "감사",
+     "감사",
+     "gamsa"
+    ],
+    [
+     "신분증",
+     "신분증",
+     "sinbunjeung"
+    ],
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "바꿀",
+     "바꾸다",
+     "bakkuda"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "네, 재발급 신청하시면 돼요. 사진 한 장 가져오세요.",
+   "rd": "ne, jaebalgeup sincheonghasimyeon dwaeyo. sajin han jang gajyeooseyo.",
+   "en": "Yes, just apply for a reissue. Bring one photo.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "발급",
+     "발급",
+     "balgeup"
+    ],
+    [
+     "신청",
+     "신청",
+     "sincheong"
+    ],
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "가져오",
+     "가져오다",
+     "gajyeooda"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "그럼 다음 주에 올게요. 이번엔 모자 쓰고 찍을까 봐요.",
+   "rd": "geureom daeum jue olgeyo. ibeonen moja sseugo jjigeulkka bwayo.",
+   "en": "Then I'll come next week. Maybe I'll wear a hat in the photo this time.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "주",
+     "주",
+     "ju"
+    ],
+    [
+     "올",
+     "오다",
+     "oda"
+    ],
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "모자",
+     "모자",
+     "moja"
+    ],
+    [
+     "쓰",
+     "쓰다",
+     "sseuda"
+    ],
+    [
+     "찍",
+     "찍다",
+     "jjikda"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "신분증 사진은 모자 쓰시면 안 돼요. 있는 그대로가 제일 좋아요.",
+   "rd": "sinbunjeung sajineun moja sseusimyeon an dwaeyo. inneun geudaeroga jeil joayo.",
+   "en": "You can't wear a hat in ID photos. Just as you are is best.",
+   "note": "있는 그대로 = just as it is",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "신분증",
+     "신분증",
+     "sinbunjeung"
+    ],
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "모자",
+     "모자",
+     "moja"
+    ],
+    [
+     "쓰",
+     "쓰다",
+     "sseuda"
+    ],
+    [
+     "그대로",
+     "그대로",
+     "geudaero"
+    ],
+    [
+     "제일",
+     "제일",
+     "jeil"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ]
+   ]
+  }
+ ]
+}

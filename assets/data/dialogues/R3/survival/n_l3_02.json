@@ -1,0 +1,545 @@
+{
+ "id": "n_l3_02",
+ "region": "R3",
+ "island": "survival",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "title": "멈추지 않는 기침",
+ "emoji": "🆘",
+ "scene": "기침이 오래가는 환자가 동네 내과에서 진료를 받는 대화",
+ "speakers": {
+  "A": "의사",
+  "B": "환자"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "이 주째",
+  "끊은 지 삼 개월 됐어요",
+  "여전하다"
+ ],
+ "goal": "Seeing a doctor about a cough",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "어디가 불편해서 오셨어요?",
+   "rd": "eodiga bulpyeonhaeseo osyeosseoyo?",
+   "en": "What brings you in today?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "불편",
+     "불편",
+     "bulpyeon"
+    ],
+    [
+     "오",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "기침이 이 주째 안 멈춰서요. 밤에 특히 심해요.",
+   "rd": "gichimi i jujjae an meomchwoseoyo. bame teuki simhaeyo.",
+   "en": "I've had a cough for two weeks that won't stop. It's especially bad at night.",
+   "note": "이 주째 = for two weeks now",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "기침",
+     "기침",
+     "gichim"
+    ],
+    [
+     "멈춰",
+     "멈추다",
+     "meomchuda"
+    ],
+    [
+     "서",
+     "서다",
+     "seoda"
+    ],
+    [
+     "밤",
+     "밤",
+     "bam"
+    ],
+    [
+     "특히",
+     "특히",
+     "teuki"
+    ],
+    [
+     "심해",
+     "심하다",
+     "simhada"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "열은요? 최근에 감기 걸린 적 있으세요?",
+   "rd": "yeoreunyo? choegeune gamgi geollin jeok isseuseyo?",
+   "en": "Any fever? Have you had a cold recently?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "열",
+     "열",
+     "yeol"
+    ],
+    [
+     "최근",
+     "최근",
+     "choegeun"
+    ],
+    [
+     "감기",
+     "감기",
+     "gamgi"
+    ],
+    [
+     "걸린",
+     "걸리다",
+     "geollida"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "열은 없어요. 근데 목이 계속 간지럽더라고요.",
+   "rd": "yeoreun eopseoyo. geunde mogi gyesok ganjireopdeoragoyo.",
+   "en": "No fever. But my throat keeps tickling.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "열",
+     "열",
+     "yeol"
+    ],
+    [
+     "목",
+     "목",
+     "mok"
+    ],
+    [
+     "계속",
+     "계속",
+     "gyesok"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "혹시 담배 피우세요?",
+   "rd": "hoksi dambae piuseyo?",
+   "en": "Do you smoke, by any chance?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "혹시",
+     "혹시",
+     "hoksi"
+    ],
+    [
+     "담배",
+     "담배",
+     "dambae"
+    ],
+    [
+     "피우",
+     "피우다",
+     "piuda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아뇨, 끊은 지 삼 개월 됐어요.",
+   "rd": "anyo, kkeuneun ji sam gaewol dwaesseoyo.",
+   "en": "No, I quit three months ago.",
+   "note": "끊은 지 삼 개월 됐어요 = it's been three months since I quit",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아뇨",
+     "아뇨",
+     "anyo"
+    ],
+    [
+     "끊",
+     "끊다",
+     "kkeunta"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "잘하셨네요. 그럼 숨 크게 한번 쉬어 보세요.",
+   "rd": "jalhasyeonneyo. geureom sum keuge hanbeon swieo boseyo.",
+   "en": "Good for you. Then take a deep breath for me.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "숨",
+     "숨",
+     "sum"
+    ],
+    [
+     "크",
+     "크다",
+     "keuda"
+    ],
+    [
+     "쉬",
+     "쉬다",
+     "swida"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "후우, 이렇게요?",
+   "rd": "huu, ireokeyo?",
+   "en": "Hoo, like this?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "후우",
+     "후우",
+     "huu"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "네. 소리는 정상이에요. 폐는 깨끗하네요.",
+   "rd": "ne. sorineun jeongsangieyo. pyeneun kkaekkeuthaneyo.",
+   "en": "Yes. It sounds normal. Your lungs are clear.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "소리",
+     "소리",
+     "sori"
+    ],
+    [
+     "정상",
+     "정상",
+     "jeongsang"
+    ],
+    [
+     "폐",
+     "폐",
+     "pye"
+    ],
+    [
+     "깨끗하",
+     "깨끗하다",
+     "kkaekkeuthada"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "다행이네요. 근데 왜 이렇게 기침이 날까요?",
+   "rd": "dahaengineyo. geunde wae ireoke gichimi nalkkayo?",
+   "en": "That's a relief. But why do I keep coughing?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다행",
+     "다행",
+     "dahaeng"
+    ],
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "기침",
+     "기침",
+     "gichim"
+    ],
+    [
+     "날",
+     "나다",
+     "nada"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "요즘 집에서 먼지 많이 나는 일 하셨어요?",
+   "rd": "yojeum jibeseo meonji mani naneun il hasyeosseoyo?",
+   "en": "Have you been doing anything dusty at home lately?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "요즘",
+     "요즘",
+     "yojeum"
+    ],
+    [
+     "집",
+     "집",
+     "jip"
+    ],
+    [
+     "먼지",
+     "먼지",
+     "meonji"
+    ],
+    [
+     "많이",
+     "많이",
+     "mani"
+    ],
+    [
+     "나",
+     "나다",
+     "nada"
+    ],
+    [
+     "일",
+     "일",
+     "il"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "아, 담배 끊고 할 게 없어서 매일 대청소를 했어요.",
+   "rd": "a, dambae kkeunko hal ge eopseoseo maeil daecheongsoreul haesseoyo.",
+   "en": "Oh, since I quit smoking I had nothing to do, so I've been deep cleaning every day.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "담배",
+     "담배",
+     "dambae"
+    ],
+    [
+     "끊",
+     "끊다",
+     "kkeunta"
+    ],
+    [
+     "매일",
+     "매일",
+     "maeil"
+    ],
+    [
+     "청소",
+     "청소",
+     "cheongso"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "하하, 그게 원인일 수도 있겠네요. 청소는 마스크 쓰고 하세요.",
+   "rd": "haha, geuge woninil sudo itgenneyo. cheongsoneun maseukeu sseugo haseyo.",
+   "en": "Haha, that might be the cause. Wear a mask when you clean.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "원인",
+     "원인",
+     "wonin"
+    ],
+    [
+     "청소",
+     "청소",
+     "cheongso"
+    ],
+    [
+     "마스크",
+     "마스크",
+     "maseukeu"
+    ],
+    [
+     "쓰",
+     "쓰다",
+     "sseuda"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "담배 끊었더니 이번엔 먼지네요. 약은 며칠 치 주시는 거예요?",
+   "rd": "dambae kkeuneotdeoni ibeonen meonjineyo. yageun myeochil chi jusineun geoyeyo?",
+   "en": "I quit cigarettes and now it's dust. How many days of medicine are you giving me?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "담배",
+     "담배",
+     "dambae"
+    ],
+    [
+     "끊",
+     "끊다",
+     "kkeunta"
+    ],
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "먼지",
+     "먼지",
+     "meonji"
+    ],
+    [
+     "약",
+     "약",
+     "yak"
+    ],
+    [
+     "며칠",
+     "며칠",
+     "myeochil"
+    ],
+    [
+     "주",
+     "주다",
+     "juda"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "일단 닷새 치 드릴게요. 그래도 여전하면 다시 오세요.",
+   "rd": "ildan datsae chi deurilgeyo. geuraedo yeojeonhamyeon dasi oseyo.",
+   "en": "Five days for now. If it's still the same, come back.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "일단",
+     "일단",
+     "ildan"
+    ],
+    [
+     "닷새",
+     "닷새",
+     "datsae"
+    ],
+    [
+     "드릴",
+     "드리다",
+     "deurida"
+    ],
+    [
+     "그래",
+     "그러다",
+     "geureoda"
+    ],
+    [
+     "여전",
+     "여전",
+     "yeojeon"
+    ],
+    [
+     "다시",
+     "다시",
+     "dasi"
+    ],
+    [
+     "오",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "네, 감사합니다. 청소는 좀 쉬어야겠네요.",
+   "rd": "ne, gamsahamnida. cheongsoneun jom swieoyagenneyo.",
+   "en": "Okay, thank you. I guess I'll take a break from cleaning.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "감사",
+     "감사",
+     "gamsa"
+    ],
+    [
+     "청소",
+     "청소",
+     "cheongso"
+    ],
+    [
+     "쉬",
+     "쉬다",
+     "swida"
+    ]
+   ]
+  }
+ ]
+}

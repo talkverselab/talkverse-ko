@@ -1,0 +1,520 @@
+{
+ "id": "n_l3_29",
+ "region": "R3",
+ "island": "travel",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "두고 내린 카메라",
+ "emoji": "✈️",
+ "scene": "여행 중 지하철에 카메라를 두고 내려 분실물 센터에 간 대화",
+ "speakers": {
+  "A": "여행객",
+  "B": "직원"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "두고 내리다",
+  "증명하다",
+  "못 찾는 줄 알았어요"
+ ],
+ "goal": "Recovering a lost camera",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "저기요, 카메라를 잃어버렸는데 여기서 찾을 수 있을까요?",
+   "rd": "jeogiyo, kamerareul ileobeoryeonneunde yeogiseo chajeul su isseulkkayo?",
+   "en": "Excuse me, I lost my camera. Could I find it here?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "저기요",
+     "저기요",
+     "jeogiyo"
+    ],
+    [
+     "카메라",
+     "카메라",
+     "kamera"
+    ],
+    [
+     "잃어버렸",
+     "잃어버리다",
+     "ileobeorida"
+    ],
+    [
+     "찾",
+     "찾다",
+     "chatda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 언제 어디서 잃어버리셨어요?",
+   "rd": "ne, eonje eodiseo ileobeorisyeosseoyo?",
+   "en": "Sure. When and where did you lose it?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "언제",
+     "언제",
+     "eonje"
+    ],
+    [
+     "잃어버리",
+     "잃어버리다",
+     "ileobeorida"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "한 시간 전쯤 지하철에서요. 의자에 두고 내린 것 같아요.",
+   "rd": "han sigan jeonjjeum jihacheoreseoyo. uijae dugo naerin geot gatayo.",
+   "en": "About an hour ago on the subway. I think I left it on the seat.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "시간",
+     "시간",
+     "sigan"
+    ],
+    [
+     "전",
+     "전",
+     "jeon"
+    ],
+    [
+     "지하철",
+     "지하철",
+     "jihacheol"
+    ],
+    [
+     "의자",
+     "의자",
+     "uija"
+    ],
+    [
+     "두",
+     "두다",
+     "duda"
+    ],
+    [
+     "내린",
+     "내리다",
+     "naerida"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "몇 호선이었는지 기억나세요?",
+   "rd": "myeot hoseonieonneunji gieongnaseyo?",
+   "en": "Do you remember which line it was?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "기억나",
+     "기억나다",
+     "gieongnada"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "2호선이요. 초록색이요.",
+   "rd": "2hoseoniyo. choroksaegiyo.",
+   "en": "Line 2. The green one.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "초록색",
+     "초록색",
+     "choroksaek"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "카메라 색이랑 특징을 말씀해 주시겠어요?",
+   "rd": "kamera saegirang teukjingeul malsseumhae jusigesseoyo?",
+   "en": "Could you describe its color and any features?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "카메라",
+     "카메라",
+     "kamera"
+    ],
+    [
+     "색",
+     "색",
+     "saek"
+    ],
+    [
+     "특징",
+     "특징",
+     "teukjing"
+    ],
+    [
+     "말씀",
+     "말씀",
+     "malsseum"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "검은색이고, 아래쪽에 작은 곰 스티커가 붙어 있어요.",
+   "rd": "geomeunsaegigo, araejjoge jageun gom seutikeoga buteo isseoyo.",
+   "en": "It's black, and there's a little bear sticker on the bottom.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "검은색",
+     "검은색",
+     "geomeunsaek"
+    ],
+    [
+     "아래쪽",
+     "아래쪽",
+     "araejjok"
+    ],
+    [
+     "작",
+     "작다",
+     "jakda"
+    ],
+    [
+     "곰",
+     "곰",
+     "gom"
+    ],
+    [
+     "스티커",
+     "스티커",
+     "seutikeo"
+    ],
+    [
+     "붙",
+     "붙다",
+     "butda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "혹시 본인 카메라라는 걸 증명할 수 있는 게 있을까요?",
+   "rd": "hoksi bonin kameraraneun geol jeungmyeonghal su inneun ge isseulkkayo?",
+   "en": "Is there anything that can prove it's yours?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "혹시",
+     "혹시",
+     "hoksi"
+    ],
+    [
+     "본인",
+     "본인",
+     "bonin"
+    ],
+    [
+     "카메라",
+     "카메라",
+     "kamera"
+    ],
+    [
+     "증명",
+     "증명",
+     "jeungmyeong"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "사진이요! 안에 제 얼굴 사진이 엄청 많거든요.",
+   "rd": "sajiniyo! ane je eolgul sajini eomcheong mankeodeunyo.",
+   "en": "The photos! There are tons of pictures of my face in it.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "얼굴",
+     "얼굴",
+     "eolgul"
+    ],
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "엄청",
+     "엄청",
+     "eomcheong"
+    ],
+    [
+     "많",
+     "많다",
+     "manta"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "잠시만요... 이 카메라 맞으세요?",
+   "rd": "jamsimanyo... i kamera majeuseyo?",
+   "en": "One moment... Is this the one?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "잠시",
+     "잠시",
+     "jamsi"
+    ],
+    [
+     "카메라",
+     "카메라",
+     "kamera"
+    ],
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "네, 맞아요! 세상에, 다시 못 찾는 줄 알았어요.",
+   "rd": "ne, majayo! sesange, dasi mot channeun jul arasseoyo.",
+   "en": "Yes, that's it! Oh my gosh, I thought I'd never see it again.",
+   "note": "못 찾는 줄 알았어요 = I thought I'd never find it",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ],
+    [
+     "세상에",
+     "세상에",
+     "sesange"
+    ],
+    [
+     "다시",
+     "다시",
+     "dasi"
+    ],
+    [
+     "찾",
+     "찾다",
+     "chatda"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "확인을 위해 한번 켜 볼게요.",
+   "rd": "hwagineul wihae hanbeon kyeo bolgeyo.",
+   "en": "Let me turn it on to confirm.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "확인",
+     "확인",
+     "hwagin"
+    ],
+    [
+     "위해",
+     "위하다",
+     "wihada"
+    ],
+    [
+     "켜",
+     "켜다",
+     "kyeoda"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "아, 잠깐만요! 그 안에 좀 이상한 표정도 있어서...",
+   "rd": "a, jamkkanmanyo! geu ane jom isanghan pyojeongdo isseoseo...",
+   "en": "Oh, wait! There are some weird faces in there too...",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "잠깐",
+     "잠깐",
+     "jamkkan"
+    ],
+    [
+     "이상",
+     "이상",
+     "isang"
+    ],
+    [
+     "표정",
+     "표정",
+     "pyojeong"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "하하, 걱정 마세요. 첫 장만 볼게요.",
+   "rd": "haha, geokjeong maseyo. cheot jangman bolgeyo.",
+   "en": "Haha, don't worry. I'll only look at the first one.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "걱정",
+     "걱정",
+     "geokjeong"
+    ],
+    [
+     "볼",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "감사합니다. 여기 이름이랑 연락처 쓰면 되죠?",
+   "rd": "gamsahamnida. yeogi ireumirang yeollakcheo sseumyeon doejyo?",
+   "en": "Thank you. I just write my name and number here, right?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "감사",
+     "감사",
+     "gamsa"
+    ],
+    [
+     "이름",
+     "이름",
+     "ireum"
+    ],
+    [
+     "연락처",
+     "연락처",
+     "yeollakcheo"
+    ],
+    [
+     "쓰",
+     "쓰다",
+     "sseuda"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "네. 앞으로는 내리실 때 꼭 한 번 더 체크하세요.",
+   "rd": "ne. apeuroneun naerisil ttae kkok han beon deo chekeuhaseyo.",
+   "en": "Yes. From now on, be sure to check once more when you get off.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "앞",
+     "앞",
+     "ap"
+    ],
+    [
+     "내리",
+     "내리다",
+     "naerida"
+    ],
+    [
+     "때",
+     "때",
+     "ttae"
+    ],
+    [
+     "꼭",
+     "꼭",
+     "kkok"
+    ],
+    [
+     "체크",
+     "체크",
+     "chekeu"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "id": "n_l1_37",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "피자 시킬까",
+ "emoji": "🏠",
+ "scene": "주말 밤 룸메이트끼리 배달 음식을 고르는 채팅",
+ "speakers": {
+  "A": "룸메이트1",
+  "B": "룸메이트2"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "시키다",
+  "아무거나",
+  "콜"
+ ],
+ "goal": "Ordering in on a Saturday night",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "배고파. 피자 시킬까?",
+   "rd": "baegopa. pija sikilkka?",
+   "en": "I'm hungry. Should we order pizza?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "배고파",
+     "배고프다",
+     "baegopeuda"
+    ],
+    [
+     "피자",
+     "피자",
+     "pija"
+    ],
+    [
+     "시킬",
+     "시키다",
+     "sikida"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "좋아. 근데 어제도 피자 먹지 않았어?",
+   "rd": "joa. geunde eojedo pija meokji anasseo?",
+   "en": "Sure. But didn't we have pizza yesterday too?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "피자",
+     "피자",
+     "pija"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그럼 치킨이든 족발이든 아무거나.",
+   "rd": "geureom chikinideun jokbarideun amugeona.",
+   "en": "Then fried chicken, pork feet, whatever.",
+   "note": "아무거나 = anything, whatever",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "치킨",
+     "치킨",
+     "chikin"
+    ],
+    [
+     "족발",
+     "족발",
+     "jokbal"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "족발 먹자. 오랜만이잖아.",
+   "rd": "jokbal meokja. oraenmanijana.",
+   "en": "Let's get pork feet. It's been a while.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "족발",
+     "족발",
+     "jokbal"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ],
+    [
+     "오랜만",
+     "오랜만",
+     "oraenman"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "콜. 내가 시킬게. 반반 내자.",
+   "rd": "kol. naega sikilge. banban naeja.",
+   "en": "Deal. I'll order. Let's split it.",
+   "note": "콜 = deal, I'm in",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "콜",
+     "콜",
+     "kol"
+    ],
+    [
+     "시킬",
+     "시키다",
+     "sikida"
+    ],
+    [
+     "반반",
+     "반반",
+     "banban"
+    ],
+    [
+     "내",
+     "내다",
+     "naeda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "오케이. 음료수도 하나 추가해 줘.",
+   "rd": "okei. eumnyosudo hana chugahae jwo.",
+   "en": "Okay. Add a drink too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오케이",
+     "오케이",
+     "okei"
+    ],
+    [
+     "음료수",
+     "음료수",
+     "eumnyosu"
+    ],
+    [
+     "추가",
+     "추가",
+     "chuga"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "시켰어. 사십 분 걸린대.",
+   "rd": "sikyeosseo. sasip bun geollindae.",
+   "en": "Ordered. They say forty minutes.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "시켰",
+     "시키다",
+     "sikida"
+    ],
+    [
+     "걸린",
+     "걸리다",
+     "geollida"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "아, 그동안 배고파서 못 살겠다.",
+   "rd": "a, geudongan baegopaseo mot salgetda.",
+   "en": "Ugh, I won't survive that long.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "동안",
+     "동안",
+     "dongan"
+    ],
+    [
+     "배고파",
+     "배고프다",
+     "baegopeuda"
+    ],
+    [
+     "살",
+     "살다",
+     "salda"
+    ]
+   ]
+  }
+ ]
+}

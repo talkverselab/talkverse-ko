@@ -1,0 +1,520 @@
+{
+ "id": "n_l3_04",
+ "region": "R3",
+ "island": "life",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "형한테 진 빚",
+ "emoji": "🏠",
+ "scene": "손님이 은행 창구에서 전세 대출 상담을 받는 대화",
+ "speakers": {
+  "A": "은행 직원",
+  "B": "손님"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "업무를 보다",
+  "정확히는",
+  "대출이 나오다"
+ ],
+ "goal": "Asking about a housing loan",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "어서 오세요. 어떤 업무 보러 오셨어요?",
+   "rd": "eoseo oseyo. eotteon eommu boreo osyeosseoyo?",
+   "en": "Welcome. What can I help you with today?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어서",
+     "어서",
+     "eoseo"
+    ],
+    [
+     "오",
+     "오다",
+     "oda"
+    ],
+    [
+     "업무",
+     "업무",
+     "eommu"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ],
+    [
+     "오",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "전세 대출 때문에 상담 좀 받으려고요.",
+   "rd": "jeonse daechul ttaemune sangdam jom badeuryeogoyo.",
+   "en": "I'd like some advice on a jeonse loan.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "전세",
+     "전세",
+     "jeonse"
+    ],
+    [
+     "대출",
+     "대출",
+     "daechul"
+    ],
+    [
+     "상담",
+     "상담",
+     "sangdam"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "네, 계약서랑 재직 증명서 같은 서류는 가져오셨어요?",
+   "rd": "ne, gyeyakseorang jaejik jeungmyeongseo gateun seoryuneun gajyeoosyeosseoyo?",
+   "en": "Sure. Did you bring documents like the lease and proof of employment?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "계약서",
+     "계약서",
+     "gyeyakseo"
+    ],
+    [
+     "재직",
+     "재직",
+     "jaejik"
+    ],
+    [
+     "증명서",
+     "증명서",
+     "jeungmyeongseo"
+    ],
+    [
+     "서류",
+     "서류",
+     "seoryu"
+    ],
+    [
+     "가져오",
+     "가져오다",
+     "gajyeooda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "네, 계약서 챙겨 왔고요, 증명서도 여기 있어요.",
+   "rd": "ne, gyeyakseo chaenggyeo watgoyo, jeungmyeongseodo yeogi isseoyo.",
+   "en": "Yes, I've got the lease, and here's the certificate too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "계약서",
+     "계약서",
+     "gyeyakseo"
+    ],
+    [
+     "챙겨",
+     "챙기다",
+     "chaenggida"
+    ],
+    [
+     "증명서",
+     "증명서",
+     "jeungmyeongseo"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "감사합니다. 확인해 볼게요.",
+   "rd": "gamsahamnida. hwaginhae bolgeyo.",
+   "en": "Thank you. Let me check them.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "감사",
+     "감사",
+     "gamsa"
+    ],
+    [
+     "확인",
+     "확인",
+     "hwagin"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "근데 요즘 이자율은 어느 정도예요?",
+   "rd": "geunde yojeum ijayureun eoneu jeongdoyeyo?",
+   "en": "By the way, what are interest rates like these days?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "요즘",
+     "요즘",
+     "yojeum"
+    ],
+    [
+     "이자",
+     "이자",
+     "ija"
+    ],
+    [
+     "정도",
+     "정도",
+     "jeongdo"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "최근에 조금 올랐어요. 정확히는 심사가 끝나야 알 수 있고요.",
+   "rd": "choegeune jogeum ollasseoyo. jeonghwakineun simsaga kkeunnaya al su itgoyo.",
+   "en": "They went up a bit recently, so we'll only know exactly after the review.",
+   "note": "정확히는 = to be exact",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "최근",
+     "최근",
+     "choegeun"
+    ],
+    [
+     "조금",
+     "조금",
+     "jogeum"
+    ],
+    [
+     "올",
+     "오르다",
+     "oreuda"
+    ],
+    [
+     "정확히",
+     "정확히",
+     "jeonghwaki"
+    ],
+    [
+     "심사",
+     "심사",
+     "simsa"
+    ],
+    [
+     "끝나",
+     "끝나다",
+     "kkeunnada"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "아, 혹시 다른 데 빚이 있으면 불리한가요?",
+   "rd": "a, hoksi dareun de biji isseumyeon bullihangayo?",
+   "en": "Oh, if I have debt somewhere else, is that bad for me?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "혹시",
+     "혹시",
+     "hoksi"
+    ],
+    [
+     "빚",
+     "빚",
+     "bit"
+    ],
+    [
+     "불리",
+     "불리",
+     "bulli"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "금액에 따라 달라요. 어떤 빚이 있으세요?",
+   "rd": "geumaege ttara dallayo. eotteon biji isseuseyo?",
+   "en": "It depends on the amount. What kind of debt do you have?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "금액",
+     "금액",
+     "geumaek"
+    ],
+    [
+     "따라",
+     "따르다",
+     "ttareuda"
+    ],
+    [
+     "달",
+     "다르다",
+     "dareuda"
+    ],
+    [
+     "빚",
+     "빚",
+     "bit"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "형한테 빌린 오십만 원이요.",
+   "rd": "hyeonghante billin osimman woniyo.",
+   "en": "Five hundred thousand won I borrowed from my brother.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "빌린",
+     "빌리다",
+     "billida"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "하하, 그건 저희가 알 수가 없어서 괜찮습니다.",
+   "rd": "haha, geugeon jeohuiga al suga eopseoseo gwaenchansseumnida.",
+   "en": "Haha, we have no way of knowing about that, so it's fine.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "다행이네요. 형은 매일 문자로 갚으라고 하는데요.",
+   "rd": "dahaengineyo. hyeongeun maeil munjaro gapeurago haneundeyo.",
+   "en": "That's a relief. My brother reminds me by text every day.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다행",
+     "다행",
+     "dahaeng"
+    ],
+    [
+     "매일",
+     "매일",
+     "maeil"
+    ],
+    [
+     "문자",
+     "문자",
+     "munja"
+    ],
+    [
+     "갚",
+     "갚다",
+     "gapda"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "그럼 신청서 작성해 주시면 이틀 안에 결과 연락드릴게요.",
+   "rd": "geureom sincheongseo jakseonghae jusimyeon iteul ane gyeolgwa yeollakdeurilgeyo.",
+   "en": "Then fill out the application, and we'll let you know the result within two days.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "신청서",
+     "신청서",
+     "sincheongseo"
+    ],
+    [
+     "작성",
+     "작성",
+     "jakseong"
+    ],
+    [
+     "이틀",
+     "이틀",
+     "iteul"
+    ],
+    [
+     "결과",
+     "결과",
+     "gyeolgwa"
+    ],
+    [
+     "연락",
+     "연락",
+     "yeollak"
+    ],
+    [
+     "드릴",
+     "드리다",
+     "deurida"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "생각보다 빠르네요. 대출 나오면 형 돈부터 갚아야겠어요.",
+   "rd": "saenggakboda ppareuneyo. daechul naomyeon hyeong donbuteo gapayagesseoyo.",
+   "en": "Faster than I thought. When the loan comes through, I'll pay my brother back first.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ],
+    [
+     "빠르",
+     "빠르다",
+     "ppareuda"
+    ],
+    [
+     "대출",
+     "대출",
+     "daechul"
+    ],
+    [
+     "나오",
+     "나오다",
+     "naoda"
+    ],
+    [
+     "돈",
+     "돈",
+     "don"
+    ],
+    [
+     "갚",
+     "갚다",
+     "gapda"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "그 돈은 전세금으로만 쓰셔야 해요.",
+   "rd": "geu doneun jeonsegeumeuroman sseusyeoya haeyo.",
+   "en": "That money can only be used for the deposit.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "돈",
+     "돈",
+     "don"
+    ],
+    [
+     "전세금",
+     "전세금",
+     "jeonsegeum"
+    ],
+    [
+     "쓰",
+     "쓰다",
+     "sseuda"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "아, 그렇군요. 그럼 형은 좀 더 기다려야겠네요.",
+   "rd": "a, geureokunyo. geureom hyeongeun jom deo gidaryeoyagenneyo.",
+   "en": "Oh, I see. Then my brother will have to wait a bit longer.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "기다려",
+     "기다리다",
+     "gidarida"
+    ]
+   ]
+  }
+ ]
+}

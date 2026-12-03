@@ -1,0 +1,615 @@
+{
+ "id": "n_l3_33",
+ "region": "R3",
+ "island": "friends",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "집들이 요리",
+ "emoji": "🤝",
+ "scene": "친구 집들이에서 처음 요리해 본 친구의 음식을 먹는 대화",
+ "speakers": {
+  "A": "유나",
+  "B": "소희"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "사람 무시하지 마",
+  "혀에 불나다",
+  "기념으로"
+ ],
+ "goal": "Surviving a housewarming dinner",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "어서 와! 집 찾기 어렵지 않았어?",
+   "rd": "eoseo wa! jip chatgi eoryeopji anasseo?",
+   "en": "Come in! Was it hard to find?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어서",
+     "어서",
+     "eoseo"
+    ],
+    [
+     "와",
+     "오다",
+     "oda"
+    ],
+    [
+     "집",
+     "집",
+     "jip"
+    ],
+    [
+     "찾",
+     "찾다",
+     "chatda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아니, 지도 보고 바로 왔어. 와, 집 진짜 좋다!",
+   "rd": "ani, jido bogo baro wasseo. wa, jip jinjja jota!",
+   "en": "No, I came straight with the map. Wow, your place is so nice!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아니",
+     "아니",
+     "ani"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ],
+    [
+     "바로",
+     "바로",
+     "baro"
+    ],
+    [
+     "왔",
+     "오다",
+     "oda"
+    ],
+    [
+     "집",
+     "집",
+     "jip"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "좁은데 뭘. 그래도 낮에는 햇빛이 잘 들어와.",
+   "rd": "jobeunde mwol. geuraedo najeneun haetbichi jal deureowa.",
+   "en": "It's tiny. But it gets good sunlight during the day.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그래",
+     "그러다",
+     "geureoda"
+    ],
+    [
+     "낮",
+     "낮",
+     "nat"
+    ],
+    [
+     "햇빛",
+     "햇빛",
+     "haetbit"
+    ],
+    [
+     "들어와",
+     "들어오다",
+     "deureooda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "이거 집들이 선물. 휴지랑 세제야.",
+   "rd": "igeo jipdeuri seonmul. hyujirang sejeya.",
+   "en": "Here's a housewarming gift. Toilet paper and detergent.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "집들이",
+     "집들이",
+     "jipdeuri"
+    ],
+    [
+     "선물",
+     "선물",
+     "seonmul"
+    ],
+    [
+     "휴지",
+     "휴지",
+     "hyuji"
+    ],
+    [
+     "세제",
+     "세제",
+     "seje"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "역시 집들이엔 휴지지! 고마워. 앉아, 내가 요리했어.",
+   "rd": "yeoksi jipdeurien hyujiji! gomawo. anja, naega yorihaesseo.",
+   "en": "Toilet paper, the classic! Thanks. Sit down, I cooked.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "역시",
+     "역시",
+     "yeoksi"
+    ],
+    [
+     "집들이",
+     "집들이",
+     "jipdeuri"
+    ],
+    [
+     "휴지",
+     "휴지",
+     "hyuji"
+    ],
+    [
+     "앉",
+     "앉다",
+     "anda"
+    ],
+    [
+     "요리",
+     "요리",
+     "yori"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "네가 직접? 너 라면도 못 끓이잖아.",
+   "rd": "nega jikjeop? neo ramyeondo mot kkeulijana.",
+   "en": "You, yourself? You can't even make ramen.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "직접",
+     "직접",
+     "jikjeop"
+    ],
+    [
+     "라면",
+     "라면",
+     "ramyeon"
+    ],
+    [
+     "끓이",
+     "끓이다",
+     "kkeulida"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "어허, 사람 무시하지 마. 요즘 영상 보면서 연습했거든.",
+   "rd": "eoheo, saram musihaji ma. yojeum yeongsang bomyeonseo yeonseupaetgeodeun.",
+   "en": "Hey, don't underestimate me. I've been practicing with videos.",
+   "note": "사람 무시하지 마 = don't underestimate me",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어허",
+     "어허",
+     "eoheo"
+    ],
+    [
+     "사람",
+     "사람",
+     "saram"
+    ],
+    [
+     "무시",
+     "무시",
+     "musi"
+    ],
+    [
+     "요즘",
+     "요즘",
+     "yojeum"
+    ],
+    [
+     "영상",
+     "영상",
+     "yeongsang"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ],
+    [
+     "연습",
+     "연습",
+     "yeonseup"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "오, 냄새는 좋다. 이건 무슨 요리야?",
+   "rd": "o, naemsaeneun jota. igeon museun yoriya?",
+   "en": "Oh, it smells good. What dish is this?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "냄새",
+     "냄새",
+     "naemsae"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "요리",
+     "요리",
+     "yori"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "닭볶음탕. 고춧가루를 좀 많이 넣었어.",
+   "rd": "dakbokkeumtang. gochutgarureul jom mani neoeosseo.",
+   "en": "Spicy braised chicken. I put in a lot of chili powder.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "닭볶음탕",
+     "닭볶음탕",
+     "dakbokkeumtang"
+    ],
+    [
+     "고춧가루",
+     "고춧가루",
+     "gochutgaru"
+    ],
+    [
+     "많이",
+     "많이",
+     "mani"
+    ],
+    [
+     "넣",
+     "넣다",
+     "neota"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "음, 맛있... 잠깐, 이거 진짜 맵다! 혀에 불났어.",
+   "rd": "eum, masit... jamkkan, igeo jinjja maepda! hyeoe bullasseo.",
+   "en": "Mm, it's good... wait, this is really spicy! My tongue's on fire.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "맛있",
+     "맛있다",
+     "masitda"
+    ],
+    [
+     "잠깐",
+     "잠깐",
+     "jamkkan"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "혀",
+     "혀",
+     "hyeo"
+    ],
+    [
+     "불",
+     "불",
+     "bul"
+    ],
+    [
+     "났",
+     "나다",
+     "nada"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그래? 레시피에 한 숟가락이라고 해서 국자로 한 번 넣었는데.",
+   "rd": "geurae? resipie han sutgaragirago haeseo gukjaro han beon neoeonneunde.",
+   "en": "Really? The recipe said one spoonful, so I put in one ladle.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그래",
+     "그래",
+     "geurae"
+    ],
+    [
+     "레시피",
+     "레시피",
+     "resipi"
+    ],
+    [
+     "숟가락",
+     "숟가락",
+     "sutgarak"
+    ],
+    [
+     "국자",
+     "국자",
+     "gukja"
+    ],
+    [
+     "넣",
+     "넣다",
+     "neota"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "국자는 숟가락이 아니잖아! 물 좀 줘.",
+   "rd": "gukjaneun sutgaragi anijana! mul jom jwo.",
+   "en": "A ladle isn't a spoon! Give me some water.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "국자",
+     "국자",
+     "gukja"
+    ],
+    [
+     "숟가락",
+     "숟가락",
+     "sutgarak"
+    ],
+    [
+     "물",
+     "물",
+     "mul"
+    ],
+    [
+     "줘",
+     "주다",
+     "juda"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "미안, 미안. 시원한 맥주도 있어.",
+   "rd": "mian, mian. siwonhan maekjudo isseo.",
+   "en": "Sorry, sorry. There's cold beer too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "미안",
+     "미안",
+     "mian"
+    ],
+    [
+     "미안",
+     "미안",
+     "mian"
+    ],
+    [
+     "시원",
+     "시원",
+     "siwon"
+    ],
+    [
+     "맥주",
+     "맥주",
+     "maekju"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "맥주 말고 우유 줘. 매울 땐 우유가 최고야.",
+   "rd": "maekju malgo uyu jwo. maeul ttaen uyuga choegoya.",
+   "en": "Not beer, milk. Milk's the best when it's spicy.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "맥주",
+     "맥주",
+     "maekju"
+    ],
+    [
+     "말",
+     "말다",
+     "malda"
+    ],
+    [
+     "우유",
+     "우유",
+     "uyu"
+    ],
+    [
+     "줘",
+     "주다",
+     "juda"
+    ],
+    [
+     "땐",
+     "때",
+     "ttae"
+    ],
+    [
+     "우유",
+     "우유",
+     "uyu"
+    ],
+    [
+     "최고",
+     "최고",
+     "choego"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "우유는... 없네. 그냥 배달시킬까?",
+   "rd": "uyuneun... eomne. geunyang baedalsikilkka?",
+   "en": "Milk... we don't have. Should we just order in?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "우유",
+     "우유",
+     "uyu"
+    ],
+    [
+     "배달",
+     "배달",
+     "baedal"
+    ],
+    [
+     "시킬",
+     "시키다",
+     "sikida"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "그래, 집들이 기념으로 짜장면 시키자. 요리는 다음에 또 도전해.",
+   "rd": "geurae, jipdeuri ginyeomeuro jjajangmyeon sikija. yorineun daeume tto dojeonhae.",
+   "en": "Yeah, let's get jajangmyeon to celebrate. Try cooking again next time.",
+   "note": "기념으로 = to celebrate, as a memento",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그래",
+     "그래",
+     "geurae"
+    ],
+    [
+     "집",
+     "집",
+     "jip"
+    ],
+    [
+     "기념",
+     "기념",
+     "ginyeom"
+    ],
+    [
+     "짜장면",
+     "짜장면",
+     "jjajangmyeon"
+    ],
+    [
+     "시키",
+     "시키다",
+     "sikida"
+    ],
+    [
+     "요리",
+     "요리",
+     "yori"
+    ],
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "도전",
+     "도전",
+     "dojeon"
+    ]
+   ]
+  }
+ ]
+}

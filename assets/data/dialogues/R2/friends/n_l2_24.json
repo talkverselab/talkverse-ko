@@ -1,0 +1,397 @@
+{
+ "id": "n_l2_24",
+ "region": "R2",
+ "island": "friends",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "헤어졌어",
+ "emoji": "🤝",
+ "scene": "삼 년 사귄 여자 친구와 헤어진 친구를 위로하는 채팅",
+ "speakers": {
+  "A": "태민",
+  "B": "우진"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "마음이 식다",
+  "입맛이 없다",
+  "아깝다"
+ ],
+ "goal": "Comforting a friend after a breakup",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "우진아, 나 헤어졌어.",
+   "rd": "ujina, na heeojyeosseo.",
+   "en": "Woojin, I got dumped.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "헤어졌",
+     "헤어지다",
+     "heeojida"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "뭐? 갑자기? 너희 삼 년이나 사귀었잖아.",
+   "rd": "mwo? gapjagi? neohui sam nyeonina sagwieotjana.",
+   "en": "What? Out of nowhere? You two dated for three years.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "뭐",
+     "뭐",
+     "mwo"
+    ],
+    [
+     "갑자기",
+     "갑자기",
+     "gapjagi"
+    ],
+    [
+     "사귀",
+     "사귀다",
+     "sagwida"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "걔가 먼저 끝내자고 했어. 이유는 그냥 마음이 식었대.",
+   "rd": "gyaega meonjeo kkeunnaejago haesseo. iyuneun geunyang maeumi sigeotdae.",
+   "en": "She said let's end it. The reason was just that her feelings cooled off.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "먼저",
+     "먼저",
+     "meonjeo"
+    ],
+    [
+     "끝내",
+     "끝내다",
+     "kkeunnaeda"
+    ],
+    [
+     "이유",
+     "이유",
+     "iyu"
+    ],
+    [
+     "마음",
+     "마음",
+     "maeum"
+    ],
+    [
+     "식",
+     "식다",
+     "sikda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "어휴, 그게 제일 아프지. 지금 어디야?",
+   "rd": "eohyu, geuge jeil apeuji. jigeum eodiya?",
+   "en": "Ugh, that hurts the most. Where are you now?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어휴",
+     "어휴",
+     "eohyu"
+    ],
+    [
+     "제일",
+     "제일",
+     "jeil"
+    ],
+    [
+     "아프",
+     "아프다",
+     "apeuda"
+    ],
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "집. 아무것도 하기 싫어서 하루 종일 누워 있어.",
+   "rd": "jip. amugeotdo hagi sileoseo haru jongil nuwo isseo.",
+   "en": "Home. I don't feel like doing anything, so I've been lying around all day.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "집",
+     "집",
+     "jip"
+    ],
+    [
+     "아무것",
+     "아무것",
+     "amugeot"
+    ],
+    [
+     "싫",
+     "싫다",
+     "silta"
+    ],
+    [
+     "하루",
+     "하루",
+     "haru"
+    ],
+    [
+     "종일",
+     "종일",
+     "jongil"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "기다려. 내가 고기 사 들고 갈게.",
+   "rd": "gidaryeo. naega gogi sa deulgo galge.",
+   "en": "Hang on. I'll bring over some meat.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "기다려",
+     "기다리다",
+     "gidarida"
+    ],
+    [
+     "고기",
+     "고기",
+     "gogi"
+    ],
+    [
+     "사",
+     "사다",
+     "sada"
+    ],
+    [
+     "들",
+     "들다",
+     "deulda"
+    ],
+    [
+     "갈",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "됐어. 입맛도 없어.",
+   "rd": "dwaesseo. immatdo eopseo.",
+   "en": "Never mind. I've got no appetite.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "입맛",
+     "입맛",
+     "immat"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그러니까 더 먹어야지. 당분간 혼자 있지 마. 혼자 있으면 생각만 깊어져.",
+   "rd": "geureonikka deo meogeoyaji. dangbungan honja itji ma. honja isseumyeon saenggangman gipeojyeo.",
+   "en": "That's exactly why you need to eat. Don't be alone for a while. Alone, you just sink deeper into your thoughts.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ],
+    [
+     "당분간",
+     "당분간",
+     "dangbungan"
+    ],
+    [
+     "혼자",
+     "혼자",
+     "honja"
+    ],
+    [
+     "혼자",
+     "혼자",
+     "honja"
+    ],
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ],
+    [
+     "깊",
+     "깊다",
+     "gipda"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "고마워. 근데 나 울어도 놀리지 마.",
+   "rd": "gomawo. geunde na ureodo nolliji ma.",
+   "en": "Thanks. But don't make fun of me if I cry.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "울",
+     "울다",
+     "ulda"
+    ],
+    [
+     "놀리",
+     "놀리다",
+     "nollida"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "안 놀려. 대신 나 울 때도 놀리지 마.",
+   "rd": "an nollyeo. daesin na ul ttaedo nolliji ma.",
+   "en": "I won't. But don't make fun of me when I cry either.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "놀려",
+     "놀리다",
+     "nollida"
+    ],
+    [
+     "대신",
+     "대신",
+     "daesin"
+    ],
+    [
+     "울",
+     "울다",
+     "ulda"
+    ],
+    [
+     "때",
+     "때",
+     "ttae"
+    ],
+    [
+     "놀리",
+     "놀리다",
+     "nollida"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "네가 왜 울어?",
+   "rd": "nega wae ureo?",
+   "en": "Why would you cry?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "울",
+     "울다",
+     "ulda"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "너 걔 주려고 산 선물이 너무 아까워서. 그거 나 주면 안 돼?",
+   "rd": "neo gyae juryeogo san seonmuri neomu akkawoseo. geugeo na jumyeon an dwae?",
+   "en": "Because the gift you bought for her is going to waste. Can't you just give it to me?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "주",
+     "주다",
+     "juda"
+    ],
+    [
+     "산",
+     "사다",
+     "sada"
+    ],
+    [
+     "선물",
+     "선물",
+     "seonmul"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "주",
+     "주다",
+     "juda"
+    ]
+   ]
+  }
+ ]
+}

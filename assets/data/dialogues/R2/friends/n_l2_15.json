@@ -1,0 +1,417 @@
+{
+ "id": "n_l2_15",
+ "region": "R2",
+ "island": "friends",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "결혼식 전날 밤",
+ "emoji": "🤝",
+ "scene": "결혼을 앞둔 친구와 단짝 친구가 나누는 채팅",
+ "speakers": {
+  "A": "수빈",
+  "B": "가영"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "실감이 안 나다",
+  "평생 한 번",
+  "큰일 나다"
+ ],
+ "goal": "The night before a best friend's wedding",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "내일이 결혼식인데 하나도 실감이 안 나.",
+   "rd": "naeiri gyeolhonsiginde hanado silgami an na.",
+   "en": "The wedding's tomorrow and it doesn't feel real at all.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ],
+    [
+     "결혼식",
+     "결혼식",
+     "gyeolhonsik"
+    ],
+    [
+     "실감",
+     "실감",
+     "silgam"
+    ],
+    [
+     "나",
+     "나다",
+     "nada"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네가 신부라니 나도 안 믿겨. 고등학교 때 반장이던 애가.",
+   "rd": "nega sinburani nado an mitgyeo. godeunghakgyo ttae banjangideon aega.",
+   "en": "I can't believe you're a bride either. The girl who was class president in high school.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "신부",
+     "신부",
+     "sinbu"
+    ],
+    [
+     "믿겨",
+     "믿기다",
+     "mitgida"
+    ],
+    [
+     "고등학교",
+     "고등학교",
+     "godeunghakgyo"
+    ],
+    [
+     "때",
+     "때",
+     "ttae"
+    ],
+    [
+     "반장",
+     "반장",
+     "banjang"
+    ],
+    [
+     "애",
+     "애",
+     "ae"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그 얘기는 왜 해. 근데 나 너무 긴장돼서 잠이 안 와.",
+   "rd": "geu yaegineun wae hae. geunde na neomu ginjangdwaeseo jami an wa.",
+   "en": "Why bring that up? Anyway, I'm so nervous I can't sleep.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "얘기",
+     "얘기",
+     "yaegi"
+    ],
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "긴장",
+     "긴장",
+     "ginjang"
+    ],
+    [
+     "잠",
+     "잠",
+     "jam"
+    ],
+    [
+     "와",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "당연하지. 평생 한 번 있는 날이잖아.",
+   "rd": "dangyeonhaji. pyeongsaeng han beon inneun narijana.",
+   "en": "Of course. It's a once-in-a-lifetime day.",
+   "note": "평생 한 번 = once in a lifetime",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "당연",
+     "당연",
+     "dangyeon"
+    ],
+    [
+     "평생",
+     "평생",
+     "pyeongsaeng"
+    ],
+    [
+     "날",
+     "날",
+     "nal"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "혹시 내일 입장하다가 넘어지면 어떡해?",
+   "rd": "hoksi naeil ipjanghadaga neomeojimyeon eotteokae?",
+   "en": "What if I trip walking down the aisle tomorrow?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "혹시",
+     "혹시",
+     "hoksi"
+    ],
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ],
+    [
+     "입장",
+     "입장",
+     "ipjang"
+    ],
+    [
+     "넘어지",
+     "넘어지다",
+     "neomeojida"
+    ],
+    [
+     "어떡해",
+     "어떡하다",
+     "eotteokada"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그럼 내가 영상 찍어서 평생 놀릴게.",
+   "rd": "geureom naega yeongsang jjigeoseo pyeongsaeng nollilge.",
+   "en": "Then I'll film it and tease you about it forever.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "영상",
+     "영상",
+     "yeongsang"
+    ],
+    [
+     "찍",
+     "찍다",
+     "jjikda"
+    ],
+    [
+     "평생",
+     "평생",
+     "pyeongsaeng"
+    ],
+    [
+     "놀릴",
+     "놀리다",
+     "nollida"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "야! 너 진짜 친구 맞아?",
+   "rd": "ya! neo jinjja chingu maja?",
+   "en": "Hey! Are you really my friend?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "농담이야. 넘어지면 내가 제일 먼저 달려갈게.",
+   "rd": "nongdamiya. neomeojimyeon naega jeil meonjeo dallyeogalge.",
+   "en": "Just kidding. If you fall, I'll be the first one to run to you.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "농담",
+     "농담",
+     "nongdam"
+    ],
+    [
+     "넘어지",
+     "넘어지다",
+     "neomeojida"
+    ],
+    [
+     "먼저",
+     "먼저",
+     "meonjeo"
+    ],
+    [
+     "달려갈",
+     "달려가다",
+     "dallyeogada"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "고마워. 너 없었으면 이 결혼도 없었을 거야.",
+   "rd": "gomawo. neo eopseosseumyeon i gyeolhondo eopseosseul geoya.",
+   "en": "Thanks. Without you, this wedding wouldn't be happening.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "결혼",
+     "결혼",
+     "gyeolhon"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "맞아, 내가 소개해 줬잖아. 그러니까 꼭 행복해야 돼.",
+   "rd": "maja, naega sogaehae jwotjana. geureonikka kkok haengbokaeya dwae.",
+   "en": "Right, I'm the one who set you two up. So you'd better be happy.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ],
+    [
+     "소개",
+     "소개",
+     "sogae"
+    ],
+    [
+     "꼭",
+     "꼭",
+     "kkok"
+    ],
+    [
+     "행복",
+     "행복",
+     "haengbok"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "응, 약속할게. 내일 제일 예쁜 신부가 될게.",
+   "rd": "eung, yaksokalge. naeil jeil yeppeun sinbuga doelge.",
+   "en": "Okay, I promise. I'll be the most beautiful bride tomorrow.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "약속",
+     "약속",
+     "yaksok"
+    ],
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ],
+    [
+     "제일",
+     "제일",
+     "jeil"
+    ],
+    [
+     "예쁜",
+     "예쁘다",
+     "yeppeuda"
+    ],
+    [
+     "신부",
+     "신부",
+     "sinbu"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "그럼 이제 자. 눈 부으면 큰일 나.",
+   "rd": "geureom ije ja. nun bueumyeon keunil na.",
+   "en": "Then go to sleep now. If your eyes get puffy, it's a disaster.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이제",
+     "이제",
+     "ije"
+    ],
+    [
+     "눈",
+     "눈",
+     "nun"
+    ],
+    [
+     "큰일",
+     "큰일",
+     "keunil"
+    ],
+    [
+     "나",
+     "나다",
+     "nada"
+    ]
+   ]
+  }
+ ]
+}

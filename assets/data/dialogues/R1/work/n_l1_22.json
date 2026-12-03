@@ -1,0 +1,264 @@
+{
+ "id": "n_l1_22",
+ "region": "R1",
+ "island": "work",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "아들 자랑",
+ "emoji": "💼",
+ "scene": "회사 동료가 아들 자랑을 하는 대화",
+ "speakers": {
+  "A": "과장",
+  "B": "동료"
+ },
+ "register": "polite",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "어머",
+  "닮다",
+  "자식 자랑"
+ ],
+ "goal": "A proud dad at the office",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "이것 좀 보세요. 우리 아들이 그린 그림이에요.",
+   "rd": "igeot jom boseyo. uri adeuri geurin geurimieyo.",
+   "en": "Look at this. My son drew this picture.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "보",
+     "보다",
+     "boda"
+    ],
+    [
+     "그린",
+     "그리다",
+     "geurida"
+    ],
+    [
+     "그림",
+     "그림",
+     "geurim"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "어머, 진짜 잘 그렸네요! 몇 살이에요?",
+   "rd": "eomeo, jinjja jal geuryeonneyo! myeot sarieyo?",
+   "en": "Oh my, it's really good! How old is he?",
+   "note": "어머 = oh my",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "그렸",
+     "그리다",
+     "geurida"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "이제 일곱 살이에요. 매일 그림만 그려요.",
+   "rd": "ije ilgop sarieyo. maeil geurimman geuryeoyo.",
+   "en": "He's seven now. He draws all day long.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이제",
+     "이제",
+     "ije"
+    ],
+    [
+     "매일",
+     "매일",
+     "maeil"
+    ],
+    [
+     "그림",
+     "그림",
+     "geurim"
+    ],
+    [
+     "그려",
+     "그리다",
+     "geurida"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아버지 닮아서 손이 좋은가 봐요.",
+   "rd": "abeoji dalmaseo soni joeunga bwayo.",
+   "en": "He must have good hands like his dad.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아버지",
+     "아버지",
+     "abeoji"
+    ],
+    [
+     "닮",
+     "닮다",
+     "damda"
+    ],
+    [
+     "손",
+     "손",
+     "son"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "하하, 저는 그림 하나도 못 그려요.",
+   "rd": "haha, jeoneun geurim hanado mot geuryeoyo.",
+   "en": "Haha, I can't draw at all.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "그림",
+     "그림",
+     "geurim"
+    ],
+    [
+     "그려",
+     "그리다",
+     "geurida"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그럼 어머니 닮았나 봐요.",
+   "rd": "geureom eomeoni dalmanna bwayo.",
+   "en": "Then he must take after his mom.",
+   "note": "어머 = oh my",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어머니",
+     "어머니",
+     "eomeoni"
+    ],
+    [
+     "닮",
+     "닮다",
+     "damda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "맞아요. 그래서 집에서 저만 그림을 못 그려요.",
+   "rd": "majayo. geuraeseo jibeseo jeoman geurimeul mot geuryeoyo.",
+   "en": "That's right. So I'm the only one at home who can't draw.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ],
+    [
+     "집",
+     "집",
+     "jip"
+    ],
+    [
+     "그림",
+     "그림",
+     "geurim"
+    ],
+    [
+     "그려",
+     "그리다",
+     "geurida"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "아이, 참. 자식 자랑은 언제 들어도 좋네요.",
+   "rd": "ai, cham. jasik jarangeun eonje deureodo jonneyo.",
+   "en": "Oh, come on. Hearing people brag about their kids never gets old.",
+   "note": "자식 자랑 = bragging about your kids",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "참",
+     "참",
+     "cham"
+    ],
+    [
+     "자식",
+     "자식",
+     "jasik"
+    ],
+    [
+     "자랑",
+     "자랑",
+     "jarang"
+    ],
+    [
+     "언제",
+     "언제",
+     "eonje"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ]
+   ]
+  }
+ ]
+}

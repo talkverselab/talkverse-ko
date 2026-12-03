@@ -1,0 +1,432 @@
+{
+ "id": "n_l2_01",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "자꾸 생각나",
+ "emoji": "💘",
+ "scene": "썸 타는 두 사람이 밤늦게 나누는 채팅",
+ "speakers": {
+  "A": "지민",
+  "B": "현우"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "괜히",
+  "티 나다",
+  "잠 다 잤다"
+ ],
+ "goal": "Late-night texting with a crush",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "아직 안 자? 자꾸 폰만 보게 되네.",
+   "rd": "ajik an ja? jakku ponman boge doene.",
+   "en": "Still up? I keep checking my phone.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아직",
+     "아직",
+     "ajik"
+    ],
+    [
+     "자",
+     "자다",
+     "jada"
+    ],
+    [
+     "자꾸",
+     "자꾸",
+     "jakku"
+    ],
+    [
+     "폰",
+     "폰",
+     "pon"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "응, 안 자. 사실 너 연락 기다리고 있었거든.",
+   "rd": "eung, an ja. sasil neo yeollak gidarigo isseotgeodeun.",
+   "en": "Yeah, I'm up. Actually, I was waiting for you to text.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "자",
+     "자다",
+     "jada"
+    ],
+    [
+     "사실",
+     "사실",
+     "sasil"
+    ],
+    [
+     "연락",
+     "연락",
+     "yeollak"
+    ],
+    [
+     "기다리",
+     "기다리다",
+     "gidarida"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "진짜? 괜히 설레게 왜 그래.",
+   "rd": "jinjja? gwaenhi seollege wae geurae.",
+   "en": "Really? Why are you making my heart flutter like that?",
+   "note": "괜히 = for no reason",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "괜히",
+     "괜히",
+     "gwaenhi"
+    ],
+    [
+     "설레",
+     "설레다",
+     "seolleda"
+    ],
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "그래",
+     "그러다",
+     "geureoda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "솔직히 말할까? 오늘 카페에서 너 웃는 순간 좀 반했어.",
+   "rd": "soljiki malhalkka? oneul kapeeseo neo unneun sungan jom banhaesseo.",
+   "en": "Want me to be honest? When you laughed at the café today, I kind of fell for you.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "솔직히",
+     "솔직히",
+     "soljiki"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "카페",
+     "카페",
+     "kape"
+    ],
+    [
+     "순간",
+     "순간",
+     "sungan"
+    ],
+    [
+     "반했",
+     "반하다",
+     "banhada"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "헐, 그때 나 커피 흘려서 웃은 건데?",
+   "rd": "heol, geuttae na keopi heullyeoseo useun geonde?",
+   "en": "What? I was laughing because I spilled my coffee.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "때",
+     "때",
+     "ttae"
+    ],
+    [
+     "커피",
+     "커피",
+     "keopi"
+    ],
+    [
+     "흘려",
+     "흘리다",
+     "heullida"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그래서 더 이뻤어. 바보 같아서.",
+   "rd": "geuraeseo deo ippeosseo. babo gataseo.",
+   "en": "That's why you were even cuter. Like a little dork.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이뻤",
+     "이쁘다",
+     "ippeuda"
+    ],
+    [
+     "바보",
+     "바보",
+     "babo"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "칭찬이야, 욕이야? 대체 뭐야.",
+   "rd": "chingchaniya, yogiya? daeche mwoya.",
+   "en": "Is that a compliment or an insult? What even is that?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "칭찬",
+     "칭찬",
+     "chingchan"
+    ],
+    [
+     "욕",
+     "욕",
+     "yok"
+    ],
+    [
+     "대체",
+     "대체",
+     "daeche"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "칭찬이지. 나 너한테 관심 있는 거 티 났어?",
+   "rd": "chingchaniji. na neohante gwansim inneun geo ti nasseo?",
+   "en": "A compliment, obviously. Was it obvious I'm into you?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "칭찬",
+     "칭찬",
+     "chingchan"
+    ],
+    [
+     "관심",
+     "관심",
+     "gwansim"
+    ],
+    [
+     "티",
+     "티",
+     "ti"
+    ],
+    [
+     "났",
+     "나다",
+     "nada"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "글쎄, 모르는 척했지. 나도 마찬가지거든.",
+   "rd": "geulsse, moreuneun cheokaetji. nado machangajigeodeun.",
+   "en": "Well, I pretended not to notice. Because I feel the same way.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "글쎄",
+     "글쎄",
+     "geulsse"
+    ],
+    [
+     "모르",
+     "모르다",
+     "moreuda"
+    ],
+    [
+     "마찬가지",
+     "마찬가지",
+     "machangaji"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "와, 가슴이 너무 뛰어서 오늘 잠 다 잤다.",
+   "rd": "wa, gaseumi neomu ttwieoseo oneul jam da jatda.",
+   "en": "Wow, my heart's pounding so hard, there's no way I'm sleeping tonight.",
+   "note": "잠 다 잤다 = there's no way I'm sleeping now",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "가슴",
+     "가슴",
+     "gaseum"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "뛰",
+     "뛰다",
+     "ttwida"
+    ],
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "잠",
+     "잠",
+     "jam"
+    ],
+    [
+     "잤",
+     "자다",
+     "jada"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그럼 내일 저녁 같이 먹으면서 마저 얘기하자.",
+   "rd": "geureom naeil jeonyeok gachi meogeumyeonseo majeo yaegihaja.",
+   "en": "Then let's finish this conversation over dinner tomorrow.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ],
+    [
+     "저녁",
+     "저녁",
+     "jeonyeok"
+    ],
+    [
+     "같이",
+     "같이",
+     "gachi"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ],
+    [
+     "마저",
+     "마저",
+     "majeo"
+    ],
+    [
+     "얘기",
+     "얘기",
+     "yaegi"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "좋아. 내일 꼭 나와야 돼.",
+   "rd": "joa. naeil kkok nawaya dwae.",
+   "en": "Deal. You'd better show up tomorrow, no matter what.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ],
+    [
+     "꼭",
+     "꼭",
+     "kkok"
+    ],
+    [
+     "나와",
+     "나오다",
+     "naoda"
+    ]
+   ]
+  }
+ ]
+}

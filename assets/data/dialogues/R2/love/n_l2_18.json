@@ -1,0 +1,457 @@
+{
+ "id": "n_l2_18",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "내일 부모님께 인사",
+ "emoji": "💘",
+ "scene": "처음으로 여자 친구 부모님께 인사 가기 전날 밤 커플의 채팅",
+ "speakers": {
+  "A": "수빈",
+  "B": "현우"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "한숨도 못 자다",
+  "술이 약하다",
+  "알아서 할게"
+ ],
+ "goal": "The night before meeting her parents",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "내일 우리 집 오는 거 떨려?",
+   "rd": "naeil uri jip oneun geo tteollyeo?",
+   "en": "Nervous about coming to my place tomorrow?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ],
+    [
+     "집",
+     "집",
+     "jip"
+    ],
+    [
+     "오",
+     "오다",
+     "oda"
+    ],
+    [
+     "떨려",
+     "떨리다",
+     "tteollida"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "떨리냐고? 어제부터 잠을 한숨도 못 잤어.",
+   "rd": "tteollinyago? eojebuteo jameul hansumdo mot jasseo.",
+   "en": "Am I nervous? I haven't slept a wink since yesterday.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "떨리",
+     "떨리다",
+     "tteollida"
+    ],
+    [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "잠",
+     "잠",
+     "jam"
+    ],
+    [
+     "한숨",
+     "한숨",
+     "hansum"
+    ],
+    [
+     "잤",
+     "자다",
+     "jada"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "하하, 그냥 편하게 와. 우리 아빠 되게 좋으셔.",
+   "rd": "haha, geunyang pyeonhage wa. uri appa doege joeusyeo.",
+   "en": "Haha, just come relaxed. My dad's really sweet.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "편하",
+     "편하다",
+     "pyeonhada"
+    ],
+    [
+     "와",
+     "오다",
+     "oda"
+    ],
+    [
+     "되게",
+     "되게",
+     "doege"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "근데 처음엔 우리 사귀는 거 반대하셨다면서.",
+   "rd": "geunde cheoeumen uri sagwineun geo bandaehasyeotdamyeonseo.",
+   "en": "But didn't you say he was against us dating at first?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "처음",
+     "처음",
+     "cheoeum"
+    ],
+    [
+     "사귀",
+     "사귀다",
+     "sagwida"
+    ],
+    [
+     "반대",
+     "반대",
+     "bandae"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그건 옛날 얘기지. 요즘은 너 궁금하다고 맨날 물어보셔.",
+   "rd": "geugeon yennal yaegiji. yojeumeun neo gunggeumhadago maennal mureobosyeo.",
+   "en": "That's old news. These days he asks about you all the time because he's curious.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "옛날",
+     "옛날",
+     "yennal"
+    ],
+    [
+     "얘기",
+     "얘기",
+     "yaegi"
+    ],
+    [
+     "요즘",
+     "요즘",
+     "yojeum"
+    ],
+    [
+     "궁금",
+     "궁금",
+     "gunggeum"
+    ],
+    [
+     "맨날",
+     "맨날",
+     "maennal"
+    ],
+    [
+     "물어보",
+     "물어보다",
+     "mureoboda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아버님 뭐 좋아하셔? 선물 미리 사 가려고.",
+   "rd": "abeonim mwo joahasyeo? seonmul miri sa garyeogo.",
+   "en": "What does your dad like? I want to get a gift ahead of time.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아버님",
+     "아버님",
+     "abeonim"
+    ],
+    [
+     "뭐",
+     "뭐",
+     "mwo"
+    ],
+    [
+     "좋아하",
+     "좋아하다",
+     "joahada"
+    ],
+    [
+     "선물",
+     "선물",
+     "seonmul"
+    ],
+    [
+     "미리",
+     "미리",
+     "miri"
+    ],
+    [
+     "사",
+     "사다",
+     "sada"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "술 좋아하셔. 근데 너 술 약하잖아. 절대로 많이 마시지 마.",
+   "rd": "sul joahasyeo. geunde neo sul yakajana. jeoldaero mani masiji ma.",
+   "en": "He likes a drink. But you can't hold your liquor. Absolutely don't drink a lot.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "술",
+     "술",
+     "sul"
+    ],
+    [
+     "좋아하",
+     "좋아하다",
+     "joahada"
+    ],
+    [
+     "술",
+     "술",
+     "sul"
+    ],
+    [
+     "약하",
+     "약하다",
+     "yakada"
+    ],
+    [
+     "절대로",
+     "절대로",
+     "jeoldaero"
+    ],
+    [
+     "많이",
+     "많이",
+     "mani"
+    ],
+    [
+     "마시",
+     "마시다",
+     "masida"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "아버님이 따라 주시는데 어떻게 거절해?",
+   "rd": "abeonimi ttara jusineunde eotteoke geojeolhae?",
+   "en": "How am I supposed to refuse when your dad pours for me?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아버님",
+     "아버님",
+     "abeonim"
+    ],
+    [
+     "따라",
+     "따르다",
+     "ttareuda"
+    ],
+    [
+     "거절",
+     "거절",
+     "geojeol"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "첫 잔만 받아. 그다음은 내가 알아서 할게.",
+   "rd": "cheot janman bada. geudaeumeun naega araseo halge.",
+   "en": "Just take the first glass. I'll handle it after that.",
+   "note": "알아서 할게 = I'll take care of it",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "잔",
+     "잔",
+     "jan"
+    ],
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "알았어. 그리고 나 정장 입고 갈까? 너무 과한가?",
+   "rd": "arasseo. geurigo na jeongjang ipgo galkka? neomu gwahanga?",
+   "en": "Okay. And should I wear a suit? Is that too much?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "정장",
+     "정장",
+     "jeongjang"
+    ],
+    [
+     "갈",
+     "가다",
+     "gada"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "과한",
+     "과하다",
+     "gwahada"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "정장까지는 필요 없어. 평소 스타일이 제일 너다워.",
+   "rd": "jeongjangkkajineun piryo eopseo. pyeongso seutairi jeil neodawo.",
+   "en": "No need for a suit. Your usual style is the most you.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "정장",
+     "정장",
+     "jeongjang"
+    ],
+    [
+     "필요",
+     "필요",
+     "piryo"
+    ],
+    [
+     "평소",
+     "평소",
+     "pyeongso"
+    ],
+    [
+     "스타일",
+     "스타일",
+     "seutail"
+    ],
+    [
+     "제일",
+     "제일",
+     "jeil"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "알았어. 근데 나 긴장해서 쓰러지면 네가 책임져.",
+   "rd": "arasseo. geunde na ginjanghaeseo sseureojimyeon nega chaegimjyeo.",
+   "en": "Okay. But if I faint from nerves, that's on you.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "긴장",
+     "긴장",
+     "ginjang"
+    ],
+    [
+     "쓰러지",
+     "쓰러지다",
+     "sseureojida"
+    ],
+    [
+     "책임져",
+     "책임지다",
+     "chaegimjida"
+    ]
+   ]
+  }
+ ]
+}

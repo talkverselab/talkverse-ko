@@ -1,0 +1,473 @@
+{
+ "id": "n_l3_11",
+ "region": "R3",
+ "island": "travel",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "출발역이 달라요",
+ "emoji": "✈️",
+ "scene": "기차 시간에 쫓기는 승객과 택시 기사의 대화",
+ "speakers": {
+  "A": "택시 기사",
+  "B": "승객"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "빠듯하다",
+  "꽉 잡다",
+  "손바닥 보듯 훤하다"
+ ],
+ "goal": "Rushing to the train station",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "어서 오세요. 어디로 모실까요?",
+   "rd": "eoseo oseyo. eodiro mosilkkayo?",
+   "en": "Hello. Where can I take you?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어서",
+     "어서",
+     "eoseo"
+    ],
+    [
+     "오",
+     "오다",
+     "oda"
+    ],
+    [
+     "모실",
+     "모시다",
+     "mosida"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "서울역이요. 기차가 사십 분 뒤에 출발하거든요.",
+   "rd": "seouryeogiyo. gichaga sasip bun dwie chulbalhageodeunyo.",
+   "en": "Seoul Station. My train leaves in forty minutes.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "서울역",
+     "서울역",
+     "seouryeok"
+    ],
+    [
+     "기차",
+     "기차",
+     "gicha"
+    ],
+    [
+     "뒤",
+     "뒤",
+     "dwi"
+    ],
+    [
+     "출발",
+     "출발",
+     "chulbal"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "사십 분이요? 이 시간엔 좀 빠듯한데요.",
+   "rd": "sasip buniyo? i siganen jom ppadeuthandeyo.",
+   "en": "Forty minutes? That's a bit tight at this hour.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "시간",
+     "시간",
+     "sigan"
+    ],
+    [
+     "빠듯",
+     "빠듯",
+     "ppadeut"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "네? 지도 앱엔 이십오 분이라고 나오던데요.",
+   "rd": "ne? jido aeben isibo bunirago naodeondeyo.",
+   "en": "What? The map app says twenty-five minutes.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지도",
+     "지도",
+     "jido"
+    ],
+    [
+     "앱",
+     "앱",
+     "aep"
+    ],
+    [
+     "나오",
+     "나오다",
+     "naoda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그건 길이 안 막힐 때고요. 지금 퇴근 시간이잖아요.",
+   "rd": "geugeon giri an makil ttaegoyo. jigeum toegeun siganijanayo.",
+   "en": "That's when there's no traffic. It's rush hour now.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "길",
+     "길",
+     "gil"
+    ],
+    [
+     "막힐",
+     "막히다",
+     "makida"
+    ],
+    [
+     "때",
+     "때",
+     "ttae"
+    ],
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "퇴근",
+     "퇴근",
+     "toegeun"
+    ],
+    [
+     "시간",
+     "시간",
+     "sigan"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아, 그럼 최대한 빨리 가 주세요.",
+   "rd": "a, geureom choedaehan ppalli ga juseyo.",
+   "en": "Oh, then please go as fast as you can.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "최대한",
+     "최대한",
+     "choedaehan"
+    ],
+    [
+     "빨리",
+     "빨리",
+     "ppalli"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "네, 꽉 잡으세요. 제가 아는 길로 갈게요.",
+   "rd": "ne, kkwak jabeuseyo. jega aneun gillo galgeyo.",
+   "en": "Okay, hold on tight. I'll take a shortcut I know.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "꽉",
+     "꽉",
+     "kkwak"
+    ],
+    [
+     "길",
+     "길",
+     "gil"
+    ],
+    [
+     "갈",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "와, 이런 골목도 있었어요?",
+   "rd": "wa, ireon golmokdo isseosseoyo?",
+   "en": "Wow, there was an alley like this?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "골목",
+     "골목",
+     "golmok"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "이 일만 이십 년 했어요. 이 동네는 손바닥 보듯 훤해요.",
+   "rd": "i ilman isip nyeon haesseoyo. i dongneneun sonbadak bodeut hwonhaeyo.",
+   "en": "I've done this job for twenty years. I know this area like the back of my hand.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "동네",
+     "동네",
+     "dongne"
+    ],
+    [
+     "손바닥",
+     "손바닥",
+     "sonbadak"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ],
+    [
+     "훤해",
+     "훤하다",
+     "hwonhada"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "대단하세요. 벌써 역이 보이네요!",
+   "rd": "daedanhaseyo. beolsseo yeogi boineyo!",
+   "en": "Amazing. I can already see the station!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "대단하",
+     "대단하다",
+     "daedanhada"
+    ],
+    [
+     "벌써",
+     "벌써",
+     "beolsseo"
+    ],
+    [
+     "역",
+     "역",
+     "yeok"
+    ],
+    [
+     "보이",
+     "보이다",
+     "boida"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "거봐요, 이십 분 만에 왔죠?",
+   "rd": "geobwayo, isip bun mane watjyo?",
+   "en": "See? Made it in twenty minutes, right?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "봐",
+     "보다",
+     "boda"
+    ],
+    [
+     "왔",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "감사합니다! 근데 잠깐만요, 표를 다시 보니까…",
+   "rd": "gamsahamnida! geunde jamkkanmanyo, pyoreul dasi bonikka…",
+   "en": "Thank you! But wait, looking at my ticket again...",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "감사",
+     "감사",
+     "gamsa"
+    ],
+    [
+     "잠깐",
+     "잠깐",
+     "jamkkan"
+    ],
+    [
+     "표",
+     "표",
+     "pyo"
+    ],
+    [
+     "다시",
+     "다시",
+     "dasi"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "왜요? 시간 잘못 봤어요?",
+   "rd": "waeyo? sigan jalmot bwasseoyo?",
+   "en": "What? Did you read the time wrong?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "시간",
+     "시간",
+     "sigan"
+    ],
+    [
+     "잘못",
+     "잘못",
+     "jalmot"
+    ],
+    [
+     "봤",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "용산역 출발이네요.",
+   "rd": "yongsanyeok chulbarineyo.",
+   "en": "It leaves from Yongsan Station.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "용산역",
+     "용산역",
+     "yongsanyeok"
+    ],
+    [
+     "출발",
+     "출발",
+     "chulbal"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "아이구, 다시 타세요. 이번엔 진짜 꽉 잡으시고요.",
+   "rd": "aigu, dasi taseyo. ibeonen jinjja kkwak jabeusigoyo.",
+   "en": "Oh boy, get back in. And this time really hold on tight.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아이구",
+     "아이구",
+     "aigu"
+    ],
+    [
+     "다시",
+     "다시",
+     "dasi"
+    ],
+    [
+     "타",
+     "타다",
+     "tada"
+    ],
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "꽉",
+     "꽉",
+     "kkwak"
+    ]
+   ]
+  }
+ ]
+}

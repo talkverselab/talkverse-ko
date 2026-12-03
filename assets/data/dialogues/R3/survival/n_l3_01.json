@@ -1,0 +1,457 @@
+{
+ "id": "n_l3_01",
+ "region": "R3",
+ "island": "survival",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "title": "데인 손",
+ "emoji": "🆘",
+ "scene": "요리하다 손을 덴 손님이 약국에서 연고를 사는 대화",
+ "speakers": {
+  "A": "손님",
+  "B": "약사"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "점점 따가워지더라고요",
+  "대충",
+  "담당"
+ ],
+ "goal": "Getting ointment for a burn",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "안녕하세요. 어제 요리하다가 손을 좀 데었거든요.",
+   "rd": "annyeonghaseyo. eoje yorihadaga soneul jom deeotgeodeunyo.",
+   "en": "Hi. I burned my hand a bit while cooking yesterday.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "안녕",
+     "안녕",
+     "annyeong"
+    ],
+    [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "요리",
+     "요리",
+     "yori"
+    ],
+    [
+     "손",
+     "손",
+     "son"
+    ],
+    [
+     "데",
+     "데다",
+     "deda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아이구, 어디 좀 볼게요. 물집은 안 잡혔네요.",
+   "rd": "aigu, eodi jom bolgeyo. muljibeun an japyeonneyo.",
+   "en": "Oh dear, let me take a look. No blisters, at least.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아이구",
+     "아이구",
+     "aigu"
+    ],
+    [
+     "어디",
+     "어디",
+     "eodi"
+    ],
+    [
+     "볼",
+     "보다",
+     "boda"
+    ],
+    [
+     "물집",
+     "물집",
+     "muljip"
+    ],
+    [
+     "잡혔",
+     "잡히다",
+     "japida"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "처음엔 괜찮았는데 밤에 점점 따가워지더라고요.",
+   "rd": "cheoeumen gwaenchananneunde bame jeomjeom ttagawojideoragoyo.",
+   "en": "It was fine at first, but it kept stinging more and more at night.",
+   "note": "점점 따가워지더라고요 = it kept stinging more and more",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "처음",
+     "처음",
+     "cheoeum"
+    ],
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "밤",
+     "밤",
+     "bam"
+    ],
+    [
+     "점점",
+     "점점",
+     "jeomjeom"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "찬물에는 충분히 대셨어요?",
+   "rd": "chanmureneun chungbunhi daesyeosseoyo?",
+   "en": "Did you run it under cold water long enough?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "찬물",
+     "찬물",
+     "chanmul"
+    ],
+    [
+     "충분히",
+     "충분히",
+     "chungbunhi"
+    ],
+    [
+     "대",
+     "대다",
+     "daeda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "아뇨, 그냥 대충 휴지로 덮어 놓고 잤어요.",
+   "rd": "anyo, geunyang daechung hyujiro deopeo noko jasseoyo.",
+   "en": "No, I just sort of covered it with a tissue and went to sleep.",
+   "note": "대충 = roughly, sort of",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아뇨",
+     "아뇨",
+     "anyo"
+    ],
+    [
+     "대충",
+     "대충",
+     "daechung"
+    ],
+    [
+     "휴지",
+     "휴지",
+     "hyuji"
+    ],
+    [
+     "덮",
+     "덮다",
+     "deopda"
+    ],
+    [
+     "잤",
+     "자다",
+     "jada"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그럼 오늘부터 이 연고를 하루에 세 번 바르세요.",
+   "rd": "geureom oneulbuteo i yeongoreul harue se beon bareuseyo.",
+   "en": "Then starting today, put this ointment on three times a day.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "연고",
+     "연고",
+     "yeongo"
+    ],
+    [
+     "하루",
+     "하루",
+     "haru"
+    ],
+    [
+     "바르",
+     "바르다",
+     "bareuda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "바르고 나서 밴드는 붙여도 되나요?",
+   "rd": "bareugo naseo baendeuneun butyeodo doenayo?",
+   "en": "Can I put a bandage on after applying it?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "바르",
+     "바르다",
+     "bareuda"
+    ],
+    [
+     "밴드",
+     "밴드",
+     "baendeu"
+    ],
+    [
+     "붙여",
+     "붙이다",
+     "buchida"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "네, 특히 설거지할 때는 꼭 가리고 하세요.",
+   "rd": "ne, teuki seolgeojihal ttaeneun kkok garigo haseyo.",
+   "en": "Yes, and be sure to cover it, especially when you do the dishes.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "특히",
+     "특히",
+     "teuki"
+    ],
+    [
+     "설거지",
+     "설거지",
+     "seolgeoji"
+    ],
+    [
+     "때",
+     "때",
+     "ttae"
+    ],
+    [
+     "꼭",
+     "꼭",
+     "kkok"
+    ],
+    [
+     "가리",
+     "가리다",
+     "garida"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "아, 설거지는 남편 담당이라 괜찮아요.",
+   "rd": "a, seolgeojineun nampyeon damdangira gwaenchanayo.",
+   "en": "Oh, dishes are my husband's job, so I'm fine.",
+   "note": "담당 = the one in charge",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "설거지",
+     "설거지",
+     "seolgeoji"
+    ],
+    [
+     "담당",
+     "담당",
+     "damdang"
+    ],
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "하하, 그럼 요리도 남편분이 하시고요?",
+   "rd": "haha, geureom yorido nampyeonbuni hasigoyo?",
+   "en": "Haha, so does your husband do the cooking too?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "요리",
+     "요리",
+     "yori"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "네, 어제도 남편이 했어요. 저는 옆에서 구경만 했고요.",
+   "rd": "ne, eojedo nampyeoni haesseoyo. jeoneun yeopeseo gugyeongman haetgoyo.",
+   "en": "Yes, he cooked yesterday too. I was just watching.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "옆",
+     "옆",
+     "yeop"
+    ],
+    [
+     "구경",
+     "구경",
+     "gugyeong"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "네? 그런데 손님이 데셨어요?",
+   "rd": "ne? geureonde sonnimi desyeosseoyo?",
+   "en": "What? And you're the one who got burned?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "손",
+     "손",
+     "son"
+    ],
+    [
+     "데",
+     "데다",
+     "deda"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "냄비가 뜨거운 줄 모르고 탁 잡았거든요.",
+   "rd": "naembiga tteugeoun jul moreugo tak jabatgeodeunyo.",
+   "en": "I grabbed the pot without realizing it was hot.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "냄비",
+     "냄비",
+     "naembi"
+    ],
+    [
+     "모르",
+     "모르다",
+     "moreuda"
+    ],
+    [
+     "탁",
+     "탁",
+     "tak"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "다음부터는 구경도 조금 떨어져서 하세요. 칠천 원입니다.",
+   "rd": "daeumbuteoneun gugyeongdo jogeum tteoreojyeoseo haseyo. chilcheon wonimnida.",
+   "en": "Next time, watch from a little farther away. That's seven thousand won.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "구경",
+     "구경",
+     "gugyeong"
+    ],
+    [
+     "조금",
+     "조금",
+     "jogeum"
+    ],
+    [
+     "떨어져",
+     "떨어지다",
+     "tteoreojida"
+    ]
+   ]
+  }
+ ],
+ "free": true
+}

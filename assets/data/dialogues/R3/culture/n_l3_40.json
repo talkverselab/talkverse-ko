@@ -1,0 +1,539 @@
+{
+ "id": "n_l3_40",
+ "region": "R3",
+ "island": "culture",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "처음 간 찜질방",
+ "emoji": "🎬",
+ "scene": "한국 친구가 외국인 친구를 찜질방에 데려간 대화",
+ "speakers": {
+  "A": "서준",
+  "B": "마크"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "갈아입다",
+  "죽는 줄 알았어",
+  "원래"
+ ],
+ "goal": "A first trip to a Korean sauna",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "마크, 여기가 찜질방이야. 주말에 사람들 많이 와.",
+   "rd": "makeu, yeogiga jjimjilbangiya. jumare saramdeul mani wa.",
+   "en": "Mark, this is a jjimjilbang. Lots of people come on weekends.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "찜질방",
+     "찜질방",
+     "jjimjilbang"
+    ],
+    [
+     "주말",
+     "주말",
+     "jumal"
+    ],
+    [
+     "사람",
+     "사람",
+     "saram"
+    ],
+    [
+     "많이",
+     "많이",
+     "mani"
+    ],
+    [
+     "와",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "와, 생각보다 크네. 근데 다들 똑같은 옷을 입고 있어.",
+   "rd": "wa, saenggakboda keune. geunde dadeul ttokgateun oseul ipgo isseo.",
+   "en": "Wow, bigger than I thought. But everyone's wearing the same clothes.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ],
+    [
+     "크",
+     "크다",
+     "keuda"
+    ],
+    [
+     "똑같",
+     "똑같다",
+     "ttokgatda"
+    ],
+    [
+     "옷",
+     "옷",
+     "ot"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "들어올 때 받은 옷이야. 너도 갈아입어.",
+   "rd": "deureool ttae badeun osiya. neodo garaibeo.",
+   "en": "That's what they give you at the door. Change into yours.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "들어올",
+     "들어오다",
+     "deureooda"
+    ],
+    [
+     "때",
+     "때",
+     "ttae"
+    ],
+    [
+     "옷",
+     "옷",
+     "ot"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "이거 감옥 옷 같은데? 하하.",
+   "rd": "igeo gamok ot gateunde? haha.",
+   "en": "These look like prison clothes, haha.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "감옥",
+     "감옥",
+     "gamok"
+    ],
+    [
+     "옷",
+     "옷",
+     "ot"
+    ],
+    [
+     "하하",
+     "하하",
+     "haha"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그런 말 하지 마. 편해서 다들 좋아해.",
+   "rd": "geureon mal haji ma. pyeonhaeseo dadeul joahae.",
+   "en": "Don't say that. Everyone loves them because they're comfy.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "편해",
+     "편하다",
+     "pyeonhada"
+    ],
+    [
+     "좋아해",
+     "좋아하다",
+     "joahada"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "알았어. 저 뜨거운 방은 뭐야? 문이 나무로 돼 있네.",
+   "rd": "arasseo. jeo tteugeoun bangeun mwoya? muni namuro dwae inne.",
+   "en": "Okay. What's that hot room? The door's made of wood.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "방",
+     "방",
+     "bang"
+    ],
+    [
+     "문",
+     "문",
+     "mun"
+    ],
+    [
+     "나무",
+     "나무",
+     "namu"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "불가마야. 엄청 뜨거우니까 5분만 있어.",
+   "rd": "bulgamaya. eomcheong tteugeounikka 5bunman isseo.",
+   "en": "That's the kiln room. It's super hot, so only stay five minutes.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "불",
+     "불",
+     "bul"
+    ],
+    [
+     "가마",
+     "가마",
+     "gama"
+    ],
+    [
+     "엄청",
+     "엄청",
+     "eomcheong"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "5분? 난 강하니까 30분도 괜찮아.",
+   "rd": "5bun? nan ganghanikka 30bundo gwaenchana.",
+   "en": "Five minutes? I'm tough, thirty's fine.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "강하",
+     "강하다",
+     "ganghada"
+    ],
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "다들 처음엔 그렇게 말해. 땀 엄청 흘릴걸.",
+   "rd": "dadeul cheoeumen geureoke malhae. ttam eomcheong heullilgeol.",
+   "en": "Everyone says that at first. You'll sweat buckets.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "처음",
+     "처음",
+     "cheoeum"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "땀",
+     "땀",
+     "ttam"
+    ],
+    [
+     "엄청",
+     "엄청",
+     "eomcheong"
+    ],
+    [
+     "흘릴",
+     "흘리다",
+     "heullida"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "서준아, 나 살았어... 겨우 나왔어.",
+   "rd": "seojuna, na sarasseo... gyeou nawasseo.",
+   "en": "Seojun, I made it... I barely got out.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "서",
+     "서",
+     "seo"
+    ],
+    [
+     "준",
+     "준",
+     "jun"
+    ],
+    [
+     "살",
+     "살다",
+     "salda"
+    ],
+    [
+     "겨우",
+     "겨우",
+     "gyeou"
+    ],
+    [
+     "나왔",
+     "나오다",
+     "naoda"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "몇 분 있었는데?",
+   "rd": "myeot bun isseonneunde?",
+   "en": "How long were you in?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "3분. 진짜 죽는 줄 알았어.",
+   "rd": "3bun. jinjja jungneun jul arasseo.",
+   "en": "Three minutes. I really thought I was going to die.",
+   "note": "죽는 줄 알았어 = I thought I was going to die",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "죽",
+     "죽다",
+     "jukda"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "하하, 그럴 줄 알았어. 자, 식혜 마시고 계란 먹어.",
+   "rd": "haha, geureol jul arasseo. ja, sikye masigo gyeran meogeo.",
+   "en": "Haha, I knew it. Here, drink some sikhye and have an egg.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "식혜",
+     "식혜",
+     "sikye"
+    ],
+    [
+     "마시",
+     "마시다",
+     "masida"
+    ],
+    [
+     "계란",
+     "계란",
+     "gyeran"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "계란을 왜 여기서 먹어?",
+   "rd": "gyeraneul wae yeogiseo meogeo?",
+   "en": "Why do you eat eggs here?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "계란",
+     "계란",
+     "gyeran"
+    ],
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "몰라, 찜질방에선 원래 다 먹어. 이마에 깨서 먹는 게 진짜 한국식이야.",
+   "rd": "molla, jjimjilbangeseon wollae da meogeo. imae kkaeseo meongneun ge jinjja hanguksigiya.",
+   "en": "Dunno, everyone just does at a jjimjilbang. Cracking it on your forehead is the real Korean way.",
+   "note": "원래 = originally, just the way it is",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "몰",
+     "모르다",
+     "moreuda"
+    ],
+    [
+     "찜질방",
+     "찜질방",
+     "jjimjilbang"
+    ],
+    [
+     "원래",
+     "원래",
+     "wollae"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ],
+    [
+     "이마",
+     "이마",
+     "ima"
+    ],
+    [
+     "깨",
+     "깨다",
+     "kkaeda"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "한국",
+     "한국",
+     "hanguk"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "이마에? 아야! 생각보다 엄청 아픈데?",
+   "rd": "imae? aya! saenggakboda eomcheong apeunde?",
+   "en": "On my forehead? Ouch! That hurts way more than I thought!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이마",
+     "이마",
+     "ima"
+    ],
+    [
+     "아야",
+     "아야",
+     "aya"
+    ],
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ],
+    [
+     "엄청",
+     "엄청",
+     "eomcheong"
+    ],
+    [
+     "아픈",
+     "아프다",
+     "apeuda"
+    ]
+   ]
+  }
+ ]
+}

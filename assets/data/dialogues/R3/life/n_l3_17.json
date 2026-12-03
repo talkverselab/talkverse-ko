@@ -1,0 +1,445 @@
+{
+ "id": "n_l3_17",
+ "region": "R3",
+ "island": "life",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "빠진 코드",
+ "emoji": "🏠",
+ "scene": "보일러가 고장 난 집에 수리 기사가 온 대화",
+ "speakers": {
+  "A": "수리 기사",
+  "B": "집에 사는 사람"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "고장",
+  "건드리다",
+  "출장비"
+ ],
+ "goal": "A repairman checks the boiler",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "안녕하세요, 보일러 때문에 연락 주셨죠?",
+   "rd": "annyeonghaseyo, boilleo ttaemune yeollak jusyeotjyo?",
+   "en": "Hello, you called about the boiler?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "안녕",
+     "안녕",
+     "annyeong"
+    ],
+    [
+     "보일러",
+     "보일러",
+     "boilleo"
+    ],
+    [
+     "연락",
+     "연락",
+     "yeollak"
+    ],
+    [
+     "주",
+     "주다",
+     "juda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 어제부터 뜨거운 물이 안 나와요. 난방도 안 되고요.",
+   "rd": "ne, eojebuteo tteugeoun muri an nawayo. nanbangdo an doegoyo.",
+   "en": "Yes, there's been no hot water since yesterday. No heat either.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "물",
+     "물",
+     "mul"
+    ],
+    [
+     "나와",
+     "나오다",
+     "naoda"
+    ],
+    [
+     "난방",
+     "난방",
+     "nanbang"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "보일러 어디 있어요? 한번 볼게요.",
+   "rd": "boilleo eodi isseoyo? hanbeon bolgeyo.",
+   "en": "Where's the boiler? Let me take a look.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "보일러",
+     "보일러",
+     "boilleo"
+    ],
+    [
+     "볼",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "베란다에 있어요. 오래돼서 그런 걸까요?",
+   "rd": "berandae isseoyo. oraedwaeseo geureon geolkkayo?",
+   "en": "It's on the balcony. Could it be because it's old?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "베란다",
+     "베란다",
+     "beranda"
+    ],
+    [
+     "오래",
+     "오래",
+     "orae"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "몇 년 쓰셨어요? 십 년 넘으면 바꾸시는 게 나아요.",
+   "rd": "myeot nyeon sseusyeosseoyo? sip nyeon neomeumyeon bakkusineun ge naayo.",
+   "en": "How long have you had it? After ten years, it's better to replace it.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "쓰",
+     "쓰다",
+     "sseuda"
+    ],
+    [
+     "넘",
+     "넘다",
+     "neomda"
+    ],
+    [
+     "바꾸",
+     "바꾸다",
+     "bakkuda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "이사 올 때부터 있었으니까… 잘 모르겠어요.",
+   "rd": "isa ol ttaebuteo isseosseunikka… jal moreugesseoyo.",
+   "en": "It was here when I moved in, so... I'm not sure.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이사",
+     "이사",
+     "isa"
+    ],
+    [
+     "올",
+     "오다",
+     "oda"
+    ],
+    [
+     "때",
+     "때",
+     "ttae"
+    ],
+    [
+     "모르",
+     "모르다",
+     "moreuda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "화면에 에러 코드가 떠 있네요. 가스는 정상인데요.",
+   "rd": "hwamyeone ereo kodeuga tteo inneyo. gaseuneun jeongsangindeyo.",
+   "en": "There's an error code on the screen. The gas is fine, though.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "화면",
+     "화면",
+     "hwamyeon"
+    ],
+    [
+     "에러",
+     "에러",
+     "ereo"
+    ],
+    [
+     "코드",
+     "코드",
+     "kodeu"
+    ],
+    [
+     "떠",
+     "뜨다",
+     "tteuda"
+    ],
+    [
+     "가스",
+     "가스",
+     "gaseu"
+    ],
+    [
+     "정상",
+     "정상",
+     "jeongsang"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그럼 큰 고장이에요? 비싸게 나오면 어쩌죠?",
+   "rd": "geureom keun gojangieyo? bissage naomyeon eojjeojyo?",
+   "en": "So is it a big problem? What if it's expensive?",
+   "note": "고장 = breakdown",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "큰",
+     "크다",
+     "keuda"
+    ],
+    [
+     "고장",
+     "고장",
+     "gojang"
+    ],
+    [
+     "비싸",
+     "비싸다",
+     "bissada"
+    ],
+    [
+     "나오",
+     "나오다",
+     "naoda"
+    ],
+    [
+     "어쩌",
+     "어쩌다",
+     "eojjeoda"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "잠깐만요. 아, 이거 전원 코드가 빠져 있었네요.",
+   "rd": "jamkkanmanyo. a, igeo jeonwon kodeuga ppajyeo isseonneyo.",
+   "en": "Hold on. Oh, the power cord was unplugged.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "잠깐",
+     "잠깐",
+     "jamkkan"
+    ],
+    [
+     "전원",
+     "전원",
+     "jeonwon"
+    ],
+    [
+     "코드",
+     "코드",
+     "kodeu"
+    ],
+    [
+     "빠져",
+     "빠지다",
+     "ppajida"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "네? 그게 다예요?",
+   "rd": "ne? geuge dayeyo?",
+   "en": "What? That's it?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "네, 누가 청소하다가 건드렸나 봐요.",
+   "rd": "ne, nuga cheongsohadaga geondeuryeonna bwayo.",
+   "en": "Yeah, someone must have bumped it while cleaning.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "청소",
+     "청소",
+     "cheongso"
+    ],
+    [
+     "건드렸",
+     "건드리다",
+     "geondeurida"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "아, 어제 제가 베란다 대청소를 했거든요. 부끄럽네요.",
+   "rd": "a, eoje jega beranda daecheongsoreul haetgeodeunyo. bukkeureomneyo.",
+   "en": "Oh, I deep cleaned the balcony yesterday. How embarrassing.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "베란다",
+     "베란다",
+     "beranda"
+    ],
+    [
+     "청소",
+     "청소",
+     "cheongso"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "괜찮아요. 이런 경우 의외로 많아요. 출장비만 받을게요.",
+   "rd": "gwaenchanayo. ireon gyeongu uioero manayo. chuljangbiman badeulgeyo.",
+   "en": "It's okay. This happens more than you'd think. I'll just charge the call-out fee.",
+   "note": "출장비 = call-out fee",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "경우",
+     "경우",
+     "gyeongu"
+    ],
+    [
+     "의외로",
+     "의외로",
+     "uioero"
+    ],
+    [
+     "많",
+     "많다",
+     "manta"
+    ],
+    [
+     "출장비",
+     "출장비",
+     "chuljangbi"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "네, 당연히 드려야죠. 커피라도 한잔하고 가세요.",
+   "rd": "ne, dangyeonhi deuryeoyajyo. keopirado hanjanhago gaseyo.",
+   "en": "Of course, I should pay that. At least have a cup of coffee before you go.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "당연히",
+     "당연히",
+     "dangyeonhi"
+    ],
+    [
+     "드려",
+     "드리다",
+     "deurida"
+    ],
+    [
+     "커피",
+     "커피",
+     "keopi"
+    ],
+    [
+     "한잔",
+     "한잔",
+     "hanjan"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ]
+   ]
+  }
+ ]
+}

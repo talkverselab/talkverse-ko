@@ -1,0 +1,244 @@
+{
+ "id": "n_l1_14",
+ "region": "R1",
+ "island": "work",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "회장님 생신",
+ "emoji": "💼",
+ "scene": "비서 둘이 회장님 생신 준비를 맞추는 업무 채팅",
+ "speakers": {
+  "A": "비서1",
+  "B": "비서2"
+ },
+ "register": "polite",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "생신",
+  "정도",
+  "딱 좋다"
+ ],
+ "goal": "Planning the chairman's birthday",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "다음 주 화요일에 회장님 생신이에요.",
+   "rd": "daeum ju hwayoire hoejangnim saengsinieyo.",
+   "en": "Next Tuesday is the chairman's birthday.",
+   "note": "생신 = birthday (honorific)",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "주",
+     "주",
+     "ju"
+    ],
+    [
+     "화요일",
+     "화요일",
+     "hwayoil"
+    ],
+    [
+     "회장",
+     "회장",
+     "hoejang"
+    ],
+    [
+     "생신",
+     "생신",
+     "saengsin"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아, 맞아요. 몇 명 정도 오시나요?",
+   "rd": "a, majayo. myeot myeong jeongdo osinayo?",
+   "en": "Oh, right. About how many people are coming?",
+   "note": "정도 = about, roughly",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ],
+    [
+     "정도",
+     "정도",
+     "jeongdo"
+    ],
+    [
+     "오",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "대표님 포함해서 열 명 정도예요.",
+   "rd": "daepyonim pohamhaeseo yeol myeong jeongdoyeyo.",
+   "en": "About ten, including the CEO.",
+   "note": "정도 = about, roughly",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "대표",
+     "대표",
+     "daepyo"
+    ],
+    [
+     "포함",
+     "포함",
+     "poham"
+    ],
+    [
+     "정도",
+     "정도",
+     "jeongdo"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그럼 케이크는 제가 챙길게요.",
+   "rd": "geureom keikeuneun jega chaenggilgeyo.",
+   "en": "Then I'll take care of the cake.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "케이크",
+     "케이크",
+     "keikeu"
+    ],
+    [
+     "챙길",
+     "챙기다",
+     "chaenggida"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "네. 꽃은 어떤 게 좋을까요?",
+   "rd": "ne. kkocheun eotteon ge joeulkkayo?",
+   "en": "Great. What kind of flowers should we get?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "꽃",
+     "꽃",
+     "kkot"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "회장님은 하얀 꽃을 좋아하세요.",
+   "rd": "hoejangnimeun hayan kkocheul joahaseyo.",
+   "en": "The chairman likes white flowers.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "회장",
+     "회장",
+     "hoejang"
+    ],
+    [
+     "꽃",
+     "꽃",
+     "kkot"
+    ],
+    [
+     "좋아하",
+     "좋아하다",
+     "joahada"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그럼 그렇게 하겠습니다. 몇 시에 시작할까요?",
+   "rd": "geureom geureoke hagetseumnida. myeot sie sijakalkkayo?",
+   "en": "Okay, we'll do that. What time should we start?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "시작",
+     "시작",
+     "sijak"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "점심 먹고 두 시가 딱 좋을 것 같아요.",
+   "rd": "jeomsim meokgo du siga ttak joeul geot gatayo.",
+   "en": "Two o'clock, right after lunch, sounds perfect.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "점심",
+     "점심",
+     "jeomsim"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ],
+    [
+     "딱",
+     "딱",
+     "ttak"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ]
+   ]
+  }
+ ]
+}

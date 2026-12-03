@@ -1,0 +1,417 @@
+{
+ "id": "n_l2_07",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "십 년 친구",
+ "emoji": "💘",
+ "scene": "오래된 남사친이 여사친에게 마음을 털어놓는 대화",
+ "speakers": {
+  "A": "준호",
+  "B": "소희"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "까다",
+  "곁에 있다",
+  "드디어"
+ ],
+ "goal": "When an old friend becomes more",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "우리 처음 만난 게 벌써 십 년 전이네.",
+   "rd": "uri cheoeum mannan ge beolsseo sip nyeon jeonine.",
+   "en": "It's already been ten years since we first met.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "처음",
+     "처음",
+     "cheoeum"
+    ],
+    [
+     "만난",
+     "만나다",
+     "mannada"
+    ],
+    [
+     "벌써",
+     "벌써",
+     "beolsseo"
+    ],
+    [
+     "전",
+     "전",
+     "jeon"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "그러게. 너 그때 진짜 키 작았는데.",
+   "rd": "geureoge. neo geuttae jinjja ki jaganneunde.",
+   "en": "I know. You were so short back then.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그러게",
+     "그러게",
+     "geureoge"
+    ],
+    [
+     "그때",
+     "그때",
+     "geuttae"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "키",
+     "키",
+     "ki"
+    ],
+    [
+     "작",
+     "작다",
+     "jakda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그만 까. 너도 맨날 울보였잖아.",
+   "rd": "geuman kka. neodo maennal ulboyeotjana.",
+   "en": "Stop roasting me. You were always a crybaby too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그만",
+     "그만",
+     "geuman"
+    ],
+    [
+     "까",
+     "까다",
+     "kkada"
+    ],
+    [
+     "맨날",
+     "맨날",
+     "maennal"
+    ],
+    [
+     "울보",
+     "울보",
+     "ulbo"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "하하, 그동안 우리 참 많이 변했다.",
+   "rd": "haha, geudongan uri cham mani byeonhaetda.",
+   "en": "Haha, we've really changed a lot over the years.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "동안",
+     "동안",
+     "dongan"
+    ],
+    [
+     "참",
+     "참",
+     "cham"
+    ],
+    [
+     "많이",
+     "많이",
+     "mani"
+    ],
+    [
+     "변했",
+     "변하다",
+     "byeonhada"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "근데 하나는 안 변했어. 네가 항상 내 곁에 있었다는 거.",
+   "rd": "geunde hananeun an byeonhaesseo. nega hangsang nae gyeote isseotdaneun geo.",
+   "en": "But one thing hasn't changed. You've always been by my side.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "변했",
+     "변하다",
+     "byeonhada"
+    ],
+    [
+     "항상",
+     "항상",
+     "hangsang"
+    ],
+    [
+     "곁",
+     "곁",
+     "gyeot"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "갑자기 왜 그래? 장난치는 거지?",
+   "rd": "gapjagi wae geurae? jangnanchineun geoji?",
+   "en": "Why are you acting like this all of a sudden? You're joking, right?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "갑자기",
+     "갑자기",
+     "gapjagi"
+    ],
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "그래",
+     "그러다",
+     "geureoda"
+    ],
+    [
+     "장난치",
+     "장난치다",
+     "jangnanchida"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "장난 아니야. 요즘 너 보면 이상하게 설레.",
+   "rd": "jangnan aniya. yojeum neo bomyeon isanghage seolle.",
+   "en": "I'm not joking. Lately, whenever I see you, my heart flutters for some reason.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "장난",
+     "장난",
+     "jangnan"
+    ],
+    [
+     "요즘",
+     "요즘",
+     "yojeum"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ],
+    [
+     "이상",
+     "이상",
+     "isang"
+    ],
+    [
+     "설레",
+     "설레다",
+     "seolleda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "야, 그 말 하려고 굳이 나를 여기까지 데려온 거야?",
+   "rd": "ya, geu mal haryeogo guji nareul yeogikkaji deryeoon geoya?",
+   "en": "Hey, you dragged me all the way out here just to say that?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "굳이",
+     "굳이",
+     "guji"
+    ],
+    [
+     "데려온",
+     "데려오다",
+     "deryeooda"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "응. 우리 처음 만난 놀이터잖아.",
+   "rd": "eung. uri cheoeum mannan noriteojana.",
+   "en": "Yeah. This is the playground where we first met.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "처음",
+     "처음",
+     "cheoeum"
+    ],
+    [
+     "만난",
+     "만나다",
+     "mannada"
+    ],
+    [
+     "놀이터",
+     "놀이터",
+     "noriteo"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "와, 생각보다 꽤 로맨틱하네. 근데 그네가 너무 작다.",
+   "rd": "wa, saenggakboda kkwae romaentikane. geunde geunega neomu jakda.",
+   "en": "Wow, more romantic than I expected. But the swing's way too small.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ],
+    [
+     "꽤",
+     "꽤",
+     "kkwae"
+    ],
+    [
+     "로맨틱",
+     "로맨틱",
+     "romaentik"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "작",
+     "작다",
+     "jakda"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그네 얘기 말고 대답이나 해 줘.",
+   "rd": "geune yaegi malgo daedabina hae jwo.",
+   "en": "Forget the swing and give me an answer.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "얘기",
+     "얘기",
+     "yaegi"
+    ],
+    [
+     "대답",
+     "대답",
+     "daedap"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "드디어 말했네. 나 이 말 평생 기다릴 뻔했어.",
+   "rd": "deudieo malhaenne. na i mal pyeongsaeng gidaril ppeonhaesseo.",
+   "en": "Finally, you said it. I almost spent my whole life waiting for this.",
+   "note": "드디어 = finally",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "드디어",
+     "드디어",
+     "deudieo"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "평생",
+     "평생",
+     "pyeongsaeng"
+    ],
+    [
+     "기다릴",
+     "기다리다",
+     "gidarida"
+    ]
+   ]
+  }
+ ]
+}

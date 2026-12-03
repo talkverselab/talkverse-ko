@@ -1,0 +1,234 @@
+{
+ "id": "n_l1_01",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "아빠 연락",
+ "emoji": "🏠",
+ "scene": "누나가 동생에게 아빠 소식을 묻는 채팅",
+ "speakers": {
+  "A": "누나",
+  "B": "남동생"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "혹시",
+  "별일 없을 거야",
+  "바로 말해 줘"
+ ],
+ "goal": "Asking if Dad called",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "혹시 아빠한테 연락 온 거 있어?",
+   "rd": "hoksi appahante yeollak on geo isseo?",
+   "en": "Did Dad happen to get in touch with you?",
+   "note": "혹시 = by any chance",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "혹시",
+     "혹시",
+     "hoksi"
+    ],
+    [
+     "연락",
+     "연락",
+     "yeollak"
+    ],
+    [
+     "온",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아니, 왜? 무슨 일이야?",
+   "rd": "ani, wae? museun iriya?",
+   "en": "No, why? Is something up?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아니",
+     "아니",
+     "ani"
+    ],
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "일",
+     "일",
+     "il"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "아까부터 전화를 계속 안 받으셔.",
+   "rd": "akkabuteo jeonhwareul gyesok an badeusyeo.",
+   "en": "He hasn't been picking up since earlier.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아까",
+     "아까",
+     "akka"
+    ],
+    [
+     "전화",
+     "전화",
+     "jeonhwa"
+    ],
+    [
+     "계속",
+     "계속",
+     "gyesok"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아, 오늘 회사 회의 있다고 하셨어.",
+   "rd": "a, oneul hoesa hoeui itdago hasyeosseo.",
+   "en": "Oh, he said he had a meeting at work today.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "회사",
+     "회사",
+     "hoesa"
+    ],
+    [
+     "회의",
+     "회의",
+     "hoeui"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "근데 이렇게 오래 안 받으신 적 없어.",
+   "rd": "geunde ireoke orae an badeusin jeok eopseo.",
+   "en": "Still, he's never not answered for this long.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오래",
+     "오래",
+     "orae"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "조금만 더 기다려. 엄마한테 물어볼게.",
+   "rd": "jogeumman deo gidaryeo. eommahante mureobolge.",
+   "en": "Wait a little longer. I'll ask Mom.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "조금",
+     "조금",
+     "jogeum"
+    ],
+    [
+     "기다려",
+     "기다리다",
+     "gidarida"
+    ],
+    [
+     "물어볼",
+     "물어보다",
+     "mureoboda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "응, 알게 되면 바로 말해 줘.",
+   "rd": "eung, alge doemyeon baro malhae jwo.",
+   "en": "Okay, tell me right away if you find out.",
+   "note": "바로 말해 줘 = tell me right away",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "바로",
+     "바로",
+     "baro"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "걱정하지 마. 별일 없을 거야.",
+   "rd": "geokjeonghaji ma. byeoril eopseul geoya.",
+   "en": "Don't worry. It's nothing, I'm sure.",
+   "note": "별일 없을 거야 = it'll be fine, nothing's wrong",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "걱정",
+     "걱정",
+     "geokjeong"
+    ],
+    [
+     "별일",
+     "별일",
+     "byeoril"
+    ]
+   ]
+  }
+ ]
+}

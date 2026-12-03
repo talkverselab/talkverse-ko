@@ -1,0 +1,452 @@
+{
+ "id": "n_l2_21",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "물병 쪽지",
+ "emoji": "💘",
+ "scene": "러닝 동호회에서 마음에 드는 사람이 생긴 친구의 채팅",
+ "speakers": {
+  "A": "유나",
+  "B": "소희"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "눈에 밟히다",
+  "속도를 맞추다",
+  "지켜보다"
+ ],
+ "goal": "A crush at the running club",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "소희야, 나 러닝 동호회 나간 지 한 달 됐잖아.",
+   "rd": "sohuiya, na reoning donghohoe nagan ji han dal dwaetjana.",
+   "en": "Sohee, you know it's been a month since I joined the running club.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "러닝",
+     "러닝",
+     "reoning"
+    ],
+    [
+     "동호회",
+     "동호회",
+     "donghohoe"
+    ],
+    [
+     "나간",
+     "나가다",
+     "nagada"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "응, 그 새벽에 달리는 거? 아직도 나가? 대단하다.",
+   "rd": "eung, geu saebyeoge dallineun geo? ajikdo naga? daedanhada.",
+   "en": "Yeah, the early-morning one? You still go? Impressive.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "새벽",
+     "새벽",
+     "saebyeok"
+    ],
+    [
+     "달리",
+     "달리다",
+     "dallida"
+    ],
+    [
+     "아직",
+     "아직",
+     "ajik"
+    ],
+    [
+     "나가",
+     "나가다",
+     "nagada"
+    ],
+    [
+     "대단하",
+     "대단하다",
+     "daedanhada"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "거기 어떤 사람이 있는데, 자꾸 눈에 밟혀.",
+   "rd": "geogi eotteon sarami inneunde, jakku nune balhyeo.",
+   "en": "There's this guy there, and I can't stop thinking about him.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "사람",
+     "사람",
+     "saram"
+    ],
+    [
+     "자꾸",
+     "자꾸",
+     "jakku"
+    ],
+    [
+     "눈",
+     "눈",
+     "nun"
+    ],
+    [
+     "밟혀",
+     "밟히다",
+     "balhida"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "오, 뭐야. 어떤 스타일인데?",
+   "rd": "o, mwoya. eotteon seutairinde?",
+   "en": "Ooh, what? What's he like?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "스타일",
+     "스타일",
+     "seutail"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "키 크고 말이 별로 없어. 근데 내가 뒤처지면 꼭 속도 맞춰서 같이 달려 줘.",
+   "rd": "ki keugo mari byeollo eopseo. geunde naega dwicheojimyeon kkok sokdo matchwoseo gachi dallyeo jwo.",
+   "en": "He's tall and quiet. But whenever I fall behind, he always slows down and runs with me.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "키",
+     "키",
+     "ki"
+    ],
+    [
+     "크",
+     "크다",
+     "keuda"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "별로",
+     "별로",
+     "byeollo"
+    ],
+    [
+     "뒤처지",
+     "뒤처지다",
+     "dwicheojida"
+    ],
+    [
+     "꼭",
+     "꼭",
+     "kkok"
+    ],
+    [
+     "속도",
+     "속도",
+     "sokdo"
+    ],
+    [
+     "맞춰",
+     "맞추다",
+     "matchuda"
+    ],
+    [
+     "같이",
+     "같이",
+     "gachi"
+    ],
+    [
+     "달려",
+     "달리다",
+     "dallida"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그건 그냥 착한 거 아니야? 다른 사람한테도 그러는지 잘 봐.",
+   "rd": "geugeon geunyang chakan geo aniya? dareun saramhantedo geureoneunji jal bwa.",
+   "en": "Isn't he just being nice? See if he does that for other people too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "착한",
+     "착하다",
+     "chakada"
+    ],
+    [
+     "사람",
+     "사람",
+     "saram"
+    ],
+    [
+     "그러",
+     "그러다",
+     "geureoda"
+    ],
+    [
+     "봐",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "내가 쭉 지켜봤는데, 나한테만 그래.",
+   "rd": "naega jjuk jikyeobwanneunde, nahanteman geurae.",
+   "en": "I've been watching the whole time, and it's only me.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "쭉",
+     "쭉",
+     "jjuk"
+    ],
+    [
+     "지켜봤",
+     "지켜보다",
+     "jikyeoboda"
+    ],
+    [
+     "그래",
+     "그러다",
+     "geureoda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "너 완전 형사처럼 수사했구나. 증거는 확실해?",
+   "rd": "neo wanjeon hyeongsacheoreom susahaetguna. jeunggeoneun hwaksilhae?",
+   "en": "So you've been investigating like a detective. Is the evidence solid?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "완전",
+     "완전",
+     "wanjeon"
+    ],
+    [
+     "형사",
+     "형사",
+     "hyeongsa"
+    ],
+    [
+     "수사",
+     "수사",
+     "susa"
+    ],
+    [
+     "증거",
+     "증거",
+     "jeunggeo"
+    ],
+    [
+     "확실",
+     "확실",
+     "hwaksil"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "결정적인 증거도 있어. 어제 내 물병에 쪽지가 붙어 있었거든.",
+   "rd": "gyeoljeongjeogin jeunggeodo isseo. eoje nae mulbyeonge jjokjiga buteo isseotgeodeun.",
+   "en": "I've got hard evidence too. Yesterday there was a note stuck to my water bottle.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "결정",
+     "결정",
+     "gyeoljeong"
+    ],
+    [
+     "증거",
+     "증거",
+     "jeunggeo"
+    ],
+    [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "물병",
+     "물병",
+     "mulbyeong"
+    ],
+    [
+     "쪽지",
+     "쪽지",
+     "jjokji"
+    ],
+    [
+     "붙",
+     "붙다",
+     "butda"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "헐, 뭐라고 쓰여 있었는데?",
+   "rd": "heol, mworago sseuyeo isseonneunde?",
+   "en": "Whoa, what did it say?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "쓰여",
+     "쓰이다",
+     "sseuida"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "\"같이 아침 먹을래요?\" 근데 이름이 없어.",
+   "rd": "\"gachi achim meogeullaeyo?\" geunde ireumi eopseo.",
+   "en": "\"Want to get breakfast together?\" But there's no name.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "같이",
+     "같이",
+     "gachi"
+    ],
+    [
+     "아침",
+     "아침",
+     "achim"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ],
+    [
+     "이름",
+     "이름",
+     "ireum"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "범인 찾기 시작이네. 내일 그 쪽지 들고 가서 직접 물어봐!",
+   "rd": "beomin chatgi sijagine. naeil geu jjokji deulgo gaseo jikjeop mureobwa!",
+   "en": "The hunt for the culprit begins. Take that note tomorrow and ask him yourself!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "범인",
+     "범인",
+     "beomin"
+    ],
+    [
+     "찾",
+     "찾다",
+     "chatda"
+    ],
+    [
+     "시작",
+     "시작",
+     "sijak"
+    ],
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ],
+    [
+     "쪽지",
+     "쪽지",
+     "jjokji"
+    ],
+    [
+     "들",
+     "들다",
+     "deulda"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ],
+    [
+     "직접",
+     "직접",
+     "jikjeop"
+    ],
+    [
+     "물어봐",
+     "물어보다",
+     "mureoboda"
+    ]
+   ]
+  }
+ ]
+}

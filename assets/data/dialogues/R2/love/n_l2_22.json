@@ -1,0 +1,452 @@
+{
+ "id": "n_l2_22",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "운전 연수",
+ "emoji": "💘",
+ "scene": "남자 친구가 여자 친구에게 운전을 가르치는 차 안의 대화",
+ "speakers": {
+  "A": "성민",
+  "B": "다은"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "깜짝 놀라다",
+  "자신 없다",
+  "여기까지만 할래"
+ ],
+ "goal": "Teaching your girlfriend to drive",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "자, 천천히 출발해 봐. 브레이크 밟고 있지?",
+   "rd": "ja, cheoncheonhi chulbalhae bwa. beureikeu balgo itji?",
+   "en": "Okay, pull out slowly. Your foot's on the brake, right?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "천천히",
+     "천천히",
+     "cheoncheonhi"
+    ],
+    [
+     "출발",
+     "출발",
+     "chulbal"
+    ],
+    [
+     "브레이크",
+     "브레이크",
+     "beureikeu"
+    ],
+    [
+     "밟",
+     "밟다",
+     "balda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "응. 근데 왜 이렇게 떨리지? 손에 땀 나.",
+   "rd": "eung. geunde wae ireoke tteolliji? sone ttam na.",
+   "en": "Yeah. But why am I so nervous? My hands are sweating.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "떨리",
+     "떨리다",
+     "tteollida"
+    ],
+    [
+     "손",
+     "손",
+     "son"
+    ],
+    [
+     "땀",
+     "땀",
+     "ttam"
+    ],
+    [
+     "나",
+     "나다",
+     "nada"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "괜찮아. 연인끼리 운전 가르치면 싸운다던데, 우리는 안 싸울 거야.",
+   "rd": "gwaenchana. yeoninkkiri unjeon gareuchimyeon ssaundadeonde, urineun an ssaul geoya.",
+   "en": "It's fine. They say couples fight when one teaches the other to drive, but we won't.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "연인",
+     "연인",
+     "yeonin"
+    ],
+    [
+     "운전",
+     "운전",
+     "unjeon"
+    ],
+    [
+     "가르치",
+     "가르치다",
+     "gareuchida"
+    ],
+    [
+     "싸운",
+     "싸우다",
+     "ssauda"
+    ],
+    [
+     "싸울",
+     "싸우다",
+     "ssauda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그 말 들으니까 더 불안해.",
+   "rd": "geu mal deureunikka deo buranhae.",
+   "en": "Hearing that makes me more anxious.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "불안",
+     "불안",
+     "buran"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "오른쪽 봐. 아니, 너무 붙었어! 조금만 왼쪽으로.",
+   "rd": "oreunjjok bwa. ani, neomu buteosseo! jogeumman oenjjogeuro.",
+   "en": "Look right. No, you're too close! A little to the left.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오른쪽",
+     "오른쪽",
+     "oreunjjok"
+    ],
+    [
+     "봐",
+     "보다",
+     "boda"
+    ],
+    [
+     "아니",
+     "아니",
+     "ani"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "붙",
+     "붙다",
+     "butda"
+    ],
+    [
+     "조금",
+     "조금",
+     "jogeum"
+    ],
+    [
+     "왼쪽",
+     "왼쪽",
+     "oenjjok"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "소리 지르지 마! 깜짝 놀랐잖아.",
+   "rd": "sori jireuji ma! kkamjjak nollatjana.",
+   "en": "Don't yell! You scared me.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "소리",
+     "소리",
+     "sori"
+    ],
+    [
+     "지르",
+     "지르다",
+     "jireuda"
+    ],
+    [
+     "깜짝",
+     "깜짝",
+     "kkamjjak"
+    ],
+    [
+     "놀랐",
+     "놀라다",
+     "nollada"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "미안, 미안. 잘하고 있어. 진짜 대단해.",
+   "rd": "mian, mian. jalhago isseo. jinjja daedanhae.",
+   "en": "Sorry, sorry. You're doing great. Really impressive.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "미안",
+     "미안",
+     "mian"
+    ],
+    [
+     "미안",
+     "미안",
+     "mian"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "대단해",
+     "대단하다",
+     "daedanhada"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "거짓말. 방금 네 표정 다 봤거든.",
+   "rd": "geojinmal. banggeum ne pyojeong da bwatgeodeun.",
+   "en": "Liar. I saw your face just now.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "거짓말",
+     "거짓말",
+     "geojinmal"
+    ],
+    [
+     "방금",
+     "방금",
+     "banggeum"
+    ],
+    [
+     "표정",
+     "표정",
+     "pyojeong"
+    ],
+    [
+     "봤",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "내 표정은 원래 이래. 자, 이제 멈추고 주차해 보자.",
+   "rd": "nae pyojeongeun wollae irae. ja, ije meomchugo juchahae boja.",
+   "en": "My face always looks like that. Okay, now let's stop and try parking.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "표정",
+     "표정",
+     "pyojeong"
+    ],
+    [
+     "원래",
+     "원래",
+     "wollae"
+    ],
+    [
+     "이제",
+     "이제",
+     "ije"
+    ],
+    [
+     "멈추",
+     "멈추다",
+     "meomchuda"
+    ],
+    [
+     "주차",
+     "주차",
+     "jucha"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "주차는 아예 자신 없어. 오늘은 여기까지만 할래.",
+   "rd": "juchaneun aye jasin eopseo. oneureun yeogikkajiman hallae.",
+   "en": "I've got zero confidence in parking. I'm done for today.",
+   "note": "여기까지만 할래 = I'll stop here",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "주차",
+     "주차",
+     "jucha"
+    ],
+    [
+     "아예",
+     "아예",
+     "aye"
+    ],
+    [
+     "자신",
+     "자신",
+     "jasin"
+    ],
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그래. 이 정도면 싸움 없이 끝난 거지?",
+   "rd": "geurae. i jeongdomyeon ssaum eopsi kkeunnan geoji?",
+   "en": "Okay. That counts as getting through it without a fight, right?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그래",
+     "그래",
+     "geurae"
+    ],
+    [
+     "정도",
+     "정도",
+     "jeongdo"
+    ],
+    [
+     "싸움",
+     "싸움",
+     "ssaum"
+    ],
+    [
+     "없이",
+     "없이",
+     "eopsi"
+    ],
+    [
+     "끝난",
+     "끝나다",
+     "kkeunnada"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "응. 대신 집에 갈 때는 네가 운전해.",
+   "rd": "eung. daesin jibe gal ttaeneun nega unjeonhae.",
+   "en": "Yeah. But you're driving us home.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "대신",
+     "대신",
+     "daesin"
+    ],
+    [
+     "집",
+     "집",
+     "jip"
+    ],
+    [
+     "갈",
+     "가다",
+     "gada"
+    ],
+    [
+     "때",
+     "때",
+     "ttae"
+    ],
+    [
+     "운전",
+     "운전",
+     "unjeon"
+    ]
+   ]
+  }
+ ]
+}

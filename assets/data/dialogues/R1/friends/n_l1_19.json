@@ -1,0 +1,234 @@
+{
+ "id": "n_l1_19",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "소개해 줄게",
+ "emoji": "🤝",
+ "scene": "친구가 다른 친구를 소개해 주겠다는 채팅",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "소개해 줄까?",
+  "마음에 들다",
+  "날을 잡다"
+ ],
+ "goal": "Setting up a blind date",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "너 요즘 만나는 사람 없지?",
+   "rd": "neo yojeum mannaneun saram eopji?",
+   "en": "You're not seeing anyone these days, right?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "요즘",
+     "요즘",
+     "yojeum"
+    ],
+    [
+     "만나",
+     "만나다",
+     "mannada"
+    ],
+    [
+     "사람",
+     "사람",
+     "saram"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "없지. 왜?",
+   "rd": "eopji. wae?",
+   "en": "Nope. Why?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "왜",
+     "왜",
+     "wae"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "우리 회사 동료 중에 괜찮은 애 있어. 소개해 줄까?",
+   "rd": "uri hoesa dongnyo junge gwaenchaneun ae isseo. sogaehae julkka?",
+   "en": "There's a nice person at my work. Want me to introduce you?",
+   "note": "소개해 줄까? = want me to introduce you?",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "회사",
+     "회사",
+     "hoesa"
+    ],
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "애",
+     "애",
+     "ae"
+    ],
+    [
+     "소개",
+     "소개",
+     "sogae"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "어떤 사람인데?",
+   "rd": "eotteon saraminde?",
+   "en": "What kind of person?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "사람",
+     "사람",
+     "saram"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "걔가 말도 재밌고 얼굴도 귀여워. 사진 보낼게.",
+   "rd": "gyaega maldo jaemitgo eolguldo gwiyeowo. sajin bonaelge.",
+   "en": "She's funny and cute. I'll send a photo.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "재밌",
+     "재밌다",
+     "jaemitda"
+    ],
+    [
+     "얼굴",
+     "얼굴",
+     "eolgul"
+    ],
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "보낼",
+     "보내다",
+     "bonaeda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "오, 마음에 든다. 근데 걔도 나 좋다고 할까?",
+   "rd": "o, maeume deunda. geunde gyaedo na jotago halkka?",
+   "en": "Ooh, I like her. But will she like me too?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "마음",
+     "마음",
+     "maeum"
+    ],
+    [
+     "든",
+     "들다",
+     "deulda"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "일단 만나 봐. 내가 날 잡을게.",
+   "rd": "ildan manna bwa. naega nal jabeulge.",
+   "en": "Just meet her first. I'll set a date.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "일단",
+     "일단",
+     "ildan"
+    ],
+    [
+     "만나",
+     "만나다",
+     "mannada"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "좋아. 고마워, 진짜!",
+   "rd": "joa. gomawo, jinjja!",
+   "en": "Okay. Thanks, really!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ]
+   ]
+  }
+ ]
+}

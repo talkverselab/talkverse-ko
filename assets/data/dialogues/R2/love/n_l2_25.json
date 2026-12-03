@@ -1,0 +1,437 @@
+{
+ "id": "n_l2_25",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "일 주년 사진",
+ "emoji": "💘",
+ "scene": "사귄 지 일 년 된 커플이 사진관에서 기념 촬영을 하는 대화",
+ "speakers": {
+  "A": "소연",
+  "B": "재원"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "어울리다",
+  "웬일이야",
+  "생각보다"
+ ],
+ "goal": "First-anniversary photo shoot",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "오빠, 표정이 왜 그래? 촬영 왔으면 웃어야지.",
+   "rd": "oppa, pyojeongi wae geurae? chwaryeong wasseumyeon useoyaji.",
+   "en": "Babe, what's with that face? We came for a photo shoot, you've got to smile.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "표정",
+     "표정",
+     "pyojeong"
+    ],
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "촬영",
+     "촬영",
+     "chwaryeong"
+    ],
+    [
+     "왔",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "나 원래 사진 찍는 거 싫어하잖아. 얼굴이 굳어.",
+   "rd": "na wollae sajin jjingneun geo sileohajana. eolguri gudeo.",
+   "en": "You know I hate getting my picture taken. My face goes stiff.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "원래",
+     "원래",
+     "wollae"
+    ],
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "찍",
+     "찍다",
+     "jjikda"
+    ],
+    [
+     "싫어하",
+     "싫어하다",
+     "sileohada"
+    ],
+    [
+     "얼굴",
+     "얼굴",
+     "eolgul"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "작가님이 자연스럽게 하래. 그냥 나만 보고 있어.",
+   "rd": "jakganimi jayeonseureopge harae. geunyang naman bogo isseo.",
+   "en": "The photographer says to be natural. Just keep looking at me.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "작가",
+     "작가",
+     "jakga"
+    ],
+    [
+     "자연",
+     "자연",
+     "jayeon"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "너만 보면 웃음이 나와서 더 이상해지는데.",
+   "rd": "neoman bomyeon useumi nawaseo deo isanghaejineunde.",
+   "en": "If I look at you I start laughing and it gets even weirder.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "보",
+     "보다",
+     "boda"
+    ],
+    [
+     "웃음",
+     "웃음",
+     "useum"
+    ],
+    [
+     "나와",
+     "나오다",
+     "naoda"
+    ],
+    [
+     "이상",
+     "이상",
+     "isang"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그게 좋은 거야. 자, 내 손 잡고.",
+   "rd": "geuge joeun geoya. ja, nae son japgo.",
+   "en": "That's a good thing. Now, take my hand.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "손",
+     "손",
+     "son"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "근데 이 옷 진짜 나한테 어울려? 너무 어려 보이는 거 아니야?",
+   "rd": "geunde i ot jinjja nahante eoullyeo? neomu eoryeo boineun geo aniya?",
+   "en": "But does this outfit really suit me? Doesn't it look too young?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "옷",
+     "옷",
+     "ot"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "어울려",
+     "어울리다",
+     "eoullida"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "어려",
+     "어리다",
+     "eorida"
+    ],
+    [
+     "보이",
+     "보이다",
+     "boida"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "오빠 아직 젊거든요. 완전 멋있어.",
+   "rd": "oppa ajik jeomgeodeunyo. wanjeon meosisseo.",
+   "en": "Excuse me, you are still young. You look so cool.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아직",
+     "아직",
+     "ajik"
+    ],
+    [
+     "젊",
+     "젊다",
+     "jeomda"
+    ],
+    [
+     "완전",
+     "완전",
+     "wanjeon"
+    ],
+    [
+     "멋있",
+     "멋있다",
+     "meositda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그 말 들으니까 좀 자신감 생긴다.",
+   "rd": "geu mal deureunikka jom jasingam saengginda.",
+   "en": "Hearing that gives me a little confidence.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "자신감",
+     "자신감",
+     "jasingam"
+    ],
+    [
+     "생긴",
+     "생기다",
+     "saenggida"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "봐, 방금 그 표정 좋았어. 작가님도 엄지 올렸어.",
+   "rd": "bwa, banggeum geu pyojeong joasseo. jakganimdo eomji ollyeosseo.",
+   "en": "See, that look just now was great. The photographer gave a thumbs-up too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "봐",
+     "보다",
+     "boda"
+    ],
+    [
+     "방금",
+     "방금",
+     "banggeum"
+    ],
+    [
+     "표정",
+     "표정",
+     "pyojeong"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "작가",
+     "작가",
+     "jakga"
+    ],
+    [
+     "엄지",
+     "엄지",
+     "eomji"
+    ],
+    [
+     "올렸",
+     "올리다",
+     "ollida"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "진짜? 그럼 한 장만 더 찍자. 이번엔 내가 포즈 정할게.",
+   "rd": "jinjja? geureom han jangman deo jjikja. ibeonen naega pojeu jeonghalge.",
+   "en": "Really? Then let's take one more. This time I'll pick the pose.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "찍",
+     "찍다",
+     "jjikda"
+    ],
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "포즈",
+     "포즈",
+     "pojeu"
+    ],
+    [
+     "정할",
+     "정하다",
+     "jeonghada"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "웬일이야? 아까는 그렇게 싫다더니.",
+   "rd": "weniriya? akkaneun geureoke siltadeoni.",
+   "en": "What's gotten into you? You hated it so much a minute ago.",
+   "note": "웬일이야 = what's gotten into you?",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "웬일",
+     "웬일",
+     "wenil"
+    ],
+    [
+     "아까",
+     "아까",
+     "akka"
+    ],
+    [
+     "그렇게",
+     "그렇게",
+     "geureoke"
+    ],
+    [
+     "싫",
+     "싫다",
+     "silta"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "너랑 찍으니까 생각보다 재밌네. 내년에 또 오자.",
+   "rd": "neorang jjigeunikka saenggakboda jaeminne. naenyeone tto oja.",
+   "en": "Taking pictures with you is more fun than I thought. Let's come back next year.",
+   "note": "생각보다 = more than I thought",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "찍",
+     "찍다",
+     "jjikda"
+    ],
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ],
+    [
+     "재밌",
+     "재밌다",
+     "jaemitda"
+    ],
+    [
+     "내년",
+     "내년",
+     "naenyeon"
+    ],
+    [
+     "오",
+     "오다",
+     "oda"
+    ]
+   ]
+  }
+ ]
+}

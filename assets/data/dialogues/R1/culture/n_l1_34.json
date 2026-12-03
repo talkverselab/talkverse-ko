@@ -1,0 +1,279 @@
+{
+ "id": "n_l1_34",
+ "region": "R1",
+ "island": "culture",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "돌아가신 할아버지",
+ "emoji": "🎬",
+ "scene": "할아버지 기일을 앞두고 형제가 나누는 채팅",
+ "speakers": {
+  "A": "형",
+  "B": "동생"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "돌아가시다",
+  "시간 진짜 빠르다",
+  "처럼"
+ ],
+ "goal": "Remembering Grandpa",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "다음 주 토요일이 할아버지 돌아가신 날이야.",
+   "rd": "daeum ju toyoiri harabeoji doragasin nariya.",
+   "en": "Next Saturday is the day Grandpa passed away.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "주",
+     "주",
+     "ju"
+    ],
+    [
+     "토요일",
+     "토요일",
+     "toyoil"
+    ],
+    [
+     "돌아가",
+     "돌아가다",
+     "doragada"
+    ],
+    [
+     "날",
+     "날",
+     "nal"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "벌써 삼 년이네. 시간 진짜 빠르다.",
+   "rd": "beolsseo sam nyeonine. sigan jinjja ppareuda.",
+   "en": "It's already been three years. Time flies.",
+   "note": "시간 진짜 빠르다 = time flies",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "벌써",
+     "벌써",
+     "beolsseo"
+    ],
+    [
+     "시간",
+     "시간",
+     "sigan"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "빠르",
+     "빠르다",
+     "ppareuda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그날 아침에 같이 산소에 가자.",
+   "rd": "geunal achime gachi sansoe gaja.",
+   "en": "Let's go to his grave together that morning.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그날",
+     "그날",
+     "geunal"
+    ],
+    [
+     "아침",
+     "아침",
+     "achim"
+    ],
+    [
+     "같이",
+     "같이",
+     "gachi"
+    ],
+    [
+     "산소",
+     "산소",
+     "sanso"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "좋아. 할아버지가 좋아하시던 술도 사 가자.",
+   "rd": "joa. harabeojiga joahasideon suldo sa gaja.",
+   "en": "Okay. Let's bring the liquor Grandpa liked, too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "좋아하",
+     "좋아하다",
+     "joahada"
+    ],
+    [
+     "술",
+     "술",
+     "sul"
+    ],
+    [
+     "사",
+     "사다",
+     "sada"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그래. 할아버지처럼 따뜻한 사람은 없었지.",
+   "rd": "geurae. harabeojicheoreom ttatteuthan sarameun eopseotji.",
+   "en": "Yeah. There was never anyone as warm as Grandpa.",
+   "note": "처럼 = like, as",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그래",
+     "그래",
+     "geurae"
+    ],
+    [
+     "따뜻",
+     "따뜻",
+     "ttatteut"
+    ],
+    [
+     "사람",
+     "사람",
+     "saram"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "나 어릴 때 늘 업어 주셨던 거 기억나.",
+   "rd": "na eoril ttae neul eobeo jusyeotdeon geo gieongna.",
+   "en": "I remember he always carried me on his back when I was little.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어릴",
+     "어리다",
+     "eorida"
+    ],
+    [
+     "때",
+     "때",
+     "ttae"
+    ],
+    [
+     "늘",
+     "늘",
+     "neul"
+    ],
+    [
+     "기억나",
+     "기억나다",
+     "gieongnada"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "나도. 지금도 가끔 생각나.",
+   "rd": "nado. jigeumdo gakkeum saenggangna.",
+   "en": "Me too. I still think about it sometimes.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "가끔",
+     "가끔",
+     "gakkeum"
+    ],
+    [
+     "생각나",
+     "생각나다",
+     "saenggangnada"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "토요일에 보자, 형.",
+   "rd": "toyoire boja, hyeong.",
+   "en": "See you Saturday.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "토요일",
+     "토요일",
+     "toyoil"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ]
+   ]
+  }
+ ]
+}

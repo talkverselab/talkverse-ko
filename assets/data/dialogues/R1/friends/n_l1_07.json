@@ -1,0 +1,244 @@
+{
+ "id": "n_l1_07",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "언니 결혼",
+ "emoji": "🤝",
+ "scene": "친구에게 언니의 결혼 소식을 전하는 채팅",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "믿을 수가 없다",
+  "얼마나 좋을까",
+  "전해 줘"
+ ],
+ "goal": "Big news: sister's wedding",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "야, 우리 언니 결혼한대!",
+   "rd": "ya, uri eonni gyeolhonhandae!",
+   "en": "Hey, my sister's getting married!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "결혼",
+     "결혼",
+     "gyeolhon"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "정말? 언제 하는데?",
+   "rd": "jeongmal? eonje haneunde?",
+   "en": "Really? When?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "정말",
+     "정말",
+     "jeongmal"
+    ],
+    [
+     "언제",
+     "언제",
+     "eonje"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "내년 봄에 한대. 나도 어제 알았어.",
+   "rd": "naenyeon bome handae. nado eoje arasseo.",
+   "en": "Next spring. I only heard yesterday.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "내년",
+     "내년",
+     "naenyeon"
+    ],
+    [
+     "봄",
+     "봄",
+     "bom"
+    ],
+    [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "와, 믿을 수가 없다. 남자 친구 있는 거 몰랐어.",
+   "rd": "wa, mideul suga eopda. namja chingu inneun geo mollasseo.",
+   "en": "Wow, I can't believe it. I didn't even know she had a boyfriend.",
+   "note": "믿을 수가 없다 = I can't believe it",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "남자",
+     "남자",
+     "namja"
+    ],
+    [
+     "몰",
+     "모르다",
+     "moreuda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "나도 그래! 일 년 동안 만났대.",
+   "rd": "nado geurae! il nyeon dongan mannatdae.",
+   "en": "Me neither! They've been dating a year.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "동안",
+     "동안",
+     "dongan"
+    ],
+    [
+     "만났",
+     "만나다",
+     "mannada"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "언니 얼마나 좋을까. 축하한다고 꼭 전해 줘.",
+   "rd": "eonni eolmana joeulkka. chukahandago kkok jeonhae jwo.",
+   "en": "She must be so happy. Tell her congrats from me.",
+   "note": "얼마나 좋을까 = how happy she must be · 전해 줘 = pass it on",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "얼마나",
+     "얼마나",
+     "eolmana"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "축하",
+     "축하",
+     "chuka"
+    ],
+    [
+     "꼭",
+     "꼭",
+     "kkok"
+    ],
+    [
+     "전해",
+     "전하다",
+     "jeonhada"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "응, 결혼식 때 너도 꼭 와야 해.",
+   "rd": "eung, gyeolhonsik ttae neodo kkok waya hae.",
+   "en": "Sure. You have to come to the wedding too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "결혼식",
+     "결혼식",
+     "gyeolhonsik"
+    ],
+    [
+     "때",
+     "때",
+     "ttae"
+    ],
+    [
+     "꼭",
+     "꼭",
+     "kkok"
+    ],
+    [
+     "와",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "당연하지. 옷 뭐 입고 갈까?",
+   "rd": "dangyeonhaji. ot mwo ipgo galkka?",
+   "en": "Of course. What should I wear?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "당연",
+     "당연",
+     "dangyeon"
+    ],
+    [
+     "옷",
+     "옷",
+     "ot"
+    ],
+    [
+     "갈",
+     "가다",
+     "gada"
+    ]
+   ]
+  }
+ ]
+}

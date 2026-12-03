@@ -1,0 +1,476 @@
+{
+ "id": "n_l3_24",
+ "region": "R3",
+ "island": "work",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "알바 첫날",
+ "emoji": "💼",
+ "scene": "김밥집 아르바이트 첫날 사장님에게 배우는 대화",
+ "speakers": {
+  "A": "사장님",
+  "B": "알바생"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "욕심내다",
+  "처음치고",
+  "어쩐지"
+ ],
+ "goal": "First day at a part-time job",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "오늘이 첫날이죠? 긴장하지 말고 천천히 해요.",
+   "rd": "oneuri cheonnarijyo? ginjanghaji malgo cheoncheonhi haeyo.",
+   "en": "Today's your first day, right? Don't be nervous, take it slow.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "날",
+     "날",
+     "nal"
+    ],
+    [
+     "긴장",
+     "긴장",
+     "ginjang"
+    ],
+    [
+     "천천히",
+     "천천히",
+     "cheoncheonhi"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 사장님. 열심히 하겠습니다. 뭐부터 하면 될까요?",
+   "rd": "ne, sajangnim. yeolsimhi hagetseumnida. mwobuteo hamyeon doelkkayo?",
+   "en": "Yes, boss. I'll work hard. What should I start with?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "사장",
+     "사장",
+     "sajang"
+    ],
+    [
+     "열심히",
+     "열심히",
+     "yeolsimhi"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "일단 김밥 싸는 것부터 배워 봐요. 밥을 김 위에 얇게 까는 게 중요해요.",
+   "rd": "ildan gimbap ssaneun geotbuteo baewo bwayo. babeul gim wie yalge kkaneun ge jungyohaeyo.",
+   "en": "First, learn to roll gimbap. Spreading the rice thin on the seaweed is key.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "일단",
+     "일단",
+     "ildan"
+    ],
+    [
+     "김밥",
+     "김밥",
+     "gimbap"
+    ],
+    [
+     "싸",
+     "싸다",
+     "ssada"
+    ],
+    [
+     "배워",
+     "배우다",
+     "baeuda"
+    ],
+    [
+     "밥",
+     "밥",
+     "bap"
+    ],
+    [
+     "김",
+     "김",
+     "gim"
+    ],
+    [
+     "위",
+     "위",
+     "wi"
+    ],
+    [
+     "얇",
+     "얇다",
+     "yalda"
+    ],
+    [
+     "까",
+     "까다",
+     "kkada"
+    ],
+    [
+     "중요",
+     "중요",
+     "jungyo"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "이렇게요? 생각보다 어렵네요.",
+   "rd": "ireokeyo? saenggakboda eoryeomneyo.",
+   "en": "Like this? It's harder than I thought.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "밥이 너무 많아요. 욕심내면 다 터져요.",
+   "rd": "babi neomu manayo. yoksimnaemyeon da teojyeoyo.",
+   "en": "Too much rice. If you get greedy, it all bursts.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "밥",
+     "밥",
+     "bap"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "많",
+     "많다",
+     "manta"
+    ],
+    [
+     "욕심내",
+     "욕심내다",
+     "yoksimnaeda"
+    ],
+    [
+     "터져",
+     "터지다",
+     "teojida"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아, 네. 재료는 어디에다 놓으면 돼요?",
+   "rd": "a, ne. jaeryoneun eodieda noeumyeon dwaeyo?",
+   "en": "Oh, okay. Where do I put the fillings?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "재료",
+     "재료",
+     "jaeryo"
+    ],
+    [
+     "놓",
+     "놓다",
+     "nota"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "가운데에 한 줄로요. 그리고 힘을 줘서 꽉 말면 돼요.",
+   "rd": "gaundee han julloyo. geurigo himeul jwoseo kkwak malmyeon dwaeyo.",
+   "en": "In a line in the middle. Then roll it up tight.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "가운데",
+     "가운데",
+     "gaunde"
+    ],
+    [
+     "줄",
+     "줄",
+     "jul"
+    ],
+    [
+     "힘",
+     "힘",
+     "him"
+    ],
+    [
+     "줘",
+     "주다",
+     "juda"
+    ],
+    [
+     "꽉",
+     "꽉",
+     "kkwak"
+    ],
+    [
+     "말",
+     "말다",
+     "malda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "됐다! 사장님, 이거 완벽하지 않아요?",
+   "rd": "dwaetda! sajangnim, igeo wanbyeokaji anayo?",
+   "en": "Done! Boss, isn't this perfect?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "사장",
+     "사장",
+     "sajang"
+    ],
+    [
+     "완벽",
+     "완벽",
+     "wanbyeok"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "오, 처음치고 실력이 좋네요. 근데 단무지를 안 넣었네요.",
+   "rd": "o, cheoeumchigo sillyeogi jonneyo. geunde danmujireul an neoeonneyo.",
+   "en": "Oh, pretty skilled for a first try. But you left out the pickled radish.",
+   "note": "처음치고 = for a first time",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "처음",
+     "처음",
+     "cheoeum"
+    ],
+    [
+     "치",
+     "치다",
+     "chida"
+    ],
+    [
+     "실력",
+     "실력",
+     "sillyeok"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "단무지",
+     "단무지",
+     "danmuji"
+    ],
+    [
+     "넣",
+     "넣다",
+     "neota"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "어? 어쩐지 노란색이 하나도 안 보이더라고요.",
+   "rd": "eo? eojjeonji noransaegi hanado an boideoragoyo.",
+   "en": "Huh? No wonder I couldn't see any yellow.",
+   "note": "어쩐지 = no wonder",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어쩐지",
+     "어쩐지",
+     "eojjeonji"
+    ],
+    [
+     "노란색",
+     "노란색",
+     "noransaek"
+    ],
+    [
+     "보이",
+     "보이다",
+     "boida"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "하하, 괜찮아요. 그건 학생이 먹어요.",
+   "rd": "haha, gwaenchanayo. geugeon haksaengi meogeoyo.",
+   "en": "Haha, it's fine. You can eat that one.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "진짜요? 그럼 일부러 하나 더 틀려도 돼요?",
+   "rd": "jinjjayo? geureom ilbureo hana deo teullyeodo dwaeyo?",
+   "en": "Really? Then can I mess up one more on purpose?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "일부러",
+     "일부러",
+     "ilbureo"
+    ],
+    [
+     "틀려",
+     "틀리다",
+     "teullida"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "어허, 그건 안 되지. 이제 손님 오실 시간이에요.",
+   "rd": "eoheo, geugeon an doeji. ije sonnim osil siganieyo.",
+   "en": "Hey now, no way. Customers are about to come in.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어허",
+     "어허",
+     "eoheo"
+    ],
+    [
+     "이제",
+     "이제",
+     "ije"
+    ],
+    [
+     "손",
+     "손",
+     "son"
+    ],
+    [
+     "오",
+     "오다",
+     "oda"
+    ],
+    [
+     "시간",
+     "시간",
+     "sigan"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "네, 이번엔 확실히 넣을게요!",
+   "rd": "ne, ibeonen hwaksilhi neoeulgeyo!",
+   "en": "Okay, I'll definitely put it in this time!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "확실히",
+     "확실히",
+     "hwaksilhi"
+    ],
+    [
+     "넣",
+     "넣다",
+     "neota"
+    ]
+   ]
+  }
+ ]
+}

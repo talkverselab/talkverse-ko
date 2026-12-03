@@ -1,0 +1,432 @@
+{
+ "id": "n_l2_06",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "동아리 선배",
+ "emoji": "💘",
+ "scene": "같은 동아리 선배를 짝사랑하는 친구의 채팅",
+ "speakers": {
+  "A": "채원",
+  "B": "지우"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "눈에 밟히다",
+  "모양이다",
+  "티 내다"
+ ],
+ "goal": "Confiding a secret crush",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "나 큰일 났어. 동아리 선배가 자꾸 눈에 밟혀.",
+   "rd": "na keunil nasseo. dongari seonbaega jakku nune balhyeo.",
+   "en": "I'm in trouble. I can't stop thinking about this senior from my club.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "큰일",
+     "큰일",
+     "keunil"
+    ],
+    [
+     "났",
+     "나다",
+     "nada"
+    ],
+    [
+     "동아리",
+     "동아리",
+     "dongari"
+    ],
+    [
+     "자꾸",
+     "자꾸",
+     "jakku"
+    ],
+    [
+     "눈",
+     "눈",
+     "nun"
+    ],
+    [
+     "밟혀",
+     "밟히다",
+     "balhida"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "혹시 그 기타 치는 선배? 걔 인기 엄청 많잖아.",
+   "rd": "hoksi geu gita chineun seonbae? gyae ingi eomcheong manchana.",
+   "en": "The one who plays guitar, by any chance? He's super popular.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "혹시",
+     "혹시",
+     "hoksi"
+    ],
+    [
+     "그",
+     "그",
+     "geu"
+    ],
+    [
+     "기타",
+     "기타",
+     "gita"
+    ],
+    [
+     "치",
+     "치다",
+     "chida"
+    ],
+    [
+     "인기",
+     "인기",
+     "ingi"
+    ],
+    [
+     "엄청",
+     "엄청",
+     "eomcheong"
+    ],
+    [
+     "많",
+     "많다",
+     "manta"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "응... 오늘 나한테 물 건네주는데 손이 닿았어.",
+   "rd": "eung... oneul nahante mul geonnejuneunde soni daasseo.",
+   "en": "Yeah... he handed me some water today and our hands touched.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "물",
+     "물",
+     "mul"
+    ],
+    [
+     "건네",
+     "건네다",
+     "geonneda"
+    ],
+    [
+     "손",
+     "손",
+     "son"
+    ],
+    [
+     "닿",
+     "닿다",
+     "data"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그래서 그 순간 심장 멈췄구나.",
+   "rd": "geuraeseo geu sungan simjang meomchwotguna.",
+   "en": "So your heart stopped at that moment.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "순간",
+     "순간",
+     "sungan"
+    ],
+    [
+     "심장",
+     "심장",
+     "simjang"
+    ],
+    [
+     "멈췄",
+     "멈추다",
+     "meomchuda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "멈추기만 했으면 다행이게? 물을 바닥에 다 쏟았어.",
+   "rd": "meomchugiman haesseumyeon dahaengige? mureul badage da ssodasseo.",
+   "en": "If only it had just stopped. I spilled all the water on the floor.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "멈추",
+     "멈추다",
+     "meomchuda"
+    ],
+    [
+     "다행",
+     "다행",
+     "dahaeng"
+    ],
+    [
+     "물",
+     "물",
+     "mul"
+    ],
+    [
+     "바닥",
+     "바닥",
+     "badak"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "하하, 바보. 선배 표정은 어땠는데?",
+   "rd": "haha, babo. seonbae pyojeongeun eottaenneunde?",
+   "en": "Haha, you dork. What was his face like?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "바보",
+     "바보",
+     "babo"
+    ],
+    [
+     "표정",
+     "표정",
+     "pyojeong"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "웃으면서 휴지 주더라. 근데 그게 더 부끄러웠어.",
+   "rd": "useumyeonseo hyuji judeora. geunde geuge deo bukkeureowosseo.",
+   "en": "He laughed and handed me tissues. That was even more embarrassing.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "휴지",
+     "휴지",
+     "hyuji"
+    ],
+    [
+     "주",
+     "주다",
+     "juda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "내가 보기엔 선배도 너한테 관심 있는 모양이야.",
+   "rd": "naega bogien seonbaedo neohante gwansim inneun moyangiya.",
+   "en": "If you ask me, he seems interested in you too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "보",
+     "보다",
+     "boda"
+    ],
+    [
+     "관심",
+     "관심",
+     "gwansim"
+    ],
+    [
+     "모양",
+     "모양",
+     "moyang"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "에이, 원래 누구한테나 친절한 사람이야. 괜히 기대하면 안 돼.",
+   "rd": "ei, wollae nuguhantena chinjeolhan saramiya. gwaenhi gidaehamyeon an dwae.",
+   "en": "Nah, he's just nice to everyone. I shouldn't get my hopes up.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "원래",
+     "원래",
+     "wollae"
+    ],
+    [
+     "친절",
+     "친절",
+     "chinjeol"
+    ],
+    [
+     "사람",
+     "사람",
+     "saram"
+    ],
+    [
+     "괜히",
+     "괜히",
+     "gwaenhi"
+    ],
+    [
+     "기대",
+     "기대",
+     "gidae"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "그럼 내가 알아볼게. 내 남자 친구가 그 선배랑 친하잖아.",
+   "rd": "geureom naega arabolge. nae namja chinguga geu seonbaerang chinhajana.",
+   "en": "Then I'll find out. My boyfriend's close with him, you know.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알아볼",
+     "알아보다",
+     "araboda"
+    ],
+    [
+     "남자",
+     "남자",
+     "namja"
+    ],
+    [
+     "친하",
+     "친하다",
+     "chinhada"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "절대 티 내지 마! 몰래, 아주 조용히.",
+   "rd": "jeoldae ti naeji ma! mollae, aju joyonghi.",
+   "en": "Don't let it show! Secretly, really quietly.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "절대",
+     "절대",
+     "jeoldae"
+    ],
+    [
+     "티",
+     "티",
+     "ti"
+    ],
+    [
+     "내",
+     "내다",
+     "naeda"
+    ],
+    [
+     "몰래",
+     "몰래",
+     "mollae"
+    ],
+    [
+     "아주",
+     "아주",
+     "aju"
+    ],
+    [
+     "조용히",
+     "조용히",
+     "joyonghi"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "걱정 마. 정보만 슬쩍 캐 올게.",
+   "rd": "geokjeong ma. jeongboman seuljjeok kae olge.",
+   "en": "Don't worry. I'll just quietly dig up some info.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "걱정",
+     "걱정",
+     "geokjeong"
+    ],
+    [
+     "정보",
+     "정보",
+     "jeongbo"
+    ],
+    [
+     "슬쩍",
+     "슬쩍",
+     "seuljjeok"
+    ],
+    [
+     "캐",
+     "캐다",
+     "kaeda"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "id": "n_l2_20",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "요즘 우리 이상해",
+ "emoji": "💘",
+ "scene": "연락이 줄어 불안해진 여자 친구와 남자 친구의 대화",
+ "speakers": {
+  "A": "하은",
+  "B": "도윤"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "정신이 없다",
+  "서운하다",
+  "오히려"
+ ],
+ "goal": "When things feel off between you",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "우리 요새 좀 이상하지 않아?",
+   "rd": "uri yosae jom isanghaji ana?",
+   "en": "Don't you think we've been kind of off lately?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "요새",
+     "요새",
+     "yosae"
+    ],
+    [
+     "이상",
+     "이상",
+     "isang"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "이상하다니, 뭐가?",
+   "rd": "isanghadani, mwoga?",
+   "en": "Off? What do you mean?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이상",
+     "이상",
+     "isang"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "연락도 줄고, 만나도 너 계속 휴대폰만 보잖아.",
+   "rd": "yeollakdo julgo, mannado neo gyesok hyudaeponman bojana.",
+   "en": "We talk less, and even when we meet you just stare at your phone.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "연락",
+     "연락",
+     "yeollak"
+    ],
+    [
+     "줄",
+     "줄다",
+     "julda"
+    ],
+    [
+     "만나",
+     "만나다",
+     "mannada"
+    ],
+    [
+     "계속",
+     "계속",
+     "gyesok"
+    ],
+    [
+     "휴대폰",
+     "휴대폰",
+     "hyudaepon"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아, 그건 요새 회사 일 때문에 정신이 없어서 그래.",
+   "rd": "a, geugeon yosae hoesa il ttaemune jeongsini eopseoseo geurae.",
+   "en": "Ah, that's because I've been swamped with work lately.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "요새",
+     "요새",
+     "yosae"
+    ],
+    [
+     "회사",
+     "회사",
+     "hoesa"
+    ],
+    [
+     "일",
+     "일",
+     "il"
+    ],
+    [
+     "정신",
+     "정신",
+     "jeongsin"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "알아. 근데 나만 혼자 불안한 것 같아서 서운했어.",
+   "rd": "ara. geunde naman honja buranhan geot gataseo seounhaesseo.",
+   "en": "I know. But it felt like I was the only one feeling uneasy, and it hurt.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "혼자",
+     "혼자",
+     "honja"
+    ],
+    [
+     "불안",
+     "불안",
+     "buran"
+    ],
+    [
+     "서운",
+     "서운",
+     "seoun"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "미안. 네가 그렇게 느끼는 줄 전혀 몰랐어.",
+   "rd": "mian. nega geureoke neukkineun jul jeonhyeo mollasseo.",
+   "en": "Sorry. I had no idea you felt that way.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "미안",
+     "미안",
+     "mian"
+    ],
+    [
+     "느끼",
+     "느끼다",
+     "neukkida"
+    ],
+    [
+     "전혀",
+     "전혀",
+     "jeonhyeo"
+    ],
+    [
+     "몰",
+     "모르다",
+     "moreuda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "솔직히 말해 봐. 나한테 마음이 변한 거야?",
+   "rd": "soljiki malhae bwa. nahante maeumi byeonhan geoya?",
+   "en": "Be honest. Have your feelings for me changed?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "솔직히",
+     "솔직히",
+     "soljiki"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "마음",
+     "마음",
+     "maeum"
+    ],
+    [
+     "변한",
+     "변하다",
+     "byeonhada"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "절대 아니야. 오히려 너랑 미래 생각하느라 더 바빴던 거야.",
+   "rd": "jeoldae aniya. ohiryeo neorang mirae saenggakaneura deo bappatdeon geoya.",
+   "en": "Absolutely not. If anything, I've been busier because I was thinking about our future.",
+   "note": "오히려 = if anything, actually",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "절대",
+     "절대",
+     "jeoldae"
+    ],
+    [
+     "오히려",
+     "오히려",
+     "ohiryeo"
+    ],
+    [
+     "미래",
+     "미래",
+     "mirae"
+    ],
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ],
+    [
+     "바빴",
+     "바쁘다",
+     "bappeuda"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "미래? 그게 무슨 말이야?",
+   "rd": "mirae? geuge museun mariya?",
+   "en": "Future? What do you mean?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "미래",
+     "미래",
+     "mirae"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "사실 이사할 집 알아보고 있었어. 너희 회사랑 가까운 데로.",
+   "rd": "sasil isahal jip arabogo isseosseo. neohui hoesarang gakkaun dero.",
+   "en": "Actually, I've been looking for a place to move. Somewhere close to your office.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "사실",
+     "사실",
+     "sasil"
+    ],
+    [
+     "이사",
+     "이사",
+     "isa"
+    ],
+    [
+     "집",
+     "집",
+     "jip"
+    ],
+    [
+     "알아보",
+     "알아보다",
+     "araboda"
+    ],
+    [
+     "회사",
+     "회사",
+     "hoesa"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "뭐야, 그럼 맨날 휴대폰으로 본 게 집이었어?",
+   "rd": "mwoya, geureom maennal hyudaeponeuro bon ge jibieosseo?",
+   "en": "What? So all that time on your phone, you were looking at apartments?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "맨날",
+     "맨날",
+     "maennal"
+    ],
+    [
+     "휴대폰",
+     "휴대폰",
+     "hyudaepon"
+    ],
+    [
+     "본",
+     "보다",
+     "boda"
+    ],
+    [
+     "집",
+     "집",
+     "jip"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "응. 놀라게 해 주려고 숨겼는데, 결국 이렇게 다 말해 버리네.",
+   "rd": "eung. nollage hae juryeogo sumgyeonneunde, gyeolguk ireoke da malhae beorine.",
+   "en": "Yeah. I hid it to surprise you, but I guess I'm spilling everything now.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "놀라",
+     "놀라다",
+     "nollada"
+    ],
+    [
+     "숨겼",
+     "숨기다",
+     "sumgida"
+    ],
+    [
+     "결국",
+     "결국",
+     "gyeolguk"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ]
+   ]
+  }
+ ]
+}

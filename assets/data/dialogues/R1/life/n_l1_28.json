@@ -1,0 +1,249 @@
+{
+ "id": "n_l1_28",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "엄마의 반찬",
+ "emoji": "🏠",
+ "scene": "자취하는 아들과 반찬을 보낸 엄마의 채팅",
+ "speakers": {
+  "A": "엄마",
+  "B": "아들"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "챙겨 먹다",
+  "그럴 줄 알았어",
+  "엄마밖에 없어"
+ ],
+ "goal": "Side dishes from Mom",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "반찬 보냈어. 내일 도착할 거야.",
+   "rd": "banchan bonaesseo. naeil dochakal geoya.",
+   "en": "I sent you side dishes. They'll arrive tomorrow.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "반찬",
+     "반찬",
+     "banchan"
+    ],
+    [
+     "보냈",
+     "보내다",
+     "bonaeda"
+    ],
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ],
+    [
+     "도착",
+     "도착",
+     "dochak"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "우와, 고마워! 뭐 보냈어?",
+   "rd": "uwa, gomawo! mwo bonaesseo?",
+   "en": "Wow, thanks! What did you send?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "우와",
+     "우와",
+     "uwa"
+    ],
+    [
+     "뭐",
+     "뭐",
+     "mwo"
+    ],
+    [
+     "보냈",
+     "보내다",
+     "bonaeda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "김치랑 멸치볶음이랑 계란말이.",
+   "rd": "gimchirang myeolchibokkeumirang gyeranmari.",
+   "en": "Kimchi, stir-fried anchovies and rolled omelet.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "김치",
+     "김치",
+     "gimchi"
+    ],
+    [
+     "멸치",
+     "멸치",
+     "myeolchi"
+    ],
+    [
+     "볶음",
+     "볶음",
+     "bokkeum"
+    ],
+    [
+     "계란말이",
+     "계란말이",
+     "gyeranmari"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "엄마 계란말이는 세상에서 제일 맛있어.",
+   "rd": "eomma gyeranmarineun sesangeseo jeil masisseo.",
+   "en": "Your rolled omelet is the best in the world.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "계란말이",
+     "계란말이",
+     "gyeranmari"
+    ],
+    [
+     "세상",
+     "세상",
+     "sesang"
+    ],
+    [
+     "맛있",
+     "맛있다",
+     "masitda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "밥은 잘 챙겨 먹고 다니지?",
+   "rd": "babeun jal chaenggyeo meokgo daniji?",
+   "en": "You're eating properly, right?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "밥",
+     "밥",
+     "bap"
+    ],
+    [
+     "챙겨",
+     "챙기다",
+     "chaenggida"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ],
+    [
+     "다니",
+     "다니다",
+     "danida"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "응... 그냥 라면이나 먹고 있었어.",
+   "rd": "eung... geunyang ramyeonina meokgo isseosseo.",
+   "en": "Um... I've just been eating ramen and stuff.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "라면",
+     "라면",
+     "ramyeon"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그럴 줄 알았어. 그래서 보낸 거야.",
+   "rd": "geureol jul arasseo. geuraeseo bonaen geoya.",
+   "en": "I knew it. That's why I sent them.",
+   "note": "그럴 줄 알았어 = I knew it",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "보낸",
+     "보내다",
+     "bonaeda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "역시 엄마밖에 없어. 사랑해!",
+   "rd": "yeoksi eommabakke eopseo. saranghae!",
+   "en": "You're the only one who gets me. Love you!",
+   "note": "엄마밖에 없어 = you're the best, Mom",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "역시",
+     "역시",
+     "yeoksi"
+    ],
+    [
+     "사랑",
+     "사랑",
+     "sarang"
+    ]
+   ]
+  }
+ ]
+}

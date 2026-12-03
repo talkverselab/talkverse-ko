@@ -1,0 +1,427 @@
+{
+ "id": "n_l2_09",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "전 남친의 문자",
+ "emoji": "💘",
+ "scene": "헤어진 전 남자 친구에게 연락이 와서 친구에게 털어놓는 채팅",
+ "speakers": {
+  "A": "나래",
+  "B": "보람"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "웬일이래",
+  "가슴이 철렁하다",
+  "연락을 끊다"
+ ],
+ "goal": "When an ex texts out of the blue",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "나 방금 전 남친한테 문자 왔어.",
+   "rd": "na banggeum jeon namchinhante munja wasseo.",
+   "en": "I just got a text from my ex.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "방금",
+     "방금",
+     "banggeum"
+    ],
+    [
+     "남친",
+     "남친",
+     "namchin"
+    ],
+    [
+     "문자",
+     "문자",
+     "munja"
+    ],
+    [
+     "왔",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "뭐? 헤어진 지 반년 넘었잖아. 웬일이래?",
+   "rd": "mwo? heeojin ji bannyeon neomeotjana. wenirirae?",
+   "en": "What? You broke up over six months ago. What's that about?",
+   "note": "웬일이래 = what's that about?",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "뭐",
+     "뭐",
+     "mwo"
+    ],
+    [
+     "헤어진",
+     "헤어지다",
+     "heeojida"
+    ],
+    [
+     "반년",
+     "반년",
+     "bannyeon"
+    ],
+    [
+     "넘",
+     "넘다",
+     "neomda"
+    ],
+    [
+     "웬일",
+     "웬일",
+     "wenil"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "잘 지내냐고, 얼굴 한번 보자고.",
+   "rd": "jal jinaenyago, eolgul hanbeon bojago.",
+   "en": "He asked if I'm doing okay and said we should meet up.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지내",
+     "지내다",
+     "jinaeda"
+    ],
+    [
+     "얼굴",
+     "얼굴",
+     "eolgul"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그 사람이 너 찬 거 잊었어? 그때 너 매일 울었잖아.",
+   "rd": "geu sarami neo chan geo ijeosseo? geuttae neo maeil ureotjana.",
+   "en": "Did you forget he dumped you? You cried every day back then.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "사람",
+     "사람",
+     "saram"
+    ],
+    [
+     "찬",
+     "차다",
+     "chada"
+    ],
+    [
+     "잊",
+     "잊다",
+     "itda"
+    ],
+    [
+     "그때",
+     "그때",
+     "geuttae"
+    ],
+    [
+     "매일",
+     "매일",
+     "maeil"
+    ],
+    [
+     "울",
+     "울다",
+     "ulda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "알아. 근데 막상 이름 보니까 가슴이 좀 철렁했어.",
+   "rd": "ara. geunde maksang ireum bonikka gaseumi jom cheolleonghaesseo.",
+   "en": "I know. But seeing his name actually made my heart drop a little.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "막상",
+     "막상",
+     "maksang"
+    ],
+    [
+     "이름",
+     "이름",
+     "ireum"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ],
+    [
+     "가슴",
+     "가슴",
+     "gaseum"
+    ],
+    [
+     "철렁",
+     "철렁",
+     "cheolleong"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그건 미련 아니고 그냥 놀란 거야.",
+   "rd": "geugeon miryeon anigo geunyang nollan geoya.",
+   "en": "That's not lingering feelings, you were just startled.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "미련",
+     "미련",
+     "miryeon"
+    ],
+    [
+     "놀란",
+     "놀라다",
+     "nollada"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그런가? 만약 다시 만나자고 하면 어떡하지?",
+   "rd": "geureonga? manyak dasi mannajago hamyeon eotteokaji?",
+   "en": "You think? What if he asks to get back together?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "만약",
+     "만약",
+     "manyak"
+    ],
+    [
+     "다시",
+     "다시",
+     "dasi"
+    ],
+    [
+     "만나",
+     "만나다",
+     "mannada"
+    ],
+    [
+     "어떡하",
+     "어떡하다",
+     "eotteokada"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "결정은 네가 하는 거지만, 나라면 차라리 차단하겠어.",
+   "rd": "gyeoljeongeun nega haneun geojiman, naramyeon charari chadanhagesseo.",
+   "en": "It's your call, but if it were me, I'd rather just block him.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "결정",
+     "결정",
+     "gyeoljeong"
+    ],
+    [
+     "차라리",
+     "차라리",
+     "charari"
+    ],
+    [
+     "차단",
+     "차단",
+     "chadan"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "하긴, 이제 좀 행복해졌는데 굳이 흔들릴 필요 없지.",
+   "rd": "hagin, ije jom haengbokaejyeonneunde guji heundeullil piryo eopji.",
+   "en": "True, I've finally gotten happier, no need to get shaken up again.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이제",
+     "이제",
+     "ije"
+    ],
+    [
+     "행복",
+     "행복",
+     "haengbok"
+    ],
+    [
+     "굳이",
+     "굳이",
+     "guji"
+    ],
+    [
+     "흔들릴",
+     "흔들리다",
+     "heundeullida"
+    ],
+    [
+     "필요",
+     "필요",
+     "piryo"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "그렇지. 네 선택이면 무조건 응원해.",
+   "rd": "geureochi. ne seontaegimyeon mujogeon eungwonhae.",
+   "en": "Exactly. Whatever you choose, I've got your back.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그렇지",
+     "그렇지",
+     "geureochi"
+    ],
+    [
+     "선택",
+     "선택",
+     "seontaek"
+    ],
+    [
+     "무조건",
+     "무조건",
+     "mujogeon"
+    ],
+    [
+     "응원",
+     "응원",
+     "eungwon"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "고마워. 답장 안 하고 연락 끊을래.",
+   "rd": "gomawo. dapjang an hago yeollak kkeuneullae.",
+   "en": "Thanks. I'm not replying. I'm cutting him off.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "답장",
+     "답장",
+     "dapjang"
+    ],
+    [
+     "연락",
+     "연락",
+     "yeollak"
+    ],
+    [
+     "끊",
+     "끊다",
+     "kkeunta"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "잘했어. 오늘 맛있는 거 먹으러 가자. 내가 쏠게.",
+   "rd": "jalhaesseo. oneul masinneun geo meogeureo gaja. naega ssolge.",
+   "en": "Good call. Let's go get something good to eat today. My treat.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "맛있",
+     "맛있다",
+     "masitda"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ],
+    [
+     "쏠",
+     "쏘다",
+     "ssoda"
+    ]
+   ]
+  }
+ ]
+}

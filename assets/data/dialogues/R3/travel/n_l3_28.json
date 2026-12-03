@@ -1,0 +1,570 @@
+{
+ "id": "n_l3_28",
+ "region": "R3",
+ "island": "travel",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "큰 나무에서 왼쪽",
+ "emoji": "✈️",
+ "scene": "여행객이 동네 아저씨에게 시장 가는 길을 묻는 대화",
+ "speakers": {
+  "A": "여행객",
+  "B": "동네 아저씨"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "쭉 가다가",
+  "헷갈리다",
+  "딱이에요"
+ ],
+ "goal": "Asking for directions",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "저, 실례합니다. 혹시 이 근처에 시장이 어디 있는지 아세요?",
+   "rd": "jeo, sillyehamnida. hoksi i geuncheoe sijangi eodi inneunji aseyo?",
+   "en": "Excuse me. Do you happen to know where the market is around here?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "저",
+     "저",
+     "jeo"
+    ],
+    [
+     "실례",
+     "실례",
+     "sillye"
+    ],
+    [
+     "혹시",
+     "혹시",
+     "hoksi"
+    ],
+    [
+     "근처",
+     "근처",
+     "geuncheo"
+    ],
+    [
+     "시장",
+     "시장",
+     "sijang"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "시장이요? 전통 시장 말하는 거죠?",
+   "rd": "sijangiyo? jeontong sijang malhaneun geojyo?",
+   "en": "The market? You mean the traditional market, right?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "시장",
+     "시장",
+     "sijang"
+    ],
+    [
+     "전통",
+     "전통",
+     "jeontong"
+    ],
+    [
+     "시장",
+     "시장",
+     "sijang"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "네, 거기 김밥이 유명하다고 해서요.",
+   "rd": "ne, geogi gimbabi yumyeonghadago haeseoyo.",
+   "en": "Yes, I heard the gimbap there is famous.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "김밥",
+     "김밥",
+     "gimbap"
+    ],
+    [
+     "유명",
+     "유명",
+     "yumyeong"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아, 거기 맛있죠. 여기서 쭉 가다가 큰 나무 나오면 왼쪽으로 꺾어요.",
+   "rd": "a, geogi masitjyo. yeogiseo jjuk gadaga keun namu naomyeon oenjjogeuro kkeokkeoyo.",
+   "en": "Ah, it's good. Go straight, and when you see a big tree, turn left.",
+   "note": "쭉 가다가 = go straight and then",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "맛있",
+     "맛있다",
+     "masitda"
+    ],
+    [
+     "쭉",
+     "쭉",
+     "jjuk"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ],
+    [
+     "큰",
+     "크다",
+     "keuda"
+    ],
+    [
+     "나무",
+     "나무",
+     "namu"
+    ],
+    [
+     "나오",
+     "나오다",
+     "naoda"
+    ],
+    [
+     "왼쪽",
+     "왼쪽",
+     "oenjjok"
+    ],
+    [
+     "꺾",
+     "꺾다",
+     "kkeokda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "큰 나무요? 나무가 많아서 헷갈릴 것 같은데요.",
+   "rd": "keun namuyo? namuga manaseo hetgallil geot gateundeyo.",
+   "en": "A big tree? There are lots of trees, it might be confusing.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "큰",
+     "크다",
+     "keuda"
+    ],
+    [
+     "나무",
+     "나무",
+     "namu"
+    ],
+    [
+     "나무",
+     "나무",
+     "namu"
+    ],
+    [
+     "많",
+     "많다",
+     "manta"
+    ],
+    [
+     "헷갈릴",
+     "헷갈리다",
+     "hetgallida"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "하하, 보면 알아요. 이 동네에서 제일 오래된 나무거든요.",
+   "rd": "haha, bomyeon arayo. i dongneeseo jeil oraedoen namugeodeunyo.",
+   "en": "Haha, you'll know it when you see it. It's the oldest tree in the neighborhood.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "동네",
+     "동네",
+     "dongne"
+    ],
+    [
+     "제일",
+     "제일",
+     "jeil"
+    ],
+    [
+     "오래",
+     "오래",
+     "orae"
+    ],
+    [
+     "나무",
+     "나무",
+     "namu"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "걸어서 얼마나 걸려요?",
+   "rd": "georeoseo eolmana geollyeoyo?",
+   "en": "How long does it take on foot?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "얼마나",
+     "얼마나",
+     "eolmana"
+    ],
+    [
+     "걸려",
+     "걸리다",
+     "geollida"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "한 10분? 근데 오늘 날씨가 더워서 좀 힘들 거예요.",
+   "rd": "han 10bun? geunde oneul nalssiga deowoseo jom himdeul geoyeyo.",
+   "en": "About ten minutes? But it's hot today, so it might be tough.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "날씨",
+     "날씨",
+     "nalssi"
+    ],
+    [
+     "힘들",
+     "힘들다",
+     "himdeulda"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "괜찮아요. 많이 먹으려면 좀 걸어야죠.",
+   "rd": "gwaenchanayo. mani meogeuryeomyeon jom georeoyajyo.",
+   "en": "That's okay. If I want to eat a lot, I should walk a bit.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "많이",
+     "많이",
+     "mani"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "하하, 맞는 말이네. 가면 매운 김밥도 꼭 먹어 봐요.",
+   "rd": "haha, manneun marine. gamyeon maeun gimbapdo kkok meogeo bwayo.",
+   "en": "Haha, fair enough. When you're there, be sure to try the spicy gimbap.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ],
+    [
+     "김밥",
+     "김밥",
+     "gimbap"
+    ],
+    [
+     "꼭",
+     "꼭",
+     "kkok"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "많이 매워요? 제가 매운 걸 잘 못 먹어서요.",
+   "rd": "mani maewoyo? jega maeun geol jal mot meogeoseoyo.",
+   "en": "Is it very spicy? I'm not great with spicy food.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "많이",
+     "많이",
+     "mani"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "혀가 좀 얼얼할 거예요. 그래도 맥주랑 먹으면 딱이에요.",
+   "rd": "hyeoga jom eoreolhal geoyeyo. geuraedo maekjurang meogeumyeon ttagieyo.",
+   "en": "Your tongue will tingle a bit. But it's perfect with beer.",
+   "note": "딱이에요 = it's perfect",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "혀",
+     "혀",
+     "hyeo"
+    ],
+    [
+     "얼얼",
+     "얼얼",
+     "eoreol"
+    ],
+    [
+     "맥주",
+     "맥주",
+     "maekju"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ],
+    [
+     "딱",
+     "딱",
+     "ttak"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "그럼 시원한 맥주도 하나 사야겠네요.",
+   "rd": "geureom siwonhan maekjudo hana sayagenneyo.",
+   "en": "Then I'll grab a cold beer too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "시원",
+     "시원",
+     "siwon"
+    ],
+    [
+     "맥주",
+     "맥주",
+     "maekju"
+    ],
+    [
+     "사",
+     "사다",
+     "sada"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "아, 잠깐만. 생각해 보니 오늘 월요일이죠?",
+   "rd": "a, jamkkanman. saenggakae boni oneul woryoirijyo?",
+   "en": "Oh, wait. Come to think of it, today's Monday, right?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "잠깐",
+     "잠깐",
+     "jamkkan"
+    ],
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ],
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "월요일",
+     "월요일",
+     "woryoil"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "네, 왜요?",
+   "rd": "ne, waeyo?",
+   "en": "Yes, why?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "왜",
+     "왜",
+     "wae"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "그 김밥집 월요일마다 쉬어요. 대신 옆집 떡볶이도 맛있어요!",
+   "rd": "geu gimbapjip woryoilmada swieoyo. daesin yeopjip tteokbokkido masisseoyo!",
+   "en": "That gimbap place closes every Monday. But the tteokbokki next door is good too!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "김밥",
+     "김밥",
+     "gimbap"
+    ],
+    [
+     "집",
+     "집",
+     "jip"
+    ],
+    [
+     "월요일",
+     "월요일",
+     "woryoil"
+    ],
+    [
+     "쉬",
+     "쉬다",
+     "swida"
+    ],
+    [
+     "대신",
+     "대신",
+     "daesin"
+    ],
+    [
+     "옆집",
+     "옆집",
+     "yeopjip"
+    ],
+    [
+     "떡볶이",
+     "떡볶이",
+     "tteokbokki"
+    ],
+    [
+     "맛있",
+     "맛있다",
+     "masitda"
+    ]
+   ]
+  }
+ ]
+}

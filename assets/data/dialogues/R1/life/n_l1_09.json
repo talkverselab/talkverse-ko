@@ -1,0 +1,224 @@
+{
+ "id": "n_l1_09",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "오빠 라면",
+ "emoji": "🏠",
+ "scene": "배고픈 동생이 오빠에게 라면을 부탁하는 채팅",
+ "speakers": {
+  "A": "여동생",
+  "B": "오빠"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "밖에 없어",
+  "중이야",
+  "이번만이야"
+ ],
+ "goal": "Begging big brother for ramen",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "오빠, 집에 먹을 거 뭐야? 배고파.",
+   "rd": "oppa, jibe meogeul geo mwoya? baegopa.",
+   "en": "Hey, is there anything to eat at home? I'm hungry.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "집",
+     "집",
+     "jip"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ],
+    [
+     "배고파",
+     "배고프다",
+     "baegopeuda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "라면밖에 없어.",
+   "rd": "ramyeonbakke eopseo.",
+   "en": "There's only ramen.",
+   "note": "밖에 없어 = there's nothing but",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "라면",
+     "라면",
+     "ramyeon"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그럼 라면 좀 끓여 줘.",
+   "rd": "geureom ramyeon jom kkeulyeo jwo.",
+   "en": "Then make me some ramen.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "라면",
+     "라면",
+     "ramyeon"
+    ],
+    [
+     "끓여",
+     "끓이다",
+     "kkeulida"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "네가 끓여. 나 게임 중이야.",
+   "rd": "nega kkeulyeo. na geim jungiya.",
+   "en": "Make it yourself. I'm in the middle of a game.",
+   "note": "중이야 = I'm in the middle of",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "끓여",
+     "끓이다",
+     "kkeulida"
+    ],
+    [
+     "게임",
+     "게임",
+     "geim"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "오빠가 해 줘야 더 맛있어.",
+   "rd": "oppaga hae jwoya deo masisseo.",
+   "en": "But it tastes better when you make it.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "맛있",
+     "맛있다",
+     "masitda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "에휴, 알았어. 계란 넣을까?",
+   "rd": "ehyu, arasseo. gyeran neoeulkka?",
+   "en": "Ugh, fine. Want an egg in it?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "에휴",
+     "에휴",
+     "ehyu"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "계란",
+     "계란",
+     "gyeran"
+    ],
+    [
+     "넣",
+     "넣다",
+     "neota"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "응! 파도 같이 넣어 줘.",
+   "rd": "eung! pado gachi neoeo jwo.",
+   "en": "Yes! Green onion too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "파",
+     "파",
+     "pa"
+    ],
+    [
+     "같이",
+     "같이",
+     "gachi"
+    ],
+    [
+     "넣",
+     "넣다",
+     "neota"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "미치겠네. 딱 이번만이야.",
+   "rd": "michigenne. ttak ibeonmaniya.",
+   "en": "You're killing me. Just this once.",
+   "note": "이번만이야 = just this once",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "미치",
+     "미치다",
+     "michida"
+    ],
+    [
+     "딱",
+     "딱",
+     "ttak"
+    ],
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ]
+   ]
+  }
+ ]
+}

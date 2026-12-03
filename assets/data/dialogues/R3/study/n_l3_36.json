@@ -1,0 +1,530 @@
+{
+ "id": "n_l3_36",
+ "region": "R3",
+ "island": "study",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "명절 음식 발표",
+ "emoji": "🎓",
+ "scene": "외국 학생이 수업 시간에 한국 명절 음식을 발표하는 대화",
+ "speakers": {
+  "A": "교수님",
+  "B": "학생"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "한 살 더 먹다",
+  "시간 관계상",
+  "담겨 있다"
+ ],
+ "goal": "Giving a class presentation",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "다음은 준 학생 발표죠? 준비됐으면 시작하세요.",
+   "rd": "daeumeun jun haksaeng balpyojyo? junbidwaesseumyeon sijakaseyo.",
+   "en": "Next is Jun's presentation, right? Start when you're ready.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "발표",
+     "발표",
+     "balpyo"
+    ],
+    [
+     "준비",
+     "준비",
+     "junbi"
+    ],
+    [
+     "시작",
+     "시작",
+     "sijak"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 교수님. 제 발표 주제는 한국의 명절 음식입니다.",
+   "rd": "ne, gyosunim. je balpyo jujeneun hangugui myeongjeol eumsigimnida.",
+   "en": "Yes, professor. My topic is Korean holiday food.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "발표",
+     "발표",
+     "balpyo"
+    ],
+    [
+     "주제",
+     "주제",
+     "juje"
+    ],
+    [
+     "한국",
+     "한국",
+     "hanguk"
+    ],
+    [
+     "명절",
+     "명절",
+     "myeongjeol"
+    ],
+    [
+     "음식",
+     "음식",
+     "eumsik"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "좋아요. 화면이 잘 안 보이는데, 불 좀 꺼 줄래요?",
+   "rd": "joayo. hwamyeoni jal an boineunde, bul jom kkeo jullaeyo?",
+   "en": "Good. The screen's hard to see, could you turn off the lights?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "화면",
+     "화면",
+     "hwamyeon"
+    ],
+    [
+     "보이",
+     "보이다",
+     "boida"
+    ],
+    [
+     "불",
+     "불",
+     "bul"
+    ],
+    [
+     "꺼",
+     "끄다",
+     "kkeuda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "네, 제가 끌게요. 먼저 설날에는 떡국을 먹습니다.",
+   "rd": "ne, jega kkeulgeyo. meonjeo seollareneun tteokgugeul meokseumnida.",
+   "en": "Sure, I'll get them. First, on Lunar New Year we eat rice cake soup.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "끌",
+     "끄다",
+     "kkeuda"
+    ],
+    [
+     "먼저",
+     "먼저",
+     "meonjeo"
+    ],
+    [
+     "설날",
+     "설날",
+     "seollal"
+    ],
+    [
+     "떡국",
+     "떡국",
+     "tteokguk"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "떡국을 먹으면 어떻게 된다고 하죠?",
+   "rd": "tteokgugeul meogeumyeon eotteoke doendago hajyo?",
+   "en": "What do they say happens when you eat it?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "떡국",
+     "떡국",
+     "tteokguk"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "한 살 더 먹는다고 합니다. 그래서 저는 작년에 두 그릇 먹었습니다.",
+   "rd": "han sal deo meongneundago hamnida. geuraeseo jeoneun jangnyeone du geureut meogeotseumnida.",
+   "en": "They say you get a year older. So last year I ate two bowls.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ],
+    [
+     "작년",
+     "작년",
+     "jangnyeon"
+    ],
+    [
+     "그릇",
+     "그릇",
+     "geureut"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "하하, 그럼 지금 몇 살이에요?",
+   "rd": "haha, geureom jigeum myeot sarieyo?",
+   "en": "Haha, so how old are you now?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "마음은 벌써 서른입니다.",
+   "rd": "maeumeun beolsseo seoreunimnida.",
+   "en": "In spirit, I'm already thirty.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "마음",
+     "마음",
+     "maeum"
+    ],
+    [
+     "벌써",
+     "벌써",
+     "beolsseo"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "하하, 재치 있네요. 계속하세요.",
+   "rd": "haha, jaechi inneyo. gyesokaseyo.",
+   "en": "Haha, witty. Go on.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "재치",
+     "재치",
+     "jaechi"
+    ],
+    [
+     "계속",
+     "계속",
+     "gyesok"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "다음은 추석입니다. 송편을 예쁘게 빚으면 예쁜 딸을 낳는다는 말이 있습니다.",
+   "rd": "daeumeun chuseogimnida. songpyeoneul yeppeuge bijeumyeon yeppeun ttareul nanneundaneun mari itseumnida.",
+   "en": "Next is Chuseok. There's a saying that if you shape songpyeon prettily, you'll have a pretty daughter.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "추석",
+     "추석",
+     "chuseok"
+    ],
+    [
+     "송편",
+     "송편",
+     "songpyeon"
+    ],
+    [
+     "예쁘",
+     "예쁘다",
+     "yeppeuda"
+    ],
+    [
+     "빚",
+     "빚다",
+     "bitda"
+    ],
+    [
+     "예쁜",
+     "예쁘다",
+     "yeppeuda"
+    ],
+    [
+     "낳",
+     "낳다",
+     "nata"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "혹시 직접 만들어 본 적 있어요?",
+   "rd": "hoksi jikjeop mandeureo bon jeok isseoyo?",
+   "en": "Have you ever made them yourself?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "혹시",
+     "혹시",
+     "hoksi"
+    ],
+    [
+     "직접",
+     "직접",
+     "jikjeop"
+    ],
+    [
+     "만들",
+     "만들다",
+     "mandeulda"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "네, 작년에 할머니랑 만들었습니다. 여기 사진도 있습니다.",
+   "rd": "ne, jangnyeone halmeonirang mandeureotseumnida. yeogi sajindo itseumnida.",
+   "en": "Yes, I made them with Grandma last year. Here's a photo.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "작년",
+     "작년",
+     "jangnyeon"
+    ],
+    [
+     "만들",
+     "만들다",
+     "mandeulda"
+    ],
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "음... 이건 송편이 아니라 만두 같은데요?",
+   "rd": "eum... igeon songpyeoni anira mandu gateundeyo?",
+   "en": "Hmm... these look more like dumplings than songpyeon.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "송편",
+     "송편",
+     "songpyeon"
+    ],
+    [
+     "만두",
+     "만두",
+     "mandu"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "그래서 할머니가 저는 아들만 낳을 거라고 하셨습니다.",
+   "rd": "geuraeseo halmeoniga jeoneun adeulman naeul georago hasyeotseumnida.",
+   "en": "That's why Grandma said I'll only have sons.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "낳",
+     "낳다",
+     "nata"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "하하, 재미있네요. 근데 시간 관계상 마무리해 줄래요?",
+   "rd": "haha, jaemiinneyo. geunde sigan gwangyesang mamurihae jullaeyo?",
+   "en": "Haha, very fun. But given the time, could you wrap up?",
+   "note": "시간 관계상 = given the time",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "재미있",
+     "재미있다",
+     "jaemiitda"
+    ],
+    [
+     "시간",
+     "시간",
+     "sigan"
+    ],
+    [
+     "관계",
+     "관계",
+     "gwangye"
+    ],
+    [
+     "마무리",
+     "마무리",
+     "mamuri"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "네. 명절 음식에는 가족의 기도와 소원이 담겨 있습니다. 감사합니다.",
+   "rd": "ne. myeongjeol eumsigeneun gajogui gidowa sowoni damgyeo itseumnida. gamsahamnida.",
+   "en": "Sure. Holiday food holds a family's prayers and wishes. Thank you.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "명절",
+     "명절",
+     "myeongjeol"
+    ],
+    [
+     "음식",
+     "음식",
+     "eumsik"
+    ],
+    [
+     "가족",
+     "가족",
+     "gajok"
+    ],
+    [
+     "기도",
+     "기도",
+     "gido"
+    ],
+    [
+     "소원",
+     "소원",
+     "sowon"
+    ],
+    [
+     "담겨",
+     "담기다",
+     "damgida"
+    ],
+    [
+     "감사",
+     "감사",
+     "gamsa"
+    ]
+   ]
+  }
+ ]
+}

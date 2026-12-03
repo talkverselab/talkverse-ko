@@ -1,0 +1,274 @@
+{
+ "id": "n_l1_18",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "다이어트 첫날",
+ "emoji": "🤝",
+ "scene": "다이어트를 시작한 친구와 말리는 친구의 채팅",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "그 소리",
+  "마음먹다",
+  "배고파 죽겠어"
+ ],
+ "goal": "Day one of the diet",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "나 오늘부터 다이어트 시작이야.",
+   "rd": "na oneulbuteo daieoteu sijagiya.",
+   "en": "I'm starting my diet today.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "다이어트",
+     "다이어트",
+     "daieoteu"
+    ],
+    [
+     "시작",
+     "시작",
+     "sijak"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "또? 지난달에도 그 소리 했잖아.",
+   "rd": "tto? jinandaredo geu sori haetjana.",
+   "en": "Again? You said that last month too.",
+   "note": "그 소리 = that same line",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지난",
+     "지나다",
+     "jinada"
+    ],
+    [
+     "달",
+     "달",
+     "dal"
+    ],
+    [
+     "소리",
+     "소리",
+     "sori"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "이번엔 진짜야. 과자도 다 버렸어.",
+   "rd": "ibeonen jinjjaya. gwajado da beoryeosseo.",
+   "en": "This time it's for real. I threw out all my snacks.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "과자",
+     "과자",
+     "gwaja"
+    ],
+    [
+     "버렸",
+     "버리다",
+     "beorida"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "오, 마음먹었구나. 저녁은 뭐 먹어?",
+   "rd": "o, maeummeogeotguna. jeonyeogeun mwo meogeo?",
+   "en": "Ooh, you've made up your mind. What are you having for dinner?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "마음먹",
+     "마음먹다",
+     "maeummeokda"
+    ],
+    [
+     "저녁",
+     "저녁",
+     "jeonyeok"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "샐러드. 근데 벌써 배고파 죽겠어.",
+   "rd": "saelleodeu. geunde beolsseo baegopa jukgesseo.",
+   "en": "Salad. But I'm already starving.",
+   "note": "배고파 죽겠어 = I'm starving",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "샐러드",
+     "샐러드",
+     "saelleodeu"
+    ],
+    [
+     "벌써",
+     "벌써",
+     "beolsseo"
+    ],
+    [
+     "배고파",
+     "배고프다",
+     "baegopeuda"
+    ],
+    [
+     "죽",
+     "죽다",
+     "jukda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "첫날이 제일 힘들대. 조금만 참아.",
+   "rd": "cheonnari jeil himdeuldae. jogeumman chama.",
+   "en": "They say the first day is the hardest. Hang in there.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "첫날",
+     "첫날",
+     "cheonnal"
+    ],
+    [
+     "제일",
+     "제일",
+     "jeil"
+    ],
+    [
+     "힘들",
+     "힘들다",
+     "himdeulda"
+    ],
+    [
+     "조금",
+     "조금",
+     "jogeum"
+    ],
+    [
+     "참",
+     "참다",
+     "chamda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "치킨 냄새 나면 끝이야.",
+   "rd": "chikin naemsae namyeon kkeuchiya.",
+   "en": "If I smell fried chicken, it's over.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "치킨",
+     "치킨",
+     "chikin"
+    ],
+    [
+     "냄새",
+     "냄새",
+     "naemsae"
+    ],
+    [
+     "나",
+     "나다",
+     "nada"
+    ],
+    [
+     "끝",
+     "끝",
+     "kkeut"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그럼 오늘은 밖에 나가지 마.",
+   "rd": "geureom oneureun bakke nagaji ma.",
+   "en": "Then don't go out today.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "밖",
+     "밖",
+     "bak"
+    ],
+    [
+     "나가",
+     "나가다",
+     "nagada"
+    ]
+   ]
+  }
+ ]
+}

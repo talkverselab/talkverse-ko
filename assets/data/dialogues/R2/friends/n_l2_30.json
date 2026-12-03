@@ -1,0 +1,407 @@
+{
+ "id": "n_l2_30",
+ "region": "R2",
+ "island": "friends",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "축사 부탁",
+ "emoji": "🤝",
+ "scene": "결혼을 앞둔 친구가 가장 친한 친구에게 축사를 부탁하는 채팅",
+ "speakers": {
+  "A": "아름",
+  "B": "보람"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "축사",
+  "그건 빼",
+  "책임 못 진다"
+ ],
+ "goal": "Asking your best friend to give a wedding speech",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "보람아, 부탁 하나만 해도 돼?",
+   "rd": "borama, butak hanaman haedo dwae?",
+   "en": "Boram, can I ask you a favor?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "부탁",
+     "부탁",
+     "butak"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "뭔데? 너 결혼식 준비로 정신없는 거 아니었어?",
+   "rd": "mwonde? neo gyeolhonsik junbiro jeongsineomneun geo anieosseo?",
+   "en": "What is it? Aren't you swamped with wedding prep?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "결혼식",
+     "결혼식",
+     "gyeolhonsik"
+    ],
+    [
+     "준비",
+     "준비",
+     "junbi"
+    ],
+    [
+     "정신없",
+     "정신없다",
+     "jeongsineopda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그러니까. 결혼식 때 축사 좀 해 줄 수 있어?",
+   "rd": "geureonikka. gyeolhonsik ttae chuksa jom hae jul su isseo?",
+   "en": "That's the thing. Could you give a speech at the wedding?",
+   "note": "축사 = congratulatory speech",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "결혼식",
+     "결혼식",
+     "gyeolhonsik"
+    ],
+    [
+     "때",
+     "때",
+     "ttae"
+    ],
+    [
+     "축사",
+     "축사",
+     "chuksa"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "내가? 나 사람들 앞에 서면 목소리 떨리는 거 알잖아.",
+   "rd": "naega? na saramdeul ape seomyeon moksori tteollineun geo aljana.",
+   "en": "Me? You know my voice shakes when I stand in front of people.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "사람",
+     "사람",
+     "saram"
+    ],
+    [
+     "앞",
+     "앞",
+     "ap"
+    ],
+    [
+     "서",
+     "서다",
+     "seoda"
+    ],
+    [
+     "목소리",
+     "목소리",
+     "moksori"
+    ],
+    [
+     "떨리",
+     "떨리다",
+     "tteollida"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "알지. 근데 우리 둘 제일 잘 아는 사람이 너밖에 없어.",
+   "rd": "alji. geunde uri dul jeil jal aneun sarami neobakke eopseo.",
+   "en": "I know. But nobody knows the two of us better than you.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "제일",
+     "제일",
+     "jeil"
+    ],
+    [
+     "아",
+     "알다",
+     "alda"
+    ],
+    [
+     "사람",
+     "사람",
+     "saram"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그건 맞지. 너희 처음 만난 날 내가 소개해 줬으니까.",
+   "rd": "geugeon matji. neohui cheoeum mannan nal naega sogaehae jwosseunikka.",
+   "en": "That's true. I'm the one who introduced you two.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ],
+    [
+     "처음",
+     "처음",
+     "cheoeum"
+    ],
+    [
+     "만난",
+     "만나다",
+     "mannada"
+    ],
+    [
+     "날",
+     "날",
+     "nal"
+    ],
+    [
+     "소개",
+     "소개",
+     "sogae"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "맞아. 그 얘기 해 주면 다들 좋아할 거야.",
+   "rd": "maja. geu yaegi hae jumyeon dadeul joahal geoya.",
+   "en": "Right. Everyone would love it if you told that story.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ],
+    [
+     "얘기",
+     "얘기",
+     "yaegi"
+    ],
+    [
+     "좋아할",
+     "좋아하다",
+     "joahada"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "근데 처음에 네가 그 사람 별로라고 했던 것도 말해도 돼?",
+   "rd": "geunde cheoeume nega geu saram byeollorago haetdeon geotdo malhaedo dwae?",
+   "en": "But can I also mention you thought he was kind of meh at first?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "처음",
+     "처음",
+     "cheoeum"
+    ],
+    [
+     "사람",
+     "사람",
+     "saram"
+    ],
+    [
+     "별로",
+     "별로",
+     "byeollo"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "야, 그건 빼! 그 사람 아직도 몰라.",
+   "rd": "ya, geugeon ppae! geu saram ajikdo molla.",
+   "en": "Hey, leave that out! He still doesn't know.",
+   "note": "그건 빼 = leave that out",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "빼",
+     "빼다",
+     "ppaeda"
+    ],
+    [
+     "사람",
+     "사람",
+     "saram"
+    ],
+    [
+     "아직",
+     "아직",
+     "ajik"
+    ],
+    [
+     "몰",
+     "모르다",
+     "moreuda"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "하하, 알았어. 대신 내가 울어도 책임 못 진다.",
+   "rd": "haha, arasseo. daesin naega ureodo chaegim mot jinda.",
+   "en": "Haha, okay. But I'm not responsible if I cry.",
+   "note": "책임 못 진다 = I'm not responsible",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "대신",
+     "대신",
+     "daesin"
+    ],
+    [
+     "울",
+     "울다",
+     "ulda"
+    ],
+    [
+     "책임",
+     "책임",
+     "chaegim"
+    ],
+    [
+     "진",
+     "지다",
+     "jida"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "괜찮아. 나도 분명히 울 거니까.",
+   "rd": "gwaenchana. nado bunmyeonghi ul geonikka.",
+   "en": "That's fine. I'm definitely going to cry too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "분명히",
+     "분명히",
+     "bunmyeonghi"
+    ],
+    [
+     "울",
+     "울다",
+     "ulda"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "그럼 휴지 두 통 챙겨 갈게. 진심으로 축하해.",
+   "rd": "geureom hyuji du tong chaenggyeo galge. jinsimeuro chukahae.",
+   "en": "Then I'll bring two packs of tissues. Congratulations, from the bottom of my heart.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "휴지",
+     "휴지",
+     "hyuji"
+    ],
+    [
+     "챙겨",
+     "챙기다",
+     "chaenggida"
+    ],
+    [
+     "진심",
+     "진심",
+     "jinsim"
+    ],
+    [
+     "축하",
+     "축하",
+     "chuka"
+    ]
+   ]
+  }
+ ]
+}

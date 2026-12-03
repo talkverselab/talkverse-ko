@@ -1,0 +1,284 @@
+{
+ "id": "n_l1_38",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "새 신발",
+ "emoji": "🤝",
+ "scene": "새로 산 신발을 자랑하는 채팅",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "반값",
+  "켤레",
+  "그 정도는"
+ ],
+ "goal": "New shoes",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "나 신발 새로 샀어. 이거 봐.",
+   "rd": "na sinbal saero sasseo. igeo bwa.",
+   "en": "I bought new shoes. Look at these.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "신발",
+     "신발",
+     "sinbal"
+    ],
+    [
+     "새로",
+     "새로",
+     "saero"
+    ],
+    [
+     "샀",
+     "사다",
+     "sada"
+    ],
+    [
+     "봐",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "와, 색깔 예쁘다. 얼마 줬어?",
+   "rd": "wa, saekkkal yeppeuda. eolma jwosseo?",
+   "en": "Wow, nice color. How much were they?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "색깔",
+     "색깔",
+     "saekkkal"
+    ],
+    [
+     "예쁘",
+     "예쁘다",
+     "yeppeuda"
+    ],
+    [
+     "얼마",
+     "얼마",
+     "eolma"
+    ],
+    [
+     "줬",
+     "주다",
+     "juda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "세일해서 반값에 샀어.",
+   "rd": "seilhaeseo bangapse sasseo.",
+   "en": "I got them half price on sale.",
+   "note": "반값 = half price",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "일",
+     "일",
+     "il"
+    ],
+    [
+     "반값",
+     "반값",
+     "bangap"
+    ],
+    [
+     "샀",
+     "사다",
+     "sada"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "대박. 나도 사고 싶다. 어디서 샀어?",
+   "rd": "daebak. nado sago sipda. eodiseo sasseo?",
+   "en": "Awesome. I want some too. Where'd you get them?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "대박",
+     "대박",
+     "daebak"
+    ],
+    [
+     "사",
+     "사다",
+     "sada"
+    ],
+    [
+     "샀",
+     "사다",
+     "sada"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "학교 앞 신발 가게. 아직 몇 켤레 남았대.",
+   "rd": "hakgyo ap sinbal gage. ajik myeot kyeolle namatdae.",
+   "en": "The shoe store in front of school. They still have a few pairs.",
+   "note": "켤레 = pair (of shoes)",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "학교",
+     "학교",
+     "hakgyo"
+    ],
+    [
+     "앞",
+     "앞",
+     "ap"
+    ],
+    [
+     "신발",
+     "신발",
+     "sinbal"
+    ],
+    [
+     "가게",
+     "가게",
+     "gage"
+    ],
+    [
+     "아직",
+     "아직",
+     "ajik"
+    ],
+    [
+     "남",
+     "남다",
+     "namda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "내일 같이 가 줄래?",
+   "rd": "naeil gachi ga jullae?",
+   "en": "Will you go with me tomorrow?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ],
+    [
+     "같이",
+     "같이",
+     "gachi"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그래. 대신 끝나고 떡볶이 사.",
+   "rd": "geurae. daesin kkeunnago tteokbokki sa.",
+   "en": "Sure. But you buy tteokbokki after.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그래",
+     "그래",
+     "geurae"
+    ],
+    [
+     "대신",
+     "대신",
+     "daesin"
+    ],
+    [
+     "끝나",
+     "끝나다",
+     "kkeunnada"
+    ],
+    [
+     "떡볶이",
+     "떡볶이",
+     "tteokbokki"
+    ],
+    [
+     "사",
+     "사다",
+     "sada"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "좋아, 그 정도는 살게.",
+   "rd": "joa, geu jeongdoneun salge.",
+   "en": "Deal, I can do that much.",
+   "note": "그 정도는 = that much (I can do)",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "정도",
+     "정도",
+     "jeongdo"
+    ],
+    [
+     "살",
+     "사다",
+     "sada"
+    ]
+   ]
+  }
+ ]
+}

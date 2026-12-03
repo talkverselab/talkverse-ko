@@ -1,0 +1,249 @@
+{
+ "id": "n_l1_30",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "신나는 주말",
+ "emoji": "🤝",
+ "scene": "주말 놀이공원 계획을 세우는 채팅",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "신나다",
+  "너야말로",
+  "울 뻔했다"
+ ],
+ "goal": "Weekend amusement park plans",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "이번 주말에 놀이공원 갈래?",
+   "rd": "ibeon jumare norigongwon gallae?",
+   "en": "Want to go to the amusement park this weekend?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "주말",
+     "주말",
+     "jumal"
+    ],
+    [
+     "놀이공원",
+     "놀이공원",
+     "norigongwon"
+    ],
+    [
+     "갈",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "좋아! 생각만 해도 신난다.",
+   "rd": "joa! saenggangman haedo sinnanda.",
+   "en": "Yes! I'm excited just thinking about it.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ],
+    [
+     "신난",
+     "신나다",
+     "sinnada"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "무서운 거 탈 수 있어?",
+   "rd": "museoun geo tal su isseo?",
+   "en": "Can you ride the scary ones?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "탈",
+     "타다",
+     "tada"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "당연하지. 너야말로 소리 지르지 마라.",
+   "rd": "dangyeonhaji. neoyamallo sori jireuji mara.",
+   "en": "Of course. You're the one who'd better not scream.",
+   "note": "너야말로 = you're the one",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "당연",
+     "당연",
+     "dangyeon"
+    ],
+    [
+     "소리",
+     "소리",
+     "sori"
+    ],
+    [
+     "지르",
+     "지르다",
+     "jireuda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "하하, 나 지난번에 울 뻔했던 거 비밀이다.",
+   "rd": "haha, na jinanbeone ul ppeonhaetdeon geo bimirida.",
+   "en": "Haha, keep it secret that I almost cried last time.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "지난번",
+     "지난번",
+     "jinanbeon"
+    ],
+    [
+     "울",
+     "울다",
+     "ulda"
+    ],
+    [
+     "비밀",
+     "비밀",
+     "bimil"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "이미 다 알거든?",
+   "rd": "imi da algeodeun?",
+   "en": "I already know everything, okay?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이미",
+     "이미",
+     "imi"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "아, 진짜! 아무튼 아침 아홉 시에 만나자.",
+   "rd": "a, jinjja! amuteun achim ahop sie mannaja.",
+   "en": "Ugh, seriously! Anyway, let's meet at nine a.m.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "아무튼",
+     "아무튼",
+     "amuteun"
+    ],
+    [
+     "아침",
+     "아침",
+     "achim"
+    ],
+    [
+     "만나",
+     "만나다",
+     "mannada"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "응, 맛있는 것도 많이 먹자.",
+   "rd": "eung, masinneun geotdo mani meokja.",
+   "en": "Okay, and let's eat lots of good stuff.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "맛있",
+     "맛있다",
+     "masitda"
+    ],
+    [
+     "많이",
+     "많이",
+     "mani"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ]
+   ]
+  }
+ ]
+}

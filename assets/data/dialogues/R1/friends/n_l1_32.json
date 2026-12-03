@@ -1,0 +1,269 @@
+{
+ "id": "n_l1_32",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "남의 일 같지 않아",
+ "emoji": "🤝",
+ "scene": "친구의 회사 이야기에 공감하는 채팅",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "남의 일 같지 않다",
+  "하나 싶어",
+  "푹 쉬다"
+ ],
+ "goal": "\"Sounds just like my office\"",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "우리 회사에 또 그만두는 사람 생겼어.",
+   "rd": "uri hoesae tto geumanduneun saram saenggyeosseo.",
+   "en": "Someone else is quitting at my company.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "회사",
+     "회사",
+     "hoesa"
+    ],
+    [
+     "그만",
+     "그만",
+     "geuman"
+    ],
+    [
+     "두",
+     "두다",
+     "duda"
+    ],
+    [
+     "사람",
+     "사람",
+     "saram"
+    ],
+    [
+     "생겼",
+     "생기다",
+     "saenggida"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "또? 이번이 몇 번째야?",
+   "rd": "tto? ibeoni myeot beonjjaeya?",
+   "en": "Again? How many is that now?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "올해만 다섯 명. 다들 너무 힘들대.",
+   "rd": "olhaeman daseot myeong. dadeul neomu himdeuldae.",
+   "en": "Five this year alone. Everyone says it's too hard.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "올해",
+     "올해",
+     "olhae"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "힘들",
+     "힘들다",
+     "himdeulda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "남의 일 같지 않다. 우리 팀도 그래.",
+   "rd": "namui il gatji anta. uri timdo geurae.",
+   "en": "Sounds all too familiar. My team's the same.",
+   "note": "남의 일 같지 않다 = it hits close to home",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "남",
+     "남",
+     "nam"
+    ],
+    [
+     "일",
+     "일",
+     "il"
+    ],
+    [
+     "팀",
+     "팀",
+     "tim"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "이런 회사 계속 다녀야 하나 싶어.",
+   "rd": "ireon hoesa gyesok danyeoya hana sipeo.",
+   "en": "I'm wondering if I should keep working at a place like this.",
+   "note": "하나 싶어 = I wonder if I should",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "회사",
+     "회사",
+     "hoesa"
+    ],
+    [
+     "계속",
+     "계속",
+     "gyesok"
+    ],
+    [
+     "다녀",
+     "다니다",
+     "danida"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "급하게 정하지 말고 천천히 생각해.",
+   "rd": "geupage jeonghaji malgo cheoncheonhi saenggakae.",
+   "en": "Don't decide in a hurry. Think it over slowly.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "급하",
+     "급하다",
+     "geupada"
+    ],
+    [
+     "정하",
+     "정하다",
+     "jeonghada"
+    ],
+    [
+     "천천히",
+     "천천히",
+     "cheoncheonhi"
+    ],
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "응, 일단 주말에 푹 쉬고 생각할래.",
+   "rd": "eung, ildan jumare puk swigo saenggakallae.",
+   "en": "Yeah, I'll rest up this weekend first and think.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "일단",
+     "일단",
+     "ildan"
+    ],
+    [
+     "주말",
+     "주말",
+     "jumal"
+    ],
+    [
+     "푹",
+     "푹",
+     "puk"
+    ],
+    [
+     "쉬",
+     "쉬다",
+     "swida"
+    ],
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그래, 쉬는 게 제일 중요해.",
+   "rd": "geurae, swineun ge jeil jungyohae.",
+   "en": "Right, resting is the most important thing.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그래",
+     "그래",
+     "geurae"
+    ],
+    [
+     "쉬",
+     "쉬다",
+     "swida"
+    ],
+    [
+     "제일",
+     "제일",
+     "jeil"
+    ],
+    [
+     "중요",
+     "중요",
+     "jungyo"
+    ]
+   ]
+  }
+ ]
+}

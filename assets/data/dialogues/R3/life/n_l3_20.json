@@ -1,0 +1,488 @@
+{
+ "id": "n_l3_20",
+ "region": "R3",
+ "island": "life",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "사진 삼만 장",
+ "emoji": "🏠",
+ "scene": "화면이 깨진 휴대폰을 들고 수리점에 간 대화",
+ "speakers": {
+  "A": "손님",
+  "B": "수리 기사"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "하필",
+  "혹시 모르니까",
+  "운에 맡기다"
+ ],
+ "goal": "Getting a cracked phone screen fixed",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "안녕하세요. 화면이 깨져서 왔어요.",
+   "rd": "annyeonghaseyo. hwamyeoni kkaejyeoseo wasseoyo.",
+   "en": "Hello. My screen is cracked.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "안녕",
+     "안녕",
+     "annyeong"
+    ],
+    [
+     "화면",
+     "화면",
+     "hwamyeon"
+    ],
+    [
+     "깨져",
+     "깨지다",
+     "kkaejida"
+    ],
+    [
+     "왔",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "어디 좀 볼게요. 와, 꽤 많이 깨졌네요. 떨어뜨리셨어요?",
+   "rd": "eodi jom bolgeyo. wa, kkwae mani kkaejyeonneyo. tteoreotteurisyeosseoyo?",
+   "en": "Let me see. Wow, that's cracked pretty badly. Did you drop it?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "볼",
+     "보다",
+     "boda"
+    ],
+    [
+     "꽤",
+     "꽤",
+     "kkwae"
+    ],
+    [
+     "많이",
+     "많이",
+     "mani"
+    ],
+    [
+     "깨졌",
+     "깨지다",
+     "kkaejida"
+    ],
+    [
+     "떨어뜨리",
+     "떨어뜨리다",
+     "tteoreotteurida"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "네, 버스에서 내리다가요. 하필 계단에 탁 떨어졌어요.",
+   "rd": "ne, beoseueseo naeridagayo. hapil gyedane tak tteoreojyeosseoyo.",
+   "en": "Yes, getting off the bus. Of all places, it smacked right onto the steps.",
+   "note": "하필 = of all things",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "버스",
+     "버스",
+     "beoseu"
+    ],
+    [
+     "내리",
+     "내리다",
+     "naerida"
+    ],
+    [
+     "하필",
+     "하필",
+     "hapil"
+    ],
+    [
+     "계단",
+     "계단",
+     "gyedan"
+    ],
+    [
+     "탁",
+     "탁",
+     "tak"
+    ],
+    [
+     "떨어졌",
+     "떨어지다",
+     "tteoreojida"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "터치는 돼요? 한번 눌러 보세요.",
+   "rd": "teochineun dwaeyo? hanbeon nulleo boseyo.",
+   "en": "Does the touch work? Try pressing it.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "터치",
+     "터치",
+     "teochi"
+    ],
+    [
+     "눌",
+     "누르다",
+     "nureuda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "위쪽은 되는데 아래쪽은 잘 안 돼요.",
+   "rd": "wijjogeun doeneunde araejjogeun jal an dwaeyo.",
+   "en": "The top works, but the bottom doesn't really.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "위쪽",
+     "위쪽",
+     "wijjok"
+    ],
+    [
+     "아래쪽",
+     "아래쪽",
+     "araejjok"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그럼 화면 전체를 바꿔야 돼요. 이십만 원 정도 나와요.",
+   "rd": "geureom hwamyeon jeonchereul bakkwoya dwaeyo. isimman won jeongdo nawayo.",
+   "en": "Then the whole screen has to be replaced. It'll be about 200,000 won.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "화면",
+     "화면",
+     "hwamyeon"
+    ],
+    [
+     "전체",
+     "전체",
+     "jeonche"
+    ],
+    [
+     "바꿔",
+     "바꾸다",
+     "bakkuda"
+    ],
+    [
+     "정도",
+     "정도",
+     "jeongdo"
+    ],
+    [
+     "나와",
+     "나오다",
+     "naoda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "이십만 원이요? 생각보다 비싸네요.",
+   "rd": "isimman woniyo? saenggakboda bissaneyo.",
+   "en": "200,000 won? That's more than I thought.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ],
+    [
+     "비싸",
+     "비싸다",
+     "bissada"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "정품이라서요. 싼 부품도 있는데 오래 못 써요.",
+   "rd": "jeongpumiraseoyo. ssan bupumdo inneunde orae mot sseoyo.",
+   "en": "It's an original part. There are cheaper parts, but they don't last.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "정품",
+     "정품",
+     "jeongpum"
+    ],
+    [
+     "싼",
+     "싸다",
+     "ssada"
+    ],
+    [
+     "부품",
+     "부품",
+     "bupum"
+    ],
+    [
+     "오래",
+     "오래",
+     "orae"
+    ],
+    [
+     "써",
+     "쓰다",
+     "sseuda"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "음, 시간은 얼마나 걸려요?",
+   "rd": "eum, siganeun eolmana geollyeoyo?",
+   "en": "Hmm, how long does it take?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "시간",
+     "시간",
+     "sigan"
+    ],
+    [
+     "얼마나",
+     "얼마나",
+     "eolmana"
+    ],
+    [
+     "걸려",
+     "걸리다",
+     "geollida"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "한 시간이면 돼요. 그 전에 사진은 백업해 두셨어요?",
+   "rd": "han siganimyeon dwaeyo. geu jeone sajineun baegeopae dusyeosseoyo?",
+   "en": "About an hour. Have you backed up your photos first?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "시간",
+     "시간",
+     "sigan"
+    ],
+    [
+     "전",
+     "전",
+     "jeon"
+    ],
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "백업",
+     "백업",
+     "baegeop"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "백업이요? 안 하면 다 없어져요?",
+   "rd": "baegeobiyo? an hamyeon da eopseojyeoyo?",
+   "en": "Backed up? If I don't, will it all disappear?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "백업",
+     "백업",
+     "baegeop"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "보통은 괜찮은데, 혹시 모르니까요.",
+   "rd": "botongeun gwaenchaneunde, hoksi moreunikkayo.",
+   "en": "Usually it's fine, but just in case.",
+   "note": "혹시 모르니까 = just in case",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "보통",
+     "보통",
+     "botong"
+    ],
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "혹시",
+     "혹시",
+     "hoksi"
+    ],
+    [
+     "모르",
+     "모르다",
+     "moreuda"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "그럼 맡기기 전에 사진부터 정리할게요. 삼만 장이라서…",
+   "rd": "geureom matgigi jeone sajinbuteo jeongnihalgeyo. samman jangiraseo…",
+   "en": "Then I'll sort out my photos before I leave it. There are thirty thousand, so...",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "맡기",
+     "맡기다",
+     "matgida"
+    ],
+    [
+     "전",
+     "전",
+     "jeon"
+    ],
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "정리",
+     "정리",
+     "jeongni"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "삼만 장이요? 그거 정리하다가 하루 다 가요.",
+   "rd": "samman jangiyo? geugeo jeongnihadaga haru da gayo.",
+   "en": "Thirty thousand? Sorting those will take you all day.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "정리",
+     "정리",
+     "jeongni"
+    ],
+    [
+     "하루",
+     "하루",
+     "haru"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "그래서 지금까지 못 했잖아요. 그냥 맡길게요. 운에 맡기죠, 뭐.",
+   "rd": "geuraeseo jigeumkkaji mot haetjanayo. geunyang matgilgeyo. une matgijyo, mwo.",
+   "en": "That's why I never have. I'll just leave it with you. I'll leave it to luck.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "맡길",
+     "맡기다",
+     "matgida"
+    ],
+    [
+     "운",
+     "운",
+     "un"
+    ],
+    [
+     "맡기",
+     "맡기다",
+     "matgida"
+    ],
+    [
+     "뭐",
+     "뭐",
+     "mwo"
+    ]
+   ]
+  }
+ ]
+}

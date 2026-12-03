@@ -1,0 +1,382 @@
+{
+ "id": "n_l2_14",
+ "region": "R2",
+ "island": "friends",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "이사 도와줘",
+ "emoji": "🤝",
+ "scene": "이사하는 친구 집에 짐을 옮기러 간 대화",
+ "speakers": {
+  "A": "동현",
+  "B": "지훈"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "도저히",
+  "결국",
+  "건드리지 마"
+ ],
+ "goal": "Helping a friend move",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "와 줘서 고마워. 혼자서는 도저히 못 하겠더라.",
+   "rd": "wa jwoseo gomawo. honjaseoneun dojeohi mot hagetdeora.",
+   "en": "Thanks for coming. There was no way I could do it alone.",
+   "note": "도저히 = no way, not at all",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "와",
+     "오다",
+     "oda"
+    ],
+    [
+     "혼자",
+     "혼자",
+     "honja"
+    ],
+    [
+     "도저히",
+     "도저히",
+     "dojeohi"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "이게 다 네 물건이야? 생각보다 엄청 많네.",
+   "rd": "ige da ne mulgeoniya? saenggakboda eomcheong manne.",
+   "en": "All of this is your stuff? Way more than I thought.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "물건",
+     "물건",
+     "mulgeon"
+    ],
+    [
+     "생각",
+     "생각",
+     "saenggak"
+    ],
+    [
+     "엄청",
+     "엄청",
+     "eomcheong"
+    ],
+    [
+     "많",
+     "많다",
+     "manta"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "미리 정리 좀 하려고 했는데 결국 못 했어.",
+   "rd": "miri jeongni jom haryeogo haenneunde gyeolguk mot haesseo.",
+   "en": "I meant to sort it out beforehand, but I never got around to it.",
+   "note": "결국 = in the end",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "미리",
+     "미리",
+     "miri"
+    ],
+    [
+     "정리",
+     "정리",
+     "jeongni"
+    ],
+    [
+     "결국",
+     "결국",
+     "gyeolguk"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "우선 무거운 거부터 옮기자. 이 상자는 뭐야?",
+   "rd": "useon mugeoun geobuteo omgija. i sangjaneun mwoya?",
+   "en": "Let's move the heavy stuff first. What's in this box?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "우선",
+     "우선",
+     "useon"
+    ],
+    [
+     "옮기",
+     "옮기다",
+     "omgida"
+    ],
+    [
+     "상자",
+     "상자",
+     "sangja"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "아, 그거 건드리지 마! 옛날 일기장이야.",
+   "rd": "a, geugeo geondeuriji ma! yennal ilgijangiya.",
+   "en": "Oh, don't touch that! It's my old diaries.",
+   "note": "건드리지 마 = don't touch it",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "건드리",
+     "건드리다",
+     "geondeurida"
+    ],
+    [
+     "옛날",
+     "옛날",
+     "yennal"
+    ],
+    [
+     "일기장",
+     "일기장",
+     "ilgijang"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "일기장? 너 그런 것도 써? 한 장만 보자.",
+   "rd": "ilgijang? neo geureon geotdo sseo? han jangman boja.",
+   "en": "Diaries? You write stuff like that? Let me read one page.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "일기장",
+     "일기장",
+     "ilgijang"
+    ],
+    [
+     "써",
+     "쓰다",
+     "sseuda"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "절대 안 돼. 그거 보면 우리 우정 끝이야.",
+   "rd": "jeoldae an dwae. geugeo bomyeon uri ujeong kkeuchiya.",
+   "en": "Absolutely not. If you read that, our friendship is over.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "절대",
+     "절대",
+     "jeoldae"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ],
+    [
+     "우정",
+     "우정",
+     "ujeong"
+    ],
+    [
+     "끝",
+     "끝",
+     "kkeut"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "알았어, 알았어. 대신 짜장면은 네가 사.",
+   "rd": "arasseo, arasseo. daesin jjajangmyeoneun nega sa.",
+   "en": "Okay, okay. But you're buying the jajangmyeon.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "대신",
+     "대신",
+     "daesin"
+    ],
+    [
+     "짜장면",
+     "짜장면",
+     "jjajangmyeon"
+    ],
+    [
+     "사",
+     "사다",
+     "sada"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "당연하지. 탕수육도 시킬게.",
+   "rd": "dangyeonhaji. tangsuyukdo sikilge.",
+   "en": "Of course. I'll order sweet and sour pork too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "당연",
+     "당연",
+     "dangyeon"
+    ],
+    [
+     "탕수육",
+     "탕수육",
+     "tangsuyuk"
+    ],
+    [
+     "시킬",
+     "시키다",
+     "sikida"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "좋아. 그럼 침대는 우리 둘이 같이 들자.",
+   "rd": "joa. geureom chimdaeneun uri duri gachi deulja.",
+   "en": "Great. Then let's lift the bed together.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "침대",
+     "침대",
+     "chimdae"
+    ],
+    [
+     "같이",
+     "같이",
+     "gachi"
+    ],
+    [
+     "들",
+     "들다",
+     "deulda"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "하나, 둘, 셋! 와, 진짜 무겁다.",
+   "rd": "hana, dul, set! wa, jinjja mugeopda.",
+   "en": "One, two, three! Whoa, this is really heavy.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "조심해, 바닥 긁히겠다. 천천히 밀자.",
+   "rd": "josimhae, badak geulkigetda. cheoncheonhi milja.",
+   "en": "Careful, you'll scratch the floor. Let's push it slowly.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "조심",
+     "조심",
+     "josim"
+    ],
+    [
+     "바닥",
+     "바닥",
+     "badak"
+    ],
+    [
+     "긁히",
+     "긁히다",
+     "geulkida"
+    ],
+    [
+     "천천히",
+     "천천히",
+     "cheoncheonhi"
+    ],
+    [
+     "밀",
+     "밀다",
+     "milda"
+    ]
+   ]
+  }
+ ]
+}

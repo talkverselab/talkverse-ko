@@ -1,0 +1,580 @@
+{
+ "id": "n_l3_31",
+ "region": "R3",
+ "island": "culture",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "title": "설날 잔소리",
+ "emoji": "🎬",
+ "scene": "설날에 큰엄마가 조카에게 연애 질문을 하는 대화",
+ "speakers": {
+  "A": "큰엄마",
+  "B": "민지"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "다닐 만하다",
+  "말 돌리다",
+  "정신이 없다"
+ ],
+ "goal": "Dodging questions at New Year's",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "어이구, 우리 민지 왔구나! 설인데도 얼굴 보기 진짜 힘들다.",
+   "rd": "eoigu, uri minji watguna! seorindedo eolgul bogi jinjja himdeulda.",
+   "en": "Oh my, our Minji's here! So hard to see your face even at New Year's.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어이구",
+     "어이구",
+     "eoigu"
+    ],
+    [
+     "왔",
+     "오다",
+     "oda"
+    ],
+    [
+     "설",
+     "설",
+     "seol"
+    ],
+    [
+     "얼굴",
+     "얼굴",
+     "eolgul"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "힘들",
+     "힘들다",
+     "himdeulda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "큰엄마, 새해 복 많이 받으세요. 절 받으세요.",
+   "rd": "keuneomma, saehae bok mani badeuseyo. jeol badeuseyo.",
+   "en": "Auntie, Happy New Year. Please accept my bow.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "새해",
+     "새해",
+     "saehae"
+    ],
+    [
+     "복",
+     "복",
+     "bok"
+    ],
+    [
+     "많이",
+     "많이",
+     "mani"
+    ],
+    [
+     "절",
+     "절",
+     "jeol"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그래, 그래. 올해도 건강하고. 요즘 회사는 다닐 만해?",
+   "rd": "geurae, geurae. olhaedo geonganghago. yojeum hoesaneun danil manhae?",
+   "en": "Yes, yes. Stay healthy this year. Is work going okay these days?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그래",
+     "그래",
+     "geurae"
+    ],
+    [
+     "그래",
+     "그래",
+     "geurae"
+    ],
+    [
+     "올해",
+     "올해",
+     "olhae"
+    ],
+    [
+     "건강",
+     "건강",
+     "geongang"
+    ],
+    [
+     "요즘",
+     "요즘",
+     "yojeum"
+    ],
+    [
+     "회사",
+     "회사",
+     "hoesa"
+    ],
+    [
+     "다닐",
+     "다니다",
+     "danida"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "네, 일이 좀 많긴 한데 재미있어요.",
+   "rd": "ne, iri jom mankin hande jaemiisseoyo.",
+   "en": "Yes, there's a lot of work, but it's fun.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "일",
+     "일",
+     "il"
+    ],
+    [
+     "많",
+     "많다",
+     "manta"
+    ],
+    [
+     "재미있",
+     "재미있다",
+     "jaemiitda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "다행이다. 근데 남친은 있니?",
+   "rd": "dahaengida. geunde namchineun inni?",
+   "en": "Good. So do you have a boyfriend?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다행",
+     "다행",
+     "dahaeng"
+    ],
+    [
+     "남친",
+     "남친",
+     "namchin"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아, 큰엄마... 그 질문 나올 줄 알았어요.",
+   "rd": "a, keuneomma... geu jilmun naol jul arasseoyo.",
+   "en": "Oh, Auntie... I knew that question was coming.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "큰",
+     "크다",
+     "keuda"
+    ],
+    [
+     "질문",
+     "질문",
+     "jilmun"
+    ],
+    [
+     "나올",
+     "나오다",
+     "naoda"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "왜, 궁금하잖아. 사촌 언니는 벌써 애가 둘인데.",
+   "rd": "wae, gunggeumhajana. sachon eonnineun beolsseo aega durinde.",
+   "en": "Why, I'm curious. Your cousin already has two kids.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "궁금",
+     "궁금",
+     "gunggeum"
+    ],
+    [
+     "사촌",
+     "사촌",
+     "sachon"
+    ],
+    [
+     "벌써",
+     "벌써",
+     "beolsseo"
+    ],
+    [
+     "애",
+     "애",
+     "ae"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "저는 지금 혼자가 편해요. 자유가 최고예요.",
+   "rd": "jeoneun jigeum honjaga pyeonhaeyo. jayuga choegoyeyo.",
+   "en": "I'm comfortable on my own right now. Freedom is the best.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "혼자",
+     "혼자",
+     "honja"
+    ],
+    [
+     "편해",
+     "편하다",
+     "pyeonhada"
+    ],
+    [
+     "자유",
+     "자유",
+     "jayu"
+    ],
+    [
+     "최고",
+     "최고",
+     "choego"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "그래도 나이 들면 외로워. 큰엄마가 좋은 사람 소개해 줄까?",
+   "rd": "geuraedo nai deulmyeon oerowo. keuneommaga joeun saram sogaehae julkka?",
+   "en": "Still, you get lonely as you age. Want me to introduce you to someone nice?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그래",
+     "그러다",
+     "geureoda"
+    ],
+    [
+     "나이",
+     "나이",
+     "nai"
+    ],
+    [
+     "들",
+     "들다",
+     "deulda"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "사람",
+     "사람",
+     "saram"
+    ],
+    [
+     "소개",
+     "소개",
+     "sogae"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "괜찮아요. 아, 큰엄마! 전 부치는 거 도와드릴게요.",
+   "rd": "gwaenchanayo. a, keuneomma! jeon buchineun geo dowadeurilgeyo.",
+   "en": "I'm fine. Oh, Auntie! Let me help you fry the jeon.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "큰",
+     "크다",
+     "keuda"
+    ],
+    [
+     "전",
+     "전",
+     "jeon"
+    ],
+    [
+     "부치",
+     "부치다",
+     "buchida"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "어허, 말 돌리지 말고. 우리 교회 집사님 아들이 있는데...",
+   "rd": "eoheo, mal dolliji malgo. uri gyohoe jipsanim adeuri inneunde...",
+   "en": "Hey, don't change the subject. There's a deacon at my church with a son...",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어허",
+     "어허",
+     "eoheo"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "돌리",
+     "돌리다",
+     "dollida"
+    ],
+    [
+     "교회",
+     "교회",
+     "gyohoe"
+    ],
+    [
+     "집사",
+     "집사",
+     "jipsa"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "어, 큰엄마, 기름 튀어요! 불 좀 줄이세요!",
+   "rd": "eo, keuneomma, gireum twieoyo! bul jom juriseyo!",
+   "en": "Oh, Auntie, the oil's splattering! Turn down the heat!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "기름",
+     "기름",
+     "gireum"
+    ],
+    [
+     "튀",
+     "튀다",
+     "twida"
+    ],
+    [
+     "불",
+     "불",
+     "bul"
+    ],
+    [
+     "줄이",
+     "줄이다",
+     "jurida"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "어머, 어머! 하여튼 너 때문에 정신이 없다.",
+   "rd": "eomeo, eomeo! hayeoteun neo ttaemune jeongsini eopda.",
+   "en": "Oh my, oh my! Honestly, you've got me all flustered.",
+   "note": "정신이 없다 = be flustered, hectic",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하여튼",
+     "하여튼",
+     "hayeoteun"
+    ],
+    [
+     "정신",
+     "정신",
+     "jeongsin"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "하하, 제가 여기서 할게요. 큰엄마는 좀 쉬세요.",
+   "rd": "haha, jega yeogiseo halgeyo. keuneommaneun jom swiseyo.",
+   "en": "Haha, I'll do it here. You take a break, Auntie.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "쉬",
+     "쉬다",
+     "swida"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "그래, 대신 집사님 아들 얘기는 밥 먹고 마저 하자.",
+   "rd": "geurae, daesin jipsanim adeul yaegineun bap meokgo majeo haja.",
+   "en": "Fine, but we'll finish the deacon's son talk after we eat.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그래",
+     "그래",
+     "geurae"
+    ],
+    [
+     "대신",
+     "대신",
+     "daesin"
+    ],
+    [
+     "집사",
+     "집사",
+     "jipsa"
+    ],
+    [
+     "얘기",
+     "얘기",
+     "yaegi"
+    ],
+    [
+     "밥",
+     "밥",
+     "bap"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ],
+    [
+     "마저",
+     "마저",
+     "majeo"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "아이고... 오늘 전 많이 부쳐야겠네요.",
+   "rd": "aigo... oneul jeon mani buchyeoyagenneyo.",
+   "en": "Oh boy... looks like I'll be frying a lot of jeon today.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아이고",
+     "아이고",
+     "aigo"
+    ],
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "많이",
+     "많이",
+     "mani"
+    ],
+    [
+     "부쳐",
+     "부치다",
+     "buchida"
+    ]
+   ]
+  }
+ ]
+}

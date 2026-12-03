@@ -1,0 +1,244 @@
+{
+ "id": "n_l1_17",
+ "region": "R1",
+ "island": "love",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "어제 누구랑 있었어",
+ "emoji": "💘",
+ "scene": "여자 친구가 남자 친구에게 어제 일을 묻는 채팅",
+ "speakers": {
+  "A": "여자 친구",
+  "B": "남자 친구"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "자기야",
+  "있던데?",
+  "마음 상하다"
+ ],
+ "goal": "\"Who were you with yesterday?\"",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "자기야, 어젯밤에 누구랑 있었어?",
+   "rd": "jagiya, eojetbame nugurang isseosseo?",
+   "en": "Babe, who were you with last night?",
+   "note": "자기야 = babe, honey",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어젯밤",
+     "어젯밤",
+     "eojetbam"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "어제? 민수랑 있었지. 왜?",
+   "rd": "eoje? minsurang isseotji. wae?",
+   "en": "Yesterday? I was with Minsu. Why?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "왜",
+     "왜",
+     "wae"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "지나가다 봤는데, 옆에 여자도 있던데?",
+   "rd": "jinagada bwanneunde, yeope yeojado itdeonde?",
+   "en": "I saw you walking by, and there was a woman next to you too?",
+   "note": "있던데? = there was... wasn't there?",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지나가",
+     "지나가다",
+     "jinagada"
+    ],
+    [
+     "봤",
+     "보다",
+     "boda"
+    ],
+    [
+     "옆",
+     "옆",
+     "yeop"
+    ],
+    [
+     "여자",
+     "여자",
+     "yeoja"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아, 그거 민수 여자 친구야. 걔도 같이 밥 먹었어.",
+   "rd": "a, geugeo minsu yeoja chinguya. gyaedo gachi bap meogeosseo.",
+   "en": "Oh, that's Minsu's girlfriend. She ate with us too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "여자",
+     "여자",
+     "yeoja"
+    ],
+    [
+     "같이",
+     "같이",
+     "gachi"
+    ],
+    [
+     "밥",
+     "밥",
+     "bap"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "진짜? 왜 말 안 했어?",
+   "rd": "jinjja? wae mal an haesseo?",
+   "en": "Really? Why didn't you tell me?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "별일 아니니까. 절대 다른 거 없어.",
+   "rd": "byeoril aninikka. jeoldae dareun geo eopseo.",
+   "en": "Because it was nothing. There's absolutely nothing else.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "별일",
+     "별일",
+     "byeoril"
+    ],
+    [
+     "절대",
+     "절대",
+     "jeoldae"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "알았어. 그래도 다음엔 그냥 말해 줘.",
+   "rd": "arasseo. geuraedo daeumen geunyang malhae jwo.",
+   "en": "Okay. Still, next time just tell me.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "응, 약속할게. 마음 상했으면 미안해.",
+   "rd": "eung, yaksokalge. maeum sanghaesseumyeon mianhae.",
+   "en": "Okay, I promise. Sorry if it upset you.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "약속",
+     "약속",
+     "yaksok"
+    ],
+    [
+     "마음",
+     "마음",
+     "maeum"
+    ],
+    [
+     "상했",
+     "상하다",
+     "sanghada"
+    ],
+    [
+     "미안",
+     "미안",
+     "mian"
+    ]
+   ]
+  }
+ ]
+}

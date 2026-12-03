@@ -1,0 +1,289 @@
+{
+ "id": "n_l1_05",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "병원 다녀온 엄마",
+ "emoji": "🏠",
+ "scene": "딸이 병원에 다녀온 엄마에게 보내는 채팅",
+ "speakers": {
+  "A": "딸",
+  "B": "엄마"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "다행이다",
+  "몸은 좀 어때?",
+  "제발"
+ ],
+ "goal": "Checking on Mom after the hospital",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "엄마, 아침에 병원 갔다 왔어?",
+   "rd": "eomma, achime byeongwon gatda wasseo?",
+   "en": "Mom, did you go to the hospital this morning?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아침",
+     "아침",
+     "achim"
+    ],
+    [
+     "병원",
+     "병원",
+     "byeongwon"
+    ],
+    [
+     "갔",
+     "가다",
+     "gada"
+    ],
+    [
+     "왔",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "응, 이제 왔어. 선생님이 괜찮다고 하셔.",
+   "rd": "eung, ije wasseo. seonsaengnimi gwaenchantago hasyeo.",
+   "en": "Yes, just got back. The doctor says I'm fine.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이제",
+     "이제",
+     "ije"
+    ],
+    [
+     "왔",
+     "오다",
+     "oda"
+    ],
+    [
+     "선생",
+     "선생",
+     "seonsaeng"
+    ],
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "다행이다. 몸은 좀 어때?",
+   "rd": "dahaengida. momeun jom eottae?",
+   "en": "What a relief. How are you feeling?",
+   "note": "다행이다 = what a relief · 몸은 좀 어때? = how are you feeling?",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다행",
+     "다행",
+     "dahaeng"
+    ],
+    [
+     "몸",
+     "몸",
+     "mom"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아직 조금 피곤해. 아까 일어날 때 머리가 아팠어.",
+   "rd": "ajik jogeum pigonhae. akka ireonal ttae meoriga apasseo.",
+   "en": "Still a bit tired. My head hurt when I got up earlier.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아직",
+     "아직",
+     "ajik"
+    ],
+    [
+     "조금",
+     "조금",
+     "jogeum"
+    ],
+    [
+     "피곤",
+     "피곤",
+     "pigon"
+    ],
+    [
+     "아까",
+     "아까",
+     "akka"
+    ],
+    [
+     "일어날",
+     "일어나다",
+     "ireonada"
+    ],
+    [
+     "때",
+     "때",
+     "ttae"
+    ],
+    [
+     "머리",
+     "머리",
+     "meori"
+    ],
+    [
+     "아팠",
+     "아프다",
+     "apeuda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "휴, 오늘은 그냥 아무것도 하지 말고 쉬어.",
+   "rd": "hyu, oneureun geunyang amugeotdo haji malgo swieo.",
+   "en": "Oh dear, don't do anything today. Just rest.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "휴",
+     "휴",
+     "hyu"
+    ],
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "아무것",
+     "아무것",
+     "amugeot"
+    ],
+    [
+     "쉬",
+     "쉬다",
+     "swida"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그래도 저녁 밥은 해야지.",
+   "rd": "geuraedo jeonyeok babeun haeyaji.",
+   "en": "I still have to make dinner, though.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그래",
+     "그러다",
+     "geureoda"
+    ],
+    [
+     "저녁",
+     "저녁",
+     "jeonyeok"
+    ],
+    [
+     "밥",
+     "밥",
+     "bap"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "제발 쉬어. 나 퇴근할 때 뭐 사 갈게.",
+   "rd": "jebal swieo. na toegeunhal ttae mwo sa galge.",
+   "en": "Please rest. I'll pick something up after work.",
+   "note": "제발 = please (I beg you)",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "제발",
+     "제발",
+     "jebal"
+    ],
+    [
+     "쉬",
+     "쉬다",
+     "swida"
+    ],
+    [
+     "퇴근",
+     "퇴근",
+     "toegeun"
+    ],
+    [
+     "때",
+     "때",
+     "ttae"
+    ],
+    [
+     "사",
+     "사다",
+     "sada"
+    ],
+    [
+     "갈",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "응, 알았어. 고마워 딸.",
+   "rd": "eung, arasseo. gomawo ttal.",
+   "en": "Okay. Thank you, sweetheart.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ]
+   ]
+  }
+ ]
+}

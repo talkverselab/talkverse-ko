@@ -1,0 +1,402 @@
+{
+ "id": "n_l2_28",
+ "region": "R2",
+ "island": "work",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "첫날 알바",
+ "emoji": "💼",
+ "scene": "카페 알바 첫날 동료와 친해지는 대화",
+ "speakers": {
+  "A": "하준",
+  "B": "은지"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "혼나다",
+  "동갑",
+  "말을 놓다"
+ ],
+ "goal": "Bonding on your first day at a part-time job",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "은지 씨, 첫날인데 힘들죠? 손이 엄청 빠르시던데요.",
+   "rd": "eunji ssi, cheonnarinde himdeuljyo? soni eomcheong ppareusideondeyo.",
+   "en": "Eunji, it's your first day, must be tough. You're really quick with your hands, though.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "날",
+     "날",
+     "nal"
+    ],
+    [
+     "힘들",
+     "힘들다",
+     "himdeulda"
+    ],
+    [
+     "손",
+     "손",
+     "son"
+    ],
+    [
+     "엄청",
+     "엄청",
+     "eomcheong"
+    ],
+    [
+     "빠르",
+     "빠르다",
+     "ppareuda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아니에요. 아까 컵 깨서 정신이 하나도 없었어요.",
+   "rd": "anieyo. akka keop kkaeseo jeongsini hanado eopseosseoyo.",
+   "en": "Not at all. I broke a cup earlier and totally lost it.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아까",
+     "아까",
+     "akka"
+    ],
+    [
+     "컵",
+     "컵",
+     "keop"
+    ],
+    [
+     "깨",
+     "깨다",
+     "kkaeda"
+    ],
+    [
+     "정신",
+     "정신",
+     "jeongsin"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그건 처음엔 다들 해요. 저는 첫날 우유를 통째로 쏟았어요.",
+   "rd": "geugeon cheoeumen dadeul haeyo. jeoneun cheonnal uyureul tongjjaero ssodasseoyo.",
+   "en": "Everyone does that at first. On my first day I spilled a whole carton of milk.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "처음",
+     "처음",
+     "cheoeum"
+    ],
+    [
+     "첫날",
+     "첫날",
+     "cheonnal"
+    ],
+    [
+     "우유",
+     "우유",
+     "uyu"
+    ],
+    [
+     "통째",
+     "통째",
+     "tongjjae"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "진짜요? 사장님한테 혼났어요?",
+   "rd": "jinjjayo? sajangnimhante honnasseoyo?",
+   "en": "Really? Did the boss chew you out?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "사장",
+     "사장",
+     "sajang"
+    ],
+    [
+     "혼났",
+     "혼나다",
+     "honnada"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "아니요, 사장님이 웃으시면서 사진 찍으셨어요. 아직도 가게 단톡방에 있어요.",
+   "rd": "aniyo, sajangnimi useusimyeonseo sajin jjigeusyeosseoyo. ajikdo gage dantokbange isseoyo.",
+   "en": "No, the boss laughed and took a picture. It's still in the shop's group chat.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아니요",
+     "아니요",
+     "aniyo"
+    ],
+    [
+     "사장",
+     "사장",
+     "sajang"
+    ],
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "찍",
+     "찍다",
+     "jjikda"
+    ],
+    [
+     "아직",
+     "아직",
+     "ajik"
+    ],
+    [
+     "가게",
+     "가게",
+     "gage"
+    ],
+    [
+     "단톡방",
+     "단톡방",
+     "dantokbang"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "하하, 저 그 사진 꼭 봐야겠어요.",
+   "rd": "haha, jeo geu sajin kkok bwayagesseoyo.",
+   "en": "Haha, I absolutely have to see that picture.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "꼭",
+     "꼭",
+     "kkok"
+    ],
+    [
+     "봐",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "안 돼요. 그건 절대로 못 보여 드려요.",
+   "rd": "an dwaeyo. geugeon jeoldaero mot boyeo deuryeoyo.",
+   "en": "No way. I can never, ever show you that.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "절대로",
+     "절대로",
+     "jeoldaero"
+    ],
+    [
+     "보여",
+     "보이다",
+     "boida"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그럼 제가 단톡방 들어가면 직접 뒤져 볼게요.",
+   "rd": "geureom jega dantokbang deureogamyeon jikjeop dwijyeo bolgeyo.",
+   "en": "Then once I'm in the group chat, I'll dig through it myself.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "단톡방",
+     "단톡방",
+     "dantokbang"
+    ],
+    [
+     "들어가",
+     "들어가다",
+     "deureogada"
+    ],
+    [
+     "직접",
+     "직접",
+     "jikjeop"
+    ],
+    [
+     "뒤져",
+     "뒤지다",
+     "dwijida"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "아, 큰일 났다. 은지 씨 눈치 너무 빠르시네요.",
+   "rd": "a, keunil natda. eunji ssi nunchi neomu ppareusineyo.",
+   "en": "Oh no, I'm in trouble. You catch on way too fast.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "큰일",
+     "큰일",
+     "keunil"
+    ],
+    [
+     "났",
+     "나다",
+     "nada"
+    ],
+    [
+     "눈치",
+     "눈치",
+     "nunchi"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "빠르",
+     "빠르다",
+     "ppareuda"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "근데 하준 씨 몇 살이에요? 저 스물넷이에요.",
+   "rd": "geunde hajun ssi myeot sarieyo? jeo seumullesieyo.",
+   "en": "By the way, how old are you, Hajun? I'm twenty-four.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "저",
+     "저",
+     "jeo"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "어, 저도 스물넷인데요? 동갑이네요!",
+   "rd": "eo, jeodo seumullesindeyo? donggabineyo!",
+   "en": "Oh, I'm twenty-four too! We're the same age!",
+   "note": "동갑 = the same age",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "동갑",
+     "동갑",
+     "donggap"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "그럼 우리 말 놓을까? 사진은 그다음에 보여 줘.",
+   "rd": "geureom uri mal noeulkka? sajineun geudaeume boyeo jwo.",
+   "en": "Then shall we talk casually? And show me the picture after that.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "놓",
+     "놓다",
+     "nota"
+    ],
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "보여",
+     "보이다",
+     "boida"
+    ]
+   ]
+  }
+ ]
+}

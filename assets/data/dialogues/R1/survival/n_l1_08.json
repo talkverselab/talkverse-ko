@@ -1,0 +1,269 @@
+{
+ "id": "n_l1_08",
+ "region": "R1",
+ "island": "survival",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "title": "택배 왔어요",
+ "emoji": "🆘",
+ "scene": "택배 기사와 집에 없는 손님의 채팅",
+ "speakers": {
+  "A": "택배 기사",
+  "B": "지수"
+ },
+ "register": "polite",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "계세요?",
+  "문 앞에 놓아 주세요",
+  "고생하셨어요"
+ ],
+ "goal": "A delivery while you're out",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "안녕하세요, 택배 왔어요. 지금 집에 계세요?",
+   "rd": "annyeonghaseyo, taekbae wasseoyo. jigeum jibe gyeseyo?",
+   "en": "Hello, delivery here. Are you home now?",
+   "note": "계세요? = are you (there)?",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "안녕",
+     "안녕",
+     "annyeong"
+    ],
+    [
+     "택배",
+     "택배",
+     "taekbae"
+    ],
+    [
+     "왔",
+     "오다",
+     "oda"
+    ],
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "집",
+     "집",
+     "jip"
+    ],
+    [
+     "계세",
+     "계세",
+     "gyese"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아니요, 지금 외출 중이에요. 문 앞에 놓아 주세요.",
+   "rd": "aniyo, jigeum oechul jungieyo. mun ape noa juseyo.",
+   "en": "No, I'm out. Please leave it at the door.",
+   "note": "문 앞에 놓아 주세요 = leave it at the door",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아니요",
+     "아니요",
+     "aniyo"
+    ],
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "외출",
+     "외출",
+     "oechul"
+    ],
+    [
+     "문",
+     "문",
+     "mun"
+    ],
+    [
+     "앞",
+     "앞",
+     "ap"
+    ],
+    [
+     "놓",
+     "놓다",
+     "nota"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "네. 그런데 김지수 님 맞나요?",
+   "rd": "ne. geureonde gimjisu nim mannayo?",
+   "en": "Sure. And you're Kim Jisu, correct?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "김지수",
+     "김지수",
+     "gimjisu"
+    ],
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "네, 맞습니다. 많이 무겁나요?",
+   "rd": "ne, matseumnida. mani mugeomnayo?",
+   "en": "Yes, that's me. Is it heavy?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ],
+    [
+     "많이",
+     "많이",
+     "mani"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "크기가 좀 커요. 문 옆에 세워 둘게요.",
+   "rd": "keugiga jom keoyo. mun yeope sewo dulgeyo.",
+   "en": "It's a bit big. I'll stand it next to the door.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "크기",
+     "크기",
+     "keugi"
+    ],
+    [
+     "커",
+     "크다",
+     "keuda"
+    ],
+    [
+     "문",
+     "문",
+     "mun"
+    ],
+    [
+     "옆",
+     "옆",
+     "yeop"
+    ],
+    [
+     "세워",
+     "세우다",
+     "seuda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "고맙습니다, 아저씨. 사진 한 장만 찍어 주세요.",
+   "rd": "gomapseumnida, ajeossi. sajin han jangman jjigeo juseyo.",
+   "en": "Thank you. Could you take just one photo?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "찍",
+     "찍다",
+     "jjikda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "네, 지금 찍어서 보내 드렸어요.",
+   "rd": "ne, jigeum jjigeoseo bonae deuryeosseoyo.",
+   "en": "Sure, I just took one and sent it.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "찍",
+     "찍다",
+     "jjikda"
+    ],
+    [
+     "보내",
+     "보내다",
+     "bonaeda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "잘 봤어요. 고생하셨어요!",
+   "rd": "jal bwasseoyo. gosaenghasyeosseoyo!",
+   "en": "Got it. Thanks for your hard work!",
+   "note": "고생하셨어요 = thanks for your trouble",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "봤",
+     "보다",
+     "boda"
+    ],
+    [
+     "고생",
+     "고생",
+     "gosaeng"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,518 @@
+{
+ "id": "n_l3_05",
+ "region": "R3",
+ "island": "life",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "차가운 카드",
+ "emoji": "🏠",
+ "scene": "카드를 잃어버린 손님이 은행 고객 센터에 전화하는 대화",
+ "speakers": {
+  "A": "상담원",
+  "B": "손님"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "막아 주세요",
+  "정신이 번쩍 들다",
+  "무사히"
+ ],
+ "goal": "Reporting a lost card",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "네, 고객 센터입니다. 무엇을 도와드릴까요?",
+   "rd": "ne, gogaek senteoimnida. mueoseul dowadeurilkkayo?",
+   "en": "Hello, customer center. How can I help you?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "고객",
+     "고객",
+     "gogaek"
+    ],
+    [
+     "센터",
+     "센터",
+     "senteo"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "체크카드를 잃어버린 것 같아서요. 빨리 좀 막아 주세요.",
+   "rd": "chekeukadeureul ileobeorin geot gataseoyo. ppalli jom maga juseyo.",
+   "en": "I think I lost my debit card. Please block it quickly.",
+   "note": "막아 주세요 = please block it",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "체크",
+     "체크",
+     "chekeu"
+    ],
+    [
+     "카드",
+     "카드",
+     "kadeu"
+    ],
+    [
+     "잃어버린",
+     "잃어버리다",
+     "ileobeorida"
+    ],
+    [
+     "빨리",
+     "빨리",
+     "ppalli"
+    ],
+    [
+     "막",
+     "막다",
+     "makda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "네, 본인 확인 먼저 할게요. 성함과 생년월일 말씀해 주세요.",
+   "rd": "ne, bonin hwagin meonjeo halgeyo. seonghamgwa saengnyeonworil malsseumhae juseyo.",
+   "en": "Sure, let me verify your identity first. Your name and date of birth, please.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "본인",
+     "본인",
+     "bonin"
+    ],
+    [
+     "확인",
+     "확인",
+     "hwagin"
+    ],
+    [
+     "먼저",
+     "먼저",
+     "meonjeo"
+    ],
+    [
+     "성함",
+     "성함",
+     "seongham"
+    ],
+    [
+     "생년월일",
+     "생년월일",
+     "saengnyeonworil"
+    ],
+    [
+     "말씀",
+     "말씀",
+     "malsseum"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "김지수, 구십이 년 삼월 오일이요.",
+   "rd": "gimjisu, gusibi nyeon samwol oiriyo.",
+   "en": "Kim Jisu, March 5th, 1992.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "김지수",
+     "김지수",
+     "gimjisu"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "확인됐습니다. 마지막으로 쓰신 게 언제쯤이세요?",
+   "rd": "hwagindwaetseumnida. majimageuro sseusin ge eonjejjeumiseyo?",
+   "en": "Verified. Around when did you last use it?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "확인",
+     "확인",
+     "hwagin"
+    ],
+    [
+     "마지막",
+     "마지막",
+     "majimak"
+    ],
+    [
+     "쓰",
+     "쓰다",
+     "sseuda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "어제 저녁에 동네 마트에서요. 그 뒤로는 기억이 안 나요.",
+   "rd": "eoje jeonyeoge dongne mateueseoyo. geu dwironeun gieogi an nayo.",
+   "en": "Yesterday evening at the neighborhood mart. I can't remember after that.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "저녁",
+     "저녁",
+     "jeonyeok"
+    ],
+    [
+     "동네",
+     "동네",
+     "dongne"
+    ],
+    [
+     "마트",
+     "마트",
+     "mateu"
+    ],
+    [
+     "뒤",
+     "뒤",
+     "dwi"
+    ],
+    [
+     "기억",
+     "기억",
+     "gieok"
+    ],
+    [
+     "나",
+     "나다",
+     "nada"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "최근 결제 내역에 수상한 건은 없네요. 바로 정지해 드릴까요?",
+   "rd": "choegeun gyeolje naeyeoge susanghan geoneun eomneyo. baro jeongjihae deurilkkayo?",
+   "en": "There's nothing suspicious in your recent payments. Shall I suspend it right away?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "최근",
+     "최근",
+     "choegeun"
+    ],
+    [
+     "결제",
+     "결제",
+     "gyeolje"
+    ],
+    [
+     "내역",
+     "내역",
+     "naeyeok"
+    ],
+    [
+     "수상",
+     "수상",
+     "susang"
+    ],
+    [
+     "바로",
+     "바로",
+     "baro"
+    ],
+    [
+     "정지",
+     "정지",
+     "jeongji"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "네, 해 주세요. 재발급은 얼마나 걸려요?",
+   "rd": "ne, hae juseyo. jaebalgeubeun eolmana geollyeoyo?",
+   "en": "Yes, please. How long does a reissue take?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "발급",
+     "발급",
+     "balgeup"
+    ],
+    [
+     "얼마나",
+     "얼마나",
+     "eolmana"
+    ],
+    [
+     "걸려",
+     "걸리다",
+     "geollida"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "신청하시면 일주일 정도 걸려요. 지점에서 받으시면 바로 되고요.",
+   "rd": "sincheonghasimyeon iljuil jeongdo geollyeoyo. jijeomeseo badeusimyeon baro doegoyo.",
+   "en": "About a week after you apply. Same day if you pick it up at a branch.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "신청",
+     "신청",
+     "sincheong"
+    ],
+    [
+     "일주일",
+     "일주일",
+     "iljuil"
+    ],
+    [
+     "정도",
+     "정도",
+     "jeongdo"
+    ],
+    [
+     "걸려",
+     "걸리다",
+     "geollida"
+    ],
+    [
+     "지점",
+     "지점",
+     "jijeom"
+    ],
+    [
+     "바로",
+     "바로",
+     "baro"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "잠깐만요. 어, 이거 뭐지?",
+   "rd": "jamkkanmanyo. eo, igeo mwoji?",
+   "en": "Hold on. Huh, what's this?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "잠깐",
+     "잠깐",
+     "jamkkan"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "고객님? 괜찮으세요?",
+   "rd": "gogaengnim? gwaenchaneuseyo?",
+   "en": "Ma'am? Are you okay?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "고객",
+     "고객",
+     "gogaek"
+    ],
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "장바구니에 우유랑 같이 들어 있었어요. 냉장고 안에서요.",
+   "rd": "jangbagunie uyurang gachi deureo isseosseoyo. naengjanggo aneseoyo.",
+   "en": "It was in the shopping bag with the milk. Inside the fridge.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "장바구니",
+     "장바구니",
+     "jangbaguni"
+    ],
+    [
+     "우유",
+     "우유",
+     "uyu"
+    ],
+    [
+     "같이",
+     "같이",
+     "gachi"
+    ],
+    [
+     "들",
+     "들다",
+     "deulda"
+    ],
+    [
+     "냉장고",
+     "냉장고",
+     "naengjanggo"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "하하, 그럼 정지는 취소해 드릴까요?",
+   "rd": "haha, geureom jeongjineun chwisohae deurilkkayo?",
+   "en": "Haha, then shall I cancel the suspension?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "정지",
+     "정지",
+     "jeongji"
+    ],
+    [
+     "취소",
+     "취소",
+     "chwiso"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "네, 죄송해요. 카드가 차가워서 오히려 정신이 번쩍 드네요.",
+   "rd": "ne, joesonghaeyo. kadeuga chagawoseo ohiryeo jeongsini beonjjeok deuneyo.",
+   "en": "Yes, sorry. The card's so cold it actually woke me right up.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "죄송",
+     "죄송",
+     "joesong"
+    ],
+    [
+     "카드",
+     "카드",
+     "kadeu"
+    ],
+    [
+     "오히려",
+     "오히려",
+     "ohiryeo"
+    ],
+    [
+     "정신",
+     "정신",
+     "jeongsin"
+    ],
+    [
+     "번쩍",
+     "번쩍",
+     "beonjjeok"
+    ],
+    [
+     "드",
+     "들다",
+     "deulda"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "무사히 찾으셔서 다행입니다. 좋은 하루 되세요.",
+   "rd": "musahi chajeusyeoseo dahaengimnida. joeun haru doeseyo.",
+   "en": "Glad you found it safe. Have a good day.",
+   "note": "무사히 = safely",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "무사히",
+     "무사히",
+     "musahi"
+    ],
+    [
+     "찾",
+     "찾다",
+     "chatda"
+    ],
+    [
+     "다행",
+     "다행",
+     "dahaeng"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "하루",
+     "하루",
+     "haru"
+    ]
+   ]
+  }
+ ]
+}

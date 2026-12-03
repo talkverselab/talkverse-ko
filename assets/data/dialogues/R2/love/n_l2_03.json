@@ -1,0 +1,417 @@
+{
+ "id": "n_l2_03",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "퇴근길 고백",
+ "emoji": "💘",
+ "scene": "같은 회사 동기가 퇴근길에 마음을 고백하는 대화",
+ "speakers": {
+  "A": "민준",
+  "B": "서연"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "사고 치다",
+  "기회를 놓치다",
+  "하여튼"
+ ],
+ "goal": "Confessing on the way home from work",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "서연아, 잠깐 걸을래? 할 말 있어.",
+   "rd": "seoyeona, jamkkan georeullae? hal mal isseo.",
+   "en": "Seoyeon, want to walk for a bit? I have something to tell you.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "잠깐",
+     "잠깐",
+     "jamkkan"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "갑자기 왜 이렇게 진지해? 무슨 사고 쳤어?",
+   "rd": "gapjagi wae ireoke jinjihae? museun sago chyeosseo?",
+   "en": "Why so serious all of a sudden? Did you mess something up?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "갑자기",
+     "갑자기",
+     "gapjagi"
+    ],
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "진지",
+     "진지",
+     "jinji"
+    ],
+    [
+     "사고",
+     "사고",
+     "sago"
+    ],
+    [
+     "쳤",
+     "치다",
+     "chida"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "아니, 사고는 아니고. 그동안 계속 고민했던 거야.",
+   "rd": "ani, sagoneun anigo. geudongan gyesok gominhaetdeon geoya.",
+   "en": "No, nothing like that. It's something I've been thinking about for a while.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아니",
+     "아니",
+     "ani"
+    ],
+    [
+     "사고",
+     "사고",
+     "sago"
+    ],
+    [
+     "그동안",
+     "그동안",
+     "geudongan"
+    ],
+    [
+     "계속",
+     "계속",
+     "gyesok"
+    ],
+    [
+     "고민",
+     "고민",
+     "gomin"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "뭔데? 너 표정 보니까 나까지 긴장돼.",
+   "rd": "mwonde? neo pyojeong bonikka nakkaji ginjangdwae.",
+   "en": "What is it? Your face is making me nervous too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "표정",
+     "표정",
+     "pyojeong"
+    ],
+    [
+     "보",
+     "보다",
+     "boda"
+    ],
+    [
+     "긴장",
+     "긴장",
+     "ginjang"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "나 너 좋아해. 입사 첫날부터 쭉.",
+   "rd": "na neo joahae. ipsa cheonnalbuteo jjuk.",
+   "en": "I like you. Ever since our first day at the company.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋아해",
+     "좋아하다",
+     "joahada"
+    ],
+    [
+     "입사",
+     "입사",
+     "ipsa"
+    ],
+    [
+     "첫날",
+     "첫날",
+     "cheonnal"
+    ],
+    [
+     "쭉",
+     "쭉",
+     "jjuk"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "뭐? 첫날이면 일 년도 넘었잖아.",
+   "rd": "mwo? cheonnarimyeon il nyeondo neomeotjana.",
+   "en": "What? Our first day was over a year ago.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "뭐",
+     "뭐",
+     "mwo"
+    ],
+    [
+     "첫날",
+     "첫날",
+     "cheonnal"
+    ],
+    [
+     "넘",
+     "넘다",
+     "neomda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "응, 기회를 계속 놓쳤어. 오늘은 꼭 말하려고.",
+   "rd": "eung, gihoereul gyesok notchyeosseo. oneureun kkok malharyeogo.",
+   "en": "Yeah, I kept missing my chance. I was determined to say it today.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "기회",
+     "기회",
+     "gihoe"
+    ],
+    [
+     "계속",
+     "계속",
+     "gyesok"
+    ],
+    [
+     "놓쳤",
+     "놓치다",
+     "notchida"
+    ],
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "꼭",
+     "꼭",
+     "kkok"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "바보야, 왜 이제 말해. 나 그동안 혼자 착각한 줄 알았잖아.",
+   "rd": "baboya, wae ije malhae. na geudongan honja chakgakan jul aratjana.",
+   "en": "You dummy, why are you only saying this now? I thought I'd been reading it all wrong.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "바보",
+     "바보",
+     "babo"
+    ],
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "이제",
+     "이제",
+     "ije"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "동안",
+     "동안",
+     "dongan"
+    ],
+    [
+     "혼자",
+     "혼자",
+     "honja"
+    ],
+    [
+     "착각",
+     "착각",
+     "chakgak"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "잠깐, 그 말은... 너도?",
+   "rd": "jamkkan, geu mareun... neodo?",
+   "en": "Wait, does that mean... you too?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "잠깐",
+     "잠깐",
+     "jamkkan"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "응. 그래서 매일 네 책상에 커피 올려 뒀잖아.",
+   "rd": "eung. geuraeseo maeil ne chaeksange keopi ollyeo dwotjana.",
+   "en": "Yeah. That's why I left coffee on your desk every day.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "매일",
+     "매일",
+     "maeil"
+    ],
+    [
+     "책상",
+     "책상",
+     "chaeksang"
+    ],
+    [
+     "커피",
+     "커피",
+     "keopi"
+    ],
+    [
+     "올려",
+     "올리다",
+     "ollida"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그거 팀장님이 주신 줄 알았는데!",
+   "rd": "geugeo timjangnimi jusin jul aranneunde!",
+   "en": "I thought our team leader was giving me those!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "주",
+     "주다",
+     "juda"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "하여튼. 이제 알았으면 저녁이나 사.",
+   "rd": "hayeoteun. ije arasseumyeon jeonyeogina sa.",
+   "en": "Honestly. Now that you know, buy me dinner.",
+   "note": "하여튼 = honestly, anyway",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이제",
+     "이제",
+     "ije"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "저녁",
+     "저녁",
+     "jeonyeok"
+    ],
+    [
+     "사",
+     "사다",
+     "sada"
+    ]
+   ]
+  }
+ ]
+}

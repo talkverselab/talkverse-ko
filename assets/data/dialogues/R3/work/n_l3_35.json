@@ -1,0 +1,485 @@
+{
+ "id": "n_l3_35",
+ "region": "R3",
+ "island": "work",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "신입 환영회",
+ "emoji": "💼",
+ "scene": "회식 자리에서 신입 사원이 술을 거절하는 대화",
+ "speakers": {
+  "A": "차장",
+  "B": "신입 사원"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "억지로",
+  "그나저나",
+  "차라리"
+ ],
+ "goal": "Saying no to drinks at a team dinner",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "자, 오늘 신입 환영회니까 다들 한 잔씩 받아요.",
+   "rd": "ja, oneul sinip hwanyeonghoenikka dadeul han janssik badayo.",
+   "en": "Alright, it's the welcome party for our newcomers, so everyone take a glass.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "신입",
+     "신입",
+     "sinip"
+    ],
+    [
+     "환영회",
+     "환영회",
+     "hwanyeonghoe"
+    ],
+    [
+     "잔",
+     "잔",
+     "jan"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "차장님, 죄송한데 저는 술을 잘 못 마셔서요.",
+   "rd": "chajangnim, joesonghande jeoneun sureul jal mot masyeoseoyo.",
+   "en": "Sir, I'm sorry, but I can't really drink.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "죄송",
+     "죄송",
+     "joesong"
+    ],
+    [
+     "술",
+     "술",
+     "sul"
+    ],
+    [
+     "마셔",
+     "마시다",
+     "masida"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "아, 그래요? 괜찮아요. 요즘은 억지로 안 권해요.",
+   "rd": "a, geuraeyo? gwaenchanayo. yojeumeun eokjiro an gwonhaeyo.",
+   "en": "Oh, really? That's fine. Nobody forces it these days.",
+   "note": "억지로 = by force, against one's will",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "요즘",
+     "요즘",
+     "yojeum"
+    ],
+    [
+     "억지로",
+     "억지로",
+     "eokjiro"
+    ],
+    [
+     "권해",
+     "권하다",
+     "gwonhada"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "감사합니다. 거절하기가 좀 무서웠거든요.",
+   "rd": "gamsahamnida. geojeolhagiga jom museowotgeodeunyo.",
+   "en": "Thank you. I was a little scared to say no.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "감사",
+     "감사",
+     "gamsa"
+    ],
+    [
+     "거절",
+     "거절",
+     "geojeol"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "에이, 우리 팀 그런 데 아니에요. 음료수 시켜요.",
+   "rd": "ei, uri tim geureon de anieyo. eumnyosu sikyeoyo.",
+   "en": "Come on, our team isn't like that. Order a soft drink.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "팀",
+     "팀",
+     "tim"
+    ],
+    [
+     "음료수",
+     "음료수",
+     "eumnyosu"
+    ],
+    [
+     "시켜",
+     "시키다",
+     "sikida"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "네. 그럼 저는 사이다로 할게요.",
+   "rd": "ne. geureom jeoneun saidaro halgeyo.",
+   "en": "Okay. Then I'll have a soda.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "사이다",
+     "사이다",
+     "saida"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그래요. 그나저나 첫 주 업무는 어땠어요?",
+   "rd": "geuraeyo. geunajeona cheot ju eommuneun eottaesseoyo?",
+   "en": "Good. By the way, how was your first week of work?",
+   "note": "그나저나 = by the way",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그나저나",
+     "그나저나",
+     "geunajeona"
+    ],
+    [
+     "주",
+     "주",
+     "ju"
+    ],
+    [
+     "업무",
+     "업무",
+     "eommu"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "배울 게 많아서 정신없었어요. 그래도 다들 잘해 주셔서 좋았어요.",
+   "rd": "baeul ge manaseo jeongsineopseosseoyo. geuraedo dadeul jalhae jusyeoseo joasseoyo.",
+   "en": "So much to learn, it was hectic. But everyone was kind, so it was nice.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "배울",
+     "배우다",
+     "baeuda"
+    ],
+    [
+     "많",
+     "많다",
+     "manta"
+    ],
+    [
+     "정신없",
+     "정신없다",
+     "jeongsineopda"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "다행이네요. 모르는 건 언제든지 물어봐요. 질문은 공짜니까.",
+   "rd": "dahaengineyo. moreuneun geon eonjedeunji mureobwayo. jilmuneun gongjjanikka.",
+   "en": "Glad to hear. Ask me anything anytime. Questions are free.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다행",
+     "다행",
+     "dahaeng"
+    ],
+    [
+     "모르",
+     "모르다",
+     "moreuda"
+    ],
+    [
+     "질문",
+     "질문",
+     "jilmun"
+    ],
+    [
+     "공짜",
+     "공짜",
+     "gongjja"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "네, 그럼 하나 여쭤봐도 될까요?",
+   "rd": "ne, geureom hana yeojjwobwado doelkkayo?",
+   "en": "Then may I ask one thing?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "여쭤",
+     "여쭈다",
+     "yeojjuda"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그럼요. 뭐든지요.",
+   "rd": "geureomyo. mwodeunjiyo.",
+   "en": "Of course. Anything.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "그럼요",
+     "그럼요",
+     "geureomyo"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "차장님 잔에 있는 거, 물 맞죠? 아까부터 물병에서 따르시던데요.",
+   "rd": "chajangnim jane inneun geo, mul matjyo? akkabuteo mulbyeongeseo ttareusideondeyo.",
+   "en": "What's in your glass is water, right? You've been pouring from the water bottle.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "잔",
+     "잔",
+     "jan"
+    ],
+    [
+     "물",
+     "물",
+     "mul"
+    ],
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ],
+    [
+     "아까",
+     "아까",
+     "akka"
+    ],
+    [
+     "물병",
+     "물병",
+     "mulbyeong"
+    ],
+    [
+     "따르",
+     "따르다",
+     "ttareuda"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "쉿! 그건 비밀이에요. 나도 술 약하거든요.",
+   "rd": "swit! geugeon bimirieyo. nado sul yakageodeunyo.",
+   "en": "Shh! That's a secret. I can't hold my liquor either.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "쉿",
+     "쉿",
+     "swit"
+    ],
+    [
+     "비밀",
+     "비밀",
+     "bimil"
+    ],
+    [
+     "술",
+     "술",
+     "sul"
+    ],
+    [
+     "약하",
+     "약하다",
+     "yakada"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "하하, 저도 다음부터 그렇게 할게요.",
+   "rd": "haha, jeodo daeumbuteo geureoke halgeyo.",
+   "en": "Haha, I'll do the same next time.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "대신 노래방 가면 한 곡은 꼭 불러야 돼요. 그건 못 피해요.",
+   "rd": "daesin noraebang gamyeon han gogeun kkok bulleoya dwaeyo. geugeon mot pihaeyo.",
+   "en": "But at karaoke you have to sing one song. No escaping that.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "대신",
+     "대신",
+     "daesin"
+    ],
+    [
+     "노래방",
+     "노래방",
+     "noraebang"
+    ],
+    [
+     "가",
+     "가다",
+     "gada"
+    ],
+    [
+     "곡",
+     "곡",
+     "gok"
+    ],
+    [
+     "꼭",
+     "꼭",
+     "kkok"
+    ],
+    [
+     "불",
+     "부르다",
+     "bureuda"
+    ],
+    [
+     "피해",
+     "피하다",
+     "pihada"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "아... 차라리 술을 마실게요.",
+   "rd": "a... charari sureul masilgeyo.",
+   "en": "Ah... I'd rather drink.",
+   "note": "차라리 = would rather",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "차라리",
+     "차라리",
+     "charari"
+    ],
+    [
+     "술",
+     "술",
+     "sul"
+    ],
+    [
+     "마실",
+     "마시다",
+     "masida"
+    ]
+   ]
+  }
+ ]
+}

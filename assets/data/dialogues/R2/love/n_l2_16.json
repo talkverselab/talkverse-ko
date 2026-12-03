@@ -1,0 +1,452 @@
+{
+ "id": "n_l2_16",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "백일 작전",
+ "emoji": "💘",
+ "scene": "여자 친구와의 백일 깜짝 이벤트를 친구와 상의하는 채팅",
+ "speakers": {
+  "A": "민준",
+  "B": "지호"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "눈치가 빠르다",
+  "티 내다",
+  "쏘다"
+ ],
+ "goal": "Planning a 100-day anniversary surprise",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "야, 다음 주가 우리 백일인데 뭐 특별한 거 없을까?",
+   "rd": "ya, daeum juga uri baegirinde mwo teukbyeolhan geo eopseulkka?",
+   "en": "Hey, next week's our hundred-day anniversary. Got any ideas for something special?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ],
+    [
+     "주",
+     "주",
+     "ju"
+    ],
+    [
+     "뭐",
+     "뭐",
+     "mwo"
+    ],
+    [
+     "특별",
+     "특별",
+     "teukbyeol"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "백일? 벌써? 너희 사귄 지 얼마 안 된 줄 알았는데.",
+   "rd": "baegil? beolsseo? neohui sagwin ji eolma an doen jul aranneunde.",
+   "en": "A hundred days? Already? I thought you two just started dating.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "벌써",
+     "벌써",
+     "beolsseo"
+    ],
+    [
+     "사귄",
+     "사귀다",
+     "sagwida"
+    ],
+    [
+     "얼마",
+     "얼마",
+     "eolma"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그러니까. 근데 걔가 은근히 기념일 챙기는 스타일이거든.",
+   "rd": "geureonikka. geunde gyaega eungeunhi ginyeomil chaenggineun seutairigeodeun.",
+   "en": "I know, right. But she's secretly the type who's big on anniversaries.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "은근히",
+     "은근히",
+     "eungeunhi"
+    ],
+    [
+     "기념일",
+     "기념일",
+     "ginyeomil"
+    ],
+    [
+     "챙기",
+     "챙기다",
+     "chaenggida"
+    ],
+    [
+     "스타일",
+     "스타일",
+     "seutail"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그럼 미리 계획 짜야지. 꽃이랑 편지는 기본이고.",
+   "rd": "geureom miri gyehoek jjayaji. kkochirang pyeonjineun gibonigo.",
+   "en": "Then you've got to plan ahead. Flowers and a letter are a given.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "미리",
+     "미리",
+     "miri"
+    ],
+    [
+     "계획",
+     "계획",
+     "gyehoek"
+    ],
+    [
+     "짜",
+     "짜다",
+     "jjada"
+    ],
+    [
+     "꽃",
+     "꽃",
+     "kkot"
+    ],
+    [
+     "편지",
+     "편지",
+     "pyeonji"
+    ],
+    [
+     "기본",
+     "기본",
+     "gibon"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "편지는 자신 없어. 나 글 진짜 못 쓴다니까.",
+   "rd": "pyeonjineun jasin eopseo. na geul jinjja mot sseundanikka.",
+   "en": "I'm not confident about the letter. I have zero writing skills, I'm telling you.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "편지",
+     "편지",
+     "pyeonji"
+    ],
+    [
+     "자신",
+     "자신",
+     "jasin"
+    ],
+    [
+     "글",
+     "글",
+     "geul"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "쓴",
+     "쓰다",
+     "sseuda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "잘 쓰려고 하지 마. 진심만 담으면 돼.",
+   "rd": "jal sseuryeogo haji ma. jinsimman dameumyeon dwae.",
+   "en": "Don't try to write it well. Just put what you really feel in it.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "쓰",
+     "쓰다",
+     "sseuda"
+    ],
+    [
+     "진심",
+     "진심",
+     "jinsim"
+    ],
+    [
+     "담",
+     "담다",
+     "damda"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그리고 영상도 하나 만들까 봐. 우리 사진 모아서.",
+   "rd": "geurigo yeongsangdo hana mandeulkka bwa. uri sajin moaseo.",
+   "en": "And I'm thinking of making a video too. Putting all our photos together.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "영상",
+     "영상",
+     "yeongsang"
+    ],
+    [
+     "만들",
+     "만들다",
+     "mandeulda"
+    ],
+    [
+     "사진",
+     "사진",
+     "sajin"
+    ],
+    [
+     "모아",
+     "모으다",
+     "moeuda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "오, 좋다. 근데 걔 눈치 엄청 빠르지 않아?",
+   "rd": "o, jota. geunde gyae nunchi eomcheong ppareuji ana?",
+   "en": "Ooh, nice. But isn't she super quick to catch on?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "눈치",
+     "눈치",
+     "nunchi"
+    ],
+    [
+     "엄청",
+     "엄청",
+     "eomcheong"
+    ],
+    [
+     "빠르",
+     "빠르다",
+     "ppareuda"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "맞아. 어제도 폰 화면 가리다가 들킬 뻔했어.",
+   "rd": "maja. eojedo pon hwamyeon garidaga deulkil ppeonhaesseo.",
+   "en": "Yeah. Yesterday I almost got caught covering my phone screen.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ],
+    [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "폰",
+     "폰",
+     "pon"
+    ],
+    [
+     "화면",
+     "화면",
+     "hwamyeon"
+    ],
+    [
+     "가리",
+     "가리다",
+     "garida"
+    ],
+    [
+     "들킬",
+     "들키다",
+     "deulkida"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "하하, 바람피우는 줄 알겠다. 티 내지 말고 끝까지 버텨.",
+   "rd": "haha, barampiuneun jul algetda. ti naeji malgo kkeutkkaji beotyeo.",
+   "en": "Haha, she'll think you're cheating. Don't let it show, just hold out till the end.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "바람",
+     "바람",
+     "baram"
+    ],
+    [
+     "피우",
+     "피우다",
+     "piuda"
+    ],
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "티",
+     "티",
+     "ti"
+    ],
+    [
+     "내",
+     "내다",
+     "naeda"
+    ],
+    [
+     "끝",
+     "끝",
+     "kkeut"
+    ],
+    [
+     "버텨",
+     "버티다",
+     "beotida"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "알았어. 작전 성공하면 내가 고기 쏜다.",
+   "rd": "arasseo. jakjeon seonggonghamyeon naega gogi ssonda.",
+   "en": "Got it. If the mission works, barbecue's on me.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "작전",
+     "작전",
+     "jakjeon"
+    ],
+    [
+     "성공",
+     "성공",
+     "seonggong"
+    ],
+    [
+     "고기",
+     "고기",
+     "gogi"
+    ],
+    [
+     "쏜",
+     "쏘다",
+     "ssoda"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "콜! 파이팅!",
+   "rd": "kol! paiting!",
+   "en": "Deal! You got this!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "콜",
+     "콜",
+     "kol"
+    ],
+    [
+     "파이팅",
+     "파이팅",
+     "paiting"
+    ]
+   ]
+  }
+ ]
+}

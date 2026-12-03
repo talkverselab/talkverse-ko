@@ -1,0 +1,269 @@
+{
+ "id": "n_l1_39",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "친구를 위해서",
+ "emoji": "🤝",
+ "scene": "아픈 친구를 위해 죽을 사 가는 채팅",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "감기 걸리다",
+  "입맛이 없다",
+  "너뿐이야"
+ ],
+ "goal": "Bringing porridge to a sick friend",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "너 감기 걸렸다며? 괜찮아?",
+   "rd": "neo gamgi geollyeotdamyeo? gwaenchana?",
+   "en": "I heard you caught a cold. Are you okay?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "감기",
+     "감기",
+     "gamgi"
+    ],
+    [
+     "걸렸",
+     "걸리다",
+     "geollida"
+    ],
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아니... 목이 너무 아파. 말도 잘 못하겠어.",
+   "rd": "ani... mogi neomu apa. maldo jal mothagesseo.",
+   "en": "No... My throat really hurts. I can hardly talk.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아니",
+     "아니",
+     "ani"
+    ],
+    [
+     "목",
+     "목",
+     "mok"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "아파",
+     "아프다",
+     "apeuda"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "밥은 먹었어?",
+   "rd": "babeun meogeosseo?",
+   "en": "Have you eaten?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "밥",
+     "밥",
+     "bap"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아무것도 못 먹었어. 입맛이 없어.",
+   "rd": "amugeotdo mot meogeosseo. immasi eopseo.",
+   "en": "I couldn't eat anything. No appetite.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아무것",
+     "아무것",
+     "amugeot"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ],
+    [
+     "입맛",
+     "입맛",
+     "immat"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "내가 죽 사 갈게. 뭐 좋아해?",
+   "rd": "naega juk sa galge. mwo joahae?",
+   "en": "I'll bring you some porridge. What do you like?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "죽",
+     "죽다",
+     "jukda"
+    ],
+    [
+     "사",
+     "사다",
+     "sada"
+    ],
+    [
+     "갈",
+     "가다",
+     "gada"
+    ],
+    [
+     "뭐",
+     "뭐",
+     "mwo"
+    ],
+    [
+     "좋아해",
+     "좋아하다",
+     "joahada"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "너무 고마워. 전복죽이면 좋겠어.",
+   "rd": "neomu gomawo. jeonbokjugimyeon jokesseo.",
+   "en": "Thank you so much. Abalone porridge would be great.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "전복죽",
+     "전복죽",
+     "jeonbokjuk"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "알았어. 문 앞에 두고 벨 누를게.",
+   "rd": "arasseo. mun ape dugo bel nureulge.",
+   "en": "Okay. I'll leave it at the door and ring the bell.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "문",
+     "문",
+     "mun"
+    ],
+    [
+     "앞",
+     "앞",
+     "ap"
+    ],
+    [
+     "두",
+     "두다",
+     "duda"
+    ],
+    [
+     "벨",
+     "벨",
+     "bel"
+    ],
+    [
+     "누를",
+     "누르다",
+     "nureuda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "너뿐이야, 진짜.",
+   "rd": "neoppuniya, jinjja.",
+   "en": "You're the only one, seriously.",
+   "note": "너뿐이야 = you're the only one",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ]
+   ]
+  }
+ ]
+}

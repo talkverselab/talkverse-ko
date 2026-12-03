@@ -1,0 +1,249 @@
+{
+ "id": "n_l1_13",
+ "region": "R1",
+ "island": "study",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "교수님께",
+ "emoji": "🎓",
+ "scene": "학생이 교수님께 보내는 짧은 메시지",
+ "speakers": {
+  "A": "학생",
+  "B": "교수"
+ },
+ "register": "polite",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "여쭤보다",
+  "계십니까?",
+  "찾아뵙다"
+ ],
+ "goal": "A message to the professor",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "교수님, 안녕하세요. 오늘 수업 들은 김하늘이라고 합니다.",
+   "rd": "gyosunim, annyeonghaseyo. oneul sueop deureun gimhaneurirago hamnida.",
+   "en": "Hello, Professor. This is Kim Haneul from today's class.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "안녕",
+     "안녕",
+     "annyeong"
+    ],
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "수업",
+     "수업",
+     "sueop"
+    ],
+    [
+     "김하늘",
+     "김하늘",
+     "gimhaneul"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 하늘 학생. 무슨 일이 있나요?",
+   "rd": "ne, haneul haksaeng. museun iri innayo?",
+   "en": "Yes, Haneul. What is it?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "일",
+     "일",
+     "il"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "과제 때문에 여쭤볼 게 있습니다. 내일 연구실에 계십니까?",
+   "rd": "gwaje ttaemune yeojjwobol ge itseumnida. naeil yeongusire gyesimnikka?",
+   "en": "I have a question about the assignment. Will you be in your office tomorrow?",
+   "note": "계십니까? = will you be there?",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "과제",
+     "과제",
+     "gwaje"
+    ],
+    [
+     "여쭤",
+     "여쭈다",
+     "yeojjuda"
+    ],
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ],
+    [
+     "연구실",
+     "연구실",
+     "yeongusil"
+    ],
+    [
+     "계십",
+     "계시다",
+     "gyesida"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "오후 두 시부터 연구실에 있어요.",
+   "rd": "ohu du sibuteo yeongusire isseoyo.",
+   "en": "I'll be there from two in the afternoon.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오후",
+     "오후",
+     "ohu"
+    ],
+    [
+     "연구실",
+     "연구실",
+     "yeongusil"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그럼 두 시 반쯤 찾아뵈어도 괜찮을까요?",
+   "rd": "geureom du si banjjeum chajaboeeodo gwaenchaneulkkayo?",
+   "en": "Then may I come by around two thirty?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "반",
+     "반",
+     "ban"
+    ],
+    [
+     "찾",
+     "찾다",
+     "chatda"
+    ],
+    [
+     "뵈",
+     "뵈다",
+     "boeda"
+    ],
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그래요. 필요한 자료가 있으면 챙겨 오세요.",
+   "rd": "geuraeyo. piryohan jaryoga isseumyeon chaenggyeo oseyo.",
+   "en": "Sure. Bring any materials you need.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "필요",
+     "필요",
+     "piryo"
+    ],
+    [
+     "자료",
+     "자료",
+     "jaryo"
+    ],
+    [
+     "챙겨",
+     "챙기다",
+     "chaenggida"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "네, 감사합니다. 그때 뵙겠습니다.",
+   "rd": "ne, gamsahamnida. geuttae boepgetseumnida.",
+   "en": "Yes, thank you. I'll see you then.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "감사",
+     "감사",
+     "gamsa"
+    ],
+    [
+     "그때",
+     "그때",
+     "geuttae"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "알겠어요. 내일 봐요.",
+   "rd": "algesseoyo. naeil bwayo.",
+   "en": "All right. See you tomorrow.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ],
+    [
+     "봐",
+     "보다",
+     "boda"
+    ]
+   ]
+  }
+ ]
+}

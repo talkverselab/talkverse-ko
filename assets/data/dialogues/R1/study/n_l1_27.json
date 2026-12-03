@@ -1,0 +1,269 @@
+{
+ "id": "n_l1_27",
+ "region": "R1",
+ "island": "study",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "title": "시험 공부",
+ "emoji": "🎓",
+ "scene": "시험 전날 밤 서로 깨우자는 채팅",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "이러다",
+  "밤새다",
+  "살아남다"
+ ],
+ "goal": "Late-night exam cramming",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "내일 시험인데 하나도 모르겠어.",
+   "rd": "naeil siheominde hanado moreugesseo.",
+   "en": "The exam's tomorrow and I don't know anything.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ],
+    [
+     "시험",
+     "시험",
+     "siheom"
+    ],
+    [
+     "모르",
+     "모르다",
+     "moreuda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "나도. 이러다 진짜 망하겠다.",
+   "rd": "nado. ireoda jinjja manghagetda.",
+   "en": "Me neither. At this rate, we're doomed.",
+   "note": "이러다 = at this rate",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이러",
+     "이러다",
+     "ireoda"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "망하",
+     "망하다",
+     "manghada"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "같이 밤새자고 했던 거 기억나?",
+   "rd": "gachi bamsaejago haetdeon geo gieongna?",
+   "en": "Remember how we said we'd stay up all night together?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "같이",
+     "같이",
+     "gachi"
+    ],
+    [
+     "밤새",
+     "밤새",
+     "bamsae"
+    ],
+    [
+     "자",
+     "자다",
+     "jada"
+    ],
+    [
+     "기억나",
+     "기억나다",
+     "gieongnada"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "응. 근데 벌써 졸려 죽겠어.",
+   "rd": "eung. geunde beolsseo jollyeo jukgesseo.",
+   "en": "Yeah. But I'm already dying of sleepiness.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "벌써",
+     "벌써",
+     "beolsseo"
+    ],
+    [
+     "졸려",
+     "졸리다",
+     "jollida"
+    ],
+    [
+     "죽",
+     "죽다",
+     "jukda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그럼 한 시간만 자고 일어나. 내가 깨워 줄게.",
+   "rd": "geureom han siganman jago ireona. naega kkaewo julge.",
+   "en": "Then sleep just one hour. I'll wake you up.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "시간",
+     "시간",
+     "sigan"
+    ],
+    [
+     "자",
+     "자다",
+     "jada"
+    ],
+    [
+     "일어나",
+     "일어나다",
+     "ireonada"
+    ],
+    [
+     "깨워",
+     "깨우다",
+     "kkaeuda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "진짜 깨워야 돼. 안 일어나면 전화라도 해.",
+   "rd": "jinjja kkaewoya dwae. an ireonamyeon jeonhwarado hae.",
+   "en": "You really have to wake me. If I don't get up, at least call me.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "깨워",
+     "깨우다",
+     "kkaeuda"
+    ],
+    [
+     "일어나",
+     "일어나다",
+     "ireonada"
+    ],
+    [
+     "전화",
+     "전화",
+     "jeonhwa"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "알았어. 너도 나 졸면 소리 질러.",
+   "rd": "arasseo. neodo na jolmyeon sori jilleo.",
+   "en": "Got it. And you yell at me if I doze off.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "졸",
+     "졸다",
+     "jolda"
+    ],
+    [
+     "소리",
+     "소리",
+     "sori"
+    ],
+    [
+     "질",
+     "지르다",
+     "jireuda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "하하, 우리 진짜 살아남자.",
+   "rd": "haha, uri jinjja saranamja.",
+   "en": "Haha, let's actually survive this.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "살아남",
+     "살아남다",
+     "saranamda"
+    ]
+   ]
+  }
+ ]
+}

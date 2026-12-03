@@ -1,0 +1,516 @@
+{
+ "id": "n_l3_14",
+ "region": "R3",
+ "island": "life",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "파란 잠옷",
+ "emoji": "🏠",
+ "scene": "담배 냄새 때문에 주민이 관리사무소를 찾아간 대화",
+ "speakers": {
+  "A": "주민",
+  "B": "관리사무소 직원"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "민원",
+  "자제하다",
+  "보류하다"
+ ],
+ "goal": "Complaining about smoke at the management office",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "안녕하세요. 팔백오 호인데요, 담배 냄새 때문에 좀 왔어요.",
+   "rd": "annyeonghaseyo. palbaego hoindeyo, dambae naemsae ttaemune jom wasseoyo.",
+   "en": "Hello. I'm in unit 805. I came about cigarette smoke.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "안녕",
+     "안녕",
+     "annyeong"
+    ],
+    [
+     "담배",
+     "담배",
+     "dambae"
+    ],
+    [
+     "냄새",
+     "냄새",
+     "naemsae"
+    ],
+    [
+     "왔",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아, 또 그 문제군요. 요즘 그런 민원이 굉장히 많아요.",
+   "rd": "a, tto geu munjegunyo. yojeum geureon minwoni goengjanghi manayo.",
+   "en": "Ah, that again. We've been getting a lot of complaints like that lately.",
+   "note": "민원 = complaint",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "문제",
+     "문제",
+     "munje"
+    ],
+    [
+     "요즘",
+     "요즘",
+     "yojeum"
+    ],
+    [
+     "민원",
+     "민원",
+     "minwon"
+    ],
+    [
+     "굉장히",
+     "굉장히",
+     "goengjanghi"
+    ],
+    [
+     "많",
+     "많다",
+     "manta"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "밤마다 베란다로 냄새가 올라와요. 애기가 있어서 창문을 못 열어요.",
+   "rd": "bammada berandaro naemsaega ollawayo. aegiga isseoseo changmuneul mot yeoreoyo.",
+   "en": "Every night the smell comes up to the balcony. I have a baby, so I can't open the windows.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "밤",
+     "밤",
+     "bam"
+    ],
+    [
+     "베란다",
+     "베란다",
+     "beranda"
+    ],
+    [
+     "냄새",
+     "냄새",
+     "naemsae"
+    ],
+    [
+     "올라와",
+     "올라오다",
+     "ollaoda"
+    ],
+    [
+     "애기",
+     "애기",
+     "aegi"
+    ],
+    [
+     "창문",
+     "창문",
+     "changmun"
+    ],
+    [
+     "열",
+     "열다",
+     "yeolda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아래층 어느 집인지 혹시 아세요?",
+   "rd": "araecheung eoneu jibinji hoksi aseyo?",
+   "en": "Do you happen to know which unit below?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아래층",
+     "아래층",
+     "araecheung"
+    ],
+    [
+     "집",
+     "집",
+     "jip"
+    ],
+    [
+     "혹시",
+     "혹시",
+     "hoksi"
+    ],
+    [
+     "아",
+     "알다",
+     "alda"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "정확히는 모르겠어요. 칠 층 아니면 육 층 같아요.",
+   "rd": "jeonghwakineun moreugesseoyo. chil cheung animyeon yuk cheung gatayo.",
+   "en": "Not exactly. I think it's the seventh or sixth floor.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "정확히",
+     "정확히",
+     "jeonghwaki"
+    ],
+    [
+     "모르",
+     "모르다",
+     "moreuda"
+    ],
+    [
+     "층",
+     "층",
+     "cheung"
+    ],
+    [
+     "층",
+     "층",
+     "cheung"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그럼 일단 방송을 한번 할게요. 베란다 흡연은 자제해 달라고요.",
+   "rd": "geureom ildan bangsongeul hanbeon halgeyo. beranda heubyeoneun jajehae dallagoyo.",
+   "en": "Then we'll make an announcement first. Asking people not to smoke on balconies.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "일단",
+     "일단",
+     "ildan"
+    ],
+    [
+     "방송",
+     "방송",
+     "bangsong"
+    ],
+    [
+     "베란다",
+     "베란다",
+     "beranda"
+    ],
+    [
+     "흡연",
+     "흡연",
+     "heubyeon"
+    ],
+    [
+     "자제",
+     "자제",
+     "jaje"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "방송은 지난달에도 하셨잖아요. 그래도 여전하던데요.",
+   "rd": "bangsongeun jinandaredo hasyeotjanayo. geuraedo yeojeonhadeondeyo.",
+   "en": "You made an announcement last month too. Nothing changed.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "방송",
+     "방송",
+     "bangsong"
+    ],
+    [
+     "지난달",
+     "지난달",
+     "jinandal"
+    ],
+    [
+     "그래",
+     "그러다",
+     "geureoda"
+    ],
+    [
+     "여전",
+     "여전",
+     "yeojeon"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그렇긴 하죠. 그럼 엘리베이터에 안내문도 붙일게요.",
+   "rd": "geureokin hajyo. geureom ellibeiteoe annaemundo buchilgeyo.",
+   "en": "That's true. Then I'll also put up a notice in the elevator.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "엘리베이터",
+     "엘리베이터",
+     "ellibeiteo"
+    ],
+    [
+     "안내문",
+     "안내문",
+     "annaemun"
+    ],
+    [
+     "붙일",
+     "붙이다",
+     "buchida"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "네, 이번엔 크게 써 주세요. 특히 애기 있는 집이 있다고요.",
+   "rd": "ne, ibeonen keuge sseo juseyo. teuki aegi inneun jibi itdagoyo.",
+   "en": "Okay, make it big this time. Especially say there's a family with a baby.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "크",
+     "크다",
+     "keuda"
+    ],
+    [
+     "써",
+     "쓰다",
+     "sseuda"
+    ],
+    [
+     "특히",
+     "특히",
+     "teuki"
+    ],
+    [
+     "애기",
+     "애기",
+     "aegi"
+    ],
+    [
+     "집",
+     "집",
+     "jip"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "알겠습니다. 근데 저, 남편분은 혹시 담배 피우세요?",
+   "rd": "algetseumnida. geunde jeo, nampyeonbuneun hoksi dambae piuseyo?",
+   "en": "Understood. But um, does your husband smoke, by any chance?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "혹시",
+     "혹시",
+     "hoksi"
+    ],
+    [
+     "담배",
+     "담배",
+     "dambae"
+    ],
+    [
+     "피우",
+     "피우다",
+     "piuda"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "저희 남편이요? 끊었어요. 애기 생기자마자요.",
+   "rd": "jeohui nampyeoniyo? kkeuneosseoyo. aegi saenggijamajayo.",
+   "en": "My husband? He quit. As soon as we had the baby.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "끊",
+     "끊다",
+     "kkeunta"
+    ],
+    [
+     "애기",
+     "애기",
+     "aegi"
+    ],
+    [
+     "생기",
+     "생기다",
+     "saenggida"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "아, 그럼 어젯밤에 놀이터 뒤에서 본 분은 다른 분인가 보네요.",
+   "rd": "a, geureom eojetbame noriteo dwieseo bon buneun dareun buninga boneyo.",
+   "en": "Oh, then the man I saw behind the playground last night must be someone else.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어젯밤",
+     "어젯밤",
+     "eojetbam"
+    ],
+    [
+     "놀이터",
+     "놀이터",
+     "noriteo"
+    ],
+    [
+     "뒤",
+     "뒤",
+     "dwi"
+    ],
+    [
+     "본",
+     "보다",
+     "boda"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "그 사람 혹시 파란 잠옷 입고 있었어요?",
+   "rd": "geu saram hoksi paran jamot ipgo isseosseoyo?",
+   "en": "Was he wearing blue pajamas, by any chance?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "사람",
+     "사람",
+     "saram"
+    ],
+    [
+     "혹시",
+     "혹시",
+     "hoksi"
+    ],
+    [
+     "잠옷",
+     "잠옷",
+     "jamot"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "안내문은 일단 보류할게요. 집에서 먼저 대화 나눠 보세요.",
+   "rd": "annaemuneun ildan boryuhalgeyo. jibeseo meonjeo daehwa nanwo boseyo.",
+   "en": "I'll hold off on the notice for now. Have a talk at home first.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "안내문",
+     "안내문",
+     "annaemun"
+    ],
+    [
+     "일단",
+     "일단",
+     "ildan"
+    ],
+    [
+     "보류",
+     "보류",
+     "boryu"
+    ],
+    [
+     "집",
+     "집",
+     "jip"
+    ],
+    [
+     "먼저",
+     "먼저",
+     "meonjeo"
+    ],
+    [
+     "대화",
+     "대화",
+     "daehwa"
+    ],
+    [
+     "나눠",
+     "나누다",
+     "nanuda"
+    ]
+   ]
+  }
+ ]
+}

@@ -208,5 +208,6 @@
   }
  ],
  "learner_gender": "F",
- "initiator": "B"
+ "initiator": "B",
+ "free": true
 }

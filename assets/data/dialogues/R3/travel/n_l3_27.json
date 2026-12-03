@@ -1,0 +1,540 @@
+{
+ "id": "n_l3_27",
+ "region": "R3",
+ "island": "travel",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "날짜를 잘못 눌렀어요",
+ "emoji": "✈️",
+ "scene": "여행지 숙소에서 예약 날짜가 틀린 걸 알게 된 대화",
+ "speakers": {
+  "A": "손님",
+  "B": "직원"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "묵다",
+  "그럴 리가요",
+  "덕분에 살았어요"
+ ],
+ "goal": "Checking in with a wrong booking",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "안녕하세요. 오늘부터 이틀 묵기로 예약한 사람인데요.",
+   "rd": "annyeonghaseyo. oneulbuteo iteul mukgiro yeyakan saramindeyo.",
+   "en": "Hello. I booked a two-night stay starting today.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "안녕",
+     "안녕",
+     "annyeong"
+    ],
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "이틀",
+     "이틀",
+     "iteul"
+    ],
+    [
+     "묵",
+     "묵다",
+     "mukda"
+    ],
+    [
+     "예약",
+     "예약",
+     "yeyak"
+    ],
+    [
+     "사람",
+     "사람",
+     "saram"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 성함이 어떻게 되세요?",
+   "rd": "ne, seonghami eotteoke doeseyo?",
+   "en": "Yes, may I have your name?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "성함",
+     "성함",
+     "seongham"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "이서연이요. 바다 보이는 방으로 했어요.",
+   "rd": "iseoyeoniyo. bada boineun bangeuro haesseoyo.",
+   "en": "Lee Seoyeon. I booked an ocean-view room.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "이서연",
+     "이서연",
+     "iseoyeon"
+    ],
+    [
+     "바다",
+     "바다",
+     "bada"
+    ],
+    [
+     "보이",
+     "보이다",
+     "boida"
+    ],
+    [
+     "방",
+     "방",
+     "bang"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "잠시만요... 이서연 님 예약은 내일부터로 돼 있는데요.",
+   "rd": "jamsimanyo... iseoyeon nim yeyageun naeilbuteoro dwae inneundeyo.",
+   "en": "One moment... Your reservation starts tomorrow.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "잠시",
+     "잠시",
+     "jamsi"
+    ],
+    [
+     "이서연",
+     "이서연",
+     "iseoyeon"
+    ],
+    [
+     "예약",
+     "예약",
+     "yeyak"
+    ],
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "네? 그럴 리가요. 제가 몇 번이나 확인했는데요.",
+   "rd": "ne? geureol rigayo. jega myeot beonina hwaginhaenneundeyo.",
+   "en": "What? That can't be. I checked it several times.",
+   "note": "그럴 리가요 = that can't be",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "확인",
+     "확인",
+     "hwagin"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "여기 보시면 날짜가 12일로 돼 있어요.",
+   "rd": "yeogi bosimyeon naljjaga 12illo dwae isseoyo.",
+   "en": "If you look here, the date says the twelfth.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "보",
+     "보다",
+     "boda"
+    ],
+    [
+     "날짜",
+     "날짜",
+     "naljja"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "어... 오늘이 11일이죠? 세상에, 제가 잘못 눌렀네요.",
+   "rd": "eo... oneuri 11irijyo? sesange, jega jalmot nulleonneyo.",
+   "en": "Uh... today's the eleventh, right? Oh no, I pressed the wrong one.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "세상에",
+     "세상에",
+     "sesange"
+    ],
+    [
+     "잘못",
+     "잘못",
+     "jalmot"
+    ],
+    [
+     "눌",
+     "누르다",
+     "nureuda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "괜찮습니다. 오늘 빈방이 있는지 확인해 볼게요.",
+   "rd": "gwaenchansseumnida. oneul binbangi inneunji hwaginhae bolgeyo.",
+   "en": "That's alright. Let me check if there's a room free tonight.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "빈",
+     "비다",
+     "bida"
+    ],
+    [
+     "방",
+     "방",
+     "bang"
+    ],
+    [
+     "확인",
+     "확인",
+     "hwagin"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "감사합니다. 방 크기는 상관없어요. 잘 수만 있으면 돼요.",
+   "rd": "gamsahamnida. bang keugineun sanggwaneopseoyo. jal suman isseumyeon dwaeyo.",
+   "en": "Thank you. The size doesn't matter. I just need somewhere to sleep.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "감사",
+     "감사",
+     "gamsa"
+    ],
+    [
+     "방",
+     "방",
+     "bang"
+    ],
+    [
+     "크기",
+     "크기",
+     "keugi"
+    ],
+    [
+     "상관없",
+     "상관없다",
+     "sanggwaneopda"
+    ],
+    [
+     "잘",
+     "자다",
+     "jada"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "다행히 하나 남았네요. 근데 바다 대신 주차장이 보이는 방이에요.",
+   "rd": "dahaenghi hana namanneyo. geunde bada daesin juchajangi boineun bangieyo.",
+   "en": "Luckily there's one left. But it faces the parking lot instead of the sea.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다행히",
+     "다행히",
+     "dahaenghi"
+    ],
+    [
+     "남",
+     "남다",
+     "namda"
+    ],
+    [
+     "바다",
+     "바다",
+     "bada"
+    ],
+    [
+     "대신",
+     "대신",
+     "daesin"
+    ],
+    [
+     "주차장",
+     "주차장",
+     "juchajang"
+    ],
+    [
+     "보이",
+     "보이다",
+     "boida"
+    ],
+    [
+     "방",
+     "방",
+     "bang"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "하하, 차 구경도 나쁘지 않죠.",
+   "rd": "haha, cha gugyeongdo nappeuji anchyo.",
+   "en": "Haha, watching cars isn't so bad.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ],
+    [
+     "차",
+     "차",
+     "cha"
+    ],
+    [
+     "구경",
+     "구경",
+     "gugyeong"
+    ],
+    [
+     "나쁘",
+     "나쁘다",
+     "nappeuda"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "대신 내일은 원래 예약하신 방으로 옮겨 드릴게요.",
+   "rd": "daesin naeireun wollae yeyakasin bangeuro omgyeo deurilgeyo.",
+   "en": "Then tomorrow we'll move you to the room you originally booked.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "대신",
+     "대신",
+     "daesin"
+    ],
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ],
+    [
+     "원래",
+     "원래",
+     "wollae"
+    ],
+    [
+     "예약",
+     "예약",
+     "yeyak"
+    ],
+    [
+     "방",
+     "방",
+     "bang"
+    ],
+    [
+     "옮겨",
+     "옮기다",
+     "omgida"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "정말요? 짐은 어떻게 하죠?",
+   "rd": "jeongmaryo? jimeun eotteoke hajyo?",
+   "en": "Really? What about my luggage?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "정말",
+     "정말",
+     "jeongmal"
+    ],
+    [
+     "짐",
+     "짐",
+     "jim"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "내일 아침에 프런트에 맡기시면 저희가 옮겨 드려요.",
+   "rd": "naeil achime peureonteue matgisimyeon jeohuiga omgyeo deuryeoyo.",
+   "en": "Just leave it at the front desk tomorrow morning and we'll move it.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ],
+    [
+     "아침",
+     "아침",
+     "achim"
+    ],
+    [
+     "프런트",
+     "프런트",
+     "peureonteu"
+    ],
+    [
+     "맡기",
+     "맡기다",
+     "matgida"
+    ],
+    [
+     "옮겨",
+     "옮기다",
+     "omgida"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "너무 친절하시네요. 덕분에 살았어요.",
+   "rd": "neomu chinjeolhasineyo. deokbune sarasseoyo.",
+   "en": "You're so kind. You're a lifesaver.",
+   "note": "덕분에 살았어요 = you saved me",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "친절",
+     "친절",
+     "chinjeol"
+    ],
+    [
+     "덕분",
+     "덕분",
+     "deokbun"
+    ],
+    [
+     "살",
+     "살다",
+     "salda"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "아니에요. 편히 쉬세요. 조식은 일곱 시부터예요.",
+   "rd": "anieyo. pyeonhi swiseyo. josigeun ilgop sibuteoyeyo.",
+   "en": "Not at all. Rest well. Breakfast is from seven.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "편히",
+     "편히",
+     "pyeonhi"
+    ],
+    [
+     "쉬",
+     "쉬다",
+     "swida"
+    ],
+    [
+     "조식",
+     "조식",
+     "josik"
+    ]
+   ]
+  }
+ ]
+}

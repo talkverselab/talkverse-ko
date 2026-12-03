@@ -1,0 +1,422 @@
+{
+ "id": "n_l2_26",
+ "region": "R2",
+ "island": "love",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "김치전 작전",
+ "emoji": "💘",
+ "scene": "남자 친구 어머니의 반대로 고민하는 커플의 대화",
+ "speakers": {
+  "A": "나래",
+  "B": "승우"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "얘기를 꺼내다",
+  "입맛에 맞다",
+  "나서다"
+ ],
+ "goal": "When his mom disapproves",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "어머님이 아직도 반대하셔?",
+   "rd": "eomeonimi ajikdo bandaehasyeo?",
+   "en": "Is your mom still against us?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어머님",
+     "어머님",
+     "eomeonim"
+    ],
+    [
+     "아직",
+     "아직",
+     "ajik"
+    ],
+    [
+     "반대",
+     "반대",
+     "bandae"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "응. 어제 또 얘기 꺼냈다가 싸움만 났어.",
+   "rd": "eung. eoje tto yaegi kkeonaetdaga ssaumman nasseo.",
+   "en": "Yeah. I brought it up again yesterday and it just turned into a fight.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "얘기",
+     "얘기",
+     "yaegi"
+    ],
+    [
+     "꺼냈",
+     "꺼내다",
+     "kkeonaeda"
+    ],
+    [
+     "싸움",
+     "싸움",
+     "ssaum"
+    ],
+    [
+     "났",
+     "나다",
+     "nada"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "내가 뭐가 그렇게 마음에 안 드시는 걸까?",
+   "rd": "naega mwoga geureoke maeume an deusineun geolkka?",
+   "en": "What is it about me she dislikes so much?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "마음",
+     "마음",
+     "maeum"
+    ],
+    [
+     "드시",
+     "드시다",
+     "deusida"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "너 때문이 아니야. 우리 집안이 원래 좀 옛날식이라서 그래.",
+   "rd": "neo ttaemuni aniya. uri jibani wollae jom yennalsigiraseo geurae.",
+   "en": "It's not you. My family's just kind of old-fashioned.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "집안",
+     "집안",
+     "jiban"
+    ],
+    [
+     "원래",
+     "원래",
+     "wollae"
+    ],
+    [
+     "옛날",
+     "옛날",
+     "yennal"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그래도 계속 이러면 나 너무 불안해.",
+   "rd": "geuraedo gyesok ireomyeon na neomu buranhae.",
+   "en": "Still, if this keeps up, I get really anxious.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "계속",
+     "계속",
+     "gyesok"
+    ],
+    [
+     "이러",
+     "이러다",
+     "ireoda"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "불안",
+     "불안",
+     "buran"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "알아. 그래서 이번 주말에 우리 둘이 같이 찾아가려고.",
+   "rd": "ara. geuraeseo ibeon jumare uri duri gachi chajagaryeogo.",
+   "en": "I know. So I want the two of us to go see her together this weekend.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "주말",
+     "주말",
+     "jumal"
+    ],
+    [
+     "같이",
+     "같이",
+     "gachi"
+    ],
+    [
+     "찾아가",
+     "찾아가다",
+     "chajagada"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "같이? 나 어머님 앞에서 한마디도 못 할 것 같은데.",
+   "rd": "gachi? na eomeonim apeseo hanmadido mot hal geot gateunde.",
+   "en": "Together? I don't think I could say a single word in front of her.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "같이",
+     "같이",
+     "gachi"
+    ],
+    [
+     "어머님",
+     "어머님",
+     "eomeonim"
+    ],
+    [
+     "앞",
+     "앞",
+     "ap"
+    ],
+    [
+     "마디",
+     "마디",
+     "madi"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "말은 내가 할게. 너는 그냥 옆에 있어 주면 돼.",
+   "rd": "mareun naega halge. neoneun geunyang yeope isseo jumyeon dwae.",
+   "en": "I'll do the talking. You just need to be by my side.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "옆",
+     "옆",
+     "yeop"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "혹시 어머님 좋아하시는 음식 있어? 뭐라도 만들어 갈까?",
+   "rd": "hoksi eomeonim joahasineun eumsik isseo? mworado mandeureo galkka?",
+   "en": "Does your mom have a favorite food? Should I make something to bring?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "혹시",
+     "혹시",
+     "hoksi"
+    ],
+    [
+     "어머님",
+     "어머님",
+     "eomeonim"
+    ],
+    [
+     "좋아하",
+     "좋아하다",
+     "joahada"
+    ],
+    [
+     "음식",
+     "음식",
+     "eumsik"
+    ],
+    [
+     "만들",
+     "만들다",
+     "mandeulda"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "엄마 김치전 엄청 좋아하셔. 근데 아무도 엄마 입맛에 맞게 못 만들어.",
+   "rd": "eomma gimchijeon eomcheong joahasyeo. geunde amudo eomma immase matge mot mandeureo.",
+   "en": "Mom loves kimchi pancakes. But nobody can make them the way she likes.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "김치",
+     "김치",
+     "gimchi"
+    ],
+    [
+     "전",
+     "전",
+     "jeon"
+    ],
+    [
+     "엄청",
+     "엄청",
+     "eomcheong"
+    ],
+    [
+     "좋아하",
+     "좋아하다",
+     "joahada"
+    ],
+    [
+     "입맛",
+     "입맛",
+     "immat"
+    ],
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ],
+    [
+     "만들",
+     "만들다",
+     "mandeulda"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그거라면 우리 할머니 비법이 있어. 이번엔 내가 제대로 나서 볼게.",
+   "rd": "geugeoramyeon uri halmeoni bibeobi isseo. ibeonen naega jedaero naseo bolge.",
+   "en": "I've got my grandma's secret recipe for that. This time I'm really stepping up.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "비법",
+     "비법",
+     "bibeop"
+    ],
+    [
+     "이번",
+     "이번",
+     "ibeon"
+    ],
+    [
+     "제대로",
+     "제대로",
+     "jedaero"
+    ],
+    [
+     "나서",
+     "나서다",
+     "naseoda"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "오, 작전 좋은데? 김치전으로 엄마 마음 뺏자.",
+   "rd": "o, jakjeon joeunde? gimchijeoneuro eomma maeum ppaetja.",
+   "en": "Ooh, good plan. Let's win Mom over with kimchi pancakes.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "작전",
+     "작전",
+     "jakjeon"
+    ],
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "김치",
+     "김치",
+     "gimchi"
+    ],
+    [
+     "전",
+     "전",
+     "jeon"
+    ],
+    [
+     "마음",
+     "마음",
+     "maeum"
+    ]
+   ]
+  }
+ ]
+}

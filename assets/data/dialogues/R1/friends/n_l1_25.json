@@ -1,0 +1,234 @@
+{
+ "id": "n_l1_25",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "왜 그렇게 화났어",
+ "emoji": "🤝",
+ "scene": "이유 없이 화난 듯한 친구에게 묻는 채팅",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [
+  "속상하다",
+  "시키다",
+  "술이라도"
+ ],
+ "goal": "Why are you so upset?",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "너 오늘 왜 이렇게 말이 없어? 무슨 일 있어?",
+   "rd": "neo oneul wae ireoke mari eopseo? museun il isseo?",
+   "en": "Why are you so quiet today? Is something wrong?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "왜",
+     "왜",
+     "wae"
+    ],
+    [
+     "이렇게",
+     "이렇게",
+     "ireoke"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "일",
+     "일",
+     "il"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아니야. 그냥 속상한 일이 있었어.",
+   "rd": "aniya. geunyang soksanghan iri isseosseo.",
+   "en": "No. Something just got me down.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아니야",
+     "아니야",
+     "aniya"
+    ],
+    [
+     "속상한",
+     "속상하다",
+     "soksanghada"
+    ],
+    [
+     "일",
+     "일",
+     "il"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "뭔데? 말해 봐.",
+   "rd": "mwonde? malhae bwa.",
+   "en": "What is it? Tell me.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "말",
+     "말",
+     "mal"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "팀장님이 일을 다 나한테만 시켜.",
+   "rd": "timjangnimi ireul da nahanteman sikyeo.",
+   "en": "My team leader dumps all the work on me.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "일",
+     "일",
+     "il"
+    ],
+    [
+     "시켜",
+     "시키다",
+     "sikida"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "진짜? 이유가 뭐래?",
+   "rd": "jinjja? iyuga mworae?",
+   "en": "Really? What's the reason?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "이유",
+     "이유",
+     "iyu"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "내가 일을 빨리 해서래.",
+   "rd": "naega ireul ppalli haeseorae.",
+   "en": "Says I work fast. That's the reason.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "일",
+     "일",
+     "il"
+    ],
+    [
+     "빨리",
+     "빨리",
+     "ppalli"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "와, 그건 칭찬이 아니라 벌이네.",
+   "rd": "wa, geugeon chingchani anira beorine.",
+   "en": "Wow, that's not a compliment, that's a punishment.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "칭찬",
+     "칭찬",
+     "chingchan"
+    ],
+    [
+     "벌",
+     "벌",
+     "beol"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그러니까! 오늘 저녁에 술이라도 한잔하자.",
+   "rd": "geureonikka! oneul jeonyeoge surirado hanjanhaja.",
+   "en": "Right? Let's at least grab a drink tonight.",
+   "note": "술이라도 = at least a drink",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "저녁",
+     "저녁",
+     "jeonyeok"
+    ],
+    [
+     "술",
+     "술",
+     "sul"
+    ],
+    [
+     "한잔",
+     "한잔",
+     "hanjan"
+    ]
+   ]
+  }
+ ]
+}

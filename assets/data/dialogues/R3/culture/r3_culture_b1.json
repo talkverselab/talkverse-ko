@@ -445,6 +445,5 @@
    ]
   }
  ],
- "twist_type": "slip",
- "free": true
+ "twist_type": "slip"
 }
