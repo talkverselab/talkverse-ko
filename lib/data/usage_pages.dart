@@ -55,7 +55,7 @@ class UsageSummary {
       var v = 0, t = 0;
       for (final x in (j['tiers'] as List? ?? const [])) {
         final m = x as Map<String, dynamic>;
-        if (m['tier'] == 'free') continue; // 유료 화면만(pro, 한국어는 exam 없음)
+        if (m['tier'] == 'free') continue; // 유료 화면만(pro·exam — exam = TOPIK 말하기)
         v += (m['viewed'] as num?)?.toInt() ?? 0;
         t += (m['total'] as num?)?.toInt() ?? 0;
       }

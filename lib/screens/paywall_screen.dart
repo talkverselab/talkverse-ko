@@ -35,7 +35,9 @@ class PaywallScreen extends StatefulWidget {
 class _PaywallScreenState extends State<PaywallScreen> {
   String? _sel; // 미리 고르지 않는다
 
-  String _title(Plan p) => switch ((p.bundle, p.months)) {
+  String _title(Plan p) => p.exam ? trf('프로+TOPIK {0} · TOPIK 말하기 포함', [_span(p)]) : _span(p);
+
+  String _span(Plan p) => switch ((p.bundle, p.months)) {
         (false, 1) => tr('1개월'),
         (false, 3) => tr('3개월'),
         (false, 12) => tr('1년'),

@@ -31,6 +31,9 @@ const plans = [
   Plan('lang_ko_1m', 1, 3900, listKrw: 5500),
   Plan('lang_ko_3m', 3, 9000, listKrw: 12900),
   Plan('lang_ko_1y', 12, 19900, listKrw: 28500),
+  Plan('lang_ko_exam_1m', 1, 5900, listKrw: 8400, exam: true), // 프로+TOPIK(12-03, uk 규격 — vi 프로+OPI 와 같은 값)
+  Plan('lang_ko_exam_3m', 3, 13500, listKrw: 19300, exam: true),
+  Plan('lang_ko_exam_1y', 12, 29900, listKrw: 42700, exam: true),
   Plan('lang_ko_life', 0, 65000, listKrw: 92900),
   Plan('all_1y', 12, 79000, listKrw: 112900, bundle: true),
   Plan('all_life', 0, 329000, listKrw: 469000, bundle: true),

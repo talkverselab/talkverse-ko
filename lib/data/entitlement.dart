@@ -17,6 +17,11 @@ class Entitlement {
   static bool? premiumForTest;
   static bool get premium => premiumForTest ?? (Account.has(lang) || Purchase.owns(lang));
 
+  /// TOPIK 말하기(시험) 권한 — 프로+TOPIK·언어 평생·종합. 프로만으로는 첫 주제만(uk 12-03).
+  @visibleForTesting
+  static bool? examForTest;
+  static bool get exam => examForTest ?? (Account.hasExam(lang) || Purchase.ownsExam(lang));
+
   static Future<void> showPaywall(BuildContext context) => PaywallScreen.show(context);
 
   /// 회화 편: 편 파일의 free 표시가 있는 편만 무료(L1 절반·L2~L4 다섯 편씩, 사용자 12-03 「vi와 같게」). 나머지는 이용권.
