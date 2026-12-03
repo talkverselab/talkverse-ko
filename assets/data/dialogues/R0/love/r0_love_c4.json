@@ -196,6 +196,5 @@
  "series": "flirt",
  "initiator": "B",
  "learner_gender": "M",
- "free": true,
- "written_by": "x"
+ "free": true
 }

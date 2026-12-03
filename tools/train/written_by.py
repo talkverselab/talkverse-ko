@@ -8,7 +8,7 @@ c = Claude 밑글 그대로 · cg = Claude 밑글 + 바꿔쓰기 모델 · x = �
 - L0 문장: _meta 「Claude 초안을 스스로 한 번 훑은 판」 → c.
 - 언어감각 과정: 들어온 뒤 한 번도 다시 쓰지 않음(커밋 357fb30 「Claude 초안·Grok 재작성 예정」) → c.
 - TOPIK 말하기 연습: 이 세션 Claude 가 씀(c10227d) → c.
-학습자 화면·공개 페이지에는 쓰지 않는다. 편 목록 = ~/talkverse/train/written_by/ko.tsv(공개 저장소라 커밋하지 않음)."""
+앱에 실리는 자료(assets/)·서버 원고에는 칸을 넣지 않는다(uk 바로잡음 da7bf34e) — 앱 회화·L0·언어감각·TOPIK 은 목록에만. 새 회화 원본(data/newdlg)에만 칸을 단다. 편 목록 = ~/talkverse/train/written_by/ko.tsv(공개 저장소라 커밋하지 않음)."""
 import glob, json, os
 from collections import Counter
 from pathlib import Path
@@ -32,8 +32,6 @@ def main():
     for p in sorted(glob.glob(str(ROOT / 'assets/data/dialogues/**/*.json'), recursive=True)):
         raw = Path(p).read_text(encoding='utf-8'); e = json.loads(raw)
         wb = 'x' if rv.get(e['id'], {}).get('grok_rewrite') and (ROOT / f"data/review/{e['id']}_grok_rewrite.md").exists() else '?'
-        if e.get('written_by') != wb:
-            e['written_by'] = wb; save(p, e)
         rows.append((e['id'], e['region'], len(e['turns']), wb, 'y')); n[('회화', wb)] += 1
     para = {Path(x).stem for x in glob.glob(str(ROOT / 'data/newdlg/para/*.json'))}
     for p in sorted(glob.glob(str(ROOT / 'data/newdlg/L*/*.json'))):
@@ -45,17 +43,14 @@ def main():
         rows.append((e['id'], e['level'], len(e['turns']), wb, 'n')); n[('새 회화', wb)] += 1
     p = ROOT / 'assets/data/sentences/ko_l0_sentences.json'; d = json.load(open(p, encoding='utf-8'))
     for s in d['sets']:
-        s['written_by'] = 'c'; rows.append((s['id'], 'L0', len(s['sentences']), 'c', 'y')); n[('L0 문장', 'c')] += 1
-    save(p, d)
+        rows.append((s['id'], 'L0', len(s['sentences']), 'c', 'y')); n[('L0 문장', 'c')] += 1
     p = ROOT / 'assets/data/grammar/sense_course.json'; d = json.load(open(p, encoding='utf-8'))
     for lv in d['levels']:
         for ls in lv['lessons']:
-            ls['written_by'] = 'c'; rows.append((ls['id'], 'sense', len(ls.get('sentences', [])), 'c', 'y')); n[('언어감각', 'c')] += 1
-    save(p, d)
+            rows.append((ls['id'], 'sense', len(ls.get('sentences', [])), 'c', 'y')); n[('언어감각', 'c')] += 1
     p = ROOT / 'assets/data/topik/practice_ko.json'; d = json.load(open(p, encoding='utf-8'))
     for t in d['topics']:
-        t['written_by'] = 'c'; rows.append((t['id'], f"TOPIK {t.get('level', '')}".strip(), len(t.get('basic', []) or []) + len(t.get('upgraded', []) or []), 'c', 'y')); n[('TOPIK', 'c')] += 1
-    save(p, d)
+        rows.append((t['id'], f"TOPIK {t.get('level', '')}".strip(), len(t.get('basic', []) or []) + len(t.get('upgraded', []) or []), 'c', 'y')); n[('TOPIK', 'c')] += 1
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text('id\t구간\t줄 수\twritten_by\t앱\n' + ''.join('\t'.join(map(str, r)) + '\n' for r in rows), encoding='utf-8')
     for k, v in sorted(n.items()): print(k, v)

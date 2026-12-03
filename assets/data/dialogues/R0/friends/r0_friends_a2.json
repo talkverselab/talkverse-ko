@@ -190,6 +190,5 @@
   }
  ],
  "twist_type": "slip",
- "free": true,
- "written_by": "x"
+ "free": true
 }
