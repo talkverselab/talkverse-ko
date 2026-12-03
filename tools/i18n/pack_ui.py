@@ -18,12 +18,17 @@ CODES = ['en', 'ja', 'zh-Hant', 'vi', 'th', 'id', 'ms', 'fil', 'my', 'km', 'lo',
 VI = Path.home() / 'talkverse/vi/assets/data/i18n'
 
 
+# 한글을 남겨도 되는 문구 = 배울 거리 자체(예시 낱말·자모)뿐 — 그 밖은 한글 남김 0(uk e4801da1)
+KEEP_HAN = {'예: 안녕하세요 = {0}', '첫소리 ㅇ은 소리가 없어요 — 그림은 받침 ㅇ(ng)'}
+
+
 def ok(k, v):
     if not v or v == k and HAN.search(k):
         return False
     if sorted(PH.findall(k)) != sorted(PH.findall(v)):
         return False
-    return all(h in k for h in HAN.findall(v))
+    hs = HAN.findall(v)
+    return not hs or (k in KEEP_HAN and all(h in k for h in hs))
 
 
 def seed(src):
