@@ -1,0 +1,119 @@
+{
+ "id": "n_l1_15",
+ "level": "L1",
+ "title": "새 방 구하기",
+ "scene": "친구에게 이사할 방 이야기를 하는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "key": [
+  {
+   "expr": "좋다며",
+   "ko": "좋다고 하지 않았냐고 다시 묻는 말",
+   "en": "you said it was good",
+   "in_text": true
+  },
+  {
+   "expr": "잘됐다",
+   "ko": "일이 좋게 되어 기쁠 때",
+   "en": "good for you",
+   "in_text": true
+  },
+  {
+   "expr": "도와줄래?",
+   "ko": "도와줄 수 있는지 친하게 묻는 말",
+   "en": "will you help me?",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  3,
+  7
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "나 다음 달에 이사 가.",
+   "from": "밑글",
+   "en": "I'm moving next month.",
+   "draft": "나 다음 달에 이사 가.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "갑자기? 왜? 지금 사는 곳 좋다며.",
+   "from": "밑글",
+   "en": "Suddenly? Why? You said you liked where you live now.",
+   "draft": "갑자기? 왜? 지금 사는 곳 좋다며.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "회사가 너무 멀어서. 매일 한 시간 반이야.",
+   "from": "밑글",
+   "en": "Work is too far. It's an hour and a half every day.",
+   "draft": "회사가 너무 멀어서. 매일 한 시간 반이야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아이고, 그건 힘들지. 어떤 데로 가?",
+   "from": "밑글",
+   "en": "Oh man, that's rough. Where are you moving to?",
+   "draft": "아이고, 그건 힘들지. 어떤 데로 가?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "회사 근처에 작은 방 하나 찾았어.",
+   "from": "밑글",
+   "en": "I found a small room near the office.",
+   "draft": "회사 근처에 작은 방 하나 찾았어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "잘됐다. 방이 작아도 가까운 게 제일 중요해.",
+   "from": "밑글",
+   "en": "Good for you. Even if it's small, being close is what matters most.",
+   "draft": "잘됐다. 방이 작아도 가까운 게 제일 중요해.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그렇지? 이사하는 날 와서 좀 도와줄래?",
+   "from": "밑글",
+   "en": "Right? Can you come help on moving day?",
+   "draft": "그렇지? 이사하는 날 와서 좀 도와줄래?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "짜장면 사 주면 갈게.",
+   "from": "밑글",
+   "en": "I'll come if you buy me jajangmyeon.",
+   "draft": "짜장면 사 주면 갈게.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

@@ -13,7 +13,7 @@
    "expr": "밖에 없어",
    "ko": "그것 하나만 있다는 뜻",
    "en": "there's nothing but",
-   "in_text": false
+   "in_text": true
   },
   {
    "expr": "중이야",
@@ -50,8 +50,8 @@
   {
    "num": 2,
    "speaker": "B",
-   "ko": "라면밖에 안 남았어.",
-   "from": "젬마 그대로",
+   "ko": "라면밖에 없어.",
+   "from": "젬마를 Claude 가 고침",
    "en": "There's only ramen.",
    "draft": "라면밖에 없어.",
    "alt": [],

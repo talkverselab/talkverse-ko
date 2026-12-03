@@ -1,0 +1,189 @@
+{
+ "id": "n_l3_16",
+ "level": "L3",
+ "title": "십 년 전 사진",
+ "scene": "주민센터에서 등본을 떼는 민원인과 직원의 대화",
+ "register": "polite",
+ "speakers": {
+  "A": "주민센터 직원",
+  "B": "민원인"
+ },
+ "key": [
+  {
+   "expr": "등본을 떼다",
+   "ko": "관청에서 서류를 발급받다",
+   "en": "get a certificate issued",
+   "in_text": false
+  },
+  {
+   "expr": "번거롭다",
+   "ko": "일이 귀찮고 복잡하다",
+   "en": "be a hassle",
+   "in_text": false
+  },
+  {
+   "expr": "있는 그대로",
+   "ko": "꾸미거나 바꾸지 않은 모습",
+   "en": "just as it is",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  2,
+  11
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "칠십삼 번 고객님, 이쪽으로 오세요.",
+   "from": "밑글",
+   "en": "Number seventy-three, this way, please.",
+   "draft": "칠십삼 번 고객님, 이쪽으로 오세요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "안녕하세요. 주민 등록 등본 한 통 떼려고요.",
+   "from": "밑글",
+   "en": "Hello. I'd like a copy of my resident registration.",
+   "draft": "안녕하세요. 주민 등록 등본 한 통 떼려고요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "네, 신분증 주시겠어요?",
+   "from": "밑글",
+   "en": "Sure, may I have your ID?",
+   "draft": "네, 신분증 주시겠어요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "여기요. 사진이 좀 오래된 거라서요.",
+   "from": "밑글",
+   "en": "Here. The photo's a bit old.",
+   "draft": "여기요. 사진이 좀 오래된 거라서요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "음, 본인 맞으시죠? 머리 스타일이 많이 다르시네요.",
+   "from": "밑글",
+   "en": "Hmm, this is you, right? Your hairstyle's really different.",
+   "draft": "음, 본인 맞으시죠? 머리 스타일이 많이 다르시네요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "네, 십 년 전 거예요. 그땐 머리숱이 좀 있었죠.",
+   "from": "밑글",
+   "en": "Yes, it's from ten years ago. I had a bit more hair back then.",
+   "draft": "네, 십 년 전 거예요. 그땐 머리숱이 좀 있었죠.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "하하, 얼굴은 그대로세요. 등본은 어디 내실 거예요?",
+   "from": "밑글",
+   "en": "Haha, your face is the same. Where are you submitting it?",
+   "draft": "하하, 얼굴은 그대로세요. 등본은 어디 내실 거예요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "은행이요. 대출 서류에 필요하대요.",
+   "from": "밑글",
+   "en": "The bank. They need it for loan paperwork.",
+   "draft": "은행이요. 대출 서류에 필요하대요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "그럼 주소 변동 내역까지 나오게 해 드릴까요?",
+   "from": "밑글",
+   "en": "Then should I include your address history?",
+   "draft": "그럼 주소 변동 내역까지 나오게 해 드릴까요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "아, 그런 게 필요한지는 모르겠는데요.",
+   "from": "밑글",
+   "en": "Oh, I'm not sure if I need that.",
+   "draft": "아, 그런 게 필요한지는 모르겠는데요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "은행은 보통 요청해요. 다시 오시면 번거로우니까 넣어 드릴게요.",
+   "from": "밑글",
+   "en": "Banks usually ask for it. Coming back would be a hassle, so I'll include it.",
+   "draft": "은행은 보통 요청해요. 다시 오시면 번거로우니까 넣어 드릴게요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "감사해요. 그리고 신분증 사진도 바꿀 수 있어요?",
+   "from": "밑글",
+   "en": "Thanks. And can I change my ID photo too?",
+   "draft": "감사해요. 그리고 신분증 사진도 바꿀 수 있어요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "네, 재발급 신청하시면 돼요. 사진 한 장 가져오세요.",
+   "from": "밑글",
+   "en": "Yes, just apply for a reissue. Bring one photo.",
+   "draft": "네, 재발급 신청하시면 돼요. 사진 한 장 가져오세요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "그럼 다음 주에 올게요. 이번엔 모자 쓰고 찍을까 봐요.",
+   "from": "밑글",
+   "en": "Then I'll come next week. Maybe I'll wear a hat in the photo this time.",
+   "draft": "그럼 다음 주에 올게요. 이번엔 모자 쓰고 찍을까 봐요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "신분증 사진은 모자 쓰시면 안 돼요. 있는 그대로가 제일 좋아요.",
+   "from": "밑글",
+   "en": "You can't wear a hat in ID photos. Just as you are is best.",
+   "draft": "신분증 사진은 모자 쓰시면 안 돼요. 있는 그대로가 제일 좋아요.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

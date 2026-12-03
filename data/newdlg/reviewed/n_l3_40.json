@@ -1,0 +1,199 @@
+{
+ "id": "n_l3_40",
+ "level": "L3",
+ "title": "처음 간 찜질방",
+ "scene": "한국 친구가 외국인 친구를 찜질방에 데려간 대화",
+ "register": "casual",
+ "speakers": {
+  "A": "서준",
+  "B": "마크"
+ },
+ "key": [
+  {
+   "expr": "갈아입다",
+   "ko": "입고 있던 옷을 벗고 다른 옷을 입다",
+   "en": "change clothes",
+   "in_text": false
+  },
+  {
+   "expr": "죽는 줄 알았어",
+   "ko": "아주 힘들었다는 것을 크게 말할 때",
+   "en": "I thought I was going to die",
+   "in_text": true
+  },
+  {
+   "expr": "원래",
+   "ko": "처음부터 그렇게 되어 있음",
+   "en": "originally, just the way it is",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  3,
+  12
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "마크, 여기가 찜질방이야. 주말에 사람들 많이 와.",
+   "from": "밑글",
+   "en": "Mark, this is a jjimjilbang. Lots of people come on weekends.",
+   "draft": "마크, 여기가 찜질방이야. 주말에 사람들 많이 와.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "와, 생각보다 크네. 근데 다들 똑같은 옷을 입고 있어.",
+   "from": "밑글",
+   "en": "Wow, bigger than I thought. But everyone's wearing the same clothes.",
+   "draft": "와, 생각보다 크네. 근데 다들 똑같은 옷을 입고 있어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "들어올 때 받은 옷이야. 너도 갈아입어.",
+   "from": "밑글",
+   "en": "That's what they give you at the door. Change into yours.",
+   "draft": "들어올 때 받은 옷이야. 너도 갈아입어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "이거 감옥 옷 같은데? 하하.",
+   "from": "밑글",
+   "en": "These look like prison clothes, haha.",
+   "draft": "이거 감옥 옷 같은데? 하하.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그런 말 하지 마. 편해서 다들 좋아해.",
+   "from": "밑글",
+   "en": "Don't say that. Everyone loves them because they're comfy.",
+   "draft": "그런 말 하지 마. 편해서 다들 좋아해.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "알았어. 저 뜨거운 방은 뭐야? 문이 나무로 돼 있네.",
+   "from": "밑글",
+   "en": "Okay. What's that hot room? The door's made of wood.",
+   "draft": "알았어. 저 뜨거운 방은 뭐야? 문이 나무로 돼 있네.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "불가마야. 엄청 뜨거우니까 5분만 있어.",
+   "from": "밑글",
+   "en": "That's the kiln room. It's super hot, so only stay five minutes.",
+   "draft": "불가마야. 엄청 뜨거우니까 5분만 있어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "5분? 난 강하니까 30분도 괜찮아.",
+   "from": "밑글",
+   "en": "Five minutes? I'm tough, thirty's fine.",
+   "draft": "5분? 난 강하니까 30분도 괜찮아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "다들 처음엔 그렇게 말해. 땀 엄청 흘릴걸.",
+   "from": "밑글",
+   "en": "Everyone says that at first. You'll sweat buckets.",
+   "draft": "다들 처음엔 그렇게 말해. 땀 엄청 흘릴걸.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "서준아, 나 살았어... 겨우 나왔어.",
+   "from": "밑글",
+   "en": "Seojun, I made it... I barely got out.",
+   "draft": "서준아, 나 살았어... 겨우 나왔어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "몇 분 있었는데?",
+   "from": "밑글",
+   "en": "How long were you in?",
+   "draft": "몇 분 있었는데?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "3분. 진짜 죽는 줄 알았어.",
+   "from": "밑글",
+   "en": "Three minutes. I really thought I was going to die.",
+   "draft": "3분. 진짜 죽는 줄 알았어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "하하, 그럴 줄 알았어. 자, 식혜 마시고 계란 먹어.",
+   "from": "밑글",
+   "en": "Haha, I knew it. Here, drink some sikhye and have an egg.",
+   "draft": "하하, 그럴 줄 알았어. 자, 식혜 마시고 계란 먹어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "계란을 왜 여기서 먹어?",
+   "from": "밑글",
+   "en": "Why do you eat eggs here?",
+   "draft": "계란을 왜 여기서 먹어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "몰라, 찜질방에선 원래 다 먹어. 이마에 깨서 먹는 게 진짜 한국식이야.",
+   "from": "밑글",
+   "en": "Dunno, everyone just does at a jjimjilbang. Cracking it on your forehead is the real Korean way.",
+   "draft": "몰라, 찜질방에선 원래 다 먹어. 이마에 깨서 먹는 게 진짜 한국식이야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "이마에? 아야! 생각보다 엄청 아픈데?",
+   "from": "밑글",
+   "en": "On my forehead? Ouch! That hurts way more than I thought!",
+   "draft": "이마에? 아야! 생각보다 엄청 아픈데?",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

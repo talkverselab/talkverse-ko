@@ -1,0 +1,141 @@
+{
+ "id": "n_l1_14",
+ "level": "L1",
+ "title": "회장님 생신",
+ "scene": "비서 둘이 회장님 생신 준비를 맞추는 업무 채팅",
+ "register": "polite",
+ "speakers": {
+  "A": "비서1",
+  "B": "비서2"
+ },
+ "key": [
+  {
+   "expr": "생신",
+   "ko": "「생일」의 높임말",
+   "en": "birthday (honorific)",
+   "in_text": true
+  },
+  {
+   "expr": "정도",
+   "ko": "대충 그만큼",
+   "en": "about, roughly",
+   "in_text": true
+  },
+  {
+   "expr": "딱 좋다",
+   "ko": "꼭 알맞다",
+   "en": "just right",
+   "in_text": false
+  }
+ ],
+ "dictation": [
+  2,
+  8
+ ],
+ "para_model": "gemma4:31b-it-qat",
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "다음 주 화요일에 회장님 생신이에요.",
+   "from": "젬마 그대로",
+   "en": "Next Tuesday is the chairman's birthday.",
+   "draft": "다음 주 화요일이 회장님 생신이세요.",
+   "alt": [],
+   "dropped": [
+    {
+     "alt": "다음 주 화요일이 회장님 생신이세요.",
+     "why": "원문·다른 변형과 같음"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아, 맞아요. 몇 명 정도 오시나요?",
+   "from": "젬마 그대로",
+   "en": "Oh, right. About how many people are coming?",
+   "draft": "아, 맞다. 몇 명 정도 오세요?",
+   "alt": [
+    "아, 맞다. 인원은 몇 명 정도예요?"
+   ],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "대표님 포함해서 열 명 정도예요.",
+   "from": "젬마 그대로",
+   "en": "About ten, including the CEO.",
+   "draft": "대표님까지 해서 열 명 정도요.",
+   "alt": [
+    "대표님까지 다 해서 열 명 정도요."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그럼 케이크는 제가 챙길게요.",
+   "from": "젬마 그대로",
+   "en": "Then I'll take care of the cake.",
+   "draft": "그럼 케이크는 제가 준비할게요.",
+   "alt": [
+    "그럼 제가 케이크를 준비할게요."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "네. 꽃은 어떤 게 좋을까요?",
+   "from": "젬마 그대로",
+   "en": "Great. What kind of flowers should we get?",
+   "draft": "좋아요. 꽃은 어떤 걸로 할까요?",
+   "alt": [],
+   "dropped": [
+    {
+     "alt": "좋습니다. 꽃은 무엇으로 할까요?",
+     "why": "「무엇으로」는 딱딱함"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "회장님은 하얀 꽃을 좋아하세요.",
+   "from": "젬마 그대로",
+   "en": "The chairman likes white flowers.",
+   "draft": "회장님께서 하얀 꽃을 좋아하세요.",
+   "alt": [
+    "회장님께서 흰색 꽃을 좋아하세요."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그럼 그렇게 하겠습니다. 몇 시에 시작할까요?",
+   "from": "젬마 그대로",
+   "en": "Okay, we'll do that. What time should we start?",
+   "draft": "그럼 그렇게 할게요. 시작은 몇 시가 좋을까요?",
+   "alt": [
+    "네, 알겠습니다. 시작 시간은 몇 시가 좋을까요?"
+   ],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "점심 먹고 두 시가 딱 좋을 것 같아요.",
+   "from": "젬마 그대로",
+   "en": "Two o'clock, right after lunch, sounds perfect.",
+   "draft": "점심 끝나고 두 시가 딱 좋을 것 같아요.",
+   "alt": [
+    "점심 식사 후에 두 시가 딱 좋을 것 같아요."
+   ],
+   "dropped": []
+  }
+ ]
+}

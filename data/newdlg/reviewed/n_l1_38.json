@@ -1,0 +1,119 @@
+{
+ "id": "n_l1_38",
+ "level": "L1",
+ "title": "새 신발",
+ "scene": "새로 산 신발을 자랑하는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "key": [
+  {
+   "expr": "반값",
+   "ko": "원래 값의 절반",
+   "en": "half price",
+   "in_text": true
+  },
+  {
+   "expr": "켤레",
+   "ko": "신발이나 양말을 세는 말",
+   "en": "pair (of shoes)",
+   "in_text": true
+  },
+  {
+   "expr": "그 정도는",
+   "ko": "그만큼은 해 줄 수 있다",
+   "en": "that much (I can do)",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  3,
+  6
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "나 신발 새로 샀어. 이거 봐.",
+   "from": "밑글",
+   "en": "I bought new shoes. Look at these.",
+   "draft": "나 신발 새로 샀어. 이거 봐.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "와, 색깔 예쁘다. 얼마 줬어?",
+   "from": "밑글",
+   "en": "Wow, nice color. How much were they?",
+   "draft": "와, 색깔 예쁘다. 얼마 줬어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "세일해서 반값에 샀어.",
+   "from": "밑글",
+   "en": "I got them half price on sale.",
+   "draft": "세일해서 반값에 샀어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "대박. 나도 사고 싶다. 어디서 샀어?",
+   "from": "밑글",
+   "en": "Awesome. I want some too. Where'd you get them?",
+   "draft": "대박. 나도 사고 싶다. 어디서 샀어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "학교 앞 신발 가게. 아직 몇 켤레 남았대.",
+   "from": "밑글",
+   "en": "The shoe store in front of school. They still have a few pairs.",
+   "draft": "학교 앞 신발 가게. 아직 몇 켤레 남았대.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "내일 같이 가 줄래?",
+   "from": "밑글",
+   "en": "Will you go with me tomorrow?",
+   "draft": "내일 같이 가 줄래?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그래. 대신 끝나고 떡볶이 사.",
+   "from": "밑글",
+   "en": "Sure. But you buy tteokbokki after.",
+   "draft": "그래. 대신 끝나고 떡볶이 사.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "좋아, 그 정도는 살게.",
+   "from": "밑글",
+   "en": "Deal, I can do that much.",
+   "draft": "좋아, 그 정도는 살게.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

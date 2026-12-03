@@ -1,0 +1,199 @@
+{
+ "id": "n_l3_32",
+ "level": "L3",
+ "title": "친구 결혼식",
+ "scene": "대학 동기의 결혼식장에서 만난 두 친구의 대화",
+ "register": "casual",
+ "speakers": {
+  "A": "준호",
+  "B": "하은"
+ },
+ "key": [
+  {
+   "expr": "깜빡하다",
+   "ko": "잠깐 잊어버리다",
+   "en": "forget, slip one's mind",
+   "in_text": false
+  },
+  {
+   "expr": "웃고 넘어가다",
+   "ko": "크게 생각하지 않고 웃으며 지나가다",
+   "en": "laugh it off",
+   "in_text": false
+  },
+  {
+   "expr": "인연",
+   "ko": "사람 사이에 맺어지는 특별한 관계",
+   "en": "fate, destined connection",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  3,
+  8
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "하은아, 여기! 너도 신부 쪽 손님이지?",
+   "from": "밑글",
+   "en": "Haeun, over here! You're on the bride's side too, right?",
+   "draft": "하은아, 여기! 너도 신부 쪽 손님이지?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "응, 준호야 오랜만이다. 축의금 냈어?",
+   "from": "밑글",
+   "en": "Yeah, Junho, long time no see. Did you give your gift money?",
+   "draft": "응, 준호야 오랜만이다. 축의금 냈어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "방금 냈어. 근데 봉투에 이름 쓰는 걸 깜빡했어.",
+   "from": "밑글",
+   "en": "Just did. But I forgot to write my name on the envelope.",
+   "draft": "방금 냈어. 근데 봉투에 이름 쓰는 걸 깜빡했어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "뭐? 그럼 누가 냈는지 모르잖아.",
+   "from": "밑글",
+   "en": "What? Then they won't know who gave it.",
+   "draft": "뭐? 그럼 누가 냈는지 모르잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그러니까. 지금 가서 말하기도 좀 그렇고.",
+   "from": "밑글",
+   "en": "I know. It's kind of awkward to go say something now.",
+   "draft": "그러니까. 지금 가서 말하기도 좀 그렇고.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "나중에 수정이한테 몰래 말해. 걔는 웃고 넘어갈 거야.",
+   "from": "밑글",
+   "en": "Tell Sujeong quietly later. She'll laugh it off.",
+   "draft": "나중에 수정이한테 몰래 말해. 걔는 웃고 넘어갈 거야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그래야겠다. 근데 신랑은 어떻게 만났대?",
+   "from": "밑글",
+   "en": "Guess I'll have to. So how did she meet the groom?",
+   "draft": "그래야겠다. 근데 신랑은 어떻게 만났대?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "비행기에서 옆자리였대. 진짜 인연이지.",
+   "from": "밑글",
+   "en": "They sat next to each other on a plane. Real destiny.",
+   "draft": "비행기에서 옆자리였대. 진짜 인연이지.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "와, 드라마 같다. 나는 비행기 타면 옆에 아저씨만 앉던데.",
+   "from": "밑글",
+   "en": "Wow, like a drama. Whenever I fly, some middle-aged guy sits next to me.",
+   "draft": "와, 드라마 같다. 나는 비행기 타면 옆에 아저씨만 앉던데.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "하하, 그 아저씨도 너랑 똑같이 생각했을걸.",
+   "from": "밑글",
+   "en": "Haha, I bet he thought the same about you.",
+   "draft": "하하, 그 아저씨도 너랑 똑같이 생각했을걸.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "야! 아, 신부 입장한다. 와, 진짜 예쁘다.",
+   "from": "밑글",
+   "en": "Hey! Oh, here comes the bride. Wow, she's gorgeous.",
+   "draft": "야! 아, 신부 입장한다. 와, 진짜 예쁘다.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "그러게. 수정이 저렇게 웃는 거 처음 봐.",
+   "from": "밑글",
+   "en": "Right. I've never seen Sujeong smile like that.",
+   "draft": "그러게. 수정이 저렇게 웃는 거 처음 봐.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "근데 부케는 누가 받아?",
+   "from": "밑글",
+   "en": "So who's catching the bouquet?",
+   "draft": "근데 부케는 누가 받아?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "나. 수정이가 나한테 꼭 받으래.",
+   "from": "밑글",
+   "en": "Me. Sujeong said I have to catch it.",
+   "draft": "나. 수정이가 나한테 꼭 받으래.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "남친도 없으면서?",
+   "from": "밑글",
+   "en": "You don't even have a boyfriend.",
+   "draft": "남친도 없으면서?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "그러니까 받는 거지. 받으면 6개월 안에 생긴대.",
+   "from": "밑글",
+   "en": "That's exactly why. They say you get one within six months.",
+   "draft": "그러니까 받는 거지. 받으면 6개월 안에 생긴대.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

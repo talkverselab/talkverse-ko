@@ -1,0 +1,119 @@
+{
+ "id": "n_l1_18",
+ "level": "L1",
+ "title": "다이어트 첫날",
+ "scene": "다이어트를 시작한 친구와 말리는 친구의 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "key": [
+  {
+   "expr": "그 소리",
+   "ko": "전에 했던 똑같은 말",
+   "en": "that same line",
+   "in_text": true
+  },
+  {
+   "expr": "마음먹다",
+   "ko": "하기로 단단히 정하다",
+   "en": "make up your mind",
+   "in_text": false
+  },
+  {
+   "expr": "배고파 죽겠어",
+   "ko": "아주 많이 배고프다는 과장",
+   "en": "I'm starving",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  4,
+  6
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "나 오늘부터 다이어트 시작이야.",
+   "from": "밑글",
+   "en": "I'm starting my diet today.",
+   "draft": "나 오늘부터 다이어트 시작이야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "또? 지난달에도 그 소리 했잖아.",
+   "from": "밑글",
+   "en": "Again? You said that last month too.",
+   "draft": "또? 지난달에도 그 소리 했잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "이번엔 진짜야. 과자도 다 버렸어.",
+   "from": "밑글",
+   "en": "This time it's for real. I threw out all my snacks.",
+   "draft": "이번엔 진짜야. 과자도 다 버렸어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "오, 마음먹었구나. 저녁은 뭐 먹어?",
+   "from": "밑글",
+   "en": "Ooh, you've made up your mind. What are you having for dinner?",
+   "draft": "오, 마음먹었구나. 저녁은 뭐 먹어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "샐러드. 근데 벌써 배고파 죽겠어.",
+   "from": "밑글",
+   "en": "Salad. But I'm already starving.",
+   "draft": "샐러드. 근데 벌써 배고파 죽겠어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "첫날이 제일 힘들대. 조금만 참아.",
+   "from": "밑글",
+   "en": "They say the first day is the hardest. Hang in there.",
+   "draft": "첫날이 제일 힘들대. 조금만 참아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "치킨 냄새 나면 끝이야.",
+   "from": "밑글",
+   "en": "If I smell fried chicken, it's over.",
+   "draft": "치킨 냄새 나면 끝이야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그럼 오늘은 밖에 나가지 마.",
+   "from": "밑글",
+   "en": "Then don't go out today.",
+   "draft": "그럼 오늘은 밖에 나가지 마.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

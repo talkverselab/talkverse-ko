@@ -1,0 +1,159 @@
+{
+ "id": "n_l2_12",
+ "level": "L2",
+ "title": "친구의 가게",
+ "scene": "작은 카페를 여는 친구를 응원하는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "민지",
+  "B": "하린"
+ },
+ "key": [
+  {
+   "expr": "고생 많았어",
+   "ko": "힘든 일을 해낸 사람을 위로하는 말",
+   "en": "you worked so hard",
+   "in_text": true
+  },
+  {
+   "expr": "어쩔 뻔했니",
+   "ko": "상대가 없었으면 큰일 났을 거라는 말",
+   "en": "what would I have done",
+   "in_text": true
+  },
+  {
+   "expr": "제값",
+   "ko": "깎지 않은 원래 값",
+   "en": "full price",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  2,
+  7
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "드디어 내일 가게 문 열어! 너무 떨려.",
+   "from": "밑글",
+   "en": "I'm finally opening the shop tomorrow! I'm so nervous.",
+   "draft": "드디어 내일 가게 문 열어! 너무 떨려.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "와, 축하해! 그동안 준비하느라 고생 많았어.",
+   "from": "밑글",
+   "en": "Wow, congrats! You worked so hard getting ready.",
+   "draft": "와, 축하해! 그동안 준비하느라 고생 많았어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "고마워. 근데 손님이 하나도 안 오면 어떡하지?",
+   "from": "밑글",
+   "en": "Thanks. But what if not a single customer comes?",
+   "draft": "고마워. 근데 손님이 하나도 안 오면 어떡하지?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "걱정 마. 내가 첫 손님 할게. 회사 사람들도 데려갈게.",
+   "from": "밑글",
+   "en": "Don't worry. I'll be your first customer. I'll bring people from work too.",
+   "draft": "걱정 마. 내가 첫 손님 할게. 회사 사람들도 데려갈게.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "진짜? 너 없었으면 어쩔 뻔했니.",
+   "from": "밑글",
+   "en": "Really? What would I do without you?",
+   "draft": "진짜? 너 없었으면 어쩔 뻔했니.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "대신 커피 값은 싸게 해 주는 거지?",
+   "from": "밑글",
+   "en": "But you'll give me a discount on coffee, right?",
+   "draft": "대신 커피 값은 싸게 해 주는 거지?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "무슨 소리야. 친구끼리는 제값 내야지.",
+   "from": "밑글",
+   "en": "What are you talking about? Friends pay full price.",
+   "draft": "무슨 소리야. 친구끼리는 제값 내야지.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "와, 벌써 사장님 다 됐네.",
+   "from": "밑글",
+   "en": "Wow, you've already turned into a real boss.",
+   "draft": "와, 벌써 사장님 다 됐네.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "농담이야. 대신 케이크는 공짜로 줄게.",
+   "from": "밑글",
+   "en": "Just kidding. The cake's on the house.",
+   "draft": "농담이야. 대신 케이크는 공짜로 줄게.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "좋아. 그럼 내가 사진 찍어서 많이 올려 줄게.",
+   "from": "밑글",
+   "en": "Great. Then I'll take lots of pictures and post them.",
+   "draft": "좋아. 그럼 내가 사진 찍어서 많이 올려 줄게.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "고마워. 꼭 성공해서 다 갚을게.",
+   "from": "밑글",
+   "en": "Thanks. I'll make it big and pay you back for everything.",
+   "draft": "고마워. 꼭 성공해서 다 갚을게.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "성공 안 해도 돼. 행복하기만 하면 돼.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "You don't have to make it big. Just be happy.",
+   "draft": "성공 안 해도 돼. 행복하게만 해.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

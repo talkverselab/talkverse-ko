@@ -1,0 +1,119 @@
+{
+ "id": "n_l1_26",
+ "level": "L1",
+ "title": "우산 없이",
+ "scene": "비 오는 날 우산이 없는 친구를 데리러 가는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "key": [
+  {
+   "expr": "없이",
+   "ko": "그것을 가지지 않고",
+   "en": "without",
+   "in_text": true
+  },
+  {
+   "expr": "비 맞다",
+   "ko": "비에 젖다",
+   "en": "get rained on",
+   "in_text": false
+  },
+  {
+   "expr": "알면 됐어",
+   "ko": "고마운 줄 알면 그걸로 됐다는 농담",
+   "en": "as long as you know",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  1,
+  7
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "밖에 비 와? 나 우산 없이 나왔어.",
+   "from": "밑글",
+   "en": "Is it raining out? I left without an umbrella.",
+   "draft": "밖에 비 와? 나 우산 없이 나왔어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "응, 엄청 와. 지금 어딘데?",
+   "from": "밑글",
+   "en": "Yeah, it's pouring. Where are you now?",
+   "draft": "응, 엄청 와. 지금 어딘데?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "지하철역. 집까지 걸어서 십 분이야.",
+   "from": "밑글",
+   "en": "At the subway station. It's ten minutes' walk home.",
+   "draft": "지하철역. 집까지 걸어서 십 분이야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그럼 거기 있어. 내가 우산 갖고 갈게.",
+   "from": "밑글",
+   "en": "Then stay there. I'll bring you an umbrella.",
+   "draft": "그럼 거기 있어. 내가 우산 갖고 갈게.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "진짜? 너 지금 쉬는 중 아니었어?",
+   "from": "밑글",
+   "en": "Really? Weren't you resting?",
+   "draft": "진짜? 너 지금 쉬는 중 아니었어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "괜찮아. 너 비 맞으면 감기 걸리잖아.",
+   "from": "밑글",
+   "en": "It's fine. You'll catch a cold if you get rained on.",
+   "draft": "괜찮아. 너 비 맞으면 감기 걸리잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "고마워. 너 같은 친구 없다.",
+   "from": "밑글",
+   "en": "Thanks. There's no friend like you.",
+   "draft": "고마워. 너 같은 친구 없다.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "알면 됐어. 다음에 커피 사.",
+   "from": "밑글",
+   "en": "As long as you know. Buy me coffee next time.",
+   "draft": "알면 됐어. 다음에 커피 사.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

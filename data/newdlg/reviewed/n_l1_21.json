@@ -1,0 +1,119 @@
+{
+ "id": "n_l1_21",
+ "level": "L1",
+ "title": "아버지 생신 선물",
+ "scene": "남매가 아버지 생신 선물을 정하는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "누나",
+  "B": "남동생"
+ },
+ "key": [
+  {
+   "expr": "드리다",
+   "ko": "「주다」의 높임말",
+   "en": "give (to elders)",
+   "in_text": false
+  },
+  {
+   "expr": "반반 내자",
+   "ko": "돈을 똑같이 나눠서 내자",
+   "en": "let's split it",
+   "in_text": true
+  },
+  {
+   "expr": "비밀이야",
+   "ko": "다른 사람에게 말하면 안 된다",
+   "en": "it's a secret",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  3,
+  6
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "다음 주 아빠 생신인데 선물 뭐 할까?",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Dad's birthday is next week. What should we get him?",
+   "draft": "다음 주 아버지 생신인데 선물 뭐 할까?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "작년엔 지갑 드렸잖아. 이번엔 다른 거 하자.",
+   "from": "밑글",
+   "en": "We gave him a wallet last year. Let's do something else.",
+   "draft": "작년엔 지갑 드렸잖아. 이번엔 다른 거 하자.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "요즘 산에 자주 다니시니까 등산화 어때?",
+   "from": "밑글",
+   "en": "He's been hiking a lot lately, so how about hiking boots?",
+   "draft": "요즘 산에 자주 다니시니까 등산화 어때?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "좋다. 근데 얼마 정도 해?",
+   "from": "밑글",
+   "en": "Nice. But how much are they?",
+   "draft": "좋다. 근데 얼마 정도 해?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "괜찮은 건 십만 원 넘어.",
+   "from": "밑글",
+   "en": "Decent ones are over 100,000 won.",
+   "draft": "괜찮은 건 십만 원 넘어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "반반 내자. 나 오만 원 보낼게.",
+   "from": "밑글",
+   "en": "Let's split it. I'll send 50,000 won.",
+   "draft": "반반 내자. 나 오만 원 보낼게.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "오케이. 그리고 엄마한테는 비밀이야.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Okay. And it's a secret from Mom.",
+   "draft": "오케이. 그리고 어머니한테는 비밀이야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "왜? 엄마는 말해도 되잖아.",
+   "from": "밑글",
+   "en": "Why? We can tell Mom.",
+   "draft": "왜? 엄마는 말해도 되잖아.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

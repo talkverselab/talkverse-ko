@@ -1,0 +1,119 @@
+{
+ "id": "n_l1_16",
+ "level": "L1",
+ "title": "주차장에서",
+ "scene": "차를 살짝 박은 운전자와 차 주인의 대화",
+ "register": "polite",
+ "speakers": {
+  "A": "운전자",
+  "B": "차 주인"
+ },
+ "key": [
+  {
+   "expr": "차를 빼다",
+   "ko": "주차한 차를 밖으로 움직이다",
+   "en": "pull the car out",
+   "in_text": true
+  },
+  {
+   "expr": "살짝",
+   "ko": "아주 조금, 약하게",
+   "en": "lightly",
+   "in_text": true
+  },
+  {
+   "expr": "생각보다",
+   "ko": "생각했던 것과 다르게",
+   "en": "than I expected",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  3,
+  7
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "저, 이 차 주인이세요? 정말 죄송합니다.",
+   "from": "밑글",
+   "en": "Excuse me, is this your car? I'm really sorry.",
+   "draft": "저, 이 차 주인이세요? 정말 죄송합니다.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 무슨 일이세요?",
+   "from": "밑글",
+   "en": "Yes, what happened?",
+   "draft": "네, 무슨 일이세요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "제가 차를 빼다가 뒤를 살짝 쳤어요.",
+   "from": "밑글",
+   "en": "I lightly hit the back while pulling out.",
+   "draft": "제가 차를 빼다가 뒤를 살짝 쳤어요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아이고... 어디요? 한번 볼게요.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Oh no... Where? Let me see.",
+   "draft": "아이고... 어디요? 한번 봐요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "여기요. 다친 사람은 없어요.",
+   "from": "밑글",
+   "en": "Right here. Nobody got hurt.",
+   "draft": "여기요. 다친 사람은 없어요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "음, 생각보다 괜찮네요.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Hmm, it's not as bad as I thought.",
+   "draft": "음, 생각보다 많이 안 다쳤네요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그래도 제 번호 드릴게요. 고치시면 연락 주세요.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Still, I'll give you my number. Get it fixed and call me.",
+   "draft": "그래도 제 번호 드릴게요. 고치시고 연락 주세요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "네, 먼저 말해 주셔서 고마워요.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Okay. Thanks for being honest about it.",
+   "draft": "네, 이렇게 말해 주셔서 고마워요.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

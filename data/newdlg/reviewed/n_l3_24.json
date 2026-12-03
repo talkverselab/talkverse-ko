@@ -1,0 +1,179 @@
+{
+ "id": "n_l3_24",
+ "level": "L3",
+ "title": "알바 첫날",
+ "scene": "김밥집 아르바이트 첫날 사장님에게 배우는 대화",
+ "register": "polite",
+ "speakers": {
+  "A": "사장님",
+  "B": "알바생"
+ },
+ "key": [
+  {
+   "expr": "욕심내다",
+   "ko": "필요보다 더 많이 가지려고 하다",
+   "en": "be greedy",
+   "in_text": false
+  },
+  {
+   "expr": "처음치고",
+   "ko": "처음인 것을 생각하면",
+   "en": "for a first time",
+   "in_text": true
+  },
+  {
+   "expr": "어쩐지",
+   "ko": "이유를 알고 나서 「그래서 그랬구나」 할 때",
+   "en": "no wonder",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  3,
+  5
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "오늘이 첫날이죠? 긴장하지 말고 천천히 해요.",
+   "from": "밑글",
+   "en": "Today's your first day, right? Don't be nervous, take it slow.",
+   "draft": "오늘이 첫날이죠? 긴장하지 말고 천천히 해요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 사장님. 열심히 하겠습니다. 뭐부터 하면 될까요?",
+   "from": "밑글",
+   "en": "Yes, boss. I'll work hard. What should I start with?",
+   "draft": "네, 사장님. 열심히 하겠습니다. 뭐부터 하면 될까요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "일단 김밥 싸는 것부터 배워 봐요. 밥을 김 위에 얇게 까는 게 중요해요.",
+   "from": "밑글",
+   "en": "First, learn to roll gimbap. Spreading the rice thin on the seaweed is key.",
+   "draft": "일단 김밥 싸는 것부터 배워 봐요. 밥을 김 위에 얇게 까는 게 중요해요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "이렇게요? 생각보다 어렵네요.",
+   "from": "밑글",
+   "en": "Like this? It's harder than I thought.",
+   "draft": "이렇게요? 생각보다 어렵네요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "밥이 너무 많아요. 욕심내면 다 터져요.",
+   "from": "밑글",
+   "en": "Too much rice. If you get greedy, it all bursts.",
+   "draft": "밥이 너무 많아요. 욕심내면 다 터져요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아, 네. 재료는 어디에다 놓으면 돼요?",
+   "from": "밑글",
+   "en": "Oh, okay. Where do I put the fillings?",
+   "draft": "아, 네. 재료는 어디에다 놓으면 돼요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "가운데에 한 줄로요. 그리고 힘을 줘서 꽉 말면 돼요.",
+   "from": "밑글",
+   "en": "In a line in the middle. Then roll it up tight.",
+   "draft": "가운데에 한 줄로요. 그리고 힘을 줘서 꽉 말면 돼요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "됐다! 사장님, 이거 완벽하지 않아요?",
+   "from": "밑글",
+   "en": "Done! Boss, isn't this perfect?",
+   "draft": "됐다! 사장님, 이거 완벽하지 않아요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "오, 처음치고 실력이 좋네요. 근데 단무지를 안 넣었네요.",
+   "from": "밑글",
+   "en": "Oh, pretty skilled for a first try. But you left out the pickled radish.",
+   "draft": "오, 처음치고 실력이 좋네요. 근데 단무지를 안 넣었네요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "어? 어쩐지 노란색이 하나도 안 보이더라고요.",
+   "from": "밑글",
+   "en": "Huh? No wonder I couldn't see any yellow.",
+   "draft": "어? 어쩐지 노란색이 하나도 안 보이더라고요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "하하, 괜찮아요. 그건 학생이 먹어요.",
+   "from": "밑글",
+   "en": "Haha, it's fine. You can eat that one.",
+   "draft": "하하, 괜찮아요. 그건 학생이 먹어요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "진짜요? 그럼 일부러 하나 더 틀려도 돼요?",
+   "from": "밑글",
+   "en": "Really? Then can I mess up one more on purpose?",
+   "draft": "진짜요? 그럼 일부러 하나 더 틀려도 돼요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "어허, 그건 안 되지. 이제 손님 오실 시간이에요.",
+   "from": "밑글",
+   "en": "Hey now, no way. Customers are about to come in.",
+   "draft": "어허, 그건 안 되지. 이제 손님 오실 시간이에요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "네, 이번엔 확실히 넣을게요!",
+   "from": "밑글",
+   "en": "Okay, I'll definitely put it in this time!",
+   "draft": "네, 이번엔 확실히 넣을게요!",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

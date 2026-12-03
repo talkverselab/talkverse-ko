@@ -1,0 +1,119 @@
+{
+ "id": "n_l1_36",
+ "level": "L1",
+ "title": "왜 전화 안 받았냐고",
+ "scene": "연락이 안 된 친구에게 따지는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "key": [
+  {
+   "expr": "폰이 꺼지다",
+   "ko": "배터리가 없어서 핸드폰이 안 켜지다",
+   "en": "phone dies",
+   "in_text": false
+  },
+  {
+   "expr": "아깝다",
+   "ko": "좋은 것을 놓쳐서 아쉽다",
+   "en": "what a waste",
+   "in_text": true
+  },
+  {
+   "expr": "보고 싶다던",
+   "ko": "보고 싶다고 말했던",
+   "en": "that you said you wanted to see",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  3,
+  7
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "야, 어제 왜 전화 안 받았어?",
+   "from": "밑글",
+   "en": "Hey, why didn't you answer yesterday?",
+   "draft": "야, 어제 왜 전화 안 받았어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "미안. 폰이 꺼져 있었어.",
+   "from": "밑글",
+   "en": "Sorry. My phone was dead.",
+   "draft": "미안. 폰이 꺼져 있었어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "내가 몇 번 전화했는지 알아? 열 번이야.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Do you know how many times I called? Ten times.",
+   "draft": "내가 몇 번 했는지 알아? 열 번이야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "진짜? 무슨 일 있었어?",
+   "from": "밑글",
+   "en": "Really? Did something happen?",
+   "draft": "진짜? 무슨 일 있었어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "너 줄 영화표 생겼었는데, 다른 친구 줬어.",
+   "from": "밑글",
+   "en": "I had a movie ticket for you, but I gave it to another friend.",
+   "draft": "너 줄 영화표 생겼었는데, 다른 친구 줬어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아, 아깝다! 무슨 영화였는데?",
+   "from": "밑글",
+   "en": "Aw, what a waste! What movie was it?",
+   "draft": "아, 아깝다! 무슨 영화였는데?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "네가 보고 싶다던 그 영화.",
+   "from": "밑글",
+   "en": "That movie you said you wanted to see.",
+   "draft": "네가 보고 싶다던 그 영화.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "아... 오늘부터 폰 충전 잘할게.",
+   "from": "밑글",
+   "en": "Ah... From today, I'll keep my phone charged.",
+   "draft": "아... 오늘부터 폰 충전 잘할게.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

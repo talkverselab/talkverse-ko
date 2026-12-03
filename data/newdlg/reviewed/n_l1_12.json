@@ -1,0 +1,135 @@
+{
+ "id": "n_l1_12",
+ "level": "L1",
+ "title": "지갑을 잃어버렸어요",
+ "scene": "지갑을 잃어버린 학생과 경찰의 대화",
+ "register": "polite",
+ "speakers": {
+  "A": "학생",
+  "B": "경찰"
+ },
+ "key": [
+  {
+   "expr": "잃어버리다",
+   "ko": "가지고 있던 것이 없어지다",
+   "en": "lose",
+   "in_text": false
+  },
+  {
+   "expr": "기억나세요?",
+   "ko": "생각나는지 높여서 묻는 말",
+   "en": "do you remember?",
+   "in_text": true
+  },
+  {
+   "expr": "찾는 대로",
+   "ko": "찾자마자 바로",
+   "en": "as soon as (we) find it",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  2,
+  8
+ ],
+ "para_model": "gemma4:31b-it-qat",
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "저기, 지갑을 잃어버렸어요.",
+   "from": "젬마 그대로",
+   "en": "Um, I lost my wallet.",
+   "draft": "저, 지갑을 잃어버렸는데요.",
+   "alt": [
+    "저, 지갑을 잃어버려서 왔어요."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "언제 어디서 잃어버렸는지 기억나세요?",
+   "from": "젬마 그대로",
+   "en": "Do you remember when and where you lost it?",
+   "draft": "언제, 어디서 잃어버리셨는지 기억나세요?",
+   "alt": [
+    "어디서 언제 잃어버렸는지 기억나세요?"
+   ],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "버스에서 내렸을 때 보니까 없더라고요.",
+   "from": "젬마 그대로",
+   "en": "When I got off the bus and looked, it was gone.",
+   "draft": "그때 버스에서 내리고 나서 보니까 없었어요.",
+   "alt": [
+    "버스에서 내린 다음에 보니까 없었어요."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "어떤 버스를 타셨어요?",
+   "from": "젬마 그대로",
+   "en": "Which bus number was it?",
+   "draft": "몇 번 버스였어요?",
+   "alt": [
+    "버스 번호가 뭐였어요?"
+   ],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "사실 번호가 잘 생각 안 나요.",
+   "from": "젬마 그대로",
+   "en": "Actually, I don't really remember the number.",
+   "draft": "사실 번호는 잘 기억이 안 나요.",
+   "alt": [
+    "사실 번호는 기억이 잘 안 나요."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "괜찮습니다. 여기 이름하고 전화번호 좀 적어 주세요.",
+   "from": "젬마 그대로",
+   "en": "That's okay. Write your name and phone number here.",
+   "draft": "괜찮아요. 여기 이름과 전화번호를 적어 주세요.",
+   "alt": [
+    "괜찮아요. 여기 이름이랑 연락처를 적어 주세요."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "네. 찾게 되면 바로 알려 주시는 거죠?",
+   "from": "젬마 그대로",
+   "en": "Okay. You'll call me right away if you find it, right?",
+   "draft": "네. 혹시 찾으면 바로 연락 주시는 거죠?",
+   "alt": [
+    "네. 혹시 찾으면 바로 전화 주시는 거죠?"
+   ],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "네, 찾는 대로 바로 연락할게요.",
+   "from": "젬마 그대로",
+   "en": "Yes, we'll contact you as soon as we find it.",
+   "draft": "네, 찾는 대로 연락드릴게요.",
+   "alt": [
+    "네, 찾는 대로 알려 드릴게요."
+   ],
+   "dropped": []
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "id": "n_l3_09",
+ "level": "L3",
+ "title": "깜짝 파티 예약",
+ "scene": "부모님 결혼기념일 저녁을 식당에 예약하는 전화",
+ "register": "polite",
+ "speakers": {
+  "A": "식당 직원",
+  "B": "손님"
+ },
+ "key": [
+  {
+   "expr": "가리다",
+   "ko": "어떤 음식을 골라서 안 먹다",
+   "en": "be picky about, avoid",
+   "in_text": false
+  },
+  {
+   "expr": "우기다",
+   "ko": "고집스럽게 자기 말이 맞다고 하다",
+   "en": "insist",
+   "in_text": false
+  },
+  {
+   "expr": "큰일 날 뻔했다",
+   "ko": "나쁜 일이 거의 생길 뻔했다",
+   "en": "that was a close call",
+   "in_text": false
+  }
+ ],
+ "dictation": [
+  4,
+  9
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "네, 한식당 소담입니다.",
+   "from": "밑글",
+   "en": "Hello, Sodam Korean restaurant.",
+   "draft": "네, 한식당 소담입니다.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "안녕하세요. 이번 주 토요일 저녁에 예약 좀 하려고요.",
+   "from": "밑글",
+   "en": "Hi. I'd like to make a reservation for this Saturday evening.",
+   "draft": "안녕하세요. 이번 주 토요일 저녁에 예약 좀 하려고요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "몇 분이세요?",
+   "from": "밑글",
+   "en": "For how many?",
+   "draft": "몇 분이세요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "열두 명이요. 부모님 결혼 사십 주년이라서요.",
+   "from": "밑글",
+   "en": "Twelve. It's my parents' fortieth anniversary.",
+   "draft": "열두 명이요. 부모님 결혼 사십 주년이라서요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "축하드려요. 그럼 룸으로 해 드릴까요?",
+   "from": "밑글",
+   "en": "Congratulations. Shall I give you a private room?",
+   "draft": "축하드려요. 그럼 룸으로 해 드릴까요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "네, 좋아요. 그리고 식구 중에 해산물 못 드시는 분이 있어요.",
+   "from": "밑글",
+   "en": "Yes, great. And someone in the family can't eat seafood.",
+   "draft": "네, 좋아요. 그리고 식구 중에 해산물 못 드시는 분이 있어요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "네, 따로 메모해 둘게요. 혹시 또 가리시는 거 있으세요?",
+   "from": "밑글",
+   "en": "Sure, I'll note that. Anything else anyone avoids?",
+   "draft": "네, 따로 메모해 둘게요. 혹시 또 가리시는 거 있으세요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "아버지가 매운 걸 못 드세요. 근데 본인은 잘 드신다고 우기세요.",
+   "from": "밑글",
+   "en": "My dad can't handle spicy food. But he insists he can.",
+   "draft": "아버지가 매운 걸 못 드세요. 근데 본인은 잘 드신다고 우기세요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "하하, 그럼 모르시게 덜 맵게 해 드릴게요.",
+   "from": "밑글",
+   "en": "Haha, then we'll make it less spicy without him noticing.",
+   "draft": "하하, 그럼 모르시게 덜 맵게 해 드릴게요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "감사해요. 그리고 케이크 가져가도 될까요?",
+   "from": "밑글",
+   "en": "Thank you. And can we bring a cake?",
+   "draft": "감사해요. 그리고 케이크 가져가도 될까요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그럼요. 촛불은 저희가 준비해 드릴게요.",
+   "from": "밑글",
+   "en": "Of course. We'll have candles ready.",
+   "draft": "그럼요. 촛불은 저희가 준비해 드릴게요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "아, 그리고 아버지는 모르는 깜짝 파티예요.",
+   "from": "밑글",
+   "en": "Oh, and it's a surprise party. Dad doesn't know.",
+   "draft": "아, 그리고 아버지는 모르는 깜짝 파티예요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "네, 비밀 꼭 지킬게요. 예약자 성함은요?",
+   "from": "밑글",
+   "en": "Got it, we'll keep it secret. And the name for the reservation?",
+   "draft": "네, 비밀 꼭 지킬게요. 예약자 성함은요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "아버지 성함으로 해 주세요. 그게 편해서요.",
+   "from": "밑글",
+   "en": "Put it under my dad's name. That's easier.",
+   "draft": "아버지 성함으로 해 주세요. 그게 편해서요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "그럼 확인 문자가 아버님 휴대폰으로 가는데 괜찮으세요?",
+   "from": "밑글",
+   "en": "Then the confirmation text will go to your father's phone. Is that okay?",
+   "draft": "그럼 확인 문자가 아버님 휴대폰으로 가는데 괜찮으세요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "아, 안 돼요! 제 이름으로 해 주세요. 큰일 날 뻔했네요.",
+   "from": "밑글",
+   "en": "Oh, no! Put it under my name. That was a close one.",
+   "draft": "아, 안 돼요! 제 이름으로 해 주세요. 큰일 날 뻔했네요.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

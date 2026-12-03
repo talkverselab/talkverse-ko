@@ -1,0 +1,152 @@
+{
+ "id": "n_l1_13",
+ "level": "L1",
+ "title": "교수님께",
+ "scene": "학생이 교수님께 보내는 짧은 메시지",
+ "register": "polite",
+ "speakers": {
+  "A": "학생",
+  "B": "교수"
+ },
+ "key": [
+  {
+   "expr": "여쭤보다",
+   "ko": "「물어보다」의 높임말",
+   "en": "ask (politely)",
+   "in_text": false
+  },
+  {
+   "expr": "계십니까?",
+   "ko": "「있습니까?」의 높임말",
+   "en": "will you be there?",
+   "in_text": true
+  },
+  {
+   "expr": "찾아뵙다",
+   "ko": "윗사람을 만나러 가다",
+   "en": "pay a visit (politely)",
+   "in_text": false
+  }
+ ],
+ "dictation": [
+  3,
+  7
+ ],
+ "para_model": "gemma4:31b-it-qat",
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "교수님, 안녕하세요. 오늘 수업 들은 김하늘이라고 합니다.",
+   "from": "젬마 그대로",
+   "en": "Hello, Professor. This is Kim Haneul from today's class.",
+   "draft": "교수님, 안녕하십니까. 오늘 수업 들은 김하늘입니다.",
+   "alt": [
+    "교수님, 안녕하세요. 오늘 수업 들었던 김하늘입니다."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 하늘 학생. 무슨 일이 있나요?",
+   "from": "젬마 그대로",
+   "en": "Yes, Haneul. What is it?",
+   "draft": "네, 하늘 학생. 무슨 일이에요?",
+   "alt": [],
+   "dropped": [
+    {
+     "alt": "네, 하늘 학생. 왜 연락했어요?",
+     "why": "교수가 학생에게 「왜 연락했어요?」는 퉁명스러움"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "과제 때문에 여쭤볼 게 있습니다. 내일 연구실에 계십니까?",
+   "from": "밑글",
+   "en": "I have a question about the assignment. Will you be in your office tomorrow?",
+   "draft": "과제 때문에 여쭤볼 게 있습니다. 내일 연구실에 계십니까?",
+   "alt": [],
+   "dropped": [
+    {
+     "alt": "과제 때문에 여쭤볼 것이 있어요. 내일 연구실에 계십니까?",
+     "why": "해요체와 「계십니까」가 섞임"
+    },
+    {
+     "alt": "과제 관련해서 여쭤볼 게 있어요. 내일 연구실에 계십니까?",
+     "why": "해요체와 「계십니까」가 섞임"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "오후 두 시부터 연구실에 있어요.",
+   "from": "젬마 그대로",
+   "en": "I'll be there from two in the afternoon.",
+   "draft": "오후 두 시부터 있어요.",
+   "alt": [
+    "두 시부터는 계속 있어요."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그럼 두 시 반쯤 찾아뵈어도 괜찮을까요?",
+   "from": "젬마 그대로",
+   "en": "Then may I come by around two thirty?",
+   "draft": "그럼 두 시 반쯤 찾아뵈어도 되겠습니까?",
+   "alt": [
+    "그럼 두 시 반쯤에 찾아뵈어도 되겠습니까?"
+   ],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그래요. 필요한 자료가 있으면 챙겨 오세요.",
+   "from": "젬마 그대로",
+   "en": "Sure. Bring any materials you need.",
+   "draft": "좋아요. 필요한 자료 있으면 가지고 와요.",
+   "alt": [
+    "좋습니다. 필요한 자료 있으면 가져오세요."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "네, 감사합니다. 그때 뵙겠습니다.",
+   "from": "밑글",
+   "en": "Yes, thank you. I'll see you then.",
+   "draft": "네, 감사합니다. 그때 뵙겠습니다.",
+   "alt": [],
+   "dropped": [
+    {
+     "alt": "네, 고맙습니다. 그때 뵐게요.",
+     "why": "교수에게 「뵐게요」는 높임이 낮아짐"
+    },
+    {
+     "alt": "네, 감사합니다. 그때 뵙겠습니다.",
+     "why": "원문·다른 변형과 같음"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "알겠어요. 내일 봐요.",
+   "from": "젬마 그대로",
+   "en": "All right. See you tomorrow.",
+   "draft": "그래요. 내일 봐요.",
+   "alt": [
+    "그래요. 내일 만나요."
+   ],
+   "dropped": []
+  }
+ ]
+}

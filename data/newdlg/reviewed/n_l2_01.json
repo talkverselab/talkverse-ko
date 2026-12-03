@@ -1,0 +1,159 @@
+{
+ "id": "n_l2_01",
+ "level": "L2",
+ "title": "자꾸 생각나",
+ "scene": "썸 타는 두 사람이 밤늦게 나누는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "지민",
+  "B": "현우"
+ },
+ "key": [
+  {
+   "expr": "괜히",
+   "ko": "별 이유 없이, 쓸데없이",
+   "en": "for no reason",
+   "in_text": true
+  },
+  {
+   "expr": "티 나다",
+   "ko": "숨기려던 마음이 겉으로 드러나다",
+   "en": "be obvious, show",
+   "in_text": false
+  },
+  {
+   "expr": "잠 다 잤다",
+   "ko": "오늘은 잠을 잘 수 없게 되었다는 말",
+   "en": "there's no way I'm sleeping now",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  2,
+  4
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "아직 안 자? 자꾸 폰만 보게 되네.",
+   "from": "밑글",
+   "en": "Still up? I keep checking my phone.",
+   "draft": "아직 안 자? 자꾸 폰만 보게 되네.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "응, 안 자. 사실 너 연락 기다리고 있었거든.",
+   "from": "밑글",
+   "en": "Yeah, I'm up. Actually, I was waiting for you to text.",
+   "draft": "응, 안 자. 사실 너 연락 기다리고 있었거든.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "진짜? 괜히 설레게 왜 그래.",
+   "from": "밑글",
+   "en": "Really? Why are you making my heart flutter like that?",
+   "draft": "진짜? 괜히 설레게 왜 그래.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "솔직히 말할까? 오늘 카페에서 너 웃는 순간 좀 반했어.",
+   "from": "밑글",
+   "en": "Want me to be honest? When you laughed at the café today, I kind of fell for you.",
+   "draft": "솔직히 말할까? 오늘 카페에서 너 웃는 순간 좀 반했어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "헐, 그때 나 커피 흘려서 웃은 건데?",
+   "from": "밑글",
+   "en": "What? I was laughing because I spilled my coffee.",
+   "draft": "헐, 그때 나 커피 흘려서 웃은 건데?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그래서 더 이뻤어. 바보 같아서.",
+   "from": "밑글",
+   "en": "That's why you were even cuter. Like a little dork.",
+   "draft": "그래서 더 이뻤어. 바보 같아서.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "칭찬이야, 욕이야? 대체 뭐야.",
+   "from": "밑글",
+   "en": "Is that a compliment or an insult? What even is that?",
+   "draft": "칭찬이야, 욕이야? 대체 뭐야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "칭찬이지. 나 너한테 관심 있는 거 티 났어?",
+   "from": "밑글",
+   "en": "A compliment, obviously. Was it obvious I'm into you?",
+   "draft": "칭찬이지. 나 너한테 관심 있는 거 티 났어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "글쎄, 모르는 척했지. 나도 마찬가지거든.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Well, I pretended not to notice. Because I feel the same way.",
+   "draft": "글쎄, 모르는 척했지. 나도 비슷하거든.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "와, 가슴이 너무 뛰어서 오늘 잠 다 잤다.",
+   "from": "밑글",
+   "en": "Wow, my heart's pounding so hard, there's no way I'm sleeping tonight.",
+   "draft": "와, 가슴이 너무 뛰어서 오늘 잠 다 잤다.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그럼 내일 저녁 같이 먹으면서 마저 얘기하자.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Then let's finish this conversation over dinner tomorrow.",
+   "draft": "그럼 내일 저녁 같이 먹으면서 마저 얘기해.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "좋아. 내일 꼭 나와야 돼.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Deal. You'd better show up tomorrow, no matter what.",
+   "draft": "좋아. 내일 반드시 나와야 돼.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "id": "n_l1_10",
+ "level": "L1",
+ "title": "사진 부탁",
+ "scene": "여행지에서 모르는 사람에게 사진을 부탁하는 대화",
+ "register": "polite",
+ "speakers": {
+  "A": "여행자",
+  "B": "지나가는 사람"
+ },
+ "key": [
+  {
+   "expr": "저기요",
+   "ko": "모르는 사람을 부를 때",
+   "en": "excuse me",
+   "in_text": true
+  },
+  {
+   "expr": "한 번만 더요",
+   "ko": "한 번 더 해 달라는 부탁",
+   "en": "just one more time",
+   "in_text": true
+  },
+  {
+   "expr": "별말씀을요",
+   "ko": "고맙다는 말에 「아니에요」 하고 받는 말",
+   "en": "don't mention it",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  1,
+  5
+ ],
+ "para_model": "gemma4:31b-it-qat",
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "저기요, 사진 좀 찍어 주실 수 있나요?",
+   "from": "젬마 그대로",
+   "en": "Excuse me, could you take a photo for me?",
+   "draft": "저기요, 혹시 사진 한 장만 찍어 주실 수 있어요?",
+   "alt": [
+    "저기요, 혹시 사진 한 장만 찍어 주세요."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 좋아요. 여기 누르면 될까요?",
+   "from": "젬마 그대로",
+   "en": "Sure. Do I press here?",
+   "draft": "네, 그럼요. 여기 누르면 돼요?",
+   "alt": [
+    "네, 물론이죠. 여기 누르면 되나요?"
+   ],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "네, 그 동그란 버튼요. 바다도 같이 나오게 해주세요.",
+   "from": "젬마 그대로",
+   "en": "Yes, the round one. Please get the sea in the back too.",
+   "draft": "네, 그 동그란 거요. 뒤에 바다도 나오게 해 주세요.",
+   "alt": [
+    "네, 그 동그란 거요. 뒤에 바다가 보이게 찍어 주세요."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "하나, 둘, 셋! 찍었습니다. 확인해 보세요.",
+   "from": "젬마 그대로",
+   "en": "One, two, three! Done. Take a look.",
+   "draft": "하나, 둘, 셋! 찍었어요. 한번 보세요.",
+   "alt": [
+    "하나, 둘, 셋! 다 찍었어요. 한번 확인해 보세요."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "아, 눈을 감았어요. 미안하지만 한 번만 더요.",
+   "from": "젬마 그대로",
+   "en": "Oh, I closed my eyes. Sorry, just one more.",
+   "draft": "아, 제가 눈을 감았네요. 죄송한데 한 번만 더요.",
+   "alt": [
+    "아, 제가 눈을 감았네요. 죄송하지만 한 번만 더요."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "괜찮습니다. 이번에는 조금 더 가까이 와 보세요.",
+   "from": "젬마 그대로",
+   "en": "No problem. Stand a little closer this time.",
+   "draft": "괜찮아요. 이번엔 좀 더 가까이 서 보세요.",
+   "alt": [
+    "아니에요. 이번엔 조금만 더 가까이 서 주세요."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "와, 이번 사진 정말 잘 나왔어요. 고맙습니다!",
+   "from": "젬마 그대로",
+   "en": "Wow, this one came out really nice. Thank you!",
+   "draft": "와, 이번 건 진짜 예쁘게 나왔어요. 감사합니다!",
+   "alt": [
+    "와, 이번에 진짜 예쁘게 찍혔어요. 감사합니다!"
+   ],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "별말씀을요. 즐거운 여행 되세요.",
+   "from": "젬마 그대로",
+   "en": "Not at all. Have a great trip.",
+   "draft": "별말씀을요. 좋은 여행 하세요.",
+   "alt": [
+    "별말씀을요. 여행 재미있게 하세요."
+   ],
+   "dropped": []
+  }
+ ]
+}

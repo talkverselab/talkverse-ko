@@ -71,4 +71,22 @@ else:
         json.dump({'id': p['id'], 'level': e['level'], 'title': e['title'], 'scene': e['scene'], 'register': e['register'], 'speakers': e['speakers'],
                    'key': key, 'dictation': e.get('dictation', []), 'para_model': p['model'], 'reviewed_by': 'claude', 'lines': lines},
                   open(os.path.join(RV, p['id'] + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    # 젬마를 거치지 않은 편(사용자 12-03 「젬마를 돌리지 말고 우리걸로 그냥 써」, uk 04695661): Claude 밑글이 곧 본문.
+    # 한 번 더 읽어 어색한 줄만 manual*.tsv 에 `id 줄 0 fix 고친 문장` 으로 고친다. 변형 받기·고르기 없음.
+    done = {os.path.basename(x)[:-5] for x in glob.glob(os.path.join(D, 'para', '*.json'))}
+    for ep in sorted(glob.glob(os.path.join(D, 'L*', '*.json'))):
+        e = json.load(open(ep, encoding='utf-8'))
+        if e['id'] in done: continue
+        lines = []
+        for t in e['turns']:
+            fin = M.get((e['id'], t['num'], 0)); fx = fin and fin[0] == 'fix'
+            lines.append({'num': t['num'], 'speaker': t['speaker'], 'ko': fin[1] if fx else t['ko'], 'from': '밑글을 Claude 가 고침' if fx else '밑글',
+                          'en': t['en'], 'draft': t['ko'], 'alt': [], 'dropped': []})
+            tot['fix' if fx else 'draft'] += 1
+        body = norm(' '.join(x['ko'] for x in lines)); key = [dict(k, in_text=norm(k['expr']) in body) for k in e.get('key', [])]
+        lost = [k['expr'] for k in key if not k['in_text'] and norm(k['expr']) in norm(' '.join(t['ko'] for t in e['turns']))]
+        if lost: print('핵심 표현 빠짐', e['id'], lost)
+        json.dump({'id': e['id'], 'level': e['level'], 'title': e['title'], 'scene': e['scene'], 'register': e['register'], 'speakers': e['speakers'],
+                   'key': key, 'dictation': e.get('dictation', []), 'para_model': None, 'reviewed_by': 'claude', 'lines': lines},
+                  open(os.path.join(RV, e['id'] + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f"밑글 그대로 둔 줄 {tot['draft']}"); print(f"편 {len(glob.glob(os.path.join(RV, '*.json')))} · 통과 {tot['ok']} · 고쳐서 통과 {tot['fix']} · 버림 기계 {tot['auto']} + 손 {tot['man']}")

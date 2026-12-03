@@ -1,0 +1,159 @@
+{
+ "id": "n_l2_04",
+ "level": "L2",
+ "title": "또 못 온다고?",
+ "scene": "데이트를 또 취소한 남자 친구와 다투는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "하은",
+  "B": "도윤"
+ },
+ "key": [
+  {
+   "expr": "탓",
+   "ko": "잘못된 일의 이유나 책임",
+   "en": "fault, blame",
+   "in_text": true
+  },
+  {
+   "expr": "억울하다",
+   "ko": "잘못이 없는데 손해를 봐서 속상하다",
+   "en": "feel wronged",
+   "in_text": false
+  },
+  {
+   "expr": "무조건",
+   "ko": "어떤 일이 있어도",
+   "en": "no matter what",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  1,
+  9
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "오늘 또 못 온다고? 이번 달만 세 번째야.",
+   "from": "밑글",
+   "en": "You can't make it again today? That's the third time this month.",
+   "draft": "오늘 또 못 온다고? 이번 달만 세 번째야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "미안해. 본부장님이 갑자기 회의를 잡으셨어.",
+   "from": "밑글",
+   "en": "I'm sorry. The division head suddenly called a meeting.",
+   "draft": "미안해. 본부장님이 갑자기 회의를 잡으셨어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "맨날 회사 탓이잖아. 나는 그럼 뭔데?",
+   "from": "밑글",
+   "en": "It's always the company's fault. Then what am I?",
+   "draft": "맨날 회사 탓이잖아. 나는 그럼 뭔데?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그런 뜻 아니야. 나도 진짜 억울해.",
+   "from": "밑글",
+   "en": "That's not what I mean. I feel really wronged too.",
+   "draft": "그런 뜻 아니야. 나도 진짜 억울해.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "억울한 건 나지. 예약까지 다 해 놨는데.",
+   "from": "밑글",
+   "en": "I'm the one who should feel wronged. I'd even made the reservation.",
+   "draft": "억울한 건 나지. 예약까지 다 해 놨는데.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "알아. 무시하려던 거 절대 아니야. 내 말 좀 들어 줘.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "I know. I never meant to blow you off. Please just hear me out.",
+   "draft": "알아. 무시하려던 거 절대 아니야. 내 설명 좀 들어 줘.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "알았어. 진정하고 들을게. 말해 봐.",
+   "from": "밑글",
+   "en": "Fine. I'll calm down and listen. Go ahead.",
+   "draft": "알았어. 진정하고 들을게. 말해 봐.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "다음 달에 팀을 옮기거든. 그래서 요즘 마무리할 일이 많았어.",
+   "from": "밑글",
+   "en": "I'm moving to another team next month. So I've had a lot to wrap up lately.",
+   "draft": "다음 달에 팀을 옮기거든. 그래서 요즘 마무리할 일이 많았어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "그걸 왜 이제 말해? 미리 말했으면 이해했지.",
+   "from": "밑글",
+   "en": "Why are you only telling me now? I'd have understood if you'd told me earlier.",
+   "draft": "그걸 왜 이제 말해? 미리 말했으면 이해했지.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "걱정할까 봐 그랬어. 그것도 내 잘못인 거 인정할게.",
+   "from": "밑글",
+   "en": "I didn't want you to worry. I admit that was my fault too.",
+   "draft": "걱정할까 봐 그랬어. 그것도 내 잘못인 거 인정할게.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "됐어. 대신 주말은 무조건 내 거야.",
+   "from": "밑글",
+   "en": "Fine. But the weekend is mine, no matter what.",
+   "draft": "됐어. 대신 주말은 무조건 내 거야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "당연하지. 주말엔 폰도 꺼 놓을게.",
+   "from": "밑글",
+   "en": "Of course. I'll even turn my phone off this weekend.",
+   "draft": "당연하지. 주말엔 폰도 꺼 놓을게.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

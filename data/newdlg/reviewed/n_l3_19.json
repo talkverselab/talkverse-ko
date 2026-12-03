@@ -1,0 +1,189 @@
+{
+ "id": "n_l3_19",
+ "level": "L3",
+ "title": "기운은 충분해요",
+ "scene": "밥을 안 먹는 고양이를 데리고 동물병원에 온 대화",
+ "register": "polite",
+ "speakers": {
+  "A": "수의사",
+  "B": "보호자"
+ },
+ "key": [
+  {
+   "expr": "기운이 없다",
+   "ko": "힘이 없어 보이다",
+   "en": "have no energy",
+   "in_text": false
+  },
+  {
+   "expr": "예민하다",
+   "ko": "작은 것에도 쉽게 반응하다",
+   "en": "be sensitive",
+   "in_text": false
+  },
+  {
+   "expr": "배가 부르다",
+   "ko": "많이 먹어서 더 먹을 수 없다",
+   "en": "be full",
+   "in_text": false
+  }
+ ],
+ "dictation": [
+  2,
+  7
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "어떻게 오셨어요?",
+   "from": "밑글",
+   "en": "What brings you in?",
+   "draft": "어떻게 오셨어요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "우리 고양이가 어제부터 밥을 잘 안 먹어요. 기운도 없고요.",
+   "from": "밑글",
+   "en": "My cat hasn't been eating well since yesterday. And she has no energy.",
+   "draft": "우리 고양이가 어제부터 밥을 잘 안 먹어요. 기운도 없고요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그래요? 몇 살이에요?",
+   "from": "밑글",
+   "en": "Really? How old is she?",
+   "draft": "그래요? 몇 살이에요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "다섯 살이요. 원래 엄청 잘 먹는 앤데요.",
+   "from": "밑글",
+   "en": "Five. She usually eats like crazy.",
+   "draft": "다섯 살이요. 원래 엄청 잘 먹는 앤데요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "혹시 최근에 바뀐 게 있어요? 사료나 집 환경 같은 거요.",
+   "from": "밑글",
+   "en": "Has anything changed recently? Her food or things at home?",
+   "draft": "혹시 최근에 바뀐 게 있어요? 사료나 집 환경 같은 거요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "사료는 그대로예요. 아, 지난주에 소파를 새로 샀어요.",
+   "from": "밑글",
+   "en": "Her food's the same. Oh, I bought a new sofa last week.",
+   "draft": "사료는 그대로예요. 아, 지난주에 소파를 새로 샀어요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "고양이들이 그런 변화에 예민하거든요. 일단 좀 볼게요.",
+   "from": "밑글",
+   "en": "Cats are sensitive to changes like that. Let me take a look first.",
+   "draft": "고양이들이 그런 변화에 예민하거든요. 일단 좀 볼게요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "조심하세요. 낯선 사람은 잘 물어요.",
+   "from": "밑글",
+   "en": "Careful. She bites strangers.",
+   "draft": "조심하세요. 낯선 사람은 잘 물어요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "괜찮아요, 익숙해요. 아야!",
+   "from": "밑글",
+   "en": "It's okay, I'm used to it. Ouch!",
+   "draft": "괜찮아요, 익숙해요. 아야!",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "아이구, 죄송해요! 괜찮으세요?",
+   "from": "밑글",
+   "en": "Oh no, I'm so sorry! Are you okay?",
+   "draft": "아이구, 죄송해요! 괜찮으세요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "네, 괜찮아요. 무는 걸 보니까 기운은 충분하네요.",
+   "from": "밑글",
+   "en": "Yes, I'm fine. Judging by that bite, she has plenty of energy.",
+   "draft": "네, 괜찮아요. 무는 걸 보니까 기운은 충분하네요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "그럼 왜 밥을 안 먹을까요?",
+   "from": "밑글",
+   "en": "Then why won't she eat?",
+   "draft": "그럼 왜 밥을 안 먹을까요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "배를 만져 보니 별문제는 없어요. 혹시 간식 많이 주셨어요?",
+   "from": "밑글",
+   "en": "Her belly feels fine. Have you been giving her a lot of treats?",
+   "draft": "배를 만져 보니 별문제는 없어요. 혹시 간식 많이 주셨어요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "아, 새 소파를 안 긁을 때마다 간식을 줬어요. 하루에 열 번쯤요?",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Oh, I gave her a treat every time she didn't scratch the new sofa. About ten times a day?",
+   "draft": "아, 새 소파를 안 긁으면 간식을 줬어요. 하루에 열 번쯤요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "그게 답이네요. 배가 불러서 밥을 안 먹는 거예요. 간식은 줄이세요.",
+   "from": "밑글",
+   "en": "There's your answer. She's full, so she's skipping meals. Cut back on the treats.",
+   "draft": "그게 답이네요. 배가 불러서 밥을 안 먹는 거예요. 간식은 줄이세요.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

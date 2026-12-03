@@ -1,0 +1,179 @@
+{
+ "id": "n_l3_03",
+ "level": "L3",
+ "title": "시럽 커피",
+ "scene": "이가 시린 직장인이 치과에서 진료를 받는 대화",
+ "register": "polite",
+ "speakers": {
+  "A": "치과 의사",
+  "B": "환자"
+ },
+ "key": [
+  {
+   "expr": "그럴 리가요",
+   "ko": "그럴 수 없다고 놀라며 하는 말",
+   "en": "no way, that can't be",
+   "in_text": true
+  },
+  {
+   "expr": "꼬박꼬박",
+   "ko": "한 번도 빼먹지 않고",
+   "en": "without fail",
+   "in_text": true
+  },
+  {
+   "expr": "무리예요",
+   "ko": "정도가 지나치다",
+   "en": "it's too much",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  2,
+  7
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "아, 하고 입 크게 벌려 보세요.",
+   "from": "밑글",
+   "en": "Say \"ah\" and open wide.",
+   "draft": "아, 하고 입 크게 벌려 보세요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아. 왼쪽 위가 찬 거 먹을 때마다 찌르듯이 아파요.",
+   "from": "밑글",
+   "en": "Ah. The upper left hurts like a stab every time I eat something cold.",
+   "draft": "아. 왼쪽 위가 찬 거 먹을 때마다 찌르듯이 아파요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "네, 여기 하나 썩었네요. 꽤 오래된 것 같은데요.",
+   "from": "밑글",
+   "en": "Yes, there's a cavity here. Looks like it's been a while.",
+   "draft": "네, 여기 하나 썩었네요. 꽤 오래된 것 같은데요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그럴 리가요. 저 하루에 세 번 꼬박꼬박 닦거든요.",
+   "from": "밑글",
+   "en": "That can't be. I brush three times a day without fail.",
+   "draft": "그럴 리가요. 저 하루에 세 번 꼬박꼬박 닦거든요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "혹시 단 음료 자주 드세요?",
+   "from": "밑글",
+   "en": "Do you drink sugary drinks often?",
+   "draft": "혹시 단 음료 자주 드세요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "음, 커피에 시럽은 좀 넣어요. 하루 네 잔 정도?",
+   "from": "밑글",
+   "en": "Hmm, I put some syrup in my coffee. About four cups a day?",
+   "draft": "음, 커피에 시럽은 좀 넣어요. 하루 네 잔 정도?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "아, 그게 원인이네요. 솔직히 네 잔은 좀 무리예요.",
+   "from": "밑글",
+   "en": "Ah, that's the cause. Honestly, four cups is a bit much.",
+   "draft": "아, 그게 원인이네요. 솔직히 네 잔은 좀 무리예요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "회사 다니면 그 정도는 마셔야 집중이 되잖아요.",
+   "from": "밑글",
+   "en": "When you work at a company, you need that much to focus, you know.",
+   "draft": "회사 다니면 그 정도는 마셔야 집중이 되잖아요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "이해는 하는데요, 이가 못 버텨요.",
+   "from": "밑글",
+   "en": "I get it, but your teeth can't take it.",
+   "draft": "이해는 하는데요, 이가 못 버텨요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "그럼 오늘 바로 치료할 수 있어요?",
+   "from": "밑글",
+   "en": "Then can you treat it today?",
+   "draft": "그럼 오늘 바로 치료할 수 있어요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "네, 금방 끝나요. 마취하면 덜 아프실 거예요.",
+   "from": "밑글",
+   "en": "Yes, it'll be quick. With anesthesia it'll hurt less.",
+   "draft": "네, 금방 끝나요. 마취하면 덜 아프실 거예요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "끝나고 커피 마셔도 되죠?",
+   "from": "밑글",
+   "en": "I can drink coffee afterward, right?",
+   "draft": "끝나고 커피 마셔도 되죠?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "두 시간은 참으세요. 그리고 시럽은 빼시고요.",
+   "from": "밑글",
+   "en": "Hold off for two hours. And skip the syrup.",
+   "draft": "두 시간은 참으세요. 그리고 시럽은 빼시고요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "시럽 없는 커피는 커피가 아닌데요.",
+   "from": "밑글",
+   "en": "Coffee without syrup isn't coffee, though.",
+   "draft": "시럽 없는 커피는 커피가 아닌데요.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

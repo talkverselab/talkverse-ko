@@ -1,0 +1,119 @@
+{
+ "id": "n_l1_17",
+ "level": "L1",
+ "title": "어제 누구랑 있었어",
+ "scene": "여자 친구가 남자 친구에게 어제 일을 묻는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "여자 친구",
+  "B": "남자 친구"
+ },
+ "key": [
+  {
+   "expr": "자기야",
+   "ko": "연인을 다정하게 부르는 말",
+   "en": "babe, honey",
+   "in_text": true
+  },
+  {
+   "expr": "있던데?",
+   "ko": "보았던 것을 조금 따지듯 말할 때",
+   "en": "there was... wasn't there?",
+   "in_text": true
+  },
+  {
+   "expr": "마음 상하다",
+   "ko": "기분이 나빠지다",
+   "en": "get your feelings hurt",
+   "in_text": false
+  }
+ ],
+ "dictation": [
+  4,
+  8
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "자기야, 어젯밤에 누구랑 있었어?",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Babe, who were you with last night?",
+   "draft": "자기야, 어제 밤에 누구랑 있었어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "어제? 민수랑 있었지. 왜?",
+   "from": "밑글",
+   "en": "Yesterday? I was with Minsu. Why?",
+   "draft": "어제? 민수랑 있었지. 왜?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "지나가다 봤는데, 옆에 여자도 있던데?",
+   "from": "밑글",
+   "en": "I saw you walking by, and there was a woman next to you too?",
+   "draft": "지나가다 봤는데, 옆에 여자도 있던데?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아, 그거 민수 여자 친구야. 걔도 같이 밥 먹었어.",
+   "from": "밑글",
+   "en": "Oh, that's Minsu's girlfriend. She ate with us too.",
+   "draft": "아, 그거 민수 여자 친구야. 걔도 같이 밥 먹었어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "진짜? 왜 말 안 했어?",
+   "from": "밑글",
+   "en": "Really? Why didn't you tell me?",
+   "draft": "진짜? 왜 말 안 했어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "별일 아니니까. 절대 다른 거 없어.",
+   "from": "밑글",
+   "en": "Because it was nothing. There's absolutely nothing else.",
+   "draft": "별일 아니니까. 절대 다른 거 없어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "알았어. 그래도 다음엔 그냥 말해 줘.",
+   "from": "밑글",
+   "en": "Okay. Still, next time just tell me.",
+   "draft": "알았어. 그래도 다음엔 그냥 말해 줘.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "응, 약속할게. 마음 상했으면 미안해.",
+   "from": "밑글",
+   "en": "Okay, I promise. Sorry if it upset you.",
+   "draft": "응, 약속할게. 마음 상했으면 미안해.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

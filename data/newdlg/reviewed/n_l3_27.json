@@ -1,0 +1,199 @@
+{
+ "id": "n_l3_27",
+ "level": "L3",
+ "title": "날짜를 잘못 눌렀어요",
+ "scene": "여행지 숙소에서 예약 날짜가 틀린 걸 알게 된 대화",
+ "register": "polite",
+ "speakers": {
+  "A": "손님",
+  "B": "직원"
+ },
+ "key": [
+  {
+   "expr": "묵다",
+   "ko": "여행 중에 어떤 곳에서 지내다",
+   "en": "stay (at a hotel)",
+   "in_text": false
+  },
+  {
+   "expr": "그럴 리가요",
+   "ko": "그런 일이 있을 수 없다는 놀람",
+   "en": "that can't be",
+   "in_text": true
+  },
+  {
+   "expr": "덕분에 살았어요",
+   "ko": "도움을 받아 큰 걱정을 덜었다는 감사",
+   "en": "you saved me",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  1,
+  7
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "안녕하세요. 오늘부터 이틀 묵기로 예약한 사람인데요.",
+   "from": "밑글",
+   "en": "Hello. I booked a two-night stay starting today.",
+   "draft": "안녕하세요. 오늘부터 이틀 묵기로 예약한 사람인데요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 성함이 어떻게 되세요?",
+   "from": "밑글",
+   "en": "Yes, may I have your name?",
+   "draft": "네, 성함이 어떻게 되세요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "이서연이요. 바다 보이는 방으로 했어요.",
+   "from": "밑글",
+   "en": "Lee Seoyeon. I booked an ocean-view room.",
+   "draft": "이서연이요. 바다 보이는 방으로 했어요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "잠시만요... 이서연 님 예약은 내일부터로 돼 있는데요.",
+   "from": "밑글",
+   "en": "One moment... Your reservation starts tomorrow.",
+   "draft": "잠시만요... 이서연 님 예약은 내일부터로 돼 있는데요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "네? 그럴 리가요. 제가 몇 번이나 확인했는데요.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "What? That can't be. I checked it several times.",
+   "draft": "네? 그럴 리가요. 제가 몇 번이나 체크했는데.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "여기 보시면 날짜가 12일로 돼 있어요.",
+   "from": "밑글",
+   "en": "If you look here, the date says the twelfth.",
+   "draft": "여기 보시면 날짜가 12일로 돼 있어요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "어... 오늘이 11일이죠? 세상에, 제가 잘못 눌렀네요.",
+   "from": "밑글",
+   "en": "Uh... today's the eleventh, right? Oh no, I pressed the wrong one.",
+   "draft": "어... 오늘이 11일이죠? 세상에, 제가 잘못 눌렀네요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "괜찮습니다. 오늘 빈방이 있는지 확인해 볼게요.",
+   "from": "밑글",
+   "en": "That's alright. Let me check if there's a room free tonight.",
+   "draft": "괜찮습니다. 오늘 빈방이 있는지 확인해 볼게요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "감사합니다. 방 크기는 상관없어요. 잘 수만 있으면 돼요.",
+   "from": "밑글",
+   "en": "Thank you. The size doesn't matter. I just need somewhere to sleep.",
+   "draft": "감사합니다. 방 크기는 상관없어요. 잘 수만 있으면 돼요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "다행히 하나 남았네요. 근데 바다 대신 주차장이 보이는 방이에요.",
+   "from": "밑글",
+   "en": "Luckily there's one left. But it faces the parking lot instead of the sea.",
+   "draft": "다행히 하나 남았네요. 근데 바다 대신 주차장이 보이는 방이에요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "하하, 차 구경도 나쁘지 않죠.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Haha, watching cars isn't so bad.",
+   "draft": "하하, 차량 구경도 나쁘지 않죠.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "대신 내일은 원래 예약하신 방으로 옮겨 드릴게요.",
+   "from": "밑글",
+   "en": "Then tomorrow we'll move you to the room you originally booked.",
+   "draft": "대신 내일은 원래 예약하신 방으로 옮겨 드릴게요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "정말요? 짐은 어떻게 하죠?",
+   "from": "밑글",
+   "en": "Really? What about my luggage?",
+   "draft": "정말요? 짐은 어떻게 하죠?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "내일 아침에 프런트에 맡기시면 저희가 옮겨 드려요.",
+   "from": "밑글",
+   "en": "Just leave it at the front desk tomorrow morning and we'll move it.",
+   "draft": "내일 아침에 프런트에 맡기시면 저희가 옮겨 드려요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "너무 친절하시네요. 덕분에 살았어요.",
+   "from": "밑글",
+   "en": "You're so kind. You're a lifesaver.",
+   "draft": "너무 친절하시네요. 덕분에 살았어요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "아니에요. 편히 쉬세요. 조식은 일곱 시부터예요.",
+   "from": "밑글",
+   "en": "Not at all. Rest well. Breakfast is from seven.",
+   "draft": "아니에요. 편히 쉬세요. 조식은 일곱 시부터예요.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

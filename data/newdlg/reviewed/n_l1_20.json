@@ -1,0 +1,119 @@
+{
+ "id": "n_l1_20",
+ "level": "L1",
+ "title": "정신없는 날",
+ "scene": "퇴근길에 하루를 털어놓는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "key": [
+  {
+   "expr": "정신이 없다",
+   "ko": "너무 바빠서 아무 생각도 못 하다",
+   "en": "be swamped",
+   "in_text": false
+  },
+  {
+   "expr": "고생했다",
+   "ko": "힘든 일을 한 친구에게 하는 말",
+   "en": "you've had a rough time",
+   "in_text": true
+  },
+  {
+   "expr": "그래야 살지",
+   "ko": "그렇게 해야 버틸 수 있다는 농담",
+   "en": "that's how you survive",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  1,
+  6
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "오늘 하루 종일 정신이 하나도 없었어.",
+   "from": "밑글",
+   "en": "I was totally swamped all day today.",
+   "draft": "오늘 하루 종일 정신이 하나도 없었어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "왜? 무슨 일 있었어?",
+   "from": "밑글",
+   "en": "Why? What happened?",
+   "draft": "왜? 무슨 일 있었어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "아침부터 막 전화 오고, 점심도 못 먹었어.",
+   "from": "밑글",
+   "en": "Calls nonstop from the morning, and I couldn't even eat lunch.",
+   "draft": "아침부터 막 전화 오고, 점심도 못 먹었어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아유, 고생했다. 지금은 끝났어?",
+   "from": "밑글",
+   "en": "Aw, you've had a long day. Are you done now?",
+   "draft": "아유, 고생했다. 지금은 끝났어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "응, 방금 회사에서 나왔어.",
+   "from": "밑글",
+   "en": "Yeah, I just left the office.",
+   "draft": "응, 방금 회사에서 나왔어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그럼 맛있는 거 먹어. 그래야 살지.",
+   "from": "밑글",
+   "en": "Then eat something good. That's how you survive.",
+   "draft": "그럼 맛있는 거 먹어. 그래야 살지.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그래서 지금 떡볶이 먹으러 가.",
+   "from": "밑글",
+   "en": "That's why I'm going for tteokbokki now.",
+   "draft": "그래서 지금 떡볶이 먹으러 가.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "좋다! 나도 갈래. 어디야?",
+   "from": "밑글",
+   "en": "Nice! I'm coming too. Where are you?",
+   "draft": "좋다! 나도 갈래. 어디야?",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

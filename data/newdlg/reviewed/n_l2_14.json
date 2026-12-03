@@ -1,0 +1,159 @@
+{
+ "id": "n_l2_14",
+ "level": "L2",
+ "title": "이사 도와줘",
+ "scene": "이사하는 친구 집에 짐을 옮기러 간 대화",
+ "register": "casual",
+ "speakers": {
+  "A": "동현",
+  "B": "지훈"
+ },
+ "key": [
+  {
+   "expr": "도저히",
+   "ko": "아무리 해도",
+   "en": "no way, not at all",
+   "in_text": true
+  },
+  {
+   "expr": "결국",
+   "ko": "일의 마지막에 가서",
+   "en": "in the end",
+   "in_text": true
+  },
+  {
+   "expr": "건드리지 마",
+   "ko": "손대지 말라는 말",
+   "en": "don't touch it",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  4,
+  12
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "와 줘서 고마워. 혼자서는 도저히 못 하겠더라.",
+   "from": "밑글",
+   "en": "Thanks for coming. There was no way I could do it alone.",
+   "draft": "와 줘서 고마워. 혼자서는 도저히 못 하겠더라.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "이게 다 네 물건이야? 생각보다 엄청 많네.",
+   "from": "밑글",
+   "en": "All of this is your stuff? Way more than I thought.",
+   "draft": "이게 다 네 물건이야? 생각보다 엄청 많네.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "미리 정리 좀 하려고 했는데 결국 못 했어.",
+   "from": "밑글",
+   "en": "I meant to sort it out beforehand, but I never got around to it.",
+   "draft": "미리 정리 좀 하려고 했는데 결국 못 했어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "우선 무거운 거부터 옮기자. 이 상자는 뭐야?",
+   "from": "밑글",
+   "en": "Let's move the heavy stuff first. What's in this box?",
+   "draft": "우선 무거운 거부터 옮기자. 이 상자는 뭐야?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "아, 그거 건드리지 마! 옛날 일기장이야.",
+   "from": "밑글",
+   "en": "Oh, don't touch that! It's my old diaries.",
+   "draft": "아, 그거 건드리지 마! 옛날 일기장이야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "일기장? 너 그런 것도 써? 한 장만 보자.",
+   "from": "밑글",
+   "en": "Diaries? You write stuff like that? Let me read one page.",
+   "draft": "일기장? 너 그런 것도 써? 한 장만 보자.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "절대 안 돼. 그거 보면 우리 우정 끝이야.",
+   "from": "밑글",
+   "en": "Absolutely not. If you read that, our friendship is over.",
+   "draft": "절대 안 돼. 그거 보면 우리 우정 끝이야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "알았어, 알았어. 대신 짜장면은 네가 사.",
+   "from": "밑글",
+   "en": "Okay, okay. But you're buying the jajangmyeon.",
+   "draft": "알았어, 알았어. 대신 짜장면은 네가 사.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "당연하지. 탕수육도 시킬게.",
+   "from": "밑글",
+   "en": "Of course. I'll order sweet and sour pork too.",
+   "draft": "당연하지. 탕수육도 시킬게.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "좋아. 그럼 침대는 우리 둘이 같이 들자.",
+   "from": "밑글",
+   "en": "Great. Then let's lift the bed together.",
+   "draft": "좋아. 그럼 침대는 우리 둘이 같이 들자.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "하나, 둘, 셋! 와, 진짜 무겁다.",
+   "from": "밑글",
+   "en": "One, two, three! Whoa, this is really heavy.",
+   "draft": "하나, 둘, 셋! 와, 진짜 무겁다.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "조심해, 바닥 긁히겠다. 천천히 밀자.",
+   "from": "밑글",
+   "en": "Careful, you'll scratch the floor. Let's push it slowly.",
+   "draft": "조심해, 바닥 긁히겠다. 천천히 밀자.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

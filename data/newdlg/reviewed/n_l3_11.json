@@ -1,0 +1,189 @@
+{
+ "id": "n_l3_11",
+ "level": "L3",
+ "title": "출발역이 달라요",
+ "scene": "기차 시간에 쫓기는 승객과 택시 기사의 대화",
+ "register": "polite",
+ "speakers": {
+  "A": "택시 기사",
+  "B": "승객"
+ },
+ "key": [
+  {
+   "expr": "빠듯하다",
+   "ko": "시간이나 돈이 겨우 될 만큼이다",
+   "en": "tight, barely enough",
+   "in_text": false
+  },
+  {
+   "expr": "꽉 잡다",
+   "ko": "놓치지 않게 세게 잡다",
+   "en": "hold on tight",
+   "in_text": false
+  },
+  {
+   "expr": "손바닥 보듯 훤하다",
+   "ko": "아주 잘 알다",
+   "en": "know like the back of one's hand",
+   "in_text": false
+  }
+ ],
+ "dictation": [
+  3,
+  7
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "어서 오세요. 어디로 모실까요?",
+   "from": "밑글",
+   "en": "Hello. Where can I take you?",
+   "draft": "어서 오세요. 어디로 모실까요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "서울역이요. 기차가 사십 분 뒤에 출발하거든요.",
+   "from": "밑글",
+   "en": "Seoul Station. My train leaves in forty minutes.",
+   "draft": "서울역이요. 기차가 사십 분 뒤에 출발하거든요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "사십 분이요? 이 시간엔 좀 빠듯한데요.",
+   "from": "밑글",
+   "en": "Forty minutes? That's a bit tight at this hour.",
+   "draft": "사십 분이요? 이 시간엔 좀 빠듯한데요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "네? 지도 앱엔 이십오 분이라고 나오던데요.",
+   "from": "밑글",
+   "en": "What? The map app says twenty-five minutes.",
+   "draft": "네? 지도 앱엔 이십오 분이라고 나오던데요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그건 길이 안 막힐 때고요. 지금 퇴근 시간이잖아요.",
+   "from": "밑글",
+   "en": "That's when there's no traffic. It's rush hour now.",
+   "draft": "그건 길이 안 막힐 때고요. 지금 퇴근 시간이잖아요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아, 그럼 최대한 빨리 가 주세요.",
+   "from": "밑글",
+   "en": "Oh, then please go as fast as you can.",
+   "draft": "아, 그럼 최대한 빨리 가 주세요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "네, 꽉 잡으세요. 제가 아는 길로 갈게요.",
+   "from": "밑글",
+   "en": "Okay, hold on tight. I'll take a shortcut I know.",
+   "draft": "네, 꽉 잡으세요. 제가 아는 길로 갈게요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "와, 이런 골목도 있었어요?",
+   "from": "밑글",
+   "en": "Wow, there was an alley like this?",
+   "draft": "와, 이런 골목도 있었어요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "이 일만 이십 년 했어요. 이 동네는 손바닥 보듯 훤해요.",
+   "from": "밑글",
+   "en": "I've done this job for twenty years. I know this area like the back of my hand.",
+   "draft": "이 일만 이십 년 했어요. 이 동네는 손바닥 보듯 훤해요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "대단하세요. 벌써 역이 보이네요!",
+   "from": "밑글",
+   "en": "Amazing. I can already see the station!",
+   "draft": "대단하세요. 벌써 역이 보이네요!",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "거봐요, 이십 분 만에 왔죠?",
+   "from": "밑글",
+   "en": "See? Made it in twenty minutes, right?",
+   "draft": "거봐요, 이십 분 만에 왔죠?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "감사합니다! 근데 잠깐만요, 표를 다시 보니까…",
+   "from": "밑글",
+   "en": "Thank you! But wait, looking at my ticket again...",
+   "draft": "감사합니다! 근데 잠깐만요, 표를 다시 보니까…",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "왜요? 시간 잘못 봤어요?",
+   "from": "밑글",
+   "en": "What? Did you read the time wrong?",
+   "draft": "왜요? 시간 잘못 봤어요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "용산역 출발이네요.",
+   "from": "밑글",
+   "en": "It leaves from Yongsan Station.",
+   "draft": "용산역 출발이네요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "아이구, 다시 타세요. 이번엔 진짜 꽉 잡으시고요.",
+   "from": "밑글",
+   "en": "Oh boy, get back in. And this time really hold on tight.",
+   "draft": "아이구, 다시 타세요. 이번엔 진짜 꽉 잡으시고요.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

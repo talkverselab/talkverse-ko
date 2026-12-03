@@ -1,0 +1,179 @@
+{
+ "id": "n_l3_08",
+ "level": "L3",
+ "title": "신부보다 예쁘게",
+ "scene": "머리를 다듬으러 간 손님과 미용사의 대화",
+ "register": "polite",
+ "speakers": {
+  "A": "미용사",
+  "B": "손님"
+ },
+ "key": [
+  {
+   "expr": "다듬다",
+   "ko": "머리를 조금 잘라 모양을 정리하다",
+   "en": "trim",
+   "in_text": false
+  },
+  {
+   "expr": "숱을 치다",
+   "ko": "머리카락 양을 줄이다",
+   "en": "thin out hair",
+   "in_text": false
+  },
+  {
+   "expr": "착각하다",
+   "ko": "다른 것으로 잘못 알다",
+   "en": "mix up, mistake",
+   "in_text": false
+  }
+ ],
+ "dictation": [
+  2,
+  11
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "오늘 어떻게 해 드릴까요?",
+   "from": "밑글",
+   "en": "What are we doing today?",
+   "draft": "오늘 어떻게 해 드릴까요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "다듬기만 해 주세요. 끝만 살짝요.",
+   "from": "밑글",
+   "en": "Just a trim, please. Only the ends, a little.",
+   "draft": "다듬기만 해 주세요. 끝만 살짝요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "네, 길이는 그대로 두고 상한 데만 자를게요.",
+   "from": "밑글",
+   "en": "Okay, I'll keep the length and only cut the damaged parts.",
+   "draft": "네, 길이는 그대로 두고 상한 데만 자를게요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "네, 요즘 머리 기르는 중이거든요. 결혼식이 있어서요.",
+   "from": "밑글",
+   "en": "Yes, I'm growing it out right now. I've got a wedding.",
+   "draft": "네, 요즘 머리 기르는 중이거든요. 결혼식이 있어서요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "어머, 축하드려요! 언제예요?",
+   "from": "밑글",
+   "en": "Oh, congratulations! When is it?",
+   "draft": "어머, 축하드려요! 언제예요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아뇨, 제 거 말고 친구 거요. 사진 찍을 때 묶으려고요.",
+   "from": "밑글",
+   "en": "No, not mine, my friend's. I want to tie it up for the photos.",
+   "draft": "아뇨, 제 거 말고 친구 거요. 사진 찍을 때 묶으려고요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "아, 그렇구나. 그럼 묶기 좋게 해 드릴게요.",
+   "from": "밑글",
+   "en": "Oh, I see. Then I'll make it easy to tie up.",
+   "draft": "아, 그렇구나. 그럼 묶기 좋게 해 드릴게요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "근데 왜 이렇게 많이 떨어지죠?",
+   "from": "밑글",
+   "en": "But why is so much hair falling?",
+   "draft": "근데 왜 이렇게 많이 떨어지죠?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "숱을 좀 쳤어요. 머리숱이 굉장히 많으셔서요.",
+   "from": "밑글",
+   "en": "I thinned it out a bit. Your hair is really thick.",
+   "draft": "숱을 좀 쳤어요. 머리숱이 굉장히 많으셔서요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "잠깐만요, 거울 좀요. 어, 이거 묶일까요?",
+   "from": "밑글",
+   "en": "Wait, let me see the mirror. Uh, can this even be tied?",
+   "draft": "잠깐만요, 거울 좀요. 어, 이거 묶일까요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "아, 앞머리 길이를 전체 길이로 착각했네요.",
+   "from": "밑글",
+   "en": "Oh, I mistook the bangs length for the overall length.",
+   "draft": "아, 앞머리 길이를 전체 길이로 착각했네요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "결혼식이 다음 주인데 어떡해요.",
+   "from": "밑글",
+   "en": "The wedding's next week, what do I do?",
+   "draft": "결혼식이 다음 주인데 어떡해요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "정말 죄송해요. 오늘은 돈 안 받을게요. 결혼식 날 아침에 무료로 올림머리 해 드릴게요.",
+   "from": "밑글",
+   "en": "I'm really sorry. No charge today. I'll do an updo for free on the morning of the wedding.",
+   "draft": "정말 죄송해요. 오늘은 돈 안 받을게요. 결혼식 날 아침에 무료로 올림머리 해 드릴게요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "음, 그럼 신부보다 예쁘게 해 주세요. 그 정도는 받아야겠어요.",
+   "from": "밑글",
+   "en": "Hmm, then make me prettier than the bride. I deserve at least that.",
+   "draft": "음, 그럼 신부보다 예쁘게 해 주세요. 그 정도는 받아야겠어요.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

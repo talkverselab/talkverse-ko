@@ -1,0 +1,119 @@
+{
+ "id": "n_l1_31",
+ "level": "L1",
+ "title": "당신 어디야",
+ "scene": "늦게까지 안 들어오는 남편에게 아내가 보내는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "아내",
+  "B": "남편"
+ },
+ "key": [
+  {
+   "expr": "당신",
+   "ko": "부부 사이에 서로를 부르는 말",
+   "en": "honey, you (between spouses)",
+   "in_text": true
+  },
+  {
+   "expr": "길어지다",
+   "ko": "생각보다 시간이 더 걸리다",
+   "en": "run long",
+   "in_text": false
+  },
+  {
+   "expr": "먼저 잘게",
+   "ko": "상대를 기다리지 않고 먼저 자겠다",
+   "en": "I'll go to sleep first",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  1,
+  7
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "당신 어디야? 벌써 열한 시야.",
+   "from": "밑글",
+   "en": "Where are you? It's already eleven.",
+   "draft": "당신 어디야? 벌써 열한 시야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "미안, 회식이 길어졌어. 지금 나가려고.",
+   "from": "밑글",
+   "en": "Sorry, the team dinner ran long. I'm about to leave.",
+   "draft": "미안, 회식이 길어졌어. 지금 나가려고.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "술 많이 마셨어?",
+   "from": "밑글",
+   "en": "Did you drink a lot?",
+   "draft": "술 많이 마셨어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아니, 조금만. 진짜야.",
+   "from": "밑글",
+   "en": "No, just a little. Really.",
+   "draft": "아니, 조금만. 진짜야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "목소리는 많이 마신 사람 같은데?",
+   "from": "밑글",
+   "en": "You sound like someone who drank a lot.",
+   "draft": "목소리는 많이 마신 사람 같은데?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "하하... 택시 타고 바로 갈게.",
+   "from": "밑글",
+   "en": "Haha... I'll take a taxi straight home.",
+   "draft": "하하... 택시 타고 바로 갈게.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "도착하면 문자 줘. 먼저 잘게.",
+   "from": "밑글",
+   "en": "Text me when you get here. I'm going to bed first.",
+   "draft": "도착하면 문자 줘. 먼저 잘게.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "응, 미안해. 사랑해.",
+   "from": "밑글",
+   "en": "Okay, sorry. Love you.",
+   "draft": "응, 미안해. 사랑해.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

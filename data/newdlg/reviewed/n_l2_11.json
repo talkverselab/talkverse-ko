@@ -1,0 +1,159 @@
+{
+ "id": "n_l2_11",
+ "level": "L2",
+ "title": "회사 그만둘까",
+ "scene": "퇴사를 고민하는 친구와 나누는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "승민",
+  "B": "재현"
+ },
+ "key": [
+  {
+   "expr": "그만둘까 봐",
+   "ko": "그만두려고 생각 중이라는 말",
+   "en": "I'm thinking of quitting",
+   "in_text": true
+  },
+  {
+   "expr": "아무리 그래도 그렇지",
+   "ko": "이유가 있어도 너무하다는 말",
+   "en": "even so, that's not right",
+   "in_text": true
+  },
+  {
+   "expr": "홧김에",
+   "ko": "화가 난 김에 깊이 생각하지 않고",
+   "en": "in a fit of anger",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  3,
+  7
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "나 진짜 회사 그만둘까 봐.",
+   "from": "밑글",
+   "en": "I'm seriously thinking about quitting.",
+   "draft": "나 진짜 회사 그만둘까 봐.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "또? 저번 달에도 그 말 했잖아.",
+   "from": "밑글",
+   "en": "Again? You said that last month too.",
+   "draft": "또? 저번 달에도 그 말 했잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "이번엔 진짜야. 매일 출근하는 게 지옥 같아.",
+   "from": "밑글",
+   "en": "This time I mean it. Going to work every day feels like hell.",
+   "draft": "이번엔 진짜야. 매일 출근하는 게 지옥 같아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "무슨 일 있었어? 실장님이 또 뭐라고 했어?",
+   "from": "밑글",
+   "en": "What happened? Did your manager say something again?",
+   "draft": "무슨 일 있었어? 실장님이 또 뭐라고 했어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "내 기획안을 자기 이름으로 올렸어.",
+   "from": "밑글",
+   "en": "He submitted my proposal under his own name.",
+   "draft": "내 기획안을 자기 이름으로 올렸어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "와, 그건 진짜 심하다. 아무리 그래도 그렇지.",
+   "from": "밑글",
+   "en": "Wow, that's really too much. No matter what, that's not okay.",
+   "draft": "와, 그건 진짜 심하다. 아무리 그래도 그렇지.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그래서 차라리 가게 차려서 장사나 할까 싶어.",
+   "from": "밑글",
+   "en": "So I'm thinking I'd rather open a shop and run my own business.",
+   "draft": "그래서 차라리 가게 차려서 장사나 할까 싶어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "장사? 너 라면도 못 끓이잖아.",
+   "from": "밑글",
+   "en": "A business? You can't even make ramen.",
+   "draft": "장사? 너 라면도 못 끓이잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "아, 그건 그렇네... 그럼 뭐 하지.",
+   "from": "밑글",
+   "en": "Ah, that's true... then what do I do.",
+   "draft": "아, 그건 그렇네... 그럼 뭐 하지.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "결정은 천천히 해. 우선 다른 회사부터 알아보는 건 어때?",
+   "from": "밑글",
+   "en": "Take your time deciding. How about looking at other companies first?",
+   "draft": "결정은 천천히 해. 우선 다른 회사부터 알아보는 건 어때?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그래, 네 말이 맞다. 홧김에 그만두면 안 되지.",
+   "from": "밑글",
+   "en": "Yeah, you're right. I shouldn't quit in a fit of anger.",
+   "draft": "그래, 네 말이 맞다. 홧김에 그만두면 안 되지.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "그렇지. 오늘은 일단 한잔하면서 실장님 욕이나 하자.",
+   "from": "밑글",
+   "en": "Right. For tonight, let's grab a drink and trash-talk your manager.",
+   "draft": "그렇지. 오늘은 일단 한잔하면서 실장님 욕이나 하자.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

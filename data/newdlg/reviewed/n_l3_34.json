@@ -1,0 +1,199 @@
+{
+ "id": "n_l3_34",
+ "level": "L3",
+ "title": "이삿날",
+ "scene": "형제가 둘이서 이삿짐을 나르는 대화",
+ "register": "casual",
+ "speakers": {
+  "A": "형",
+  "B": "동생"
+ },
+ "key": [
+  {
+   "expr": "버리기 아깝다",
+   "ko": "아직 쓸모가 있어서 버리고 싶지 않다",
+   "en": "too good to throw away",
+   "in_text": false
+  },
+  {
+   "expr": "엄살 부리다",
+   "ko": "아픈 것이나 힘든 것을 크게 부풀려 말하다",
+   "en": "make a fuss, whine",
+   "in_text": false
+  },
+  {
+   "expr": "떡을 돌리다",
+   "ko": "이사 와서 이웃에게 떡을 나눠 주며 인사하다",
+   "en": "hand out rice cakes to neighbors",
+   "in_text": false
+  }
+ ],
+ "dictation": [
+  3,
+  13
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "야, 이 상자 무거워. 아래 좀 잡아 봐.",
+   "from": "밑글",
+   "en": "Hey, this box is heavy. Grab the bottom.",
+   "draft": "야, 이 상자 무거워. 아래 좀 잡아 봐.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "형, 도대체 뭘 담았길래 이렇게 무거워?",
+   "from": "밑글",
+   "en": "Bro, what on earth did you pack that it's this heavy?",
+   "draft": "형, 도대체 뭘 담았길래 이렇게 무거워?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "책이야. 대학교 때 책 다 버리기 아까워서.",
+   "from": "밑글",
+   "en": "Books. It felt like a waste to toss all my college books.",
+   "draft": "책이야. 대학교 때 책 다 버리기 아까워서.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "형이 그 책 다시 펼 일은 절대 없을걸.",
+   "from": "밑글",
+   "en": "You're never going to open those again.",
+   "draft": "형이 그 책 다시 펼 일은 절대 없을걸.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그래도 추억이잖아. 조심해, 계단이야.",
+   "from": "밑글",
+   "en": "Still, they're memories. Careful, stairs.",
+   "draft": "그래도 추억이잖아. 조심해, 계단이야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "이삿짐센터 부르자니까 왜 굳이 우리가 해?",
+   "from": "밑글",
+   "en": "I said call movers, why do we have to do it ourselves?",
+   "draft": "이삿짐센터 부르자니까 왜 굳이 우리가 해?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그 돈 아껴서 너 고기 사 주려고 그러지.",
+   "from": "밑글",
+   "en": "I'm saving that money to buy you meat.",
+   "draft": "그 돈 아껴서 너 고기 사 주려고 그러지.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "고기 한 번이랑 내 허리를 바꾼 거네.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "So you traded my back for one barbecue.",
+   "draft": "고기 한 번에 내 허리를 거래한 거네.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "하하, 엄살 부리지 마. 이제 냉장고만 남았어.",
+   "from": "밑글",
+   "en": "Haha, quit whining. Only the fridge is left.",
+   "draft": "하하, 엄살 부리지 마. 이제 냉장고만 남았어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "냉장고? 그건 진짜 둘이서 못 들어.",
+   "from": "밑글",
+   "en": "The fridge? We seriously can't lift that with two people.",
+   "draft": "냉장고? 그건 진짜 둘이서 못 들어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "걱정 마. 옆집 아저씨가 도와주시기로 했어.",
+   "from": "밑글",
+   "en": "Don't worry. The guy next door said he'd help.",
+   "draft": "걱정 마. 옆집 아저씨가 도와주시기로 했어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "언제 그렇게 친해졌어? 어제 이사 왔잖아.",
+   "from": "밑글",
+   "en": "When did you get so close? You moved in yesterday.",
+   "draft": "언제 그렇게 친해졌어? 어제 이사 왔잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "어제 떡 돌리면서 인사했거든. 아저씨가 원래 이삿짐센터 사장님이래.",
+   "from": "밑글",
+   "en": "I said hi when I handed out rice cakes. Turns out he runs a moving company.",
+   "draft": "어제 떡 돌리면서 인사했거든. 아저씨가 원래 이삿짐센터 사장님이래.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "뭐? 그럼 처음부터 그분한테 부탁하지!",
+   "from": "밑글",
+   "en": "What? Then you should've asked him from the start!",
+   "draft": "뭐? 그럼 처음부터 그분한테 부탁하지!",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "그러게... 그 생각을 못 했네.",
+   "from": "밑글",
+   "en": "Yeah... didn't think of that.",
+   "draft": "그러게... 그 생각을 못 했네.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "형, 오늘 고기는 두 번 사야 돼.",
+   "from": "밑글",
+   "en": "Bro, you owe me meat twice today.",
+   "draft": "형, 오늘 고기는 두 번 사야 돼.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "id": "n_l2_03",
+ "level": "L2",
+ "title": "퇴근길 고백",
+ "scene": "같은 회사 동기가 퇴근길에 마음을 고백하는 대화",
+ "register": "casual",
+ "speakers": {
+  "A": "민준",
+  "B": "서연"
+ },
+ "key": [
+  {
+   "expr": "사고 치다",
+   "ko": "문제를 일으키다",
+   "en": "mess up, cause trouble",
+   "in_text": false
+  },
+  {
+   "expr": "기회를 놓치다",
+   "ko": "좋은 때를 그냥 보내 버리다",
+   "en": "miss one's chance",
+   "in_text": false
+  },
+  {
+   "expr": "하여튼",
+   "ko": "어이없지만 어쨌든 하고 말을 정리할 때",
+   "en": "honestly, anyway",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  5,
+  7
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "서연아, 잠깐 걸을래? 할 말 있어.",
+   "from": "밑글",
+   "en": "Seoyeon, want to walk for a bit? I have something to tell you.",
+   "draft": "서연아, 잠깐 걸을래? 할 말 있어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "갑자기 왜 이렇게 진지해? 무슨 사고 쳤어?",
+   "from": "밑글",
+   "en": "Why so serious all of a sudden? Did you mess something up?",
+   "draft": "갑자기 왜 이렇게 진지해? 무슨 사고 쳤어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "아니, 사고는 아니고. 그동안 계속 고민했던 거야.",
+   "from": "밑글",
+   "en": "No, nothing like that. It's something I've been thinking about for a while.",
+   "draft": "아니, 사고는 아니고. 그동안 계속 고민했던 거야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "뭔데? 너 표정 보니까 나까지 긴장돼.",
+   "from": "밑글",
+   "en": "What is it? Your face is making me nervous too.",
+   "draft": "뭔데? 너 표정 보니까 나까지 긴장돼.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "나 너 좋아해. 입사 첫날부터 쭉.",
+   "from": "밑글",
+   "en": "I like you. Ever since our first day at the company.",
+   "draft": "나 너 좋아해. 입사 첫날부터 쭉.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "뭐? 첫날이면 일 년도 넘었잖아.",
+   "from": "밑글",
+   "en": "What? Our first day was over a year ago.",
+   "draft": "뭐? 첫날이면 일 년도 넘었잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "응, 기회를 계속 놓쳤어. 오늘은 꼭 말하려고.",
+   "from": "밑글",
+   "en": "Yeah, I kept missing my chance. I was determined to say it today.",
+   "draft": "응, 기회를 계속 놓쳤어. 오늘은 꼭 말하려고.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "바보야, 왜 이제 말해. 나 그동안 혼자 착각한 줄 알았잖아.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "You dummy, why are you only saying this now? I thought I'd been reading it all wrong.",
+   "draft": "바보야, 왜 이제 말해. 나 그동안 혼자 오해한 줄 알았잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "잠깐, 그 말은... 너도?",
+   "from": "밑글",
+   "en": "Wait, does that mean... you too?",
+   "draft": "잠깐, 그 말은... 너도?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "응. 그래서 매일 네 책상에 커피 올려 뒀잖아.",
+   "from": "밑글",
+   "en": "Yeah. That's why I left coffee on your desk every day.",
+   "draft": "응. 그래서 매일 네 책상에 커피 올려 뒀잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그거 팀장님이 주신 줄 알았는데!",
+   "from": "밑글",
+   "en": "I thought our team leader was giving me those!",
+   "draft": "그거 팀장님이 주신 줄 알았는데!",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "하여튼. 이제 알았으면 저녁이나 사.",
+   "from": "밑글",
+   "en": "Honestly. Now that you know, buy me dinner.",
+   "draft": "하여튼. 이제 알았으면 저녁이나 사.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "id": "n_l1_25",
+ "level": "L1",
+ "title": "왜 그렇게 화났어",
+ "scene": "이유 없이 화난 듯한 친구에게 묻는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "key": [
+  {
+   "expr": "속상하다",
+   "ko": "일이 잘 안 돼서 마음이 아프다",
+   "en": "be upset",
+   "in_text": false
+  },
+  {
+   "expr": "시키다",
+   "ko": "다른 사람에게 일을 하게 하다",
+   "en": "make someone do",
+   "in_text": false
+  },
+  {
+   "expr": "술이라도",
+   "ko": "다른 건 몰라도 술만큼은",
+   "en": "at least a drink",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  2,
+  4
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "너 오늘 왜 이렇게 말이 없어? 무슨 일 있어?",
+   "from": "밑글",
+   "en": "Why are you so quiet today? Is something wrong?",
+   "draft": "너 오늘 왜 이렇게 말이 없어? 무슨 일 있어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아니야. 그냥 속상한 일이 있었어.",
+   "from": "밑글",
+   "en": "No. Something just got me down.",
+   "draft": "아니야. 그냥 속상한 일이 있었어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "뭔데? 말해 봐.",
+   "from": "밑글",
+   "en": "What is it? Tell me.",
+   "draft": "뭔데? 말해 봐.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "팀장님이 일을 다 나한테만 시켜.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "My team leader dumps all the work on me.",
+   "draft": "팀장님이 모든 일을 나한테만 시켜.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "진짜? 이유가 뭐래?",
+   "from": "밑글",
+   "en": "Really? What's the reason?",
+   "draft": "진짜? 이유가 뭐래?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "내가 일을 빨리 해서래.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Says I work fast. That's the reason.",
+   "draft": "내가 일을 빨리 한대. 그게 이유래.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "와, 그건 칭찬이 아니라 벌이네.",
+   "from": "밑글",
+   "en": "Wow, that's not a compliment, that's a punishment.",
+   "draft": "와, 그건 칭찬이 아니라 벌이네.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그러니까! 오늘 저녁에 술이라도 한잔하자.",
+   "from": "밑글",
+   "en": "Right? Let's at least grab a drink tonight.",
+   "draft": "그러니까! 오늘 저녁에 술이라도 한잔하자.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

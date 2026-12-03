@@ -1,0 +1,159 @@
+{
+ "id": "n_l2_06",
+ "level": "L2",
+ "title": "동아리 선배",
+ "scene": "같은 동아리 선배를 짝사랑하는 친구의 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "채원",
+  "B": "지우"
+ },
+ "key": [
+  {
+   "expr": "눈에 밟히다",
+   "ko": "자꾸 생각나서 잊히지 않다",
+   "en": "can't get someone out of one's head",
+   "in_text": false
+  },
+  {
+   "expr": "모양이다",
+   "ko": "겉으로 보니 그런 것 같다",
+   "en": "it seems",
+   "in_text": false
+  },
+  {
+   "expr": "티 내다",
+   "ko": "마음을 겉으로 드러내다",
+   "en": "let it show",
+   "in_text": false
+  }
+ ],
+ "dictation": [
+  3,
+  8
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "나 큰일 났어. 동아리 선배가 자꾸 눈에 밟혀.",
+   "from": "밑글",
+   "en": "I'm in trouble. I can't stop thinking about this senior from my club.",
+   "draft": "나 큰일 났어. 동아리 선배가 자꾸 눈에 밟혀.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "혹시 그 기타 치는 선배? 걔 인기 엄청 많잖아.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "The one who plays guitar, by any chance? He's super popular.",
+   "draft": "혹시 그 기타 치는 선배? 쟤 인기 엄청 많잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "응... 오늘 나한테 물 건네주는데 손이 닿았어.",
+   "from": "밑글",
+   "en": "Yeah... he handed me some water today and our hands touched.",
+   "draft": "응... 오늘 나한테 물 건네주는데 손이 닿았어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그래서 그 순간 심장 멈췄구나.",
+   "from": "밑글",
+   "en": "So your heart stopped at that moment.",
+   "draft": "그래서 그 순간 심장 멈췄구나.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "멈추기만 했으면 다행이게? 물을 바닥에 다 쏟았어.",
+   "from": "밑글",
+   "en": "If only it had just stopped. I spilled all the water on the floor.",
+   "draft": "멈추기만 했으면 다행이게? 물을 바닥에 다 쏟았어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "하하, 바보. 선배 표정은 어땠는데?",
+   "from": "밑글",
+   "en": "Haha, you dork. What was his face like?",
+   "draft": "하하, 바보. 선배 표정은 어땠는데?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "웃으면서 휴지 주더라. 근데 그게 더 부끄러웠어.",
+   "from": "밑글",
+   "en": "He laughed and handed me tissues. That was even more embarrassing.",
+   "draft": "웃으면서 휴지 주더라. 근데 그게 더 부끄러웠어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "내가 보기엔 선배도 너한테 관심 있는 모양이야.",
+   "from": "밑글",
+   "en": "If you ask me, he seems interested in you too.",
+   "draft": "내가 보기엔 선배도 너한테 관심 있는 모양이야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "에이, 원래 누구한테나 친절한 사람이야. 괜히 기대하면 안 돼.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Nah, he's just nice to everyone. I shouldn't get my hopes up.",
+   "draft": "에이, 워낙 아무한테나 친절한 사람이거든. 괜히 기대하면 안 돼.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "그럼 내가 알아볼게. 내 남자 친구가 그 선배랑 친하잖아.",
+   "from": "밑글",
+   "en": "Then I'll find out. My boyfriend's close with him, you know.",
+   "draft": "그럼 내가 알아볼게. 내 남자 친구가 그 선배랑 친하잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "절대 티 내지 마! 몰래, 아주 조용히.",
+   "from": "밑글",
+   "en": "Don't let it show! Secretly, really quietly.",
+   "draft": "절대 티 내지 마! 몰래, 아주 조용히.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "걱정 마. 정보만 슬쩍 캐 올게.",
+   "from": "밑글",
+   "en": "Don't worry. I'll just quietly dig up some info.",
+   "draft": "걱정 마. 정보만 슬쩍 캐 올게.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

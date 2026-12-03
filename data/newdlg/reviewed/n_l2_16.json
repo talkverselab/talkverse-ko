@@ -1,0 +1,159 @@
+{
+ "id": "n_l2_16",
+ "level": "L2",
+ "title": "백일 작전",
+ "scene": "여자 친구와의 백일 깜짝 이벤트를 친구와 상의하는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "민준",
+  "B": "지호"
+ },
+ "key": [
+  {
+   "expr": "눈치가 빠르다",
+   "ko": "남의 마음이나 상황을 금방 알아채다",
+   "en": "quick to catch on",
+   "in_text": false
+  },
+  {
+   "expr": "티 내다",
+   "ko": "마음이나 사실이 겉으로 드러나게 하다",
+   "en": "let it show",
+   "in_text": false
+  },
+  {
+   "expr": "쏘다",
+   "ko": "친구에게 밥이나 술을 사 주다",
+   "en": "to treat someone",
+   "in_text": false
+  }
+ ],
+ "dictation": [
+  6,
+  10
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "야, 다음 주가 우리 백일인데 뭐 특별한 거 없을까?",
+   "from": "밑글",
+   "en": "Hey, next week's our hundred-day anniversary. Got any ideas for something special?",
+   "draft": "야, 다음 주가 우리 백일인데 뭐 특별한 거 없을까?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "백일? 벌써? 너희 사귄 지 얼마 안 된 줄 알았는데.",
+   "from": "밑글",
+   "en": "A hundred days? Already? I thought you two just started dating.",
+   "draft": "백일? 벌써? 너희 사귄 지 얼마 안 된 줄 알았는데.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그러니까. 근데 걔가 은근히 기념일 챙기는 스타일이거든.",
+   "from": "밑글",
+   "en": "I know, right. But she's secretly the type who's big on anniversaries.",
+   "draft": "그러니까. 근데 걔가 은근히 기념일 챙기는 스타일이거든.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그럼 미리 계획 짜야지. 꽃이랑 편지는 기본이고.",
+   "from": "밑글",
+   "en": "Then you've got to plan ahead. Flowers and a letter are a given.",
+   "draft": "그럼 미리 계획 짜야지. 꽃이랑 편지는 기본이고.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "편지는 자신 없어. 나 글 진짜 못 쓴다니까.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "I'm not confident about the letter. I have zero writing skills, I'm telling you.",
+   "draft": "편지는 자신 없어. 나 글 쓰는 능력이 아예 없다니까.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "잘 쓰려고 하지 마. 진심만 담으면 돼.",
+   "from": "밑글",
+   "en": "Don't try to write it well. Just put what you really feel in it.",
+   "draft": "잘 쓰려고 하지 마. 진심만 담으면 돼.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그리고 영상도 하나 만들까 봐. 우리 사진 모아서.",
+   "from": "밑글",
+   "en": "And I'm thinking of making a video too. Putting all our photos together.",
+   "draft": "그리고 영상도 하나 만들까 봐. 우리 사진 모아서.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "오, 좋다. 근데 걔 눈치 엄청 빠르지 않아?",
+   "from": "밑글",
+   "en": "Ooh, nice. But isn't she super quick to catch on?",
+   "draft": "오, 좋다. 근데 걔 눈치 엄청 빠르지 않아?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "맞아. 어제도 폰 화면 가리다가 들킬 뻔했어.",
+   "from": "밑글",
+   "en": "Yeah. Yesterday I almost got caught covering my phone screen.",
+   "draft": "맞아. 어제도 폰 화면 가리다가 들킬 뻔했어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "하하, 바람피우는 줄 알겠다. 티 내지 말고 끝까지 버텨.",
+   "from": "밑글",
+   "en": "Haha, she'll think you're cheating. Don't let it show, just hold out till the end.",
+   "draft": "하하, 바람피우는 줄 알겠다. 티 내지 말고 끝까지 버텨.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "알았어. 작전 성공하면 내가 고기 쏜다.",
+   "from": "밑글",
+   "en": "Got it. If the mission works, barbecue's on me.",
+   "draft": "알았어. 작전 성공하면 내가 고기 쏜다.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "콜! 파이팅!",
+   "from": "밑글",
+   "en": "Deal! You got this!",
+   "draft": "콜! 파이팅!",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

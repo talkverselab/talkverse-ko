@@ -1,0 +1,119 @@
+{
+ "id": "n_l1_24",
+ "level": "L1",
+ "title": "너희 집 가도 돼?",
+ "scene": "친구 집에 놀러 가고 싶은 아이들의 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "key": [
+  {
+   "expr": "너희 집",
+   "ko": "너의 집을 친하게 이르는 말",
+   "en": "your place",
+   "in_text": true
+  },
+  {
+   "expr": "갖고 가다",
+   "ko": "가지고 가다를 줄인 말",
+   "en": "bring, take along",
+   "in_text": false
+  },
+  {
+   "expr": "최고!",
+   "ko": "아주 좋다고 기뻐할 때",
+   "en": "you're the best!",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  1,
+  5
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "오늘 학교 끝나고 너희 집 가도 돼?",
+   "from": "밑글",
+   "en": "Can I come to your place after school today?",
+   "draft": "오늘 학교 끝나고 너희 집 가도 돼?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "잠깐만, 엄마한테 물어볼게.",
+   "from": "밑글",
+   "en": "Hang on, I'll ask my mom.",
+   "draft": "잠깐만, 엄마한테 물어볼게.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "응. 게임 하고 싶어서 그래.",
+   "from": "밑글",
+   "en": "Okay. I just want to play games.",
+   "draft": "응. 게임 하고 싶어서 그래.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "엄마가 숙제 먼저 하면 된대.",
+   "from": "밑글",
+   "en": "Mom says it's fine if we do homework first.",
+   "draft": "엄마가 숙제 먼저 하면 된대.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "아, 숙제... 그럼 숙제 갖고 갈게.",
+   "from": "밑글",
+   "en": "Ah, homework... Then I'll bring my homework.",
+   "draft": "아, 숙제... 그럼 숙제 갖고 갈게.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "같이 하면 빨리 끝나.",
+   "from": "밑글",
+   "en": "If we do it together, we'll finish fast.",
+   "draft": "같이 하면 빨리 끝나.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "좋아. 과자는 내가 사 갈게.",
+   "from": "밑글",
+   "en": "Okay. I'll bring the snacks.",
+   "draft": "좋아. 과자는 내가 사 갈게.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "최고! 네 시에 보자.",
+   "from": "밑글",
+   "en": "You're the best! See you at four.",
+   "draft": "최고! 네 시에 보자.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

@@ -13,7 +13,7 @@ ASK = [
     'TOPIK 말하기 답안의 「확인 필요」 6개 검토',
     'TOPIK I 실제 어휘 목록을 쓸지(지금은 앱 자체 빈도표)',
     '프로+TOPIK 이용권 스토어 등록·서버 반영 확인',
-    '새 회화 110편 — 남은 101편 바꿔쓰기 다시 시작 시점(uk 「시작」 대기)',
+    '새 회화 110편 밑글 확정 — 사용자 검토 뒤 음성·그림·앱에 넣을지',
     '서버 원고 올리기(무료 표시·고쳐 쓴 5편·TOPIK·화면 언어 묶음)',
     'L4 구간 끝값 — 다시 산정 중',
 ]
@@ -69,7 +69,7 @@ def main(man, page):
     for f in glob.glob(str(ROOT / 'data/newdlg/reviewed/*.json')):
         for t in json.load(open(f)).get('lines', []):
             src[t.get('from', '')] += 1
-    keep, fixed, base = src['젬마 그대로'], src['젬마를 Claude 가 고침'], src['밑글']
+    keep, fixed, base, bfix = src['젬마 그대로'], src['젬마를 Claude 가 고침'], src['밑글'], src['밑글을 Claude 가 고침']
     r2 = ''.join(f'<tr><th><span class="dot {DOT[k]}"></span>{k}</th><td>{lv[k]}편</td><td>{free[k]}편</td><td>{nd.get(k, 0)}편</td><td>{para.get(k, 0)}편</td><td>{rev.get(k, 0)}편</td><td>0편</td></tr>' for k in ('L1', 'L2', 'L3', 'L4'))
     # ③ 화면 목록
     cat = json.load(open(ROOT / 'tool/usage_catalog.json'))
@@ -86,8 +86,8 @@ def main(man, page):
 <h3>① 구간별 낱말과 커버률 (L0 문장 + 회화 {len(eps)}편, 형태소 기준)</h3>
 <div class="tw"><table><thead><tr><th>구간</th><th>빈도 순위</th><th>학습 낱말</th><th style="text-align:left">회화·L0 문장에 나온 낱말</th></tr></thead><tbody>{''.join(r1)}</tbody></table></div>
 <h3>② 회화 편 수</h3>
-<div class="tw"><table><thead><tr><th>레벨</th><th>앱에 든 편</th><th>그중 무료</th><th>새로 쓴 밑글</th><th>바꿔쓰기 모델 통과</th><th>Claude 검토 끝</th><th>앱에 넣은 새 편</th></tr></thead><tbody>{r2}</tbody></table></div>
-<p class="mut">새 회화는 밑글 110편(L1 40 · L2 30 · L3 40)을 바꿔쓰기 모델로 다듬는 중입니다. 검토를 마친 {sum(rev.values())}편의 {keep + fixed + base}줄 = 바꿔쓰기 모델 그대로 {keep} · 고침 {fixed} · 밑글 {base}. 사용자 검토 전이라 앱·음성·그림에는 아직 넣지 않았습니다. L0 문장 200개는 앱에 들어가 있습니다.</p>
+<div class="tw"><table><thead><tr><th>레벨</th><th>앱에 든 편</th><th>그중 무료</th><th>새로 쓴 밑글</th><th>바꿔쓰기 모델을 거친 편</th><th>밑글 확정</th><th>앱에 넣은 새 편</th></tr></thead><tbody>{r2}</tbody></table></div>
+<p class="mut">새 회화 밑글 110편(L1 40 · L2 30 · L3 40) 밑글 확정 {sum(rev.values())}/{sum(nd.values())}편. 앞 {sum(para.values())}편은 바꿔쓰기 모델을 거쳤고, 나머지는 사용자 지시(12-03)로 Claude 밑글을 그대로 본문으로 삼아 한 번 더 읽고 어색한 줄만 고쳤습니다. {keep + fixed + base + bfix}줄 = 바꿔쓰기 모델 그대로 {keep} · 그것을 고침 {fixed} · 밑글 그대로 {base} · 밑글을 고침 {bfix}. 사용자 검토 전이라 앱·음성·그림에는 아직 넣지 않았습니다. L0 문장 200개는 앱에 들어가 있습니다.</p>
 <h3>③ 무료 범위와 화면 목록</h3>
 <p>무료 = L0 문장 전부 · L1 회화 절반({free["L1"]}/{lv["L1"]}편) · L2 {free["L2"]}편 · L3 {free["L3"]}편 · TOPIK 말하기 첫 주제. 화면 목록 {n(sum(tiers.values()))}개 = 무료 {tiers["free"]} · 이용권 {tiers["pro"]} · 시험(프로+TOPIK) {tiers["exam"]}.</p>
 <h3>④ 화면 언어</h3>
@@ -109,9 +109,9 @@ def main(man, page):
     rv = s[i0:j0]
     for k, goal in (('L1', 40), ('L2', 30), ('L3', 40)):
         rv = re.sub(rf'(<th><span class="dot {DOT[k]}"></span>{k}</th><td class="m">).*?(</tr>)',
-                   lambda m: f'{m.group(1)}<div class="mt"><span class="{DOT[k]}" style="width:{nd[k] / goal * 100:.0f}%"></span></div><span class="mv">{nd[k]}/{goal} · {pct(nd[k], goal)}</span></td><td>0편</td><td>0편</td><td class="tx">리뷰 페이지 없음 — 밑글 {nd[k]}편, 바꿔쓰기·Claude 검토 {rev[k]}편</td>{m.group(2)}', rv, count=1, flags=re.S)
+                   lambda m: f'{m.group(1)}<div class="mt"><span class="{DOT[k]}" style="width:{nd[k] / goal * 100:.0f}%"></span></div><span class="mv">{nd[k]}/{goal} · {pct(nd[k], goal)}</span></td><td>0편</td><td>0편</td><td class="tx">리뷰 페이지 없음 — 밑글 {nd[k]}편, 밑글 확정 {rev[k]}편</td>{m.group(2)}', rv, count=1, flags=re.S)
     s = s[:i0] + rv + s[j0:]
-    s = s.replace('새 회화는 Grok이 다시 열리면 씁니다. ', '새 회화는 밑글을 쓰고 바꿔쓰기 모델로 다듬는 중입니다. ')
+    s = s.replace('새 회화는 Grok이 다시 열리면 씁니다. ', '새 회화는 밑글 110편을 확정했습니다(사용자 검토 대기). ')
     Path(page).write_text(s, encoding='utf-8')
     print('ok', dict(lv), dict(free), nd, rev, dict(tiers), len(langs), rec, tot, l0rec)
 

@@ -1,0 +1,159 @@
+{
+ "id": "n_l2_24",
+ "level": "L2",
+ "title": "헤어졌어",
+ "scene": "삼 년 사귄 여자 친구와 헤어진 친구를 위로하는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "태민",
+  "B": "우진"
+ },
+ "key": [
+  {
+   "expr": "마음이 식다",
+   "ko": "좋아하던 마음이 줄어들다",
+   "en": "feelings cool off",
+   "in_text": false
+  },
+  {
+   "expr": "입맛이 없다",
+   "ko": "먹고 싶은 마음이 없다",
+   "en": "to have no appetite",
+   "in_text": false
+  },
+  {
+   "expr": "아깝다",
+   "ko": "쓰이지 못하고 버려져서 아쉽다",
+   "en": "it's a waste",
+   "in_text": false
+  }
+ ],
+ "dictation": [
+  3,
+  8
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "우진아, 나 헤어졌어.",
+   "from": "밑글",
+   "en": "Woojin, I got dumped.",
+   "draft": "우진아, 나 헤어졌어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "뭐? 갑자기? 너희 삼 년이나 사귀었잖아.",
+   "from": "밑글",
+   "en": "What? Out of nowhere? You two dated for three years.",
+   "draft": "뭐? 갑자기? 너희 삼 년이나 사귀었잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "걔가 먼저 끝내자고 했어. 이유는 그냥 마음이 식었대.",
+   "from": "밑글",
+   "en": "She said let's end it. The reason was just that her feelings cooled off.",
+   "draft": "걔가 먼저 끝내자고 했어. 이유는 그냥 마음이 식었대.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "어휴, 그게 제일 아프지. 지금 어디야?",
+   "from": "밑글",
+   "en": "Ugh, that hurts the most. Where are you now?",
+   "draft": "어휴, 그게 제일 아프지. 지금 어디야?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "집. 아무것도 하기 싫어서 하루 종일 누워 있어.",
+   "from": "밑글",
+   "en": "Home. I don't feel like doing anything, so I've been lying around all day.",
+   "draft": "집. 아무것도 하기 싫어서 하루 종일 누워 있어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "기다려. 내가 고기 사 들고 갈게.",
+   "from": "밑글",
+   "en": "Hang on. I'll bring over some meat.",
+   "draft": "기다려. 내가 고기 사 들고 갈게.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "됐어. 입맛도 없어.",
+   "from": "밑글",
+   "en": "Never mind. I've got no appetite.",
+   "draft": "됐어. 입맛도 없어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그러니까 더 먹어야지. 당분간 혼자 있지 마. 혼자 있으면 생각만 깊어져.",
+   "from": "밑글",
+   "en": "That's exactly why you need to eat. Don't be alone for a while. Alone, you just sink deeper into your thoughts.",
+   "draft": "그러니까 더 먹어야지. 당분간 혼자 있지 마. 혼자 있으면 생각만 깊어져.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "고마워. 근데 나 울어도 놀리지 마.",
+   "from": "밑글",
+   "en": "Thanks. But don't make fun of me if I cry.",
+   "draft": "고마워. 근데 나 울어도 놀리지 마.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "안 놀려. 대신 나 울 때도 놀리지 마.",
+   "from": "밑글",
+   "en": "I won't. But don't make fun of me when I cry either.",
+   "draft": "안 놀려. 대신 나 울 때도 놀리지 마.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "네가 왜 울어?",
+   "from": "밑글",
+   "en": "Why would you cry?",
+   "draft": "네가 왜 울어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "너 걔 주려고 산 선물이 너무 아까워서. 그거 나 주면 안 돼?",
+   "from": "밑글",
+   "en": "Because the gift you bought for her is going to waste. Can't you just give it to me?",
+   "draft": "너 걔 주려고 산 선물이 너무 아까워서. 그거 나 주면 안 돼?",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

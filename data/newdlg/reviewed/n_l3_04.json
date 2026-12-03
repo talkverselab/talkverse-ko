@@ -1,0 +1,199 @@
+{
+ "id": "n_l3_04",
+ "level": "L3",
+ "title": "형한테 진 빚",
+ "scene": "손님이 은행 창구에서 전세 대출 상담을 받는 대화",
+ "register": "polite",
+ "speakers": {
+  "A": "은행 직원",
+  "B": "손님"
+ },
+ "key": [
+  {
+   "expr": "업무를 보다",
+   "ko": "은행 같은 곳에서 일을 처리하다",
+   "en": "take care of business",
+   "in_text": false
+  },
+  {
+   "expr": "정확히는",
+   "ko": "딱 맞게 말하면",
+   "en": "to be exact",
+   "in_text": true
+  },
+  {
+   "expr": "대출이 나오다",
+   "ko": "은행이 돈을 빌려주기로 하다",
+   "en": "the loan comes through",
+   "in_text": false
+  }
+ ],
+ "dictation": [
+  7,
+  13
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "어서 오세요. 어떤 업무 보러 오셨어요?",
+   "from": "밑글",
+   "en": "Welcome. What can I help you with today?",
+   "draft": "어서 오세요. 어떤 업무 보러 오셨어요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "전세 대출 때문에 상담 좀 받으려고요.",
+   "from": "밑글",
+   "en": "I'd like some advice on a jeonse loan.",
+   "draft": "전세 대출 때문에 상담 좀 받으려고요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "네, 계약서랑 재직 증명서 같은 서류는 가져오셨어요?",
+   "from": "밑글",
+   "en": "Sure. Did you bring documents like the lease and proof of employment?",
+   "draft": "네, 계약서랑 재직 증명서 같은 서류는 가져오셨어요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "네, 계약서 챙겨 왔고요, 증명서도 여기 있어요.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Yes, I've got the lease, and here's the certificate too.",
+   "draft": "네, 계약서 챙겼구요, 증명서도 여기 있어요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "감사합니다. 확인해 볼게요.",
+   "from": "밑글",
+   "en": "Thank you. Let me check them.",
+   "draft": "감사합니다. 확인해 볼게요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "근데 요즘 이자율은 어느 정도예요?",
+   "from": "밑글",
+   "en": "By the way, what are interest rates like these days?",
+   "draft": "근데 요즘 이자율은 어느 정도예요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "최근에 조금 올랐어요. 정확히는 심사가 끝나야 알 수 있고요.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "They went up a bit recently, so we'll only know exactly after the review.",
+   "draft": "최근에 조금 올라서요, 정확히는 심사가 끝나야 알 수 있어요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "아, 혹시 다른 데 빚이 있으면 불리한가요?",
+   "from": "밑글",
+   "en": "Oh, if I have debt somewhere else, is that bad for me?",
+   "draft": "아, 혹시 다른 데 빚이 있으면 불리한가요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "금액에 따라 달라요. 어떤 빚이 있으세요?",
+   "from": "밑글",
+   "en": "It depends on the amount. What kind of debt do you have?",
+   "draft": "금액에 따라 달라요. 어떤 빚이 있으세요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "형한테 빌린 오십만 원이요.",
+   "from": "밑글",
+   "en": "Five hundred thousand won I borrowed from my brother.",
+   "draft": "형한테 빌린 오십만 원이요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "하하, 그건 저희가 알 수가 없어서 괜찮습니다.",
+   "from": "밑글",
+   "en": "Haha, we have no way of knowing about that, so it's fine.",
+   "draft": "하하, 그건 저희가 알 수가 없어서 괜찮습니다.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "다행이네요. 형은 매일 문자로 갚으라고 하는데요.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "That's a relief. My brother reminds me by text every day.",
+   "draft": "다행이네요. 형은 매일 문자로 알려 주는데.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "그럼 신청서 작성해 주시면 이틀 안에 결과 연락드릴게요.",
+   "from": "밑글",
+   "en": "Then fill out the application, and we'll let you know the result within two days.",
+   "draft": "그럼 신청서 작성해 주시면 이틀 안에 결과 연락드릴게요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "생각보다 빠르네요. 대출 나오면 형 돈부터 갚아야겠어요.",
+   "from": "밑글",
+   "en": "Faster than I thought. When the loan comes through, I'll pay my brother back first.",
+   "draft": "생각보다 빠르네요. 대출 나오면 형 돈부터 갚아야겠어요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "그 돈은 전세금으로만 쓰셔야 해요.",
+   "from": "밑글",
+   "en": "That money can only be used for the deposit.",
+   "draft": "그 돈은 전세금으로만 쓰셔야 해요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "아, 그렇군요. 그럼 형은 좀 더 기다려야겠네요.",
+   "from": "밑글",
+   "en": "Oh, I see. Then my brother will have to wait a bit longer.",
+   "draft": "아, 그렇군요. 그럼 형은 좀 더 기다려야겠네요.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

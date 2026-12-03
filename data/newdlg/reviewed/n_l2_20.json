@@ -1,0 +1,159 @@
+{
+ "id": "n_l2_20",
+ "level": "L2",
+ "title": "요즘 우리 이상해",
+ "scene": "연락이 줄어 불안해진 여자 친구와 남자 친구의 대화",
+ "register": "casual",
+ "speakers": {
+  "A": "하은",
+  "B": "도윤"
+ },
+ "key": [
+  {
+   "expr": "정신이 없다",
+   "ko": "너무 바빠서 다른 걸 생각할 틈이 없다",
+   "en": "to be swamped",
+   "in_text": false
+  },
+  {
+   "expr": "서운하다",
+   "ko": "기대만큼 마음을 써 주지 않아 아쉽고 섭섭하다",
+   "en": "to feel hurt",
+   "in_text": false
+  },
+  {
+   "expr": "오히려",
+   "ko": "생각과 반대로",
+   "en": "if anything, actually",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  5,
+  8
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "우리 요새 좀 이상하지 않아?",
+   "from": "밑글",
+   "en": "Don't you think we've been kind of off lately?",
+   "draft": "우리 요새 좀 이상하지 않아?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "이상하다니, 뭐가?",
+   "from": "밑글",
+   "en": "Off? What do you mean?",
+   "draft": "이상하다니, 뭐가?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "연락도 줄고, 만나도 너 계속 휴대폰만 보잖아.",
+   "from": "밑글",
+   "en": "We talk less, and even when we meet you just stare at your phone.",
+   "draft": "연락도 줄고, 만나도 너 계속 휴대폰만 보잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아, 그건 요새 회사 일 때문에 정신이 없어서 그래.",
+   "from": "밑글",
+   "en": "Ah, that's because I've been swamped with work lately.",
+   "draft": "아, 그건 요새 회사 일 때문에 정신이 없어서 그래.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "알아. 근데 나만 혼자 불안한 것 같아서 서운했어.",
+   "from": "밑글",
+   "en": "I know. But it felt like I was the only one feeling uneasy, and it hurt.",
+   "draft": "알아. 근데 나만 혼자 불안한 것 같아서 서운했어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "미안. 네가 그렇게 느끼는 줄 전혀 몰랐어.",
+   "from": "밑글",
+   "en": "Sorry. I had no idea you felt that way.",
+   "draft": "미안. 네가 그렇게 느끼는 줄 전혀 몰랐어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "솔직히 말해 봐. 나한테 마음이 변한 거야?",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Be honest. Have your feelings for me changed?",
+   "draft": "솔직히 말해 봐. 나한테 감정이 달라진 거야?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "절대 아니야. 오히려 너랑 미래 생각하느라 더 바빴던 거야.",
+   "from": "밑글",
+   "en": "Absolutely not. If anything, I've been busier because I was thinking about our future.",
+   "draft": "절대 아니야. 오히려 너랑 미래 생각하느라 더 바빴던 거야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "미래? 그게 무슨 말이야?",
+   "from": "밑글",
+   "en": "Future? What do you mean?",
+   "draft": "미래? 그게 무슨 말이야?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "사실 이사할 집 알아보고 있었어. 너희 회사랑 가까운 데로.",
+   "from": "밑글",
+   "en": "Actually, I've been looking for a place to move. Somewhere close to your office.",
+   "draft": "사실 이사할 집 알아보고 있었어. 너희 회사랑 가까운 데로.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "뭐야, 그럼 맨날 휴대폰으로 본 게 집이었어?",
+   "from": "밑글",
+   "en": "What? So all that time on your phone, you were looking at apartments?",
+   "draft": "뭐야, 그럼 맨날 휴대폰으로 본 게 집이었어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "응. 놀라게 해 주려고 숨겼는데, 결국 이렇게 다 말해 버리네.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Yeah. I hid it to surprise you, but I guess I'm spilling everything now.",
+   "draft": "응. 놀라게 해 주려고 숨겼는데, 결국 이렇게 다 밝히네.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

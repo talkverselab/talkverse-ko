@@ -19,7 +19,7 @@
    "expr": "몸은 좀 어때?",
    "ko": "아픈 사람에게 건강을 묻는 말",
    "en": "how are you feeling?",
-   "in_text": false
+   "in_text": true
   },
   {
    "expr": "제발",
@@ -62,8 +62,8 @@
   {
    "num": 3,
    "speaker": "A",
-   "ko": "다행이다. 몸은 이제 좀 어때?",
-   "from": "젬마 그대로",
+   "ko": "다행이다. 몸은 좀 어때?",
+   "from": "젬마를 Claude 가 고침",
    "en": "What a relief. How are you feeling?",
    "draft": "다행이다. 몸은 좀 어때?",
    "alt": [],
@@ -89,12 +89,12 @@
   {
    "num": 5,
    "speaker": "A",
-   "ko": "아휴, 오늘은 푹 쉬고 아무것도 하지 마.",
+   "ko": "휴, 오늘은 그냥 아무것도 하지 말고 쉬어.",
    "from": "젬마 그대로",
    "en": "Oh dear, don't do anything today. Just rest.",
    "draft": "아휴, 오늘은 아무것도 하지 말고 쉬어.",
    "alt": [
-    "휴, 오늘은 그냥 아무것도 하지 말고 쉬어."
+    "아휴, 오늘은 푹 쉬고 아무것도 하지 마."
    ],
    "dropped": []
   },

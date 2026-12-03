@@ -1,0 +1,189 @@
+{
+ "id": "n_l3_20",
+ "level": "L3",
+ "title": "사진 삼만 장",
+ "scene": "화면이 깨진 휴대폰을 들고 수리점에 간 대화",
+ "register": "polite",
+ "speakers": {
+  "A": "손님",
+  "B": "수리 기사"
+ },
+ "key": [
+  {
+   "expr": "하필",
+   "ko": "많은 경우 중에 왜 꼭",
+   "en": "of all things",
+   "in_text": true
+  },
+  {
+   "expr": "혹시 모르니까",
+   "ko": "만약을 생각해서",
+   "en": "just in case",
+   "in_text": true
+  },
+  {
+   "expr": "운에 맡기다",
+   "ko": "결과를 운이 정하게 두다",
+   "en": "leave it to luck",
+   "in_text": false
+  }
+ ],
+ "dictation": [
+  3,
+  10
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "안녕하세요. 화면이 깨져서 왔어요.",
+   "from": "밑글",
+   "en": "Hello. My screen is cracked.",
+   "draft": "안녕하세요. 화면이 깨져서 왔어요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "어디 좀 볼게요. 와, 꽤 많이 깨졌네요. 떨어뜨리셨어요?",
+   "from": "밑글",
+   "en": "Let me see. Wow, that's cracked pretty badly. Did you drop it?",
+   "draft": "어디 좀 볼게요. 와, 꽤 많이 깨졌네요. 떨어뜨리셨어요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "네, 버스에서 내리다가요. 하필 계단에 탁 떨어졌어요.",
+   "from": "밑글",
+   "en": "Yes, getting off the bus. Of all places, it smacked right onto the steps.",
+   "draft": "네, 버스에서 내리다가요. 하필 계단에 탁 떨어졌어요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "터치는 돼요? 한번 눌러 보세요.",
+   "from": "밑글",
+   "en": "Does the touch work? Try pressing it.",
+   "draft": "터치는 돼요? 한번 눌러 보세요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "위쪽은 되는데 아래쪽은 잘 안 돼요.",
+   "from": "밑글",
+   "en": "The top works, but the bottom doesn't really.",
+   "draft": "위쪽은 되는데 아래쪽은 잘 안 돼요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그럼 화면 전체를 바꿔야 돼요. 이십만 원 정도 나와요.",
+   "from": "밑글",
+   "en": "Then the whole screen has to be replaced. It'll be about 200,000 won.",
+   "draft": "그럼 화면 전체를 바꿔야 돼요. 이십만 원 정도 나와요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "이십만 원이요? 생각보다 비싸네요.",
+   "from": "밑글",
+   "en": "200,000 won? That's more than I thought.",
+   "draft": "이십만 원이요? 생각보다 비싸네요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "정품이라서요. 싼 부품도 있는데 오래 못 써요.",
+   "from": "밑글",
+   "en": "It's an original part. There are cheaper parts, but they don't last.",
+   "draft": "정품이라서요. 싼 부품도 있는데 오래 못 써요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "음, 시간은 얼마나 걸려요?",
+   "from": "밑글",
+   "en": "Hmm, how long does it take?",
+   "draft": "음, 시간은 얼마나 걸려요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "한 시간이면 돼요. 그 전에 사진은 백업해 두셨어요?",
+   "from": "밑글",
+   "en": "About an hour. Have you backed up your photos first?",
+   "draft": "한 시간이면 돼요. 그 전에 사진은 백업해 두셨어요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "백업이요? 안 하면 다 없어져요?",
+   "from": "밑글",
+   "en": "Backed up? If I don't, will it all disappear?",
+   "draft": "백업이요? 안 하면 다 없어져요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "보통은 괜찮은데, 혹시 모르니까요.",
+   "from": "밑글",
+   "en": "Usually it's fine, but just in case.",
+   "draft": "보통은 괜찮은데, 혹시 모르니까요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "그럼 맡기기 전에 사진부터 정리할게요. 삼만 장이라서…",
+   "from": "밑글",
+   "en": "Then I'll sort out my photos before I leave it. There are thirty thousand, so...",
+   "draft": "그럼 맡기기 전에 사진부터 정리할게요. 삼만 장이라서…",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "삼만 장이요? 그거 정리하다가 하루 다 가요.",
+   "from": "밑글",
+   "en": "Thirty thousand? Sorting those will take you all day.",
+   "draft": "삼만 장이요? 그거 정리하다가 하루 다 가요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "그래서 지금까지 못 했잖아요. 그냥 맡길게요. 운에 맡기죠, 뭐.",
+   "from": "밑글",
+   "en": "That's why I never have. I'll just leave it with you. I'll leave it to luck.",
+   "draft": "그래서 지금까지 못 했잖아요. 그냥 맡길게요. 운에 맡기죠, 뭐.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

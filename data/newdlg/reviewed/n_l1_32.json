@@ -1,0 +1,119 @@
+{
+ "id": "n_l1_32",
+ "level": "L1",
+ "title": "남의 일 같지 않아",
+ "scene": "친구의 회사 이야기에 공감하는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "key": [
+  {
+   "expr": "남의 일 같지 않다",
+   "ko": "내 일처럼 느껴지다",
+   "en": "it hits close to home",
+   "in_text": true
+  },
+  {
+   "expr": "하나 싶어",
+   "ko": "그렇게 해야 할지 고민될 때",
+   "en": "I wonder if I should",
+   "in_text": true
+  },
+  {
+   "expr": "푹 쉬다",
+   "ko": "아주 편하게 충분히 쉬다",
+   "en": "get a good rest",
+   "in_text": false
+  }
+ ],
+ "dictation": [
+  4,
+  5
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "우리 회사에 또 그만두는 사람 생겼어.",
+   "from": "밑글",
+   "en": "Someone else is quitting at my company.",
+   "draft": "우리 회사에 또 그만두는 사람 생겼어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "또? 이번이 몇 번째야?",
+   "from": "밑글",
+   "en": "Again? How many is that now?",
+   "draft": "또? 이번이 몇 번째야?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "올해만 다섯 명. 다들 너무 힘들대.",
+   "from": "밑글",
+   "en": "Five this year alone. Everyone says it's too hard.",
+   "draft": "올해만 다섯 명. 다들 너무 힘들대.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "남의 일 같지 않다. 우리 팀도 그래.",
+   "from": "밑글",
+   "en": "Sounds all too familiar. My team's the same.",
+   "draft": "남의 일 같지 않다. 우리 팀도 그래.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "이런 회사 계속 다녀야 하나 싶어.",
+   "from": "밑글",
+   "en": "I'm wondering if I should keep working at a place like this.",
+   "draft": "이런 회사 계속 다녀야 하나 싶어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "급하게 정하지 말고 천천히 생각해.",
+   "from": "밑글",
+   "en": "Don't decide in a hurry. Think it over slowly.",
+   "draft": "급하게 정하지 말고 천천히 생각해.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "응, 일단 주말에 푹 쉬고 생각할래.",
+   "from": "밑글",
+   "en": "Yeah, I'll rest up this weekend first and think.",
+   "draft": "응, 일단 주말에 푹 쉬고 생각할래.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그래, 쉬는 게 제일 중요해.",
+   "from": "밑글",
+   "en": "Right, resting is the most important thing.",
+   "draft": "그래, 쉬는 게 제일 중요해.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

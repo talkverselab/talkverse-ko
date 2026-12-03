@@ -1,0 +1,159 @@
+{
+ "id": "n_l2_07",
+ "level": "L2",
+ "title": "십 년 친구",
+ "scene": "오래된 남사친이 여사친에게 마음을 털어놓는 대화",
+ "register": "casual",
+ "speakers": {
+  "A": "준호",
+  "B": "소희"
+ },
+ "key": [
+  {
+   "expr": "까다",
+   "ko": "남의 흠을 들추어 놀리는 말(속된 말)",
+   "en": "roast, tease",
+   "in_text": false
+  },
+  {
+   "expr": "곁에 있다",
+   "ko": "가까이에서 늘 함께하다",
+   "en": "be by one's side",
+   "in_text": false
+  },
+  {
+   "expr": "드디어",
+   "ko": "오래 기다린 끝에 마침내",
+   "en": "finally",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  5,
+  7
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "우리 처음 만난 게 벌써 십 년 전이네.",
+   "from": "밑글",
+   "en": "It's already been ten years since we first met.",
+   "draft": "우리 처음 만난 게 벌써 십 년 전이네.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "그러게. 너 그때 진짜 키 작았는데.",
+   "from": "밑글",
+   "en": "I know. You were so short back then.",
+   "draft": "그러게. 너 그때 진짜 키 작았는데.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그만 까. 너도 맨날 울보였잖아.",
+   "from": "밑글",
+   "en": "Stop roasting me. You were always a crybaby too.",
+   "draft": "그만 까. 너도 맨날 울보였잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "하하, 그동안 우리 참 많이 변했다.",
+   "from": "밑글",
+   "en": "Haha, we've really changed a lot over the years.",
+   "draft": "하하, 그동안 우리 참 많이 변했다.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "근데 하나는 안 변했어. 네가 항상 내 곁에 있었다는 거.",
+   "from": "밑글",
+   "en": "But one thing hasn't changed. You've always been by my side.",
+   "draft": "근데 하나는 안 변했어. 네가 항상 내 곁에 있었다는 거.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "갑자기 왜 그래? 장난치는 거지?",
+   "from": "밑글",
+   "en": "Why are you acting like this all of a sudden? You're joking, right?",
+   "draft": "갑자기 왜 그래? 장난치는 거지?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "장난 아니야. 요즘 너 보면 이상하게 설레.",
+   "from": "밑글",
+   "en": "I'm not joking. Lately, whenever I see you, my heart flutters for some reason.",
+   "draft": "장난 아니야. 요즘 너 보면 이상하게 설레.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "야, 그 말 하려고 굳이 나를 여기까지 데려온 거야?",
+   "from": "밑글",
+   "en": "Hey, you dragged me all the way out here just to say that?",
+   "draft": "야, 그 말 하려고 굳이 나를 여기까지 데려온 거야?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "응. 우리 처음 만난 놀이터잖아.",
+   "from": "밑글",
+   "en": "Yeah. This is the playground where we first met.",
+   "draft": "응. 우리 처음 만난 놀이터잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "와, 생각보다 꽤 로맨틱하네. 근데 그네가 너무 작다.",
+   "from": "밑글",
+   "en": "Wow, more romantic than I expected. But the swing's way too small.",
+   "draft": "와, 생각보다 꽤 로맨틱하네. 근데 그네가 너무 작다.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그네 얘기 말고 대답이나 해 줘.",
+   "from": "밑글",
+   "en": "Forget the swing and give me an answer.",
+   "draft": "그네 얘기 말고 대답이나 해 줘.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "드디어 말했네. 나 이 말 평생 기다릴 뻔했어.",
+   "from": "밑글",
+   "en": "Finally, you said it. I almost spent my whole life waiting for this.",
+   "draft": "드디어 말했네. 나 이 말 평생 기다릴 뻔했어.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

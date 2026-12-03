@@ -1,0 +1,199 @@
+{
+ "id": "n_l3_35",
+ "level": "L3",
+ "title": "신입 환영회",
+ "scene": "회식 자리에서 신입 사원이 술을 거절하는 대화",
+ "register": "polite",
+ "speakers": {
+  "A": "차장",
+  "B": "신입 사원"
+ },
+ "key": [
+  {
+   "expr": "억지로",
+   "ko": "하기 싫은데 무리해서",
+   "en": "by force, against one's will",
+   "in_text": true
+  },
+  {
+   "expr": "그나저나",
+   "ko": "이야기를 바꿀 때 「그건 그렇고」",
+   "en": "by the way",
+   "in_text": true
+  },
+  {
+   "expr": "차라리",
+   "ko": "둘 다 싫지만 그나마 이쪽이 낫다",
+   "en": "would rather",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  4,
+  9
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "자, 오늘 신입 환영회니까 다들 한 잔씩 받아요.",
+   "from": "밑글",
+   "en": "Alright, it's the welcome party for our newcomers, so everyone take a glass.",
+   "draft": "자, 오늘 신입 환영회니까 다들 한 잔씩 받아요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "차장님, 죄송한데 저는 술을 잘 못 마셔서요.",
+   "from": "밑글",
+   "en": "Sir, I'm sorry, but I can't really drink.",
+   "draft": "차장님, 죄송한데 저는 술을 잘 못 마셔서요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "아, 그래요? 괜찮아요. 요즘은 억지로 안 권해요.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Oh, really? That's fine. Nobody forces it these days.",
+   "draft": "아, 그래요? 괜찮아요. 요즘은 억지로 안 마셔요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "감사합니다. 거절하기가 좀 무서웠거든요.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Thank you. I was a little scared to say no.",
+   "draft": "감사합니다. 거절하기가 좀 두려웠거든요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "에이, 우리 팀 그런 데 아니에요. 음료수 시켜요.",
+   "from": "밑글",
+   "en": "Come on, our team isn't like that. Order a soft drink.",
+   "draft": "에이, 우리 팀 그런 데 아니에요. 음료수 시켜요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "네. 그럼 저는 사이다로 할게요.",
+   "from": "밑글",
+   "en": "Okay. Then I'll have a soda.",
+   "draft": "네. 그럼 저는 사이다로 할게요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그래요. 그나저나 첫 주 업무는 어땠어요?",
+   "from": "밑글",
+   "en": "Good. By the way, how was your first week of work?",
+   "draft": "그래요. 그나저나 첫 주 업무는 어땠어요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "배울 게 많아서 정신없었어요. 그래도 다들 잘해 주셔서 좋았어요.",
+   "from": "밑글",
+   "en": "So much to learn, it was hectic. But everyone was kind, so it was nice.",
+   "draft": "배울 게 많아서 정신없었어요. 그래도 다들 잘해 주셔서 좋았어요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "다행이네요. 모르는 건 언제든지 물어봐요. 질문은 공짜니까.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Glad to hear. Ask me anything anytime. Questions are free.",
+   "draft": "다행이네. 모르는 건 언제든지 물어봐요. 질문은 공짜니까.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "네, 그럼 하나 여쭤봐도 될까요?",
+   "from": "밑글",
+   "en": "Then may I ask one thing?",
+   "draft": "네, 그럼 하나 여쭤봐도 될까요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그럼요. 뭐든지요.",
+   "from": "밑글",
+   "en": "Of course. Anything.",
+   "draft": "그럼요. 뭐든지요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "차장님 잔에 있는 거, 물 맞죠? 아까부터 물병에서 따르시던데요.",
+   "from": "밑글",
+   "en": "What's in your glass is water, right? You've been pouring from the water bottle.",
+   "draft": "차장님 잔에 있는 거, 물 맞죠? 아까부터 물병에서 따르시던데요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "쉿! 그건 비밀이에요. 나도 술 약하거든요.",
+   "from": "밑글",
+   "en": "Shh! That's a secret. I can't hold my liquor either.",
+   "draft": "쉿! 그건 비밀이에요. 나도 술 약하거든요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "하하, 저도 다음부터 그렇게 할게요.",
+   "from": "밑글",
+   "en": "Haha, I'll do the same next time.",
+   "draft": "하하, 저도 다음부터 그렇게 할게요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "대신 노래방 가면 한 곡은 꼭 불러야 돼요. 그건 못 피해요.",
+   "from": "밑글",
+   "en": "But at karaoke you have to sing one song. No escaping that.",
+   "draft": "대신 노래방 가면 한 곡은 꼭 불러야 돼요. 그건 못 피해요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "아... 차라리 술을 마실게요.",
+   "from": "밑글",
+   "en": "Ah... I'd rather drink.",
+   "draft": "아... 차라리 술을 마실게요.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

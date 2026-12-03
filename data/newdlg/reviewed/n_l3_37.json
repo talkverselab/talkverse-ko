@@ -1,0 +1,199 @@
+{
+ "id": "n_l3_37",
+ "level": "L3",
+ "title": "휴가 신청",
+ "scene": "직원이 팀장에게 일주일 휴가를 신청하는 대화",
+ "register": "polite",
+ "speakers": {
+  "A": "지수",
+  "B": "팀장"
+ },
+ "key": [
+  {
+   "expr": "휴가를 쓰다",
+   "ko": "쉬는 날을 신청해서 쉬다",
+   "en": "take time off",
+   "in_text": false
+  },
+  {
+   "expr": "당겨지다",
+   "ko": "정해진 날짜가 더 빨라지다",
+   "en": "be moved up",
+   "in_text": false
+  },
+  {
+   "expr": "맡다",
+   "ko": "어떤 일을 책임지고 하다",
+   "en": "take charge of, cover",
+   "in_text": false
+  }
+ ],
+ "dictation": [
+  3,
+  11
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "팀장님, 잠깐 시간 괜찮으세요?",
+   "from": "밑글",
+   "en": "Do you have a moment?",
+   "draft": "팀장님, 잠깐 시간 괜찮으세요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 지수 씨. 무슨 일이에요?",
+   "from": "밑글",
+   "en": "Sure, Jisu. What's up?",
+   "draft": "네, 지수 씨. 무슨 일이에요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "다음 달 둘째 주에 휴가를 좀 쓰고 싶어서요.",
+   "from": "밑글",
+   "en": "I'd like to take some time off the second week of next month.",
+   "draft": "다음 달 둘째 주에 휴가를 좀 쓰고 싶어서요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "둘째 주요? 그때 큰 거래처 미팅 있지 않아요?",
+   "from": "밑글",
+   "en": "The second week? Don't we have a big client meeting then?",
+   "draft": "둘째 주요? 그때 큰 거래처 미팅 있지 않아요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그건 첫째 주로 당겨졌어요. 어제 연락 왔어요.",
+   "from": "밑글",
+   "en": "That got moved up to the first week. They told us yesterday.",
+   "draft": "그건 첫째 주로 당겨졌어요. 어제 연락 왔어요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아, 그래요? 다행이네. 며칠이나 쓰려고요?",
+   "from": "밑글",
+   "en": "Oh, really? Good. How many days are you thinking?",
+   "draft": "아, 그래요? 다행이네. 며칠이나 쓰려고요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "일주일이요. 남편이랑 결혼 10주년 여행을 가기로 해서요.",
+   "from": "밑글",
+   "en": "A week. My husband and I are taking a tenth-anniversary trip.",
+   "draft": "일주일이요. 남편이랑 결혼 10주년 여행을 가기로 해서요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "세상에, 벌써 10년이에요? 부부 사이가 참 좋네요.",
+   "from": "밑글",
+   "en": "Wow, ten years already? You two must get along so well.",
+   "draft": "세상에, 벌써 10년이에요? 부부 사이가 참 좋네요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "하하, 그냥 싸우면 빨리 사과하는 편이에요.",
+   "from": "밑글",
+   "en": "Haha, we just tend to apologize fast when we fight.",
+   "draft": "하하, 그냥 싸우면 빨리 사과하는 편이에요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "그게 비결이네요. 업무는 누가 대신 봐 줄 수 있어요?",
+   "from": "밑글",
+   "en": "That's the secret. Who can cover your work?",
+   "draft": "그게 비결이네요. 업무는 누가 대신 봐 줄 수 있어요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "민재 씨가 맡아 주기로 했어요. 인수인계 자료도 만들어 놨어요.",
+   "from": "밑글",
+   "en": "Minjae agreed to take it. I've already made handover notes.",
+   "draft": "민재 씨가 맡아 주기로 했어요. 인수인계 자료도 만들어 놨어요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "완벽하네요. 시스템에 올려요. 바로 승인할게요.",
+   "from": "밑글",
+   "en": "Perfect. Put it in the system. I'll approve it right away.",
+   "draft": "완벽하네요. 시스템에 올려요. 바로 승인할게요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "감사합니다! 사실 거절하시면 어쩌나 걱정했어요.",
+   "from": "밑글",
+   "en": "Thank you! Actually, I was worried you'd say no.",
+   "draft": "감사합니다! 사실 거절하시면 어쩌나 걱정했어요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "내가 그렇게 무서워요? 나도 그때 와이프랑 여행 가는데.",
+   "from": "밑글",
+   "en": "Am I that scary? I'm going on a trip with my wife then too.",
+   "draft": "내가 그렇게 무서워요? 나도 그때 와이프랑 여행 가는데.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "네? 그럼 저희 둘 다 없는 거예요?",
+   "from": "밑글",
+   "en": "What? Then we'll both be gone?",
+   "draft": "네? 그럼 저희 둘 다 없는 거예요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "그러니까 민재 씨한테 커피 많이 사 줍시다.",
+   "from": "밑글",
+   "en": "So let's buy Minjae lots of coffee.",
+   "draft": "그러니까 민재 씨한테 커피 많이 사 줍시다.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

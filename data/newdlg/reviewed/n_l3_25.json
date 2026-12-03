@@ -1,0 +1,199 @@
+{
+ "id": "n_l3_25",
+ "level": "L3",
+ "title": "조별 과제",
+ "scene": "발표를 일주일 앞두고 주제가 바뀐 조원끼리의 대화",
+ "register": "casual",
+ "speakers": {
+  "A": "지은",
+  "B": "태현"
+ },
+ "key": [
+  {
+   "expr": "잠수 타다",
+   "ko": "연락을 끊고 사라지다",
+   "en": "go MIA, ghost",
+   "in_text": false
+  },
+  {
+   "expr": "게다가",
+   "ko": "그것뿐만 아니라 더",
+   "en": "on top of that",
+   "in_text": true
+  },
+  {
+   "expr": "맡기다",
+   "ko": "일을 다른 사람에게 하게 하다",
+   "en": "leave it to, assign",
+   "in_text": false
+  }
+ ],
+ "dictation": [
+  5,
+  8
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "태현아, 발표 자료 어디까지 했어?",
+   "from": "밑글",
+   "en": "Taehyun, how far did you get on the slides?",
+   "draft": "태현아, 발표 자료 어디까지 했어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아직 시작 못 했어. 주제부터 다시 정해야 할 것 같아서.",
+   "from": "밑글",
+   "en": "Haven't started. I think we need to pick the topic again.",
+   "draft": "아직 시작 못 했어. 주제부터 다시 정해야 할 것 같아서.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "뭐? 주제는 지난주에 다 같이 정했잖아.",
+   "from": "밑글",
+   "en": "What? We all decided the topic last week.",
+   "draft": "뭐? 주제는 지난주에 다 같이 정했잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그게, 교수님이 다른 조랑 겹친다고 하셨대.",
+   "from": "밑글",
+   "en": "Well, apparently the professor said it overlaps with another group.",
+   "draft": "그게, 교수님이 다른 조랑 겹친다고 하셨대.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "세상에, 발표가 일주일밖에 안 남았는데.",
+   "from": "밑글",
+   "en": "Oh my god, the presentation's only a week away.",
+   "draft": "세상에, 발표가 일주일밖에 안 남았는데.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그러니까. 게다가 민수는 연락도 안 돼.",
+   "from": "밑글",
+   "en": "I know. Plus, Minsu isn't even answering.",
+   "draft": "그러니까. 게다가 민수는 연락도 안 돼.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "걔 또 잠수 탔어? 하여튼 매번 그래.",
+   "from": "밑글",
+   "en": "He went MIA again? Seriously, every single time.",
+   "draft": "걔 또 잠수 탔어? 하여튼 매번 그래.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그래도 조건은 하나야. 이번 주 안에 자료 조사 끝내기.",
+   "from": "밑글",
+   "en": "Still, there's one condition. Finish the research this week.",
+   "draft": "그래도 조건은 하나야. 이번 주 안에 자료 조사 끝내기.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "좋아. 그럼 주제는 대학생과 배달 음식 어때?",
+   "from": "밑글",
+   "en": "Okay. Then how about college students and delivery food?",
+   "draft": "좋아. 그럼 주제는 대학생과 배달 음식 어때?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "오, 재미있겠다. 우리 둘 다 전문가잖아.",
+   "from": "밑글",
+   "en": "Oh, that'd be fun. We're both experts.",
+   "draft": "오, 재미있겠다. 우리 둘 다 전문가잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "하하, 맞아. 나 어제도 떡볶이 시켰거든.",
+   "from": "밑글",
+   "en": "Haha, true. I ordered tteokbokki yesterday too.",
+   "draft": "하하, 맞아. 나 어제도 떡볶이 시켰거든.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "그럼 민수한테는 사진이랑 표 만드는 거 맡기자.",
+   "from": "밑글",
+   "en": "Then let's give Minsu the photos and charts.",
+   "draft": "그럼 민수한테는 사진이랑 표 만드는 거 맡기자.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "어? 마침 민수한테 문자 왔다.",
+   "from": "밑글",
+   "en": "Oh? Minsu just texted.",
+   "draft": "어? 마침 민수한테 문자 왔다.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "뭐래? 또 아프대?",
+   "from": "밑글",
+   "en": "What'd he say? Sick again?",
+   "draft": "뭐래? 또 아프대?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "아니, 주제를 배달 음식으로 하면 좋겠대.",
+   "from": "밑글",
+   "en": "No, he says delivery food would make a good topic.",
+   "draft": "아니, 주제를 배달 음식으로 하면 좋겠대.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "하하, 이번엔 걔가 제일 빠르네.",
+   "from": "밑글",
+   "en": "Haha, this time he's the fastest one.",
+   "draft": "하하, 이번엔 걔가 제일 빠르네.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

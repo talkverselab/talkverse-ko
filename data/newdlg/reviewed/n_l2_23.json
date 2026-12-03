@@ -1,0 +1,159 @@
+{
+ "id": "n_l2_23",
+ "level": "L2",
+ "title": "영수증 수사",
+ "scene": "남자 친구 바지 주머니에서 반지 가게 영수증을 찾은 여자 친구의 대화",
+ "register": "casual",
+ "speakers": {
+  "A": "지민",
+  "B": "준호"
+ },
+ "key": [
+  {
+   "expr": "의심하다",
+   "ko": "사실인지 아닌지 믿지 못하다",
+   "en": "to be suspicious",
+   "in_text": false
+  },
+  {
+   "expr": "어떡해",
+   "ko": "곤란하거나 미안할 때 하는 말",
+   "en": "oh no, what do I do",
+   "in_text": true
+  },
+  {
+   "expr": "처음 보는 척",
+   "ko": "이미 알지만 모르는 것처럼 행동하기",
+   "en": "act like it's the first time you see it",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  6,
+  12
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "준호야, 잠깐 앉아 봐. 물어볼 게 있어.",
+   "from": "밑글",
+   "en": "Junho, sit down for a sec. I need to ask you something.",
+   "draft": "준호야, 잠깐 앉아 봐. 물어볼 게 있어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "왜 이렇게 무섭게 그래? 형사 같아.",
+   "from": "밑글",
+   "en": "Why are you being so scary? You're like a detective.",
+   "draft": "왜 이렇게 무섭게 그래? 형사 같아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "네 바지 주머니에서 이게 나왔어. 반지 가게 영수증.",
+   "from": "밑글",
+   "en": "This came out of your pants pocket. A receipt from a ring shop.",
+   "draft": "네 바지 주머니에서 이게 나왔어. 반지 가게 영수증.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아, 그게 그러니까.",
+   "from": "밑글",
+   "en": "Oh, that's, um, well.",
+   "draft": "아, 그게 그러니까.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "날짜는 지난주 토요일. 그날 너 친구 만난다고 했잖아.",
+   "from": "밑글",
+   "en": "The date's last Saturday. You said you were meeting a friend that day.",
+   "draft": "날짜는 지난주 토요일. 그날 너 친구 만난다고 했잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "만났어! 그 친구랑 같이 간 거야. 의심하지 마.",
+   "from": "밑글",
+   "en": "I did! I went with that friend. Don't be suspicious.",
+   "draft": "만났어! 그 친구랑 같이 간 거야. 의심하지 마.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그럼 그 반지는 누구 건데? 솔직하게 말해.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Then who's the ring for? Tell me the truth.",
+   "draft": "그럼 그 반지는 누구 건데? 솔직하게 진실을 밝혀.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "아, 진짜 다음 달 기념일까지 숨기려고 했는데.",
+   "from": "밑글",
+   "en": "Ugh, I really wanted to keep it hidden until our anniversary next month.",
+   "draft": "아, 진짜 다음 달 기념일까지 숨기려고 했는데.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "어? 기념일?",
+   "from": "밑글",
+   "en": "Huh? Our anniversary?",
+   "draft": "어? 기념일?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "응. 네 거야. 반지 사이즈를 몰라서 손이 너랑 비슷한 친구랑 간 거야.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Yeah. It's yours. I didn't know your ring size, so I went with a friend whose hands are like yours.",
+   "draft": "응. 네 거야. 손가락 크기를 몰라서 손이 너랑 비슷한 친구랑 간 거야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "어떡해. 나 완전 나쁜 사람 됐네.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Oh no. I totally became the bad guy.",
+   "draft": "어떡해. 나 완전히 나쁜 사람 됐네.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "괜찮아. 대신 기념일에는 처음 보는 척 깜짝 놀라 줘야 돼.",
+   "from": "밑글",
+   "en": "It's okay. But on our anniversary you have to act surprised, like you've never seen it.",
+   "draft": "괜찮아. 대신 기념일에는 처음 보는 척 깜짝 놀라 줘야 돼.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

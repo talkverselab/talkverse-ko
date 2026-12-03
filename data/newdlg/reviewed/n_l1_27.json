@@ -1,0 +1,119 @@
+{
+ "id": "n_l1_27",
+ "level": "L1",
+ "title": "시험 공부",
+ "scene": "시험 전날 밤 서로 깨우자는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "key": [
+  {
+   "expr": "이러다",
+   "ko": "이렇게 계속하다가는",
+   "en": "at this rate",
+   "in_text": true
+  },
+  {
+   "expr": "밤새다",
+   "ko": "자지 않고 밤을 보내다",
+   "en": "stay up all night",
+   "in_text": false
+  },
+  {
+   "expr": "살아남다",
+   "ko": "힘든 일을 끝까지 버티다",
+   "en": "survive",
+   "in_text": false
+  }
+ ],
+ "dictation": [
+  2,
+  5
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "내일 시험인데 하나도 모르겠어.",
+   "from": "밑글",
+   "en": "The exam's tomorrow and I don't know anything.",
+   "draft": "내일 시험인데 하나도 모르겠어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "나도. 이러다 진짜 망하겠다.",
+   "from": "밑글",
+   "en": "Me neither. At this rate, we're doomed.",
+   "draft": "나도. 이러다 진짜 망하겠다.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "같이 밤새자고 했던 거 기억나?",
+   "from": "밑글",
+   "en": "Remember how we said we'd stay up all night together?",
+   "draft": "같이 밤새자고 했던 거 기억나?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "응. 근데 벌써 졸려 죽겠어.",
+   "from": "밑글",
+   "en": "Yeah. But I'm already dying of sleepiness.",
+   "draft": "응. 근데 벌써 졸려 죽겠어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그럼 한 시간만 자고 일어나. 내가 깨워 줄게.",
+   "from": "밑글",
+   "en": "Then sleep just one hour. I'll wake you up.",
+   "draft": "그럼 한 시간만 자고 일어나. 내가 깨워 줄게.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "진짜 깨워야 돼. 안 일어나면 전화라도 해.",
+   "from": "밑글",
+   "en": "You really have to wake me. If I don't get up, at least call me.",
+   "draft": "진짜 깨워야 돼. 안 일어나면 전화라도 해.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "알았어. 너도 나 졸면 소리 질러.",
+   "from": "밑글",
+   "en": "Got it. And you yell at me if I doze off.",
+   "draft": "알았어. 너도 나 졸면 소리 질러.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "하하, 우리 진짜 살아남자.",
+   "from": "밑글",
+   "en": "Haha, let's actually survive this.",
+   "draft": "하하, 우리 진짜 살아남자.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

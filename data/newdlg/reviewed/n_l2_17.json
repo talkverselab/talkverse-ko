@@ -1,0 +1,159 @@
+{
+ "id": "n_l2_17",
+ "level": "L2",
+ "title": "새벽 한 시 영상 통화",
+ "scene": "호주에 있는 남자 친구와 장거리 연애 중인 커플의 영상 통화",
+ "register": "casual",
+ "speakers": {
+  "A": "서연",
+  "B": "태오"
+ },
+ "key": [
+  {
+   "expr": "몸 버리다",
+   "ko": "무리해서 건강을 해치다",
+   "en": "wreck your health",
+   "in_text": false
+  },
+  {
+   "expr": "하필",
+   "ko": "많은 때 중에 굳이 그때",
+   "en": "of all times",
+   "in_text": true
+  },
+  {
+   "expr": "자존심은 무슨",
+   "ko": "그런 건 중요하지 않다고 가볍게 받아치는 말",
+   "en": "pride, my foot",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  4,
+  9
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "자기야, 거기 지금 몇 시야? 목소리가 왜 이렇게 졸려?",
+   "from": "밑글",
+   "en": "Babe, what time is it there? Why do you sound so sleepy?",
+   "draft": "자기야, 거기 지금 몇 시야? 목소리가 왜 이렇게 졸려?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "새벽 한 시. 알바 끝나고 이제 들어왔어.",
+   "from": "밑글",
+   "en": "One a.m. I just got in after my part-time job.",
+   "draft": "새벽 한 시. 알바 끝나고 이제 들어왔어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "어휴, 맨날 이렇게 늦게 끝나면 몸 버리겠다.",
+   "from": "밑글",
+   "en": "Ugh, if you finish this late every day, you're going to wreck your health.",
+   "draft": "어휴, 맨날 이렇게 늦게 끝나면 몸 버리겠다.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "괜찮아. 돈 모아서 다음 달에 한국 가려고 버티는 거야.",
+   "from": "밑글",
+   "en": "It's fine. I'm sticking it out so I can save up and come to Korea next month.",
+   "draft": "괜찮아. 돈 모아서 다음 달에 한국 가려고 버티는 거야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "진짜? 비행기 표 샀어?",
+   "from": "밑글",
+   "en": "Really? Did you get your plane ticket?",
+   "draft": "진짜? 비행기 표 샀어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아직. 근데 하필 그때 표값이 훨씬 올랐더라.",
+   "from": "밑글",
+   "en": "Not yet. But of all times, ticket prices went way up then.",
+   "draft": "아직. 근데 하필 그때 표값이 훨씬 올랐더라.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그럼 내가 반 낼게. 이건 너 혼자 책임질 일 아니잖아.",
+   "from": "밑글",
+   "en": "Then I'll pay half. This isn't something you should have to carry alone.",
+   "draft": "그럼 내가 반 낼게. 이건 너 혼자 책임질 일 아니잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "됐어. 그건 내 자존심 문제야.",
+   "from": "밑글",
+   "en": "No way. That's a matter of pride for me.",
+   "draft": "됐어. 그건 내 자존심 문제야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "자존심은 무슨. 나 요새 너 보고 싶어서 잠도 잘 못 자.",
+   "from": "밑글",
+   "en": "Pride, my foot. Lately I miss you so much I can't even sleep.",
+   "draft": "자존심은 무슨. 나 요새 너 보고 싶어서 잠도 잘 못 자.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "나도. 화면으로 보니까 더 보고 싶다.",
+   "from": "밑글",
+   "en": "Me too. Seeing you on screen just makes me miss you more.",
+   "draft": "나도. 화면으로 보니까 더 보고 싶다.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그럼 얼른 자. 내일 또 통화하자.",
+   "from": "밑글",
+   "en": "Then hurry up and sleep. Let's talk again tomorrow.",
+   "draft": "그럼 얼른 자. 내일 또 통화하자.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "응. 근데 끊기 싫다. 일 분만 더 보자.",
+   "from": "밑글",
+   "en": "Okay. But I don't want to hang up. Just one more minute.",
+   "draft": "응. 근데 끊기 싫다. 일 분만 더 보자.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

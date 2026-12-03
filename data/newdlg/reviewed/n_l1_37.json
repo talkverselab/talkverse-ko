@@ -1,0 +1,119 @@
+{
+ "id": "n_l1_37",
+ "level": "L1",
+ "title": "피자 시킬까",
+ "scene": "주말 밤 룸메이트끼리 배달 음식을 고르는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "룸메이트1",
+  "B": "룸메이트2"
+ },
+ "key": [
+  {
+   "expr": "시키다",
+   "ko": "음식을 주문하다",
+   "en": "order (food)",
+   "in_text": false
+  },
+  {
+   "expr": "아무거나",
+   "ko": "어떤 것이든 상관없이",
+   "en": "anything, whatever",
+   "in_text": true
+  },
+  {
+   "expr": "콜",
+   "ko": "좋다, 그렇게 하자는 뜻의 젊은 말",
+   "en": "deal, I'm in",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  3,
+  5
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "배고파. 피자 시킬까?",
+   "from": "밑글",
+   "en": "I'm hungry. Should we order pizza?",
+   "draft": "배고파. 피자 시킬까?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "좋아. 근데 어제도 피자 먹지 않았어?",
+   "from": "밑글",
+   "en": "Sure. But didn't we have pizza yesterday too?",
+   "draft": "좋아. 근데 어제도 피자 먹지 않았어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그럼 치킨이든 족발이든 아무거나.",
+   "from": "밑글",
+   "en": "Then fried chicken, pork feet, whatever.",
+   "draft": "그럼 치킨이든 족발이든 아무거나.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "족발 먹자. 오랜만이잖아.",
+   "from": "밑글",
+   "en": "Let's get pork feet. It's been a while.",
+   "draft": "족발 먹자. 오랜만이잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "콜. 내가 시킬게. 반반 내자.",
+   "from": "밑글",
+   "en": "Deal. I'll order. Let's split it.",
+   "draft": "콜. 내가 시킬게. 반반 내자.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "오케이. 음료수도 하나 추가해 줘.",
+   "from": "밑글",
+   "en": "Okay. Add a drink too.",
+   "draft": "오케이. 음료수도 하나 추가해 줘.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "시켰어. 사십 분 걸린대.",
+   "from": "밑글",
+   "en": "Ordered. They say forty minutes.",
+   "draft": "시켰어. 사십 분 걸린대.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "아, 그동안 배고파서 못 살겠다.",
+   "from": "밑글",
+   "en": "Ugh, I won't survive that long.",
+   "draft": "아, 그동안 배고파서 못 살겠다.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

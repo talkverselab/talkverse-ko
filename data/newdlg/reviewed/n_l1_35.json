@@ -1,0 +1,119 @@
+{
+ "id": "n_l1_35",
+ "level": "L1",
+ "title": "비밀번호를 까먹었어",
+ "scene": "동생이 언니에게 와이파이 비밀번호를 묻는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "동생",
+  "B": "언니"
+ },
+ "key": [
+  {
+   "expr": "써 붙이다",
+   "ko": "글을 써서 벽 같은 데 붙이다",
+   "en": "write and post up",
+   "in_text": false
+  },
+  {
+   "expr": "덕분에",
+   "ko": "누구 때문에 좋은 일이 생겼을 때",
+   "en": "thanks to",
+   "in_text": true
+  },
+  {
+   "expr": "살았어",
+   "ko": "큰 걱정이 풀렸다는 과장",
+   "en": "you saved me",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  2,
+  8
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "언니, 집 와이파이 비밀번호 뭐였지?",
+   "from": "밑글",
+   "en": "What was the home Wi-Fi password again?",
+   "draft": "언니, 집 와이파이 비밀번호 뭐였지?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "냉장고 옆에 써 붙여 놨잖아.",
+   "from": "밑글",
+   "en": "I stuck it on the wall next to the fridge.",
+   "draft": "냉장고 옆에 써 붙여 놨잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그거 떨어졌나 봐. 안 보여.",
+   "from": "밑글",
+   "en": "It must have fallen off. I can't see it.",
+   "draft": "그거 떨어졌나 봐. 안 보여.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아휴, 내가 몇 번을 말해 줘야 돼?",
+   "from": "밑글",
+   "en": "Ugh, how many times do I have to tell you?",
+   "draft": "아휴, 내가 몇 번을 말해 줘야 돼?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "마지막이야. 진짜로.",
+   "from": "밑글",
+   "en": "Last time. For real.",
+   "draft": "마지막이야. 진짜로.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "우리 집 주소에 1234야.",
+   "from": "밑글",
+   "en": "It's our address plus 1234.",
+   "draft": "우리 집 주소에 1234야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "됐다! 언니 덕분에 살았어.",
+   "from": "밑글",
+   "en": "It works! You saved me.",
+   "draft": "됐다! 언니 덕분에 살았어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "이번엔 핸드폰에 적어 놔라.",
+   "from": "밑글",
+   "en": "This time, write it in your phone.",
+   "draft": "이번엔 핸드폰에 적어 놔라.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

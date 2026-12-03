@@ -1,0 +1,159 @@
+{
+ "id": "n_l2_25",
+ "level": "L2",
+ "title": "일 주년 사진",
+ "scene": "사귄 지 일 년 된 커플이 사진관에서 기념 촬영을 하는 대화",
+ "register": "casual",
+ "speakers": {
+  "A": "소연",
+  "B": "재원"
+ },
+ "key": [
+  {
+   "expr": "어울리다",
+   "ko": "옷이나 모습이 그 사람과 잘 맞다",
+   "en": "to suit someone",
+   "in_text": false
+  },
+  {
+   "expr": "웬일이야",
+   "ko": "평소와 달라서 놀랄 때 하는 말",
+   "en": "what's gotten into you?",
+   "in_text": true
+  },
+  {
+   "expr": "생각보다",
+   "ko": "예상했던 것과 비교해서",
+   "en": "more than I thought",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  4,
+  12
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "오빠, 표정이 왜 그래? 촬영 왔으면 웃어야지.",
+   "from": "밑글",
+   "en": "Babe, what's with that face? We came for a photo shoot, you've got to smile.",
+   "draft": "오빠, 표정이 왜 그래? 촬영 왔으면 웃어야지.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "나 원래 사진 찍는 거 싫어하잖아. 얼굴이 굳어.",
+   "from": "밑글",
+   "en": "You know I hate getting my picture taken. My face goes stiff.",
+   "draft": "나 원래 사진 찍는 거 싫어하잖아. 얼굴이 굳어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "작가님이 자연스럽게 하래. 그냥 나만 보고 있어.",
+   "from": "밑글",
+   "en": "The photographer says to be natural. Just keep looking at me.",
+   "draft": "작가님이 자연스럽게 하래. 그냥 나만 보고 있어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "너만 보면 웃음이 나와서 더 이상해지는데.",
+   "from": "밑글",
+   "en": "If I look at you I start laughing and it gets even weirder.",
+   "draft": "너만 보면 웃음이 나와서 더 이상해지는데.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그게 좋은 거야. 자, 내 손 잡고.",
+   "from": "밑글",
+   "en": "That's a good thing. Now, take my hand.",
+   "draft": "그게 좋은 거야. 자, 내 손 잡고.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "근데 이 옷 진짜 나한테 어울려? 너무 어려 보이는 거 아니야?",
+   "from": "밑글",
+   "en": "But does this outfit really suit me? Doesn't it look too young?",
+   "draft": "근데 이 옷 진짜 나한테 어울려? 너무 어려 보이는 거 아니야?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "오빠 아직 젊거든요. 완전 멋있어.",
+   "from": "밑글",
+   "en": "Excuse me, you are still young. You look so cool.",
+   "draft": "오빠 아직 젊거든요. 완전 멋있어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그 말 들으니까 좀 자신감 생긴다.",
+   "from": "밑글",
+   "en": "Hearing that gives me a little confidence.",
+   "draft": "그 말 들으니까 좀 자신감 생긴다.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "봐, 방금 그 표정 좋았어. 작가님도 엄지 올렸어.",
+   "from": "밑글",
+   "en": "See, that look just now was great. The photographer gave a thumbs-up too.",
+   "draft": "봐, 방금 그 표정 좋았어. 작가님도 엄지 올렸어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "진짜? 그럼 한 장만 더 찍자. 이번엔 내가 포즈 정할게.",
+   "from": "밑글",
+   "en": "Really? Then let's take one more. This time I'll pick the pose.",
+   "draft": "진짜? 그럼 한 장만 더 찍자. 이번엔 내가 포즈 정할게.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "웬일이야? 아까는 그렇게 싫다더니.",
+   "from": "밑글",
+   "en": "What's gotten into you? You hated it so much a minute ago.",
+   "draft": "웬일이야? 아까는 그렇게 싫다더니.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "너랑 찍으니까 생각보다 재밌네. 내년에 또 오자.",
+   "from": "밑글",
+   "en": "Taking pictures with you is more fun than I thought. Let's come back next year.",
+   "draft": "너랑 찍으니까 생각보다 재밌네. 내년에 또 오자.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "id": "n_l1_22",
+ "level": "L1",
+ "title": "아들 자랑",
+ "scene": "회사 동료가 아들 자랑을 하는 대화",
+ "register": "polite",
+ "speakers": {
+  "A": "과장",
+  "B": "동료"
+ },
+ "key": [
+  {
+   "expr": "어머",
+   "ko": "놀라거나 감탄할 때 (주로 여자가 씀)",
+   "en": "oh my",
+   "in_text": true
+  },
+  {
+   "expr": "닮다",
+   "ko": "생김새나 성격이 비슷하다",
+   "en": "take after",
+   "in_text": false
+  },
+  {
+   "expr": "자식 자랑",
+   "ko": "자기 아이를 남에게 자랑하는 일",
+   "en": "bragging about your kids",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  1,
+  4
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "이것 좀 보세요. 우리 아들이 그린 그림이에요.",
+   "from": "밑글",
+   "en": "Look at this. My son drew this picture.",
+   "draft": "이것 좀 보세요. 우리 아들이 그린 그림이에요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "어머, 진짜 잘 그렸네요! 몇 살이에요?",
+   "from": "밑글",
+   "en": "Oh my, it's really good! How old is he?",
+   "draft": "어머, 진짜 잘 그렸네요! 몇 살이에요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "이제 일곱 살이에요. 매일 그림만 그려요.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "He's seven now. He draws all day long.",
+   "draft": "이제 일곱 살이요. 매일 그림만 그려요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아버지 닮아서 손이 좋은가 봐요.",
+   "from": "밑글",
+   "en": "He must have good hands like his dad.",
+   "draft": "아버지 닮아서 손이 좋은가 봐요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "하하, 저는 그림 하나도 못 그려요.",
+   "from": "밑글",
+   "en": "Haha, I can't draw at all.",
+   "draft": "하하, 저는 그림 하나도 못 그려요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그럼 어머니 닮았나 봐요.",
+   "from": "밑글",
+   "en": "Then he must take after his mom.",
+   "draft": "그럼 어머니 닮았나 봐요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "맞아요. 그래서 집에서 저만 그림을 못 그려요.",
+   "from": "밑글",
+   "en": "That's right. So I'm the only one at home who can't draw.",
+   "draft": "맞아요. 그래서 집에서 저만 그림을 못 그려요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "아이, 참. 자식 자랑은 언제 들어도 좋네요.",
+   "from": "밑글",
+   "en": "Oh, come on. Hearing people brag about their kids never gets old.",
+   "draft": "아이, 참. 자식 자랑은 언제 들어도 좋네요.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

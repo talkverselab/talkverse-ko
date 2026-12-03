@@ -1,0 +1,119 @@
+{
+ "id": "n_l1_28",
+ "level": "L1",
+ "title": "엄마의 반찬",
+ "scene": "자취하는 아들과 반찬을 보낸 엄마의 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "엄마",
+  "B": "아들"
+ },
+ "key": [
+  {
+   "expr": "챙겨 먹다",
+   "ko": "거르지 않고 잘 먹다",
+   "en": "eat properly",
+   "in_text": false
+  },
+  {
+   "expr": "그럴 줄 알았어",
+   "ko": "미리 짐작했던 일일 때",
+   "en": "I knew it",
+   "in_text": true
+  },
+  {
+   "expr": "엄마밖에 없어",
+   "ko": "엄마만큼 나를 위하는 사람은 없다",
+   "en": "you're the best, Mom",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  4,
+  7
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "반찬 보냈어. 내일 도착할 거야.",
+   "from": "밑글",
+   "en": "I sent you side dishes. They'll arrive tomorrow.",
+   "draft": "반찬 보냈어. 내일 도착할 거야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "우와, 고마워! 뭐 보냈어?",
+   "from": "밑글",
+   "en": "Wow, thanks! What did you send?",
+   "draft": "우와, 고마워! 뭐 보냈어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "김치랑 멸치볶음이랑 계란말이.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Kimchi, stir-fried anchovies and rolled omelet.",
+   "draft": "김치하고 멸치볶음이랑 계란말이.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "엄마 계란말이는 세상에서 제일 맛있어.",
+   "from": "밑글",
+   "en": "Your rolled omelet is the best in the world.",
+   "draft": "엄마 계란말이는 세상에서 제일 맛있어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "밥은 잘 챙겨 먹고 다니지?",
+   "from": "밑글",
+   "en": "You're eating properly, right?",
+   "draft": "밥은 잘 챙겨 먹고 다니지?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "응... 그냥 라면이나 먹고 있었어.",
+   "from": "밑글",
+   "en": "Um... I've just been eating ramen and stuff.",
+   "draft": "응... 그냥 라면이나 먹고 있었어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그럴 줄 알았어. 그래서 보낸 거야.",
+   "from": "밑글",
+   "en": "I knew it. That's why I sent them.",
+   "draft": "그럴 줄 알았어. 그래서 보낸 거야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "역시 엄마밖에 없어. 사랑해!",
+   "from": "밑글",
+   "en": "You're the only one who gets me. Love you!",
+   "draft": "역시 엄마밖에 없어. 사랑해!",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

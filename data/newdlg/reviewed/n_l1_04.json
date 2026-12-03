@@ -43,19 +43,19 @@
    "en": "I got a puppy! I'll send a photo.",
    "draft": "나 강아지 생겼어! 사진 보낼게.",
    "alt": [
-    "나 강아지 입양했어! 사진 봐봐."
+    "나 강아지 키우게 됐어! 사진 보내줄게."
    ],
    "dropped": []
   },
   {
    "num": 2,
    "speaker": "B",
-   "ko": "와, 너무 예뻐! 눈이 정말 크네.",
+   "ko": "우와, 정말 귀엽다! 눈이 진짜 크다.",
    "from": "젬마 그대로",
    "en": "Wow, so pretty! Its eyes are really big.",
    "draft": "와, 진짜 예쁘다! 눈이 아주 크네.",
    "alt": [
-    "우와, 정말 귀엽다! 눈이 진짜 크다."
+    "와, 너무 예뻐! 눈이 정말 크네."
    ],
    "dropped": []
   },
@@ -67,19 +67,19 @@
    "en": "Right? But I haven't picked a name yet.",
    "draft": "그렇지? 근데 아직 이름을 못 정했어.",
    "alt": [
-    "맞지? 근데 아직 이름 안 지었어."
+    "그치? 그런데 이름을 아직 못 정했어."
    ],
    "dropped": []
   },
   {
    "num": 4,
    "speaker": "B",
-   "ko": "색이 하얀색이니까 \"구름\"이 좋겠다.",
+   "ko": "하얘서 \"구름\"이라고 하면 어때?",
    "from": "젬마 그대로",
    "en": "It's white, so how about \"Gureum\" (Cloud)?",
    "draft": "하얀색이니까 \"구름\" 어때?",
    "alt": [
-    "하얘서 \"구름\"이라고 하면 어때?"
+    "색이 하얀색이니까 \"구름\"이 좋겠다."
    ],
    "dropped": []
   },

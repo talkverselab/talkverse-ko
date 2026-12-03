@@ -1,0 +1,119 @@
+{
+ "id": "n_l1_34",
+ "level": "L1",
+ "title": "돌아가신 할아버지",
+ "scene": "할아버지 기일을 앞두고 형제가 나누는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "형",
+  "B": "동생"
+ },
+ "key": [
+  {
+   "expr": "돌아가시다",
+   "ko": "「죽다」의 높임말",
+   "en": "pass away",
+   "in_text": false
+  },
+  {
+   "expr": "시간 진짜 빠르다",
+   "ko": "시간이 금방 지나갔다는 말",
+   "en": "time flies",
+   "in_text": true
+  },
+  {
+   "expr": "처럼",
+   "ko": "무엇과 같이",
+   "en": "like, as",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  1,
+  5
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "다음 주 토요일이 할아버지 돌아가신 날이야.",
+   "from": "밑글",
+   "en": "Next Saturday is the day Grandpa passed away.",
+   "draft": "다음 주 토요일이 할아버지 돌아가신 날이야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "벌써 삼 년이네. 시간 진짜 빠르다.",
+   "from": "밑글",
+   "en": "It's already been three years. Time flies.",
+   "draft": "벌써 삼 년이네. 시간 진짜 빠르다.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그날 아침에 같이 산소에 가자.",
+   "from": "밑글",
+   "en": "Let's go to his grave together that morning.",
+   "draft": "그날 아침에 같이 산소에 가자.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "좋아. 할아버지가 좋아하시던 술도 사 가자.",
+   "from": "밑글",
+   "en": "Okay. Let's bring the liquor Grandpa liked, too.",
+   "draft": "좋아. 할아버지가 좋아하시던 술도 사 가자.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그래. 할아버지처럼 따뜻한 사람은 없었지.",
+   "from": "밑글",
+   "en": "Yeah. There was never anyone as warm as Grandpa.",
+   "draft": "그래. 할아버지처럼 따뜻한 사람은 없었지.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "나 어릴 때 늘 업어 주셨던 거 기억나.",
+   "from": "밑글",
+   "en": "I remember he always carried me on his back when I was little.",
+   "draft": "나 어릴 때 늘 업어 주셨던 거 기억나.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "나도. 지금도 가끔 생각나.",
+   "from": "밑글",
+   "en": "Me too. I still think about it sometimes.",
+   "draft": "나도. 지금도 가끔 생각나.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "토요일에 보자, 형.",
+   "from": "밑글",
+   "en": "See you Saturday.",
+   "draft": "토요일에 보자, 형.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

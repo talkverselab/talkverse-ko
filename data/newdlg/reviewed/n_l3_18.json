@@ -1,0 +1,179 @@
+{
+ "id": "n_l3_18",
+ "level": "L3",
+ "title": "비싸야 나와요",
+ "scene": "운동을 처음 하는 손님이 헬스장에서 등록 상담을 받는 대화",
+ "register": "polite",
+ "speakers": {
+  "A": "트레이너",
+  "B": "손님"
+ },
+ "key": [
+  {
+   "expr": "숨이 차다",
+   "ko": "숨쉬기가 힘들어 헉헉거리다",
+   "en": "be out of breath",
+   "in_text": false
+  },
+  {
+   "expr": "끊다",
+   "ko": "이용권이나 표를 사다",
+   "en": "buy a pass, sign up",
+   "in_text": false
+  },
+  {
+   "expr": "그것도 방법이네요",
+   "ko": "남의 생각을 좋게 받아 줄 때",
+   "en": "that's one way to do it",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  4,
+  12
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "안녕하세요. 상담 받으러 오셨어요?",
+   "from": "밑글",
+   "en": "Hello. Here for a consultation?",
+   "draft": "안녕하세요. 상담 받으러 오셨어요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 등록하려고요. 근데 운동은 거의 처음이에요.",
+   "from": "밑글",
+   "en": "Yes, I want to sign up. But I'm pretty much new to working out.",
+   "draft": "네, 등록하려고요. 근데 운동은 거의 처음이에요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "괜찮아요. 운동하시는 목적이 있으세요? 살 빼기나 근육 키우기 같은 거요.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "That's fine. Do you have a goal? Like losing weight or building muscle.",
+   "draft": "괜찮아요. 운동하시는 목적이 있으세요? 살 빼기나 근육 같은 거요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "솔직히 계단 오를 때 숨이 너무 차서요. 체력이 약해요.",
+   "from": "밑글",
+   "en": "Honestly, I get really out of breath on stairs. My stamina is weak.",
+   "draft": "솔직히 계단 오를 때 숨이 너무 차서요. 체력이 약해요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그럼 체력부터 기르면 되겠네요. 몇 개월 생각하세요?",
+   "from": "밑글",
+   "en": "Then let's start with stamina. How many months are you thinking?",
+   "draft": "그럼 체력부터 기르면 되겠네요. 몇 개월 생각하세요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "일단 한 달만 해 보려고요.",
+   "from": "밑글",
+   "en": "Just one month for now.",
+   "draft": "일단 한 달만 해 보려고요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "한 달은 십만 원이고요, 육 개월 하시면 반값이에요.",
+   "from": "밑글",
+   "en": "One month is 100,000 won, and if you do six months, it's half price.",
+   "draft": "한 달은 십만 원이고요, 육 개월 하시면 반값이에요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "와, 육 개월짜리가 훨씬 싸네요.",
+   "from": "밑글",
+   "en": "Wow, the six-month one is way cheaper.",
+   "draft": "와, 육 개월짜리가 훨씬 싸네요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "네, 대신 환불은 안 돼요.",
+   "from": "밑글",
+   "en": "Yes, but there are no refunds.",
+   "draft": "네, 대신 환불은 안 돼요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "음, 제가 작년에도 일 년짜리 끊고 세 번 왔거든요.",
+   "from": "밑글",
+   "en": "Hmm, last year I signed up for a year and came three times.",
+   "draft": "음, 제가 작년에도 일 년짜리 끊고 세 번 왔거든요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "하하, 솔직하시네요. 그런 분 많아요.",
+   "from": "밑글",
+   "en": "Haha, you're honest. A lot of people are like that.",
+   "draft": "하하, 솔직하시네요. 그런 분 많아요.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "그래서 이번엔 매달 끊으려고요. 비싸야 나와요, 제가.",
+   "from": "밑글",
+   "en": "So this time I'll pay month to month. I only show up if it's expensive.",
+   "draft": "그래서 이번엔 매달 끊으려고요. 비싸야 나와요, 제가.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "그것도 방법이네요. 그럼 오늘 바로 해 보실래요?",
+   "from": "밑글을 Claude 가 고침",
+   "en": "That's one way to do it. Want to start today, then?",
+   "draft": "그것도 방법이네요. 그럼 오늘 바로 해 볼래요?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "오늘은 상담만… 아, 이게 바로 문제인가 봐요. 지금 할게요!",
+   "from": "밑글",
+   "en": "Just the consultation today... oh, I guess this is exactly the problem. I'll do it now!",
+   "draft": "오늘은 상담만… 아, 이게 바로 문제인가 봐요. 지금 할게요!",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

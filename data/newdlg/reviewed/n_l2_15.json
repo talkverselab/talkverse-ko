@@ -1,0 +1,159 @@
+{
+ "id": "n_l2_15",
+ "level": "L2",
+ "title": "결혼식 전날 밤",
+ "scene": "결혼을 앞둔 친구와 단짝 친구가 나누는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "수빈",
+  "B": "가영"
+ },
+ "key": [
+  {
+   "expr": "실감이 안 나다",
+   "ko": "실제로 일어나는 일처럼 느껴지지 않다",
+   "en": "doesn't feel real",
+   "in_text": false
+  },
+  {
+   "expr": "평생 한 번",
+   "ko": "살면서 단 한 번",
+   "en": "once in a lifetime",
+   "in_text": true
+  },
+  {
+   "expr": "큰일 나다",
+   "ko": "곤란한 일이 생기다",
+   "en": "be a disaster, be in big trouble",
+   "in_text": false
+  }
+ ],
+ "dictation": [
+  1,
+  4
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "내일이 결혼식인데 하나도 실감이 안 나.",
+   "from": "밑글",
+   "en": "The wedding's tomorrow and it doesn't feel real at all.",
+   "draft": "내일이 결혼식인데 하나도 실감이 안 나.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네가 신부라니 나도 안 믿겨. 고등학교 때 반장이던 애가.",
+   "from": "밑글",
+   "en": "I can't believe you're a bride either. The girl who was class president in high school.",
+   "draft": "네가 신부라니 나도 안 믿겨. 고등학교 때 반장이던 애가.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그 얘기는 왜 해. 근데 나 너무 긴장돼서 잠이 안 와.",
+   "from": "밑글",
+   "en": "Why bring that up? Anyway, I'm so nervous I can't sleep.",
+   "draft": "그 얘기는 왜 해. 근데 나 너무 긴장돼서 잠이 안 와.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "당연하지. 평생 한 번 있는 날이잖아.",
+   "from": "밑글",
+   "en": "Of course. It's a once-in-a-lifetime day.",
+   "draft": "당연하지. 평생 한 번 있는 날이잖아.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "혹시 내일 입장하다가 넘어지면 어떡해?",
+   "from": "밑글",
+   "en": "What if I trip walking down the aisle tomorrow?",
+   "draft": "혹시 내일 입장하다가 넘어지면 어떡해?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그럼 내가 영상 찍어서 평생 놀릴게.",
+   "from": "밑글",
+   "en": "Then I'll film it and tease you about it forever.",
+   "draft": "그럼 내가 영상 찍어서 평생 놀릴게.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "야! 너 진짜 친구 맞아?",
+   "from": "밑글",
+   "en": "Hey! Are you really my friend?",
+   "draft": "야! 너 진짜 친구 맞아?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "농담이야. 넘어지면 내가 제일 먼저 달려갈게.",
+   "from": "밑글",
+   "en": "Just kidding. If you fall, I'll be the first one to run to you.",
+   "draft": "농담이야. 넘어지면 내가 제일 먼저 달려갈게.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "고마워. 너 없었으면 이 결혼도 없었을 거야.",
+   "from": "밑글",
+   "en": "Thanks. Without you, this wedding wouldn't be happening.",
+   "draft": "고마워. 너 없었으면 이 결혼도 없었을 거야.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "맞아, 내가 소개해 줬잖아. 그러니까 꼭 행복해야 돼.",
+   "from": "밑글",
+   "en": "Right, I'm the one who set you two up. So you'd better be happy.",
+   "draft": "맞아, 내가 소개해 줬잖아. 그러니까 꼭 행복해야 돼.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "응, 약속할게. 내일 제일 예쁜 신부가 될게.",
+   "from": "밑글을 Claude 가 고침",
+   "en": "Okay, I promise. I'll be the most beautiful bride tomorrow.",
+   "draft": "응, 약속할게. 내일 제일 아름다운 신부가 될게.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "그럼 이제 자. 눈 부으면 큰일 나.",
+   "from": "밑글",
+   "en": "Then go to sleep now. If your eyes get puffy, it's a disaster.",
+   "draft": "그럼 이제 자. 눈 부으면 큰일 나.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}

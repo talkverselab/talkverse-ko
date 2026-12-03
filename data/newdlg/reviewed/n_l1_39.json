@@ -1,0 +1,119 @@
+{
+ "id": "n_l1_39",
+ "level": "L1",
+ "title": "친구를 위해서",
+ "scene": "아픈 친구를 위해 죽을 사 가는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "key": [
+  {
+   "expr": "감기 걸리다",
+   "ko": "감기에 아프게 되다",
+   "en": "catch a cold",
+   "in_text": false
+  },
+  {
+   "expr": "입맛이 없다",
+   "ko": "먹고 싶은 마음이 없다",
+   "en": "have no appetite",
+   "in_text": false
+  },
+  {
+   "expr": "너뿐이야",
+   "ko": "나를 챙기는 사람은 너밖에 없다",
+   "en": "you're the only one",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  2,
+  7
+ ],
+ "para_model": null,
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "너 감기 걸렸다며? 괜찮아?",
+   "from": "밑글",
+   "en": "I heard you caught a cold. Are you okay?",
+   "draft": "너 감기 걸렸다며? 괜찮아?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아니... 목이 너무 아파. 말도 잘 못하겠어.",
+   "from": "밑글",
+   "en": "No... My throat really hurts. I can hardly talk.",
+   "draft": "아니... 목이 너무 아파. 말도 잘 못하겠어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "밥은 먹었어?",
+   "from": "밑글",
+   "en": "Have you eaten?",
+   "draft": "밥은 먹었어?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아무것도 못 먹었어. 입맛이 없어.",
+   "from": "밑글",
+   "en": "I couldn't eat anything. No appetite.",
+   "draft": "아무것도 못 먹었어. 입맛이 없어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "내가 죽 사 갈게. 뭐 좋아해?",
+   "from": "밑글",
+   "en": "I'll bring you some porridge. What do you like?",
+   "draft": "내가 죽 사 갈게. 뭐 좋아해?",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "너무 고마워. 전복죽이면 좋겠어.",
+   "from": "밑글",
+   "en": "Thank you so much. Abalone porridge would be great.",
+   "draft": "너무 고마워. 전복죽이면 좋겠어.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "알았어. 문 앞에 두고 벨 누를게.",
+   "from": "밑글",
+   "en": "Okay. I'll leave it at the door and ring the bell.",
+   "draft": "알았어. 문 앞에 두고 벨 누를게.",
+   "alt": [],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "너뿐이야, 진짜.",
+   "from": "밑글",
+   "en": "You're the only one, seriously.",
+   "draft": "너뿐이야, 진짜.",
+   "alt": [],
+   "dropped": []
+  }
+ ]
+}
