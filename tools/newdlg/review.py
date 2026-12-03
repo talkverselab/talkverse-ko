@@ -2,7 +2,7 @@
 """젬마 변형 검토(uk 공지 12-03 ③). 기계 거르기 + Claude 손 검토 결과를 합쳐 data/newdlg/reviewed/<id>.json 에 저장.
   python3 tools/newdlg/review.py show <id…>   — 기계 거르기 뒤 남은 변형을 번호와 함께 보여 줌(손 검토용)
   python3 tools/newdlg/review.py save         — para/*.json 전부 + data/newdlg/manual*.tsv(손 검토: id<TAB>줄<TAB>변형번호(1|2)<TAB>drop|fix<TAB>이유 또는 고친 문장)로 reviewed/ 를 다시 만듦
-본문(ko) = 통과한 젬마 변형 첫째(uk 정정 12-03 「문장은 젬마모델에서 나온걸 쓸걸(조금 수정 괜찮아)」), 통과 변형이 없으면 Claude 밑글을 두고 from=draft. en 은 밑글 영어(뜻이 같은 변형만 통과시키므로).
+본문(ko) = 통과한 젬마 변형 첫째. 레벨 밖 낱말·핵심 표현/구간 낱말이 빠진 변형은 버리지 않고 Claude 가 고쳐 확정(manual 변형번호 0 fix, 다시 젬마에 보내지 않음 — uk 0428ae1a B). 출처 from = 젬마 그대로 / 젬마를 Claude 가 고침 / 밑글(uk 정정 12-03 「문장은 젬마모델에서 나온걸 쓸걸(조금 수정 괜찮아)」), 통과 변형이 없으면 Claude 밑글을 두고 from=draft. en 은 밑글 영어(뜻이 같은 변형만 통과시키므로).
 기계 거르기: 한글 아닌 글자(한자·영문·가나), 원문과 같음, 두 변형이 같음, 길이 0.4~2배 밖, 높임(요/니다)과 반말이 원문과 다름."""
 import csv, glob, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -62,7 +62,7 @@ else:
             bw = btoks(t['ko'])
             if ok: ok.sort(key=lambda a: (-sum(k in norm(a) for k in keys), -len(btoks(a) & bw)))   # 핵심 표현 → 구간 낱말을 많이 지킨 변형을 본문으로
             final = fin[1] if fin and fin[0] == 'fix' else (ok[0] if ok else t['ko'])
-            lines.append({'num': t['num'], 'speaker': t['speaker'], 'ko': final, 'from': 'gemma' if ok else 'draft', 'en': t['en'],
+            lines.append({'num': t['num'], 'speaker': t['speaker'], 'ko': final, 'from': '젬마를 Claude 가 고침' if fin and fin[0] == 'fix' else ('젬마 그대로' if ok else '밑글'), 'en': t['en'],
                           'draft': t['ko'], 'alt': ok[1:], 'dropped': bad})
             tot['draft'] += 0 if ok else 1
         body = norm(' '.join(x['ko'] for x in lines)); key = [dict(k, in_text=norm(k['expr']) in body) for k in e.get('key', [])]

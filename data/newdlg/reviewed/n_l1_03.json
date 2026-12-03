@@ -39,7 +39,7 @@
    "num": 1,
    "speaker": "A",
    "ko": "나 역 앞에 도착했어. 너 어디쯤이야?",
-   "from": "gemma",
+   "from": "젬마 그대로",
    "en": "I'm in front of the station now. Where are you?",
    "draft": "나 지금 역 앞인데, 너 어디야?",
    "alt": [
@@ -51,7 +51,7 @@
    "num": 2,
    "speaker": "B",
    "ko": "나도 여기 역 앞이야. 몇 번 출구야?",
-   "from": "gemma",
+   "from": "젬마 그대로",
    "en": "I'm in front of the station too. Which exit?",
    "draft": "나도 역 앞이야. 출구 몇 번이야?",
    "alt": [
@@ -63,7 +63,7 @@
    "num": 3,
    "speaker": "A",
    "ko": "3번 출구. 앞에 큰 빵집 있어.",
-   "from": "gemma",
+   "from": "젬마 그대로",
    "en": "Exit 3. I can see a big bakery in front.",
    "draft": "3번. 앞에 큰 빵집이 보여.",
    "alt": [],
@@ -78,7 +78,7 @@
    "num": 4,
    "speaker": "B",
    "ko": "어, 나 반대편에 왔나 봐. 길을 잘못 찾았어.",
-   "from": "gemma",
+   "from": "젬마를 Claude 가 고침",
    "en": "Oh, I guess I'm on the other side. I went the wrong way.",
    "draft": "아, 나는 반대쪽인가 봐. 길을 잘못 찾았네.",
    "alt": [
@@ -90,7 +90,7 @@
    "num": 5,
    "speaker": "A",
    "ko": "그냥 거기 서 있어. 내가 갈게.",
-   "from": "gemma",
+   "from": "젬마를 Claude 가 고침",
    "en": "Just stay there. I'll come your way.",
    "draft": "그냥 거기 서 있어. 내가 그쪽으로 갈게.",
    "alt": [
@@ -102,7 +102,7 @@
    "num": 6,
    "speaker": "B",
    "ko": "고마워. 나 빨간색 모자 쓰고 있어.",
-   "from": "gemma",
+   "from": "젬마 그대로",
    "en": "Thanks. I'm wearing a red hat.",
    "draft": "고마워. 나 빨간 모자 썼어.",
    "alt": [
@@ -114,7 +114,7 @@
    "num": 7,
    "speaker": "A",
    "ko": "아, 찾았다! 저기서 손 흔드는 사람 너지?",
-   "from": "gemma",
+   "from": "젬마를 Claude 가 고침",
    "en": "Oh, found you! That's you waving over there, right?",
    "draft": "아, 찾았다! 저기 손 흔드는 사람 너지?",
    "alt": [
@@ -126,7 +126,7 @@
    "num": 8,
    "speaker": "B",
    "ko": "응, 맞아! 진짜 바로 앞에 있구나.",
-   "from": "gemma",
+   "from": "젬마 그대로",
    "en": "Yep, it's me! You're right in front of me.",
    "draft": "응, 나야! 바로 앞에 있네.",
    "alt": [

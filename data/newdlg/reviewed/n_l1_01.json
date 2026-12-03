@@ -39,7 +39,7 @@
    "num": 1,
    "speaker": "A",
    "ko": "혹시 아빠한테 연락 온 거 있어?",
-   "from": "gemma",
+   "from": "젬마를 Claude 가 고침",
    "en": "Did Dad happen to get in touch with you?",
    "draft": "혹시 아빠한테 연락 왔어?",
    "alt": [
@@ -51,7 +51,7 @@
    "num": 2,
    "speaker": "B",
    "ko": "아니, 왜? 무슨 일이야?",
-   "from": "gemma",
+   "from": "젬마 그대로",
    "en": "No, why? Is something up?",
    "draft": "아니, 왜? 무슨 일 있어?",
    "alt": [
@@ -63,7 +63,7 @@
    "num": 3,
    "speaker": "A",
    "ko": "아까부터 전화를 계속 안 받으셔.",
-   "from": "gemma",
+   "from": "젬마 그대로",
    "en": "He hasn't been picking up since earlier.",
    "draft": "아까부터 계속 전화를 안 받으셔.",
    "alt": [
@@ -75,7 +75,7 @@
    "num": 4,
    "speaker": "B",
    "ko": "아, 오늘 회사 회의 있다고 하셨어.",
-   "from": "gemma",
+   "from": "젬마 그대로",
    "en": "Oh, he said he had a meeting at work today.",
    "draft": "아, 오늘 회사에서 회의 있다고 하셨잖아.",
    "alt": [
@@ -87,7 +87,7 @@
    "num": 5,
    "speaker": "A",
    "ko": "근데 이렇게 오래 안 받으신 적 없어.",
-   "from": "gemma",
+   "from": "젬마 그대로",
    "en": "Still, he's never not answered for this long.",
    "draft": "그래도 이렇게 오래 안 받으신 적은 없거든.",
    "alt": [],
@@ -97,7 +97,7 @@
    "num": 6,
    "speaker": "B",
    "ko": "더 기다려 봐. 내가 엄마한테 물어볼게.",
-   "from": "gemma",
+   "from": "젬마 그대로",
    "en": "Wait a little longer. I'll ask Mom.",
    "draft": "조금만 더 기다려 봐. 내가 엄마한테 물어볼게.",
    "alt": [
@@ -109,7 +109,7 @@
    "num": 7,
    "speaker": "A",
    "ko": "응, 알게 되면 바로 말해 줘.",
-   "from": "gemma",
+   "from": "젬마를 Claude 가 고침",
    "en": "Okay, tell me right away if you find out.",
    "draft": "응, 알면 바로 말해 줘.",
    "alt": [
@@ -121,7 +121,7 @@
    "num": 8,
    "speaker": "B",
    "ko": "걱정하지 마. 별일 없을 거야.",
-   "from": "gemma",
+   "from": "젬마를 Claude 가 고침",
    "en": "Don't worry. It's nothing, I'm sure.",
    "draft": "걱정 마. 별일 없을 거야.",
    "alt": [

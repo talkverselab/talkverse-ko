@@ -39,7 +39,7 @@
    "num": 1,
    "speaker": "A",
    "ko": "나 강아지 생겼어! 사진 보내 줄게.",
-   "from": "gemma",
+   "from": "젬마를 Claude 가 고침",
    "en": "I got a puppy! I'll send a photo.",
    "draft": "나 강아지 생겼어! 사진 보낼게.",
    "alt": [
@@ -51,7 +51,7 @@
    "num": 2,
    "speaker": "B",
    "ko": "와, 너무 예뻐! 눈이 정말 크네.",
-   "from": "gemma",
+   "from": "젬마 그대로",
    "en": "Wow, so pretty! Its eyes are really big.",
    "draft": "와, 진짜 예쁘다! 눈이 아주 크네.",
    "alt": [
@@ -63,7 +63,7 @@
    "num": 3,
    "speaker": "A",
    "ko": "그렇지? 그런데 이름을 아직 못 정했어.",
-   "from": "gemma",
+   "from": "젬마를 Claude 가 고침",
    "en": "Right? But I haven't picked a name yet.",
    "draft": "그렇지? 근데 아직 이름을 못 정했어.",
    "alt": [
@@ -75,7 +75,7 @@
    "num": 4,
    "speaker": "B",
    "ko": "색이 하얀색이니까 \"구름\"이 좋겠다.",
-   "from": "gemma",
+   "from": "젬마 그대로",
    "en": "It's white, so how about \"Gureum\" (Cloud)?",
    "draft": "하얀색이니까 \"구름\" 어때?",
    "alt": [
@@ -87,7 +87,7 @@
    "num": 5,
    "speaker": "A",
    "ko": "오, 괜찮다. 근데 아빠는 \"콩이\"가 좋으시대.",
-   "from": "gemma",
+   "from": "젬마 그대로",
    "en": "Ooh, nice. But my dad likes \"Kongi.\"",
    "draft": "오, 좋다. 근데 우리 아빠는 \"콩이\"가 좋대.",
    "alt": [
@@ -99,7 +99,7 @@
    "num": 6,
    "speaker": "B",
    "ko": "콩이도 귀엽다. 둘 다 불러 봐봐.",
-   "from": "gemma",
+   "from": "젬마 그대로",
    "en": "Kongi's cute too. Try calling it both.",
    "draft": "콩이도 귀엽네. 둘 다 불러 봐.",
    "alt": [
@@ -111,7 +111,7 @@
    "num": 7,
    "speaker": "A",
    "ko": "하하, 그럼 다음 주에 꼭 놀러 와.",
-   "from": "gemma",
+   "from": "젬마 그대로",
    "en": "Haha, then you have to come see it next week.",
    "draft": "하하, 그럼 다음 주에 꼭 보러 와.",
    "alt": [
@@ -123,7 +123,7 @@
    "num": 8,
    "speaker": "B",
    "ko": "당연하지! 강아지 간식 사 갈게.",
-   "from": "gemma",
+   "from": "젬마 그대로",
    "en": "Of course! I'll bring treats.",
    "draft": "당연하지! 간식 사 갈게.",
    "alt": [

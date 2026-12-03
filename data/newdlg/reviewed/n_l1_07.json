@@ -1,0 +1,148 @@
+{
+ "id": "n_l1_07",
+ "level": "L1",
+ "title": "언니 결혼",
+ "scene": "친구에게 언니의 결혼 소식을 전하는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "key": [
+  {
+   "expr": "믿을 수가 없다",
+   "ko": "너무 놀라서 믿기 어렵다",
+   "en": "I can't believe it",
+   "in_text": true
+  },
+  {
+   "expr": "얼마나 좋을까",
+   "ko": "그 사람이 아주 기쁠 거라고 짐작하는 말",
+   "en": "how happy she must be",
+   "in_text": true
+  },
+  {
+   "expr": "전해 줘",
+   "ko": "내 말을 그 사람에게 말해 달라는 뜻",
+   "en": "pass it on",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  4,
+  6
+ ],
+ "para_model": "gemma4:31b-it-qat",
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "야, 우리 언니 결혼한대!",
+   "from": "밑글",
+   "en": "Hey, my sister's getting married!",
+   "draft": "야, 우리 언니 결혼한대!",
+   "alt": [],
+   "dropped": [
+    {
+     "alt": "야, 우리 언니 결혼한대요!",
+     "why": "높임 바뀜"
+    },
+    {
+     "alt": "얘들아, 우리 언니 결혼한대!",
+     "why": "받는 사람이 바뀜(얘들아)"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "정말? 언제 하는데?",
+   "from": "젬마 그대로",
+   "en": "Really? When?",
+   "draft": "진짜? 언제?",
+   "alt": [
+    "진짜로? 언제야?"
+   ],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "내년 봄에 한대. 나도 어제 알았어.",
+   "from": "젬마 그대로",
+   "en": "Next spring. I only heard yesterday.",
+   "draft": "내년 봄에. 나도 어제 들었어.",
+   "alt": [
+    "내년 봄이야. 나도 어제 들었어."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "와, 믿을 수가 없다. 남자 친구 있는 거 몰랐어.",
+   "from": "젬마 그대로",
+   "en": "Wow, I can't believe it. I didn't even know she had a boyfriend.",
+   "draft": "와, 믿을 수가 없다. 남자 친구 있는 줄도 몰랐어.",
+   "alt": [],
+   "dropped": [
+    {
+     "alt": "세상에, 믿을 수가 없다. 남자 친구 있었어?",
+     "why": "평서→질문으로 뜻 바뀜"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "나도 그래! 일 년 동안 만났대.",
+   "from": "젬마 그대로",
+   "en": "Me neither! They've been dating a year.",
+   "draft": "나도! 만난 지 일 년 됐대.",
+   "alt": [
+    "나도! 만난 지 일 년이나 됐대."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "언니 얼마나 좋을까. 축하한다고 꼭 전해 줘.",
+   "from": "젬마 그대로",
+   "en": "She must be so happy. Tell her congrats from me.",
+   "draft": "언니 얼마나 좋을까. 축하한다고 전해 줘.",
+   "alt": [],
+   "dropped": [
+    {
+     "alt": "언니 얼마나 좋을까. 축하한다고 전해 줘.",
+     "why": "원문·다른 변형과 같음"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "응, 결혼식 때 너도 꼭 와야 해.",
+   "from": "젬마 그대로",
+   "en": "Sure. You have to come to the wedding too.",
+   "draft": "응, 결혼식에 너도 꼭 와.",
+   "alt": [
+    "응, 너도 결혼식에 꼭 와."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "당연하지. 옷 뭐 입고 갈까?",
+   "from": "젬마 그대로",
+   "en": "Of course. What should I wear?",
+   "draft": "당연하지. 무슨 옷 입고 가지?",
+   "alt": [
+    "그럼 당연하지. 어떤 옷 입고 가지?"
+   ],
+   "dropped": []
+  }
+ ]
+}
