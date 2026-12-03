@@ -1,0 +1,132 @@
+{
+ "id": "n_l3_31",
+ "level": "L3",
+ "title": "설날 잔소리",
+ "scene": "설날에 큰엄마가 조카에게 연애 질문을 하는 대화",
+ "goal": "Dodging questions at New Year's",
+ "register": "polite",
+ "speakers": {
+  "A": "큰엄마",
+  "B": "민지"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "어이구, 우리 민지 왔구나! 설인데도 얼굴 보기 진짜 힘들다.",
+   "en": "Oh my, our Minji's here! So hard to see your face even at New Year's."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "큰엄마, 새해 복 많이 받으세요. 절 받으세요.",
+   "en": "Auntie, Happy New Year. Please accept my bow."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그래, 그래. 올해도 건강하고. 요즘 회사는 다닐 만해?",
+   "en": "Yes, yes. Stay healthy this year. Is work going okay these days?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "네, 일이 좀 많긴 한데 재미있어요.",
+   "en": "Yes, there's a lot of work, but it's fun."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "다행이다. 근데 남친은 있니?",
+   "en": "Good. So do you have a boyfriend?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아, 큰엄마... 그 질문 나올 줄 알았어요.",
+   "en": "Oh, Auntie... I knew that question was coming."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "왜, 궁금하잖아. 사촌 언니는 벌써 애가 둘인데.",
+   "en": "Why, I'm curious. Your cousin already has two kids."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "저는 지금 혼자가 편해요. 자유가 최고예요.",
+   "en": "I'm comfortable on my own right now. Freedom is the best."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "그래도 나이 들면 외로워. 큰엄마가 좋은 사람 소개해 줄까?",
+   "en": "Still, you get lonely as you age. Want me to introduce you to someone nice?"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "괜찮아요. 아, 큰엄마! 전 부치는 거 도와드릴게요.",
+   "en": "I'm fine. Oh, Auntie! Let me help you fry the jeon."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "어허, 말 돌리지 말고. 우리 교회 집사님 아들이 있는데...",
+   "en": "Hey, don't change the subject. There's a deacon at my church with a son..."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "어, 큰엄마, 기름 튀어요! 불 좀 줄이세요!",
+   "en": "Oh, Auntie, the oil's splattering! Turn down the heat!"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "어머, 어머! 하여튼 너 때문에 정신이 없다.",
+   "en": "Oh my, oh my! Honestly, you've got me all flustered."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "하하, 제가 여기서 할게요. 큰엄마는 좀 쉬세요.",
+   "en": "Haha, I'll do it here. You take a break, Auntie."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "그래, 대신 집사님 아들 얘기는 밥 먹고 마저 하자.",
+   "en": "Fine, but we'll finish the deacon's son talk after we eat."
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "아이고... 오늘 전 많이 부쳐야겠네요.",
+   "en": "Oh boy... looks like I'll be frying a lot of jeon today."
+  }
+ ],
+ "key": [
+  {
+   "expr": "다닐 만하다",
+   "ko": "다니기에 그럭저럭 괜찮다",
+   "en": "manageable, not bad to attend"
+  },
+  {
+   "expr": "말 돌리다",
+   "ko": "대답하기 싫어서 다른 이야기를 하다",
+   "en": "change the subject"
+  },
+  {
+   "expr": "정신이 없다",
+   "ko": "너무 바쁘거나 혼란스럽다",
+   "en": "be flustered, hectic"
+  }
+ ],
+ "dictation": [
+  1,
+  8
+ ]
+}

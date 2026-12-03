@@ -1,0 +1,108 @@
+{
+ "id": "n_l2_16",
+ "level": "L2",
+ "title": "백일 작전",
+ "scene": "여자 친구와의 백일 깜짝 이벤트를 친구와 상의하는 채팅",
+ "goal": "Planning a 100-day anniversary surprise",
+ "register": "casual",
+ "speakers": {
+  "A": "민준",
+  "B": "지호"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "야, 다음 주가 우리 백일인데 뭐 특별한 거 없을까?",
+   "en": "Hey, next week's our hundred-day anniversary. Got any ideas for something special?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "백일? 벌써? 너희 사귄 지 얼마 안 된 줄 알았는데.",
+   "en": "A hundred days? Already? I thought you two just started dating."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그러니까. 근데 걔가 은근히 기념일 챙기는 스타일이거든.",
+   "en": "I know, right. But she's secretly the type who's big on anniversaries."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그럼 미리 계획 짜야지. 꽃이랑 편지는 기본이고.",
+   "en": "Then you've got to plan ahead. Flowers and a letter are a given."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "편지는 자신 없어. 나 글 쓰는 능력이 아예 없다니까.",
+   "en": "I'm not confident about the letter. I have zero writing skills, I'm telling you."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "잘 쓰려고 하지 마. 진심만 담으면 돼.",
+   "en": "Don't try to write it well. Just put what you really feel in it."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그리고 영상도 하나 만들까 봐. 우리 사진 모아서.",
+   "en": "And I'm thinking of making a video too. Putting all our photos together."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "오, 좋다. 근데 걔 눈치 엄청 빠르지 않아?",
+   "en": "Ooh, nice. But isn't she super quick to catch on?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "맞아. 어제도 폰 화면 가리다가 들킬 뻔했어.",
+   "en": "Yeah. Yesterday I almost got caught covering my phone screen."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "하하, 바람피우는 줄 알겠다. 티 내지 말고 끝까지 버텨.",
+   "en": "Haha, she'll think you're cheating. Don't let it show, just hold out till the end."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "알았어. 작전 성공하면 내가 고기 쏜다.",
+   "en": "Got it. If the mission works, barbecue's on me."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "콜! 파이팅!",
+   "en": "Deal! You got this!"
+  }
+ ],
+ "key": [
+  {
+   "expr": "눈치가 빠르다",
+   "ko": "남의 마음이나 상황을 금방 알아채다",
+   "en": "quick to catch on"
+  },
+  {
+   "expr": "티 내다",
+   "ko": "마음이나 사실이 겉으로 드러나게 하다",
+   "en": "let it show"
+  },
+  {
+   "expr": "쏘다",
+   "ko": "친구에게 밥이나 술을 사 주다",
+   "en": "to treat someone"
+  }
+ ],
+ "dictation": [
+  6,
+  10
+ ]
+}

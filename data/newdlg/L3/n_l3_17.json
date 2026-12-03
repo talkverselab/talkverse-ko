@@ -1,0 +1,120 @@
+{
+ "id": "n_l3_17",
+ "level": "L3",
+ "title": "빠진 코드",
+ "scene": "보일러가 고장 난 집에 수리 기사가 온 대화",
+ "goal": "A repairman checks the boiler",
+ "register": "polite",
+ "speakers": {
+  "A": "수리 기사",
+  "B": "집에 사는 사람"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "안녕하세요, 보일러 때문에 연락 주셨죠?",
+   "en": "Hello, you called about the boiler?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 어제부터 뜨거운 물이 안 나와요. 난방도 안 되고요.",
+   "en": "Yes, there's been no hot water since yesterday. No heat either."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "보일러 어디 있어요? 한번 볼게요.",
+   "en": "Where's the boiler? Let me take a look."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "베란다에 있어요. 오래돼서 그런 걸까요?",
+   "en": "It's on the balcony. Could it be because it's old?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "몇 년 쓰셨어요? 십 년 넘으면 바꾸시는 게 나아요.",
+   "en": "How long have you had it? After ten years, it's better to replace it."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "이사 올 때부터 있었으니까… 잘 모르겠어요.",
+   "en": "It was here when I moved in, so... I'm not sure."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "화면에 에러 번호가 떠 있네요. 가스는 정상인데요.",
+   "en": "There's an error code on the screen. The gas is fine, though."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그럼 큰 고장이에요? 비싸게 나오면 어쩌죠?",
+   "en": "So is it a big problem? What if it's expensive?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "잠깐만요. 아, 이거 전원 코드가 빠져 있었네요.",
+   "en": "Hold on. Oh, the power cord was unplugged."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "네? 그게 다예요?",
+   "en": "What? That's it?"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "네, 누가 청소하다가 건드렸나 봐요.",
+   "en": "Yeah, someone must have bumped it while cleaning."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "아, 어제 제가 베란다 대청소를 했거든요. 부끄럽네요.",
+   "en": "Oh, I deep cleaned the balcony yesterday. How embarrassing."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "괜찮아요. 이런 경우 의외로 많아요. 출장비만 받을게요.",
+   "en": "It's okay. This happens more than you'd think. I'll just charge the call-out fee."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "네, 당연히 드려야죠. 커피라도 한잔하고 가세요.",
+   "en": "Of course, I should pay that. At least have a cup of coffee before you go."
+  }
+ ],
+ "key": [
+  {
+   "expr": "고장",
+   "ko": "기계가 망가져 작동하지 않는 것",
+   "en": "breakdown"
+  },
+  {
+   "expr": "건드리다",
+   "ko": "손이나 몸을 살짝 대다",
+   "en": "touch, bump"
+  },
+  {
+   "expr": "출장비",
+   "ko": "집에 와서 일해 준 대가로 내는 돈",
+   "en": "call-out fee"
+  }
+ ],
+ "dictation": [
+  2,
+  9
+ ]
+}

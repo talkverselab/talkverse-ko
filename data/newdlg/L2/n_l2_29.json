@@ -1,0 +1,108 @@
+{
+ "id": "n_l2_29",
+ "level": "L2",
+ "title": "빵집 사장님",
+ "scene": "회사를 그만두고 빵집을 차리겠다는 남자 친구와 여자 친구의 대화",
+ "goal": "When your boyfriend wants to quit and open a bakery",
+ "register": "casual",
+ "speakers": {
+  "A": "혜진",
+  "B": "동현"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "회사 그만두고 사업한다는 거, 진심이야?",
+   "en": "Are you serious about quitting your job to start a business?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "응. 오래 고민했어. 더 늦으면 아예 못 할 것 같아.",
+   "en": "Yeah. I've thought about it a long time. If I wait any longer, I don't think I'll ever do it."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "솔직히 나 좀 불안해. 우리 결혼 계획도 있잖아.",
+   "en": "Honestly, I'm a little anxious. We've got wedding plans, too."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "알아. 그래서 당분간은 모아 둔 돈으로만 버텨 볼 거야. 빚은 안 져.",
+   "en": "I know. So for now I'll just get by on what I've saved. No debt."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "무슨 사업인데? 아직 제대로 들은 적이 없어.",
+   "en": "What kind of business? I've never properly heard about it."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "동네 빵집 차리려고. 나 옛날부터 빵 굽는 거 좋아했잖아.",
+   "en": "I want to open a neighborhood bakery. You know I've loved baking bread forever."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그건 그렇지. 네 빵 먹고 반한 게 나잖아.",
+   "en": "That's true. I'm the one who fell for you after eating your bread."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그러니까. 첫 손님이 평생 손님 된 거지.",
+   "en": "Exactly. My first customer became my customer for life."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "좋아. 대신 하나만 약속해. 힘들면 혼자 숨기지 말고 말해.",
+   "en": "Okay. But promise me one thing. If it gets hard, don't hide it, tell me."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "약속할게. 반대 안 해 줘서 진짜 고마워.",
+   "en": "I promise. Thanks so much for not being against it."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "반대를 왜 해. 내가 첫 번째 알바생 할게.",
+   "en": "Why would I be against it? I'll be your first part-timer."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "월급은 빵으로 줘도 되지?",
+   "en": "I can pay you in bread, right?"
+  }
+ ],
+ "key": [
+  {
+   "expr": "빚을 지다",
+   "ko": "남에게 돈을 빌려서 갚아야 하게 되다",
+   "en": "to go into debt"
+  },
+  {
+   "expr": "반하다",
+   "ko": "누군가에게 마음을 빼앗기다",
+   "en": "to fall for someone"
+  },
+  {
+   "expr": "버티다",
+   "ko": "힘든 상황을 참고 견디다",
+   "en": "to hold out, get by"
+  }
+ ],
+ "dictation": [
+  4,
+  9
+ ]
+}

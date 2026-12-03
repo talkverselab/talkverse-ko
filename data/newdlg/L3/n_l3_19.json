@@ -1,0 +1,126 @@
+{
+ "id": "n_l3_19",
+ "level": "L3",
+ "title": "기운은 충분해요",
+ "scene": "밥을 안 먹는 고양이를 데리고 동물병원에 온 대화",
+ "goal": "Taking a cat to the vet",
+ "register": "polite",
+ "speakers": {
+  "A": "수의사",
+  "B": "보호자"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "어떻게 오셨어요?",
+   "en": "What brings you in?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "우리 고양이가 어제부터 밥을 잘 안 먹어요. 기운도 없고요.",
+   "en": "My cat hasn't been eating well since yesterday. And she has no energy."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그래요? 몇 살이에요?",
+   "en": "Really? How old is she?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "다섯 살이요. 원래 엄청 잘 먹는 앤데요.",
+   "en": "Five. She usually eats like crazy."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "혹시 최근에 바뀐 게 있어요? 사료나 집 환경 같은 거요.",
+   "en": "Has anything changed recently? Her food or things at home?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "사료는 그대로예요. 아, 지난주에 소파를 새로 샀어요.",
+   "en": "Her food's the same. Oh, I bought a new sofa last week."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "고양이들이 그런 변화에 예민하거든요. 일단 좀 볼게요.",
+   "en": "Cats are sensitive to changes like that. Let me take a look first."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "조심하세요. 낯선 사람은 잘 물어요.",
+   "en": "Careful. She bites strangers."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "괜찮아요, 익숙해요. 아야!",
+   "en": "It's okay, I'm used to it. Ouch!"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "아이구, 죄송해요! 괜찮으세요?",
+   "en": "Oh no, I'm so sorry! Are you okay?"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "네, 괜찮아요. 무는 걸 보니까 기운은 충분하네요.",
+   "en": "Yes, I'm fine. Judging by that bite, she has plenty of energy."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "그럼 왜 밥을 안 먹을까요?",
+   "en": "Then why won't she eat?"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "배를 만져 보니 별문제는 없어요. 혹시 간식 많이 주셨어요?",
+   "en": "Her belly feels fine. Have you been giving her a lot of treats?"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "아, 새 소파를 안 긁으면 간식을 줬어요. 하루에 열 번쯤요?",
+   "en": "Oh, I gave her a treat every time she didn't scratch the new sofa. About ten times a day?"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "그게 답이네요. 배가 불러서 밥을 안 먹는 거예요. 간식은 줄이세요.",
+   "en": "There's your answer. She's full, so she's skipping meals. Cut back on the treats."
+  }
+ ],
+ "key": [
+  {
+   "expr": "기운이 없다",
+   "ko": "힘이 없어 보이다",
+   "en": "have no energy"
+  },
+  {
+   "expr": "예민하다",
+   "ko": "작은 것에도 쉽게 반응하다",
+   "en": "be sensitive"
+  },
+  {
+   "expr": "배가 부르다",
+   "ko": "많이 먹어서 더 먹을 수 없다",
+   "en": "be full"
+  }
+ ],
+ "dictation": [
+  2,
+  7
+ ]
+}

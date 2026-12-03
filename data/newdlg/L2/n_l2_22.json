@@ -1,0 +1,108 @@
+{
+ "id": "n_l2_22",
+ "level": "L2",
+ "title": "운전 연수",
+ "scene": "남자 친구가 여자 친구에게 운전을 가르치는 차 안의 대화",
+ "goal": "Teaching your girlfriend to drive",
+ "register": "casual",
+ "speakers": {
+  "A": "성민",
+  "B": "다은"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "자, 천천히 출발해 봐. 브레이크 밟고 있지?",
+   "en": "Okay, pull out slowly. Your foot's on the brake, right?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "응. 근데 왜 이렇게 떨리지? 손에 땀 나.",
+   "en": "Yeah. But why am I so nervous? My hands are sweating."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "괜찮아. 연인끼리 운전 가르치면 싸운다던데, 우리는 안 싸울 거야.",
+   "en": "It's fine. They say couples fight when one teaches the other to drive, but we won't."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그 말 들으니까 더 불안해.",
+   "en": "Hearing that makes me more anxious."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "오른쪽 봐. 아니, 너무 붙었어! 조금만 왼쪽으로.",
+   "en": "Look right. No, you're too close! A little to the left."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "소리 지르지 마! 깜짝 놀랐잖아.",
+   "en": "Don't yell! You scared me."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "미안, 미안. 잘하고 있어. 진짜 대단해.",
+   "en": "Sorry, sorry. You're doing great. Really impressive."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "거짓말. 방금 네 표정 다 봤거든.",
+   "en": "Liar. I saw your face just now."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "내 표정은 원래 이래. 자, 이제 멈추고 주차해 보자.",
+   "en": "My face always looks like that. Okay, now let's stop and try parking."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "주차는 아예 자신 없어. 오늘은 여기까지만 할래.",
+   "en": "I've got zero confidence in parking. I'm done for today."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그래. 이 정도면 싸움 없이 끝난 거지?",
+   "en": "Okay. That counts as getting through it without a fight, right?"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "응. 대신 집에 갈 때는 네가 운전해.",
+   "en": "Yeah. But you're driving us home."
+  }
+ ],
+ "key": [
+  {
+   "expr": "깜짝 놀라다",
+   "ko": "갑자기 크게 놀라다",
+   "en": "to be startled"
+  },
+  {
+   "expr": "자신 없다",
+   "ko": "잘할 수 있다는 믿음이 없다",
+   "en": "not confident"
+  },
+  {
+   "expr": "여기까지만 할래",
+   "ko": "이제 그만하겠다는 말",
+   "en": "I'll stop here"
+  }
+ ],
+ "dictation": [
+  3,
+  10
+ ]
+}

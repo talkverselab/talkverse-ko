@@ -1,0 +1,120 @@
+{
+ "id": "n_l3_24",
+ "level": "L3",
+ "title": "알바 첫날",
+ "scene": "김밥집 아르바이트 첫날 사장님에게 배우는 대화",
+ "goal": "First day at a part-time job",
+ "register": "polite",
+ "speakers": {
+  "A": "사장님",
+  "B": "알바생"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "오늘이 첫날이죠? 긴장하지 말고 천천히 해요.",
+   "en": "Today's your first day, right? Don't be nervous, take it slow."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 사장님. 열심히 하겠습니다. 뭐부터 하면 될까요?",
+   "en": "Yes, boss. I'll work hard. What should I start with?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "일단 김밥 싸는 것부터 배워 봐요. 밥을 김 위에 얇게 까는 게 중요해요.",
+   "en": "First, learn to roll gimbap. Spreading the rice thin on the seaweed is key."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "이렇게요? 생각보다 어렵네요.",
+   "en": "Like this? It's harder than I thought."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "밥이 너무 많아요. 욕심내면 다 터져요.",
+   "en": "Too much rice. If you get greedy, it all bursts."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아, 네. 재료는 어디에다 놓으면 돼요?",
+   "en": "Oh, okay. Where do I put the fillings?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "가운데에 한 줄로요. 그리고 힘을 줘서 꽉 말면 돼요.",
+   "en": "In a line in the middle. Then roll it up tight."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "됐다! 사장님, 이거 완벽하지 않아요?",
+   "en": "Done! Boss, isn't this perfect?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "오, 처음치고 실력이 좋네요. 근데 단무지를 안 넣었네요.",
+   "en": "Oh, pretty skilled for a first try. But you left out the pickled radish."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "어? 어쩐지 노란색이 하나도 안 보이더라고요.",
+   "en": "Huh? No wonder I couldn't see any yellow."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "하하, 괜찮아요. 그건 학생이 먹어요.",
+   "en": "Haha, it's fine. You can eat that one."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "진짜요? 그럼 일부러 하나 더 틀려도 돼요?",
+   "en": "Really? Then can I mess up one more on purpose?"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "어허, 그건 안 되지. 이제 손님 오실 시간이에요.",
+   "en": "Hey now, no way. Customers are about to come in."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "네, 이번엔 확실히 넣을게요!",
+   "en": "Okay, I'll definitely put it in this time!"
+  }
+ ],
+ "key": [
+  {
+   "expr": "욕심내다",
+   "ko": "필요보다 더 많이 가지려고 하다",
+   "en": "be greedy"
+  },
+  {
+   "expr": "처음치고",
+   "ko": "처음인 것을 생각하면",
+   "en": "for a first time"
+  },
+  {
+   "expr": "어쩐지",
+   "ko": "이유를 알고 나서 「그래서 그랬구나」 할 때",
+   "en": "no wonder"
+  }
+ ],
+ "dictation": [
+  3,
+  5
+ ]
+}

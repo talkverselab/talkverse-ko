@@ -1,0 +1,120 @@
+{
+ "id": "n_l3_06",
+ "level": "L3",
+ "title": "걸어서 오 분",
+ "scene": "집을 구하는 손님이 중개사와 원룸을 보러 간 대화",
+ "goal": "Viewing an apartment",
+ "register": "polite",
+ "speakers": {
+  "A": "중개사",
+  "B": "손님"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "이 집이에요. 지은 지 오 년밖에 안 돼서 굉장히 깨끗해요.",
+   "en": "This is the place. It's only five years old, so it's really clean."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "와, 사진보다 넓네요. 햇빛도 잘 들고요.",
+   "en": "Wow, it's bigger than in the photos. And it gets good sunlight."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그렇죠? 남향이라 겨울에도 따뜻해요.",
+   "en": "Right? It faces south, so it's warm even in winter."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "근데 역까지 거리는 얼마나 돼요?",
+   "en": "But how far is it to the station?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "걸어서 십 분이요. 버스 정류장은 바로 앞이고요.",
+   "en": "Ten minutes on foot. And the bus stop's right out front."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "광고에는 오 분이라고 돼 있던데요?",
+   "en": "The ad said five minutes, though?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "아, 그건 제가 걸었을 때고요. 제가 걸음이 좀 빨라요.",
+   "en": "Oh, that's when I walked it. I walk kind of fast."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "하하, 그럼 저는 십오 분이겠네요. 수납공간은 충분해요?",
+   "en": "Haha, then for me it'll be fifteen. Is there enough storage?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "네, 붙박이장 있고 베란다도 따로 있어요.",
+   "en": "Yes, there's a built-in closet and a separate balcony."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "관리비는 한 달에 어느 정도 나와요?",
+   "en": "How much is the maintenance fee each month?"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "평균 십오만 원 정도예요. 겨울엔 조금 더 나오고요.",
+   "en": "About 150,000 won on average. A bit more in winter."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "생각보다 괜찮네요. 이 정도면 금방 나가겠죠?",
+   "en": "Better than I thought. At this price it'll go fast, right?"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "네, 오늘만 세 팀 더 보러 와요. 타이밍이 중요해요.",
+   "en": "Yes, three more people are coming to see it today. Timing matters."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "그럼 저녁까지 연락드릴게요. 역까지 직접 걸어 보고요.",
+   "en": "Then I'll call you by this evening. After I walk to the station myself."
+  }
+ ],
+ "key": [
+  {
+   "expr": "햇빛이 잘 들다",
+   "ko": "집 안에 해가 많이 들어오다",
+   "en": "get a lot of sunlight"
+  },
+  {
+   "expr": "금방 나가다",
+   "ko": "집이 빨리 계약되다",
+   "en": "get snapped up"
+  },
+  {
+   "expr": "타이밍",
+   "ko": "무엇을 하기에 알맞은 때",
+   "en": "timing"
+  }
+ ],
+ "dictation": [
+  4,
+  12
+ ]
+}

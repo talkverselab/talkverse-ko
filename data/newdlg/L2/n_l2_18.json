@@ -1,0 +1,108 @@
+{
+ "id": "n_l2_18",
+ "level": "L2",
+ "title": "내일 부모님께 인사",
+ "scene": "처음으로 여자 친구 부모님께 인사 가기 전날 밤 커플의 채팅",
+ "goal": "The night before meeting her parents",
+ "register": "casual",
+ "speakers": {
+  "A": "수빈",
+  "B": "현우"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "내일 우리 집 오는 거 떨려?",
+   "en": "Nervous about coming to my place tomorrow?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "떨리냐고? 어제부터 잠을 한숨도 못 잤어.",
+   "en": "Am I nervous? I haven't slept a wink since yesterday."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "하하, 그냥 편하게 와. 우리 아빠 되게 착하셔.",
+   "en": "Haha, just come relaxed. My dad's really sweet."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "근데 처음엔 우리 사귀는 거 반대하셨다면서.",
+   "en": "But didn't you say he was against us dating at first?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그건 옛날 얘기지. 요즘은 너 궁금하다고 맨날 물어보셔.",
+   "en": "That's old news. These days he asks about you all the time because he's curious."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아버님 뭐 좋아하셔? 선물 미리 사 가려고.",
+   "en": "What does your dad like? I want to get a gift ahead of time."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "술 좋아하셔. 근데 너 술 약하잖아. 절대로 많이 마시지 마.",
+   "en": "He likes a drink. But you can't hold your liquor. Absolutely don't drink a lot."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "아버님이 따라 주시는데 어떻게 거절해?",
+   "en": "How am I supposed to refuse when your dad pours for me?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "첫 잔만 받아. 그다음은 내가 알아서 할게.",
+   "en": "Just take the first glass. I'll handle it after that."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "알았어. 그리고 나 정장 입고 갈까? 너무 과한가?",
+   "en": "Okay. And should I wear a suit? Is that too much?"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "정장까지는 필요 없어. 평소 스타일이 제일 너다워.",
+   "en": "No need for a suit. Your usual style is the most you."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "알았어. 근데 나 긴장해서 쓰러지면 네가 책임져.",
+   "en": "Okay. But if I faint from nerves, that's on you."
+  }
+ ],
+ "key": [
+  {
+   "expr": "한숨도 못 자다",
+   "ko": "잠을 조금도 자지 못하다",
+   "en": "not sleep a wink"
+  },
+  {
+   "expr": "술이 약하다",
+   "ko": "술을 조금만 마셔도 취하다",
+   "en": "can't hold your liquor"
+  },
+  {
+   "expr": "알아서 할게",
+   "ko": "걱정 말라고, 내가 상황에 맞게 하겠다는 말",
+   "en": "I'll take care of it"
+  }
+ ],
+ "dictation": [
+  5,
+  9
+ ]
+}

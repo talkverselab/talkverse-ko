@@ -1,0 +1,120 @@
+{
+ "id": "n_l3_21",
+ "level": "L3",
+ "title": "면접 날",
+ "scene": "회사 면접에서 지원자가 실수를 들키는 대화",
+ "goal": "Getting through a job interview",
+ "register": "polite",
+ "speakers": {
+  "A": "면접관",
+  "B": "지원자"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "들어오세요. 편하게 앉으셔도 됩니다.",
+   "en": "Come in. Please, have a seat and relax."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "감사합니다. 안녕하십니까, 김지호입니다.",
+   "en": "Thank you. Hello, I'm Kim Jiho."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "많이 떨리시죠? 물 한잔 드시고 천천히 하세요.",
+   "en": "You must be nervous. Have some water and take your time."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "네, 솔직히 손이 좀 떨리네요.",
+   "en": "Yes, honestly, my hands are shaking a little."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "괜찮아요. 먼저 우리 회사에 지원한 이유부터 말씀해 주시겠어요?",
+   "en": "That's okay. Could you start by telling us why you applied here?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "평소에 이 회사 제품을 아껴 쓰는 팬이었거든요. 직접 만드는 사람이 되고 싶었습니다.",
+   "en": "I've always been a fan who takes good care of your products. I wanted to be someone who makes them."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그렇군요. 그럼 본인의 가장 큰 장점은 뭐라고 생각하세요?",
+   "en": "I see. Then what would you say is your biggest strength?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "판단이 빠르고 정확하다는 말을 자주 듣습니다.",
+   "en": "I often hear that my judgment is quick and accurate."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "좋네요. 그런데 이력서 사진이 다른 분 같은데요?",
+   "en": "Good. But the photo on your resume looks like someone else."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "네? 아, 어이구... 친형 사진을 잘못 넣었나 봐요.",
+   "en": "Sorry? Oh no... I must have put in my older brother's photo by mistake."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "하하, 판단이 빠르다고 하셨는데요.",
+   "en": "Haha, and you said your judgment was quick."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "죄송합니다. 이건 확실히 서두르다가 생긴 실수입니다.",
+   "en": "I'm sorry. This was definitely a mistake from rushing."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "형제분이 많이 닮으셨네요. 다음 주까지 수정해서 다시 보내 주세요.",
+   "en": "You two really look alike. Please fix it and send it again by next week."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "네, 꼭 그러겠습니다. 기회 주셔서 감사합니다.",
+   "en": "Yes, I definitely will. Thank you for the chance."
+  }
+ ],
+ "key": [
+  {
+   "expr": "떨리다",
+   "ko": "긴장해서 몸이나 목소리가 흔들리다",
+   "en": "be nervous, shake"
+  },
+  {
+   "expr": "평소에",
+   "ko": "특별한 때가 아닌 보통 때에",
+   "en": "usually, normally"
+  },
+  {
+   "expr": "서두르다",
+   "ko": "빨리 하려고 급하게 움직이다",
+   "en": "rush, hurry"
+  }
+ ],
+ "dictation": [
+  4,
+  12
+ ]
+}

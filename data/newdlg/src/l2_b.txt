@@ -1,0 +1,269 @@
+@ n_l2_16 | L2 | 백일 작전 | 여자 친구와의 백일 깜짝 이벤트를 친구와 상의하는 채팅 | Planning a 100-day anniversary surprise | casual | A=민준, B=지호
+A: 야, 다음 주가 우리 백일인데 뭐 특별한 거 없을까? / Hey, next week's our hundred-day anniversary. Got any ideas for something special?
+B: 백일? 벌써? 너희 사귄 지 얼마 안 된 줄 알았는데. / A hundred days? Already? I thought you two just started dating.
+A: 그러니까. 근데 걔가 은근히 기념일 챙기는 스타일이거든. / I know, right. But she's secretly the type who's big on anniversaries.
+B: 그럼 미리 계획 짜야지. 꽃이랑 편지는 기본이고. / Then you've got to plan ahead. Flowers and a letter are a given.
+A: 편지는 자신 없어. 나 글 쓰는 능력이 아예 없다니까. / I'm not confident about the letter. I have zero writing skills, I'm telling you.
+B: 잘 쓰려고 하지 마. 진심만 담으면 돼. / Don't try to write it well. Just put what you really feel in it.
+A: 그리고 영상도 하나 만들까 봐. 우리 사진 모아서. / And I'm thinking of making a video too. Putting all our photos together.
+B: 오, 좋다. 근데 걔 눈치 엄청 빠르지 않아? / Ooh, nice. But isn't she super quick to catch on?
+A: 맞아. 어제도 폰 화면 가리다가 들킬 뻔했어. / Yeah. Yesterday I almost got caught covering my phone screen.
+B: 하하, 바람피우는 줄 알겠다. 티 내지 말고 끝까지 버텨. / Haha, she'll think you're cheating. Don't let it show, just hold out till the end.
+A: 알았어. 작전 성공하면 내가 고기 쏜다. / Got it. If the mission works, barbecue's on me.
+B: 콜! 파이팅! / Deal! You got this!
+* 눈치가 빠르다 / 남의 마음이나 상황을 금방 알아채다 / quick to catch on
+* 티 내다 / 마음이나 사실이 겉으로 드러나게 하다 / let it show
+* 쏘다 / 친구에게 밥이나 술을 사 주다 / to treat someone
+# 6,10
+
+@ n_l2_17 | L2 | 새벽 한 시 영상 통화 | 호주에 있는 남자 친구와 장거리 연애 중인 커플의 영상 통화 | A late-night long-distance video call | casual | A=서연, B=태오
+A: 자기야, 거기 지금 몇 시야? 목소리가 왜 이렇게 졸려? / Babe, what time is it there? Why do you sound so sleepy?
+B: 새벽 한 시. 알바 끝나고 이제 들어왔어. / One a.m. I just got in after my part-time job.
+A: 어휴, 맨날 이렇게 늦게 끝나면 몸 버리겠다. / Ugh, if you finish this late every day, you're going to wreck your health.
+B: 괜찮아. 돈 모아서 다음 달에 한국 가려고 버티는 거야. / It's fine. I'm sticking it out so I can save up and come to Korea next month.
+A: 진짜? 비행기 표 샀어? / Really? Did you get your plane ticket?
+B: 아직. 근데 하필 그때 표값이 훨씬 올랐더라. / Not yet. But of all times, ticket prices went way up then.
+A: 그럼 내가 반 낼게. 이건 너 혼자 책임질 일 아니잖아. / Then I'll pay half. This isn't something you should have to carry alone.
+B: 됐어. 그건 내 자존심 문제야. / No way. That's a matter of pride for me.
+A: 자존심은 무슨. 나 요새 너 보고 싶어서 잠도 잘 못 자. / Pride, my foot. Lately I miss you so much I can't even sleep.
+B: 나도. 화면으로 보니까 더 보고 싶다. / Me too. Seeing you on screen just makes me miss you more.
+A: 그럼 얼른 자. 내일 또 통화하자. / Then hurry up and sleep. Let's talk again tomorrow.
+B: 응. 근데 끊기 싫다. 일 분만 더 보자. / Okay. But I don't want to hang up. Just one more minute.
+* 몸 버리다 / 무리해서 건강을 해치다 / wreck your health
+* 하필 / 많은 때 중에 굳이 그때 / of all times
+* 자존심은 무슨 / 그런 건 중요하지 않다고 가볍게 받아치는 말 / pride, my foot
+# 4,9
+
+@ n_l2_18 | L2 | 내일 부모님께 인사 | 처음으로 여자 친구 부모님께 인사 가기 전날 밤 커플의 채팅 | The night before meeting her parents | casual | A=수빈, B=현우
+A: 내일 우리 집 오는 거 떨려? / Nervous about coming to my place tomorrow?
+B: 떨리냐고? 어제부터 잠을 한숨도 못 잤어. / Am I nervous? I haven't slept a wink since yesterday.
+A: 하하, 그냥 편하게 와. 우리 아빠 되게 착하셔. / Haha, just come relaxed. My dad's really sweet.
+B: 근데 처음엔 우리 사귀는 거 반대하셨다면서. / But didn't you say he was against us dating at first?
+A: 그건 옛날 얘기지. 요즘은 너 궁금하다고 맨날 물어보셔. / That's old news. These days he asks about you all the time because he's curious.
+B: 아버님 뭐 좋아하셔? 선물 미리 사 가려고. / What does your dad like? I want to get a gift ahead of time.
+A: 술 좋아하셔. 근데 너 술 약하잖아. 절대로 많이 마시지 마. / He likes a drink. But you can't hold your liquor. Absolutely don't drink a lot.
+B: 아버님이 따라 주시는데 어떻게 거절해? / How am I supposed to refuse when your dad pours for me?
+A: 첫 잔만 받아. 그다음은 내가 알아서 할게. / Just take the first glass. I'll handle it after that.
+B: 알았어. 그리고 나 정장 입고 갈까? 너무 과한가? / Okay. And should I wear a suit? Is that too much?
+A: 정장까지는 필요 없어. 평소 스타일이 제일 너다워. / No need for a suit. Your usual style is the most you.
+B: 알았어. 근데 나 긴장해서 쓰러지면 네가 책임져. / Okay. But if I faint from nerves, that's on you.
+* 한숨도 못 자다 / 잠을 조금도 자지 못하다 / not sleep a wink
+* 술이 약하다 / 술을 조금만 마셔도 취하다 / can't hold your liquor
+* 알아서 할게 / 걱정 말라고, 내가 상황에 맞게 하겠다는 말 / I'll take care of it
+# 5,9
+
+@ n_l2_19 | L2 | 문 앞의 빵 | 크게 싸운 다음 날 남자 친구가 사과하는 채팅 | Making up the day after a fight | casual | A=지훈, B=예린
+A: 아직 화 안 풀렸어? / Are you still mad?
+B: 몰라. 어제 네가 한 말 생각하면 또 짜증 나. / I don't know. When I think about what you said yesterday, I get annoyed all over again.
+A: 그건 진짜 내가 잘못했어. 피곤하다고 함부로 말했어. / That was totally my fault. I was tired and said things carelessly.
+B: 피곤하면 아무 말이나 해도 돼? / So if you're tired, you can just say anything?
+A: 아니, 안 되지. 변명 안 할게. 진심으로 미안해. / No, you can't. I won't make excuses. I'm truly sorry.
+B: 음, 그래도 사과는 빨리 하네. / Hm, well, at least you apologize fast.
+A: 그래서 말인데, 사과의 뜻으로 너 좋아하는 빵 사 왔어. / Speaking of which, I got the bread you like, as an apology.
+B: 빵? 어디 있는데? / Bread? Where is it?
+A: 너희 집 문 앞. 한 시간째 서 있었더니 다리가 좀 아프네. / In front of your door. I've been standing here for an hour, so my legs kind of hurt.
+B: 바보야, 왜 진작 말 안 했어! 얼른 들어와. / You idiot, why didn't you say so sooner! Hurry up and come in.
+A: 그럼 이제 화 다 풀린 거지? / So you're not mad anymore, right?
+B: 빵 맛 보고 결정할게. / I'll decide after I taste the bread.
+* 화가 풀리다 / 화난 마음이 없어지다 / to stop being mad
+* 함부로 말하다 / 생각 없이 아무렇게나 말하다 / to speak carelessly
+* 진작 / 좀 더 일찍 / sooner, earlier
+# 3,12
+
+@ n_l2_20 | L2 | 요즘 우리 이상해 | 연락이 줄어 불안해진 여자 친구와 남자 친구의 대화 | When things feel off between you | casual | A=하은, B=도윤
+A: 우리 요새 좀 이상하지 않아? / Don't you think we've been kind of off lately?
+B: 이상하다니, 뭐가? / Off? What do you mean?
+A: 연락도 줄고, 만나도 너 계속 휴대폰만 보잖아. / We talk less, and even when we meet you just stare at your phone.
+B: 아, 그건 요새 회사 일 때문에 정신이 없어서 그래. / Ah, that's because I've been swamped with work lately.
+A: 알아. 근데 나만 혼자 불안한 것 같아서 서운했어. / I know. But it felt like I was the only one feeling uneasy, and it hurt.
+B: 미안. 네가 그렇게 느끼는 줄 전혀 몰랐어. / Sorry. I had no idea you felt that way.
+A: 솔직히 말해 봐. 나한테 감정이 달라진 거야? / Be honest. Have your feelings for me changed?
+B: 절대 아니야. 오히려 너랑 미래 생각하느라 더 바빴던 거야. / Absolutely not. If anything, I've been busier because I was thinking about our future.
+A: 미래? 그게 무슨 말이야? / Future? What do you mean?
+B: 사실 이사할 집 알아보고 있었어. 너희 회사랑 가까운 데로. / Actually, I've been looking for a place to move. Somewhere close to your office.
+A: 뭐야, 그럼 맨날 휴대폰으로 본 게 집이었어? / What? So all that time on your phone, you were looking at apartments?
+B: 응. 놀라게 해 주려고 숨겼는데, 결국 이렇게 다 밝히네. / Yeah. I hid it to surprise you, but I guess I'm spilling everything now.
+* 정신이 없다 / 너무 바빠서 다른 걸 생각할 틈이 없다 / to be swamped
+* 서운하다 / 기대만큼 마음을 써 주지 않아 아쉽고 섭섭하다 / to feel hurt
+* 오히려 / 생각과 반대로 / if anything, actually
+# 5,8
+
+@ n_l2_21 | L2 | 물병 쪽지 | 러닝 동호회에서 마음에 드는 사람이 생긴 친구의 채팅 | A crush at the running club | casual | A=유나, B=소희
+A: 소희야, 나 러닝 동호회 나간 지 한 달 됐잖아. / Sohee, you know it's been a month since I joined the running club.
+B: 응, 그 새벽에 달리는 거? 아직도 나가? 대단하다. / Yeah, the early-morning one? You still go? Impressive.
+A: 거기 어떤 사람이 있는데, 자꾸 눈에 밟혀. / There's this guy there, and I can't stop thinking about him.
+B: 오, 뭐야. 어떤 스타일인데? / Ooh, what? What's he like?
+A: 키 크고 말이 별로 없어. 근데 내가 뒤처지면 꼭 속도 맞춰서 같이 달려 줘. / He's tall and quiet. But whenever I fall behind, he always slows down and runs with me.
+B: 그건 그냥 착한 거 아니야? 다른 사람한테도 그러는지 잘 봐. / Isn't he just being nice? See if he does that for other people too.
+A: 내가 쭉 지켜봤는데, 나한테만 그래. / I've been watching the whole time, and it's only me.
+B: 너 지금 형사처럼 수사했구나. 증거는 확실해? / So you've been investigating like a detective. Is the evidence solid?
+A: 결정적인 증거도 있어. 어제 내 물병에 쪽지가 붙어 있었거든. / I've got hard evidence too. Yesterday there was a note stuck to my water bottle.
+B: 헐, 뭐라고 쓰여 있었는데? / Whoa, what did it say?
+A: "같이 아침 먹을래요?" 근데 이름이 없어. / "Want to get breakfast together?" But there's no name.
+B: 범인 찾기 시작이네. 내일 그 쪽지 들고 가서 직접 물어봐! / The hunt for the culprit begins. Take that note tomorrow and ask him yourself!
+* 눈에 밟히다 / 자꾸 생각나고 잊히지 않다 / can't get someone out of your head
+* 속도를 맞추다 / 다른 사람과 같은 빠르기로 하다 / to match someone's pace
+* 지켜보다 / 주의해서 계속 보다 / to watch closely
+# 5,11
+
+@ n_l2_22 | L2 | 운전 연수 | 남자 친구가 여자 친구에게 운전을 가르치는 차 안의 대화 | Teaching your girlfriend to drive | casual | A=성민, B=다은
+A: 자, 천천히 출발해 봐. 브레이크 밟고 있지? / Okay, pull out slowly. Your foot's on the brake, right?
+B: 응. 근데 왜 이렇게 떨리지? 손에 땀 나. / Yeah. But why am I so nervous? My hands are sweating.
+A: 괜찮아. 연인끼리 운전 가르치면 싸운다던데, 우리는 안 싸울 거야. / It's fine. They say couples fight when one teaches the other to drive, but we won't.
+B: 그 말 들으니까 더 불안해. / Hearing that makes me more anxious.
+A: 오른쪽 봐. 아니, 너무 붙었어! 조금만 왼쪽으로. / Look right. No, you're too close! A little to the left.
+B: 소리 지르지 마! 깜짝 놀랐잖아. / Don't yell! You scared me.
+A: 미안, 미안. 잘하고 있어. 진짜 대단해. / Sorry, sorry. You're doing great. Really impressive.
+B: 거짓말. 방금 네 표정 다 봤거든. / Liar. I saw your face just now.
+A: 내 표정은 원래 이래. 자, 이제 멈추고 주차해 보자. / My face always looks like that. Okay, now let's stop and try parking.
+B: 주차는 아예 자신 없어. 오늘은 여기까지만 할래. / I've got zero confidence in parking. I'm done for today.
+A: 그래. 이 정도면 싸움 없이 끝난 거지? / Okay. That counts as getting through it without a fight, right?
+B: 응. 대신 집에 갈 때는 네가 운전해. / Yeah. But you're driving us home.
+* 깜짝 놀라다 / 갑자기 크게 놀라다 / to be startled
+* 자신 없다 / 잘할 수 있다는 믿음이 없다 / not confident
+* 여기까지만 할래 / 이제 그만하겠다는 말 / I'll stop here
+# 3,10
+
+@ n_l2_23 | L2 | 영수증 수사 | 남자 친구 바지 주머니에서 반지 가게 영수증을 찾은 여자 친구의 대화 | The receipt in his pocket | casual | A=지민, B=준호
+A: 준호야, 잠깐 앉아 봐. 물어볼 게 있어. / Junho, sit down for a sec. I need to ask you something.
+B: 왜 이렇게 무섭게 그래? 형사 같아. / Why are you being so scary? You're like a detective.
+A: 네 바지 주머니에서 이게 나왔어. 반지 가게 영수증. / This came out of your pants pocket. A receipt from a ring shop.
+B: 아, 그게 그러니까. / Oh, that's, um, well.
+A: 날짜는 지난주 토요일. 그날 너 친구 만난다고 했잖아. / The date's last Saturday. You said you were meeting a friend that day.
+B: 만났어! 그 친구랑 같이 간 거야. 의심하지 마. / I did! I went with that friend. Don't be suspicious.
+A: 그럼 그 반지는 누구 건데? 솔직하게 진실을 밝혀. / Then who's the ring for? Tell me the truth.
+B: 아, 진짜 다음 달 기념일까지 숨기려고 했는데. / Ugh, I really wanted to keep it hidden until our anniversary next month.
+A: 어? 기념일? / Huh? Our anniversary?
+B: 응. 네 거야. 손가락 크기를 몰라서 손이 너랑 비슷한 친구랑 간 거야. / Yeah. It's yours. I didn't know your ring size, so I went with a friend whose hands are like yours.
+A: 어떡해. 나 완전히 나쁜 사람 됐네. / Oh no. I totally became the bad guy.
+B: 괜찮아. 대신 기념일에는 처음 보는 척 깜짝 놀라 줘야 돼. / It's okay. But on our anniversary you have to act surprised, like you've never seen it.
+* 의심하다 / 사실인지 아닌지 믿지 못하다 / to be suspicious
+* 어떡해 / 곤란하거나 미안할 때 하는 말 / oh no, what do I do
+* 처음 보는 척 / 이미 알지만 모르는 것처럼 행동하기 / act like it's the first time you see it
+# 6,12
+
+@ n_l2_24 | L2 | 헤어졌어 | 삼 년 사귄 여자 친구와 헤어진 친구를 위로하는 채팅 | Comforting a friend after a breakup | casual | A=태민, B=우진
+A: 우진아, 나 헤어졌어. / Woojin, I got dumped.
+B: 뭐? 갑자기? 너희 삼 년이나 사귀었잖아. / What? Out of nowhere? You two dated for three years.
+A: 걔가 먼저 끝내자고 했어. 이유는 그냥 마음이 식었대. / She said let's end it. The reason was just that her feelings cooled off.
+B: 어휴, 그게 제일 아프지. 지금 어디야? / Ugh, that hurts the most. Where are you now?
+A: 집. 아무것도 하기 싫어서 하루 종일 누워 있어. / Home. I don't feel like doing anything, so I've been lying around all day.
+B: 기다려. 내가 고기 사 들고 갈게. / Hang on. I'll bring over some meat.
+A: 됐어. 입맛도 없어. / Never mind. I've got no appetite.
+B: 그러니까 더 먹어야지. 당분간 혼자 있지 마. 혼자 있으면 생각만 깊어져. / That's exactly why you need to eat. Don't be alone for a while. Alone, you just sink deeper into your thoughts.
+A: 고마워. 근데 나 울어도 놀리지 마. / Thanks. But don't make fun of me if I cry.
+B: 안 놀려. 대신 나 울 때도 놀리지 마. / I won't. But don't make fun of me when I cry either.
+A: 네가 왜 울어? / Why would you cry?
+B: 너 걔 주려고 산 선물이 너무 아까워서. 그거 나 주면 안 돼? / Because the gift you bought for her is going to waste. Can't you just give it to me?
+* 마음이 식다 / 좋아하던 마음이 줄어들다 / feelings cool off
+* 입맛이 없다 / 먹고 싶은 마음이 없다 / to have no appetite
+* 아깝다 / 쓰이지 못하고 버려져서 아쉽다 / it's a waste
+# 3,8
+
+@ n_l2_25 | L2 | 일 주년 사진 | 사귄 지 일 년 된 커플이 사진관에서 기념 촬영을 하는 대화 | First-anniversary photo shoot | casual | A=소연, B=재원
+A: 오빠, 표정이 왜 그래? 촬영 왔으면 웃어야지. / Babe, what's with that face? We came for a photo shoot, you've got to smile.
+B: 나 원래 사진 찍는 거 싫어하잖아. 얼굴이 굳어. / You know I hate getting my picture taken. My face goes stiff.
+A: 작가님이 자연스럽게 하래. 그냥 나만 보고 있어. / The photographer says to be natural. Just keep looking at me.
+B: 너만 보면 웃음이 나와서 더 이상해지는데. / If I look at you I start laughing and it gets even weirder.
+A: 그게 좋은 거야. 자, 내 손 잡고. / That's a good thing. Now, take my hand.
+B: 근데 이 옷 진짜 나한테 어울려? 너무 어려 보이는 거 아니야? / But does this outfit really suit me? Doesn't it look too young?
+A: 오빠 아직 젊거든요. 완전 멋있어. / Excuse me, you are still young. You look so cool.
+B: 그 말 들으니까 좀 자신감 생긴다. / Hearing that gives me a little confidence.
+A: 봐, 방금 그 표정 좋았어. 작가님도 엄지 올렸어. / See, that look just now was great. The photographer gave a thumbs-up too.
+B: 진짜? 그럼 한 장만 더 찍자. 이번엔 내가 포즈 정할게. / Really? Then let's take one more. This time I'll pick the pose.
+A: 웬일이야? 아까는 그렇게 싫다더니. / What's gotten into you? You hated it so much a minute ago.
+B: 너랑 찍으니까 생각보다 재밌네. 내년에 또 오자. / Taking pictures with you is more fun than I thought. Let's come back next year.
+* 어울리다 / 옷이나 모습이 그 사람과 잘 맞다 / to suit someone
+* 웬일이야 / 평소와 달라서 놀랄 때 하는 말 / what's gotten into you?
+* 생각보다 / 예상했던 것과 비교해서 / more than I thought
+# 4,12
+
+@ n_l2_26 | L2 | 김치전 작전 | 남자 친구 어머니의 반대로 고민하는 커플의 대화 | When his mom disapproves | casual | A=나래, B=승우
+A: 어머님이 아직도 반대하셔? / Is your mom still against us?
+B: 응. 어제 또 얘기 꺼냈다가 싸움만 났어. / Yeah. I brought it up again yesterday and it just turned into a fight.
+A: 내가 뭐가 그렇게 마음에 안 드시는 걸까? / What is it about me she dislikes so much?
+B: 너 때문이 아니야. 우리 집안이 원래 좀 옛날식이라서 그래. / It's not you. My family's just kind of old-fashioned.
+A: 그래도 계속 이러면 나 너무 불안해. / Still, if this keeps up, I get really anxious.
+B: 알아. 그래서 이번 주말에 우리 둘이 같이 찾아가려고. / I know. So I want the two of us to go see her together this weekend.
+A: 같이? 나 어머님 앞에서 한마디도 못 할 것 같은데. / Together? I don't think I could say a single word in front of her.
+B: 말은 내가 할게. 너는 그냥 옆에 있어 주면 돼. / I'll do the talking. You just need to be by my side.
+A: 혹시 어머님 좋아하시는 음식 있어? 뭐라도 만들어 갈까? / Does your mom have a favorite food? Should I make something to bring?
+B: 엄마 김치전 엄청 좋아하셔. 근데 아무도 엄마 입맛에 맞게 못 만들어. / Mom loves kimchi pancakes. But nobody can make them the way she likes.
+A: 그거 우리 할머니 비법 있어. 이번엔 내가 제대로 나서 볼게. / I've got my grandma's secret recipe for that. This time I'm really stepping up.
+B: 오, 작전 좋은데? 김치전으로 엄마 마음 뺏자. / Ooh, good plan. Let's win Mom over with kimchi pancakes.
+* 얘기를 꺼내다 / 하기 어려운 이야기를 처음 말하기 시작하다 / to bring something up
+* 입맛에 맞다 / 먹는 사람이 좋아하는 맛이다 / to suit someone's taste
+* 나서다 / 어떤 일을 하려고 앞으로 나오다 / to step up
+# 2,8
+
+@ n_l2_27 | L2 | 오 년 만의 연락 | 오래전에 싸우고 연락이 끊긴 동창에게 먼저 연락하는 채팅 | Reaching out to an old friend after a falling-out | casual | A=경수, B=민호
+A: 민호야, 오랜만이야. 나 경수. 기억하지? / Minho, long time no see. It's Kyungsoo. You remember me?
+B: 경수? 와, 진짜 오랜만이다. 한 오 년 됐나? / Kyungsoo? Wow, it's been forever. Like five years?
+A: 응. 사실 그때 일 때문에 연락하기가 좀 그랬어. / Yeah. Honestly, I felt awkward reaching out because of what happened back then.
+B: 그때 일? 아, 우리 싸웠던 거? / Back then? Oh, when we fought?
+A: 응. 내가 네 사정도 모르고 욕까지 했잖아. 계속 후회했어. / Yeah. I even swore at you without knowing what you were going through. I've regretted it ever since.
+B: 나도 잘한 거 없어. 그때는 우리 둘 다 어렸지. / I wasn't any better. We were both young back then.
+A: 그래도 내가 먼저 사과하고 싶었어. 정말 미안했다. / Still, I wanted to be the one to apologize first. I'm really sorry.
+B: 됐어, 다 지난 일이야. 근데 이렇게 말해 주니까 마음이 싹 풀린다. / It's fine, it's all in the past. But hearing you say that, it all just melts away.
+A: 다행이다. 언제 한번 밥이라도 먹을래? / What a relief. Want to grab a meal sometime?
+B: 밥 말고 예전처럼 학교 앞 떡볶이 먹자. 아직 있대. / Instead of a meal, let's get tteokbokki in front of school like old times. I heard it's still there.
+A: 진짜? 그 아줌마 아직 하셔? / Really? Is that lady still running it?
+B: 이제 아줌마 아들이 한대. 맛은 똑같다더라. / Now her son runs it, apparently. They say it tastes exactly the same.
+* 연락하기가 좀 그렇다 / 마음이 불편해서 연락하기 어렵다 / it feels awkward to reach out
+* 다 지난 일이야 / 이미 끝난 일이니 신경 쓰지 말라는 말 / it's all in the past
+* 마음이 풀리다 / 서운하거나 화난 마음이 없어지다 / to feel better, to let it go
+# 5,8
+
+@ n_l2_28 | L2 | 첫날 알바 | 카페 알바 첫날 동료와 친해지는 대화 | Bonding on your first day at a part-time job | polite | A=하준, B=은지
+A: 은지 씨, 첫날인데 힘들죠? 손이 엄청 빠르시던데요. / Eunji, it's your first day, must be tough. You're really quick with your hands, though.
+B: 아니에요. 아까 컵 깨서 완전히 정신 나갔어요. / Not at all. I broke a cup earlier and totally lost it.
+A: 그건 다 처음엔 해요. 저는 첫날 우유를 통째로 쏟았어요. / Everyone does that at first. On my first day I spilled a whole carton of milk.
+B: 진짜요? 사장님한테 혼났어요? / Really? Did the boss chew you out?
+A: 아니요, 사장님이 웃으시면서 사진 찍으셨어요. 아직도 가게 단톡방에 있어요. / No, the boss laughed and took a picture. It's still in the shop's group chat.
+B: 하하, 저 그 사진 꼭 봐야겠어요. / Haha, I absolutely have to see that picture.
+A: 안 돼요. 그건 절대로 못 보여 드려요. / No way. I can never, ever show you that.
+B: 그럼 제가 단톡방 들어가면 직접 뒤져 볼게요. / Then once I'm in the group chat, I'll dig through it myself.
+A: 아, 큰일 났다. 은지 씨 눈치 너무 빠르시네요. / Oh no, I'm in trouble. You catch on way too fast.
+B: 근데 하준 씨 몇 살이에요? 저 스물넷이에요. / By the way, how old are you, Hajun? I'm twenty-four.
+A: 어, 저도 스물넷인데요? 동갑이네요! / Oh, I'm twenty-four too! We're the same age!
+B: 그럼 우리 말 놓을까? 사진은 그다음에 보여 줘. / Then shall we talk casually? And show me the picture after that.
+* 혼나다 / 잘못해서 꾸중을 듣다 / to get scolded
+* 동갑 / 나이가 같은 사람 / the same age
+* 말을 놓다 / 존댓말을 그만두고 반말로 이야기하다 / to drop the formal speech
+# 3,12
+
+@ n_l2_29 | L2 | 빵집 사장님 | 회사를 그만두고 빵집을 차리겠다는 남자 친구와 여자 친구의 대화 | When your boyfriend wants to quit and open a bakery | casual | A=혜진, B=동현
+A: 회사 그만두고 사업한다는 거, 진심이야? / Are you serious about quitting your job to start a business?
+B: 응. 오래 고민했어. 더 늦으면 아예 못 할 것 같아. / Yeah. I've thought about it a long time. If I wait any longer, I don't think I'll ever do it.
+A: 솔직히 나 좀 불안해. 우리 결혼 계획도 있잖아. / Honestly, I'm a little anxious. We've got wedding plans, too.
+B: 알아. 그래서 당분간은 모아 둔 돈으로만 버텨 볼 거야. 빚은 안 져. / I know. So for now I'll just get by on what I've saved. No debt.
+A: 무슨 사업인데? 아직 제대로 들은 적이 없어. / What kind of business? I've never properly heard about it.
+B: 동네 빵집 차리려고. 나 옛날부터 빵 굽는 거 좋아했잖아. / I want to open a neighborhood bakery. You know I've loved baking bread forever.
+A: 그건 그렇지. 네 빵 먹고 반한 게 나잖아. / That's true. I'm the one who fell for you after eating your bread.
+B: 그러니까. 첫 손님이 평생 손님 된 거지. / Exactly. My first customer became my customer for life.
+A: 좋아. 대신 하나만 약속해. 힘들면 혼자 숨기지 말고 말해. / Okay. But promise me one thing. If it gets hard, don't hide it, tell me.
+B: 약속할게. 반대 안 해 줘서 진짜 고마워. / I promise. Thanks so much for not being against it.
+A: 반대를 왜 해. 내가 첫 번째 알바생 할게. / Why would I be against it? I'll be your first part-timer.
+B: 월급은 빵으로 줘도 되지? / I can pay you in bread, right?
+* 빚을 지다 / 남에게 돈을 빌려서 갚아야 하게 되다 / to go into debt
+* 반하다 / 누군가에게 마음을 빼앗기다 / to fall for someone
+* 버티다 / 힘든 상황을 참고 견디다 / to hold out, get by
+# 4,9
+
+@ n_l2_30 | L2 | 축사 부탁 | 결혼을 앞둔 친구가 가장 친한 친구에게 축사를 부탁하는 채팅 | Asking your best friend to give a wedding speech | casual | A=아름, B=보람
+A: 보람아, 부탁 하나만 해도 돼? / Boram, can I ask you a favor?
+B: 뭔데? 너 결혼식 준비로 정신없는 거 아니었어? / What is it? Aren't you swamped with wedding prep?
+A: 그러니까. 결혼식 때 축사 좀 해 줄 수 있어? / That's the thing. Could you give a speech at the wedding?
+B: 내가? 나 사람들 앞에 서면 목소리 떨리는 거 알잖아. / Me? You know my voice shakes when I stand in front of people.
+A: 알지. 근데 우리 둘 제일 잘 아는 사람이 너밖에 없어. / I know. But nobody knows the two of us better than you.
+B: 그건 맞지. 너희 처음 만난 날 내가 소개해 줬으니까. / That's true. I'm the one who introduced you two.
+A: 맞아. 그 얘기 해 주면 다들 좋아할 거야. / Right. Everyone would love it if you told that story.
+B: 근데 처음에 네가 그 사람 별로라고 했던 것도 말해도 돼? / But can I also mention you thought he was kind of meh at first?
+A: 야, 그건 빼! 그 사람 아직도 몰라. / Hey, leave that out! He still doesn't know.
+B: 하하, 알았어. 대신 내가 울어도 책임 못 진다. / Haha, okay. But I'm not responsible if I cry.
+A: 괜찮아. 나도 분명히 울 거니까. / That's fine. I'm definitely going to cry too.
+B: 그럼 휴지 두 통 챙겨 갈게. 진심으로 축하해. / Then I'll bring two packs of tissues. Congratulations, from the bottom of my heart.
+* 축사 / 결혼식 같은 좋은 날에 축하하며 하는 말 / congratulatory speech
+* 그건 빼 / 그 이야기는 하지 말라는 말 / leave that out
+* 책임 못 진다 / 무슨 일이 생겨도 내 탓이 아니라는 말 / I'm not responsible
+# 5,12

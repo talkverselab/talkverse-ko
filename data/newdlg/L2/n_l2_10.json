@@ -1,0 +1,108 @@
+{
+ "id": "n_l2_10",
+ "level": "L2",
+ "title": "백일",
+ "scene": "사귄 지 백일을 깜빡한 남자 친구와 여자 친구의 채팅",
+ "goal": "Forgetting the 100-day anniversary",
+ "register": "casual",
+ "speakers": {
+  "A": "여자 친구",
+  "B": "남자 친구"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "오늘 무슨 날인지 알지?",
+   "en": "You know what day it is today, right?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "당연히 알지. 오늘... 목요일?",
+   "en": "Of course I do. Today is... Thursday?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "장난하지 마. 진짜 몰라?",
+   "en": "Don't mess with me. You really don't know?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "잠깐만, 힌트 하나만 줘. 아주 작은 걸로.",
+   "en": "Wait, give me one hint. Just a tiny one."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "우리가 사귄 지 딱... 이제 알겠어?",
+   "en": "It's been exactly... since we started dating. Get it now?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아, 백일! 분명히 달력에 적어 놨는데.",
+   "en": "Oh, our hundred days! I definitely wrote it on my calendar."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "적어 놓기만 하면 뭐 해. 나 좀 서운하다.",
+   "en": "What's the point of just writing it down? I'm kind of hurt."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "미안해. 대신 지금 당장 회사 앞으로 갈게.",
+   "en": "I'm sorry. To make up for it, I'll come to your office right now."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "됐어, 오늘 야근이야. 늦게 끝나.",
+   "en": "Forget it, I'm working late tonight. I'll get off late."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "그럼 끝날 때까지 건물 밑에서 기다릴게. 꽃 들고.",
+   "en": "Then I'll wait downstairs until you're done. With flowers."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "꽃집은 벌써 다 닫았을걸?",
+   "en": "The flower shops are probably all closed already."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "어떻게든 구할게. 우리 백일인데 그 정도 노력은 해야지.",
+   "en": "I'll find some somehow. It's our hundredth day, the least I can do is try."
+  }
+ ],
+ "key": [
+  {
+   "expr": "장난하지 마",
+   "ko": "농담하지 말라는 말",
+   "en": "don't mess with me"
+  },
+  {
+   "expr": "서운하다",
+   "ko": "기대만큼 해 주지 않아 마음이 섭섭하다",
+   "en": "feel hurt, let down"
+  },
+  {
+   "expr": "어떻게든",
+   "ko": "무슨 방법을 써서라도",
+   "en": "somehow"
+  }
+ ],
+ "dictation": [
+  6,
+  10
+ ]
+}

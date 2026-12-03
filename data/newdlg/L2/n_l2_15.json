@@ -1,0 +1,108 @@
+{
+ "id": "n_l2_15",
+ "level": "L2",
+ "title": "결혼식 전날 밤",
+ "scene": "결혼을 앞둔 친구와 단짝 친구가 나누는 채팅",
+ "goal": "The night before a best friend's wedding",
+ "register": "casual",
+ "speakers": {
+  "A": "수빈",
+  "B": "가영"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "내일이 결혼식인데 하나도 실감이 안 나.",
+   "en": "The wedding's tomorrow and it doesn't feel real at all."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네가 신부라니 나도 안 믿겨. 고등학교 때 반장이던 애가.",
+   "en": "I can't believe you're a bride either. The girl who was class president in high school."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그 얘기는 왜 해. 근데 나 너무 긴장돼서 잠이 안 와.",
+   "en": "Why bring that up? Anyway, I'm so nervous I can't sleep."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "당연하지. 평생 한 번 있는 날이잖아.",
+   "en": "Of course. It's a once-in-a-lifetime day."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "혹시 내일 입장하다가 넘어지면 어떡해?",
+   "en": "What if I trip walking down the aisle tomorrow?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그럼 내가 영상 찍어서 평생 놀릴게.",
+   "en": "Then I'll film it and tease you about it forever."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "야! 너 진짜 친구 맞아?",
+   "en": "Hey! Are you really my friend?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "농담이야. 넘어지면 내가 제일 먼저 달려갈게.",
+   "en": "Just kidding. If you fall, I'll be the first one to run to you."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "고마워. 너 없었으면 이 결혼도 없었을 거야.",
+   "en": "Thanks. Without you, this wedding wouldn't be happening."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "맞아, 내가 소개해 줬잖아. 그러니까 꼭 행복해야 돼.",
+   "en": "Right, I'm the one who set you two up. So you'd better be happy."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "응, 약속할게. 내일 제일 아름다운 신부가 될게.",
+   "en": "Okay, I promise. I'll be the most beautiful bride tomorrow."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "그럼 이제 자. 눈 부으면 큰일 나.",
+   "en": "Then go to sleep now. If your eyes get puffy, it's a disaster."
+  }
+ ],
+ "key": [
+  {
+   "expr": "실감이 안 나다",
+   "ko": "실제로 일어나는 일처럼 느껴지지 않다",
+   "en": "doesn't feel real"
+  },
+  {
+   "expr": "평생 한 번",
+   "ko": "살면서 단 한 번",
+   "en": "once in a lifetime"
+  },
+  {
+   "expr": "큰일 나다",
+   "ko": "곤란한 일이 생기다",
+   "en": "be a disaster, be in big trouble"
+  }
+ ],
+ "dictation": [
+  1,
+  4
+ ]
+}

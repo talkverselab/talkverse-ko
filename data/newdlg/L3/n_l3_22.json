@@ -1,0 +1,120 @@
+{
+ "id": "n_l3_22",
+ "level": "L3",
+ "title": "보고서 숫자",
+ "scene": "회의 전에 대리가 차장에게 보고서를 보고하는 대화",
+ "goal": "Reporting before a meeting",
+ "register": "polite",
+ "speakers": {
+  "A": "차장",
+  "B": "박 대리"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "박 대리, 어제 말한 보고서 다 됐어요?",
+   "en": "Mr. Park, is the report I mentioned yesterday done?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 차장님. 근데 숫자 하나가 좀 이상해서 다시 체크하고 있었어요.",
+   "en": "Yes, sir. But one number looked off, so I was checking it again."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "어떤 숫자요? 회의가 두 시인데.",
+   "en": "Which number? The meeting's at two."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "지난달 배달 주문이 갑자기 세 배로 뛰었더라고요.",
+   "en": "Last month's delivery orders suddenly tripled."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "세 배요? 그건 좀 말이 안 되는데요.",
+   "en": "Triple? That doesn't really make sense."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그렇죠? 그래서 시스템 오류가 발생한 건지 확인 중이에요.",
+   "en": "Right? So I'm checking whether there was a system error."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "잘했어요. 이상한 숫자를 그대로 올리면 곤란하잖아요.",
+   "en": "Good call. We'd be in trouble if we put up a weird number as is."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "아, 찾았어요! 누가 영을 하나 더 쳤네요.",
+   "en": "Oh, found it! Someone typed an extra zero."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "누가요?",
+   "en": "Who?"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "음... 그게... 저네요.",
+   "en": "Um... well... it was me."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "하하, 하여튼 본인이 찾았으니까 다행이에요.",
+   "en": "Haha, anyway, good thing you caught it yourself."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "지금 바로 수정해서 열두 시 전까지 보내 드릴게요.",
+   "en": "I'll fix it right now and send it before twelve."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "그래요. 회의 때 질문 나올 거 대비해서 자료도 하나 더 챙기고요.",
+   "en": "Okay. And bring one more document in case questions come up."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "네, 알겠습니다. 이번엔 영 개수부터 셀게요.",
+   "en": "Yes, got it. This time I'll count the zeros first."
+  }
+ ],
+ "key": [
+  {
+   "expr": "말이 안 되다",
+   "ko": "이치에 맞지 않다",
+   "en": "not make sense"
+  },
+  {
+   "expr": "하여튼",
+   "ko": "어쨌든, 이러나저러나",
+   "en": "anyway"
+  },
+  {
+   "expr": "대비하다",
+   "ko": "앞으로 생길 일을 미리 준비하다",
+   "en": "prepare for"
+  }
+ ],
+ "dictation": [
+  6,
+  12
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "id": "n_l2_05",
+ "level": "L2",
+ "title": "화해의 떡볶이",
+ "scene": "다툰 다음 날 밤 연인이 먼저 화해를 청하는 채팅",
+ "goal": "Making up the night after a fight",
+ "register": "casual",
+ "speakers": {
+  "A": "태오",
+  "B": "유나"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "자? 어제 일은 내가 너무 심했어.",
+   "en": "Asleep? I went too far yesterday."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "안 자. 나도 괜히 소리 질러서 미안해.",
+   "en": "Not asleep. I'm sorry I yelled for no reason, too."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "아니야, 네 말 다 맞았어. 밤새 생각해 봤어.",
+   "en": "No, you were right about everything. I thought about it all night."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "굳이 밤까지 새울 필요는 없었는데.",
+   "en": "You didn't have to stay up all night over it."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그만큼 신경 쓰였어. 용서해 줄 거야?",
+   "en": "That's how much it bothered me. Will you forgive me?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "음... 조건이 하나 있어.",
+   "en": "Hmm... on one condition."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "뭐든지 말해. 최선을 다할게.",
+   "en": "Name it. I'll do my best."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "지금 떡볶이 사 와. 제일 매운 걸로.",
+   "en": "Bring me tteokbokki right now. The spiciest one."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "지금? 밤 열두 시인데?",
+   "en": "Now? It's midnight."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "싫으면 말고. 화해는 내일 하든지.",
+   "en": "If you don't want to, never mind. We can make up tomorrow or whatever."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "아니야, 당장 나갈게! 십 분만 기다려.",
+   "en": "No, I'm heading out right now! Give me ten minutes."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "하긴, 이래서 내가 너한테 화를 못 내. 조심해서 와.",
+   "en": "Well, this is why I can never stay mad at you. Get here safe."
+  }
+ ],
+ "key": [
+  {
+   "expr": "너무 심했어",
+   "ko": "정도가 지나쳤다고 사과하는 말",
+   "en": "I went too far"
+  },
+  {
+   "expr": "싫으면 말고",
+   "ko": "원하지 않으면 안 해도 된다는 가벼운 말",
+   "en": "if not, never mind"
+  },
+  {
+   "expr": "당장",
+   "ko": "바로 지금",
+   "en": "right now"
+  }
+ ],
+ "dictation": [
+  1,
+  7
+ ]
+}

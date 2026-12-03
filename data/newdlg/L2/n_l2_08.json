@@ -1,0 +1,108 @@
+{
+ "id": "n_l2_08",
+ "level": "L2",
+ "title": "첫 데이트 코스",
+ "scene": "첫 데이트 장소를 함께 정하는 두 사람의 채팅",
+ "goal": "Planning a first date",
+ "register": "polite",
+ "speakers": {
+  "A": "건우",
+  "B": "다은"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "다은 씨, 토요일에 가고 싶은 데 있어요?",
+   "en": "Daeun, is there anywhere you'd like to go on Saturday?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "음, 건우 씨는요? 저는 아무 데나 좋아요.",
+   "en": "Hmm, what about you, Geonu? Anywhere is fine with me."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그럼 우선 미술관에서 작품 보고, 저녁 먹는 거 어때요?",
+   "en": "Then how about seeing some art at a museum first, and then dinner?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "좋아요! 사실 저 그림 보는 거 진짜 좋아하거든요.",
+   "en": "Sounds great! Actually, I really love looking at paintings."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "다행이다. 제가 어제 밤새 알아봤어요.",
+   "en": "Phew. I spent all last night looking into it."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "밤새요? 데이트 하나에 그렇게까지요?",
+   "en": "All night? For one date?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "첫 데이트잖아요. 분위기 좋은 식당도 찾아 놨어요.",
+   "en": "It's our first date. I even found a restaurant with a nice vibe."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "와, 기대돼요. 근데 저 매운 건 잘 못 먹어요.",
+   "en": "Wow, I can't wait. But I can't really handle spicy food."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "아... 거기 매운 갈비찜 집인데요.",
+   "en": "Oh... it's a spicy braised short rib place."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "하하, 괜찮아요. 안 매운 메뉴도 있겠죠.",
+   "en": "Haha, it's fine. They must have something that's not spicy."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "아니에요, 다시 찾을게요. 이번엔 무조건 안 매운 걸로요.",
+   "en": "No, I'll look again. Definitely something not spicy this time."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "그 마음만으로도 벌써 멋진데요?",
+   "en": "Just that thought is already pretty sweet, you know?"
+  }
+ ],
+ "key": [
+  {
+   "expr": "아무 데나",
+   "ko": "어느 곳이라도 상관없이",
+   "en": "anywhere at all"
+  },
+  {
+   "expr": "알아보다",
+   "ko": "정보를 찾아서 확인하다",
+   "en": "look into"
+  },
+  {
+   "expr": "마음만으로도",
+   "ko": "실제로 하지 않아도 그 생각만으로",
+   "en": "just the thought alone"
+  }
+ ],
+ "dictation": [
+  3,
+  7
+ ]
+}

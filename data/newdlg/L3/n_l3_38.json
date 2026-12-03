@@ -1,0 +1,132 @@
+{
+ "id": "n_l3_38",
+ "level": "L3",
+ "title": "시댁 가기 전날",
+ "scene": "추석 전날 부부가 시댁에 갈 준비를 하는 대화",
+ "goal": "Planning a holiday visit to the in-laws",
+ "register": "casual",
+ "speakers": {
+  "A": "아내",
+  "B": "남편"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "여보, 내일 어머님 댁 가는데 선물 뭐 살까?",
+   "en": "Honey, we're going to your mom's tomorrow. What should we get?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "그냥 과일 사 가자. 엄마가 사과 좋아하시잖아.",
+   "en": "Let's just bring fruit. Mom likes apples."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "작년에도 사과였잖아. 올해는 좀 다르게 하고 싶어.",
+   "en": "It was apples last year too. I want to do something different this year."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "엄마는 뭘 사 가도 반응이 똑같아. 뭘 이런 걸 사 왔냐고.",
+   "en": "Whatever we bring, Mom reacts the same. \"Why'd you buy this?\""
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "하하, 맞아. 그래도 속으로는 좋아하시잖아.",
+   "en": "Haha, true. But deep down she loves it."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그럼 아버지 건강식품은 어때? 요즘 허리가 안 좋으시대.",
+   "en": "Then how about a health supplement for Dad? I hear his back's been bad."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "좋다. 근데 차 막힐 테니까 일찍 출발해야 돼.",
+   "en": "Good. But traffic will be bad, so we need to leave early."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "여섯 시? 고속도로에 차량이 장난 아닐 거야.",
+   "en": "Six? The highway's going to be packed."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "다섯 시. 그리고 이번엔 전 부치는 거 당신도 같이해.",
+   "en": "Five. And this time, you're frying the jeon with me."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "알았어. 근데 저번에 내가 다 태워서 엄마가 하지 말래.",
+   "en": "Okay. But last time I burned it all, so Mom told me not to."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "혹시 그거 일부러 태운 거 아니야?",
+   "en": "Wait, didn't you burn it on purpose?"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "에이, 무슨 소리야. 내가 그럴 사람이야?",
+   "en": "Come on, what are you saying? Am I that kind of guy?"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "응, 그럴 사람이야. 이번엔 내가 옆에서 지켜볼 거야.",
+   "en": "Yes, you are. This time I'm watching you."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "알았어, 알았어. 대신 설거지는 당신이 해.",
+   "en": "Okay, okay. But you do the dishes."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "그건 거래가 아니라 협박이지.",
+   "en": "That's not a deal, that's a threat."
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "하하, 그럼 둘 다 내가 할게. 이제 됐지?",
+   "en": "Haha, then I'll do both. Happy now?"
+  }
+ ],
+ "key": [
+  {
+   "expr": "속으로는",
+   "ko": "겉으로 말은 안 해도 마음속으로는",
+   "en": "deep down"
+  },
+  {
+   "expr": "장난 아니다",
+   "ko": "정도가 아주 심하다",
+   "en": "it's no joke, insane"
+  },
+  {
+   "expr": "내가 그럴 사람이야?",
+   "ko": "나는 그런 일을 할 사람이 아니라는 말",
+   "en": "do I look like that kind of person?"
+  }
+ ],
+ "dictation": [
+  2,
+  7
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "id": "n_l3_26",
+ "level": "L3",
+ "title": "사진 동아리",
+ "scene": "신입생이 사진 동아리에 가입하러 온 대화",
+ "goal": "Joining a campus club",
+ "register": "polite",
+ "speakers": {
+  "A": "선배",
+  "B": "신입생"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "사진 동아리 보러 왔어요? 몇 학년이에요?",
+   "en": "Here to check out the photo club? What year are you?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 1학년이에요. 근데 저 카메라가 없어서요.",
+   "en": "Yes, I'm a freshman. But I don't have a camera."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "상관없어요. 처음엔 휴대폰으로 찍어도 돼요.",
+   "en": "That doesn't matter. At first you can shoot with your phone."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "정말요? 다행이다. 다들 비싼 거 쓰는 줄 알았어요.",
+   "en": "Really? What a relief. I thought everyone used expensive ones."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "동아리 카메라도 있어서 빌려 쓰면 돼요. 대신 아껴 써야 돼요.",
+   "en": "The club has cameras you can borrow. But you have to treat them with care."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그럼요. 활동은 주로 뭐 해요?",
+   "en": "Of course. What do you usually do?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "한 달에 한 번 사진 찍으러 나가요. 다음 달엔 바다 쪽으로 가고요.",
+   "en": "We go out shooting once a month. Next month we're heading to the coast."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "와, 좋다. 저 사진 실력은 하나도 없는데 괜찮을까요?",
+   "en": "Wow, nice. I have zero photo skills, is that okay?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "저도 처음엔 나무만 찍었어요. 움직이지 않으니까.",
+   "en": "I only shot trees at first too. Because they don't move."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "하하, 저는 고양이만 찍을 것 같아요. 동네에 세 마리가 있거든요.",
+   "en": "Haha, I'll probably only shoot cats. There are three in my neighborhood."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "고양이 사진은 반응이 좋아요. 전시회 때 인기 최고예요.",
+   "en": "Cat photos get great reactions. They're the hit of our exhibition."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "그럼 지금 바로 가입할게요! 여기 이름 쓰면 돼요?",
+   "en": "Then I'll join right now! Do I write my name here?"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "아, 잠깐만요. 거기는 탈퇴하는 사람 쓰는 칸이에요.",
+   "en": "Oh, wait. That's the column for people leaving the club."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "네? 가입도 하기 전에 나갈 뻔했네요.",
+   "en": "What? I almost quit before I even joined."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "하하, 이것도 인연이에요. 이쪽 위에 다시 써 주세요.",
+   "en": "Haha, must be fate. Write it again up here."
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "네, 잘 부탁드립니다, 선배님!",
+   "en": "Okay, I'm in your hands!"
+  }
+ ],
+ "key": [
+  {
+   "expr": "상관없다",
+   "ko": "아무 문제가 되지 않다",
+   "en": "doesn't matter"
+  },
+  {
+   "expr": "아껴 쓰다",
+   "ko": "망가지지 않게 조심해서 쓰다",
+   "en": "use with care"
+  },
+  {
+   "expr": "잘 부탁드립니다",
+   "ko": "새로 함께하게 된 사람에게 하는 인사",
+   "en": "I look forward to working with you"
+  }
+ ],
+ "dictation": [
+  3,
+  5
+ ]
+}

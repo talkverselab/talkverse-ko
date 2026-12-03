@@ -1,0 +1,108 @@
+{
+ "id": "n_l2_04",
+ "level": "L2",
+ "title": "또 못 온다고?",
+ "scene": "데이트를 또 취소한 남자 친구와 다투는 채팅",
+ "goal": "Fighting over a canceled date",
+ "register": "casual",
+ "speakers": {
+  "A": "하은",
+  "B": "도윤"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "오늘 또 못 온다고? 이번 달만 세 번째야.",
+   "en": "You can't make it again today? That's the third time this month."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "미안해. 본부장님이 갑자기 회의를 잡으셨어.",
+   "en": "I'm sorry. The division head suddenly called a meeting."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "맨날 회사 탓이잖아. 나는 그럼 뭔데?",
+   "en": "It's always the company's fault. Then what am I?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그런 뜻 아니야. 나도 진짜 억울해.",
+   "en": "That's not what I mean. I feel really wronged too."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "억울한 건 나지. 예약까지 다 해 놨는데.",
+   "en": "I'm the one who should feel wronged. I'd even made the reservation."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "알아. 무시하려던 거 절대 아니야. 내 설명 좀 들어 줘.",
+   "en": "I know. I never meant to blow you off. Please just hear me out."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "알았어. 진정하고 들을게. 말해 봐.",
+   "en": "Fine. I'll calm down and listen. Go ahead."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "다음 달에 팀을 옮기거든. 그래서 요즘 마무리할 일이 많았어.",
+   "en": "I'm moving to another team next month. So I've had a lot to wrap up lately."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "그걸 왜 이제 말해? 미리 말했으면 이해했지.",
+   "en": "Why are you only telling me now? I'd have understood if you'd told me earlier."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "걱정할까 봐 그랬어. 그것도 내 잘못인 거 인정할게.",
+   "en": "I didn't want you to worry. I admit that was my fault too."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "됐어. 대신 주말은 무조건 내 거야.",
+   "en": "Fine. But the weekend is mine, no matter what."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "당연하지. 주말엔 폰도 꺼 놓을게.",
+   "en": "Of course. I'll even turn my phone off this weekend."
+  }
+ ],
+ "key": [
+  {
+   "expr": "탓",
+   "ko": "잘못된 일의 이유나 책임",
+   "en": "fault, blame"
+  },
+  {
+   "expr": "억울하다",
+   "ko": "잘못이 없는데 손해를 봐서 속상하다",
+   "en": "feel wronged"
+  },
+  {
+   "expr": "무조건",
+   "ko": "어떤 일이 있어도",
+   "en": "no matter what"
+  }
+ ],
+ "dictation": [
+  1,
+  9
+ ]
+}

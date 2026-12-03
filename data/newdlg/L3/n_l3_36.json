@@ -1,0 +1,132 @@
+{
+ "id": "n_l3_36",
+ "level": "L3",
+ "title": "명절 음식 발표",
+ "scene": "외국 학생이 수업 시간에 한국 명절 음식을 발표하는 대화",
+ "goal": "Giving a class presentation",
+ "register": "polite",
+ "speakers": {
+  "A": "교수님",
+  "B": "학생"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "다음은 준 학생 발표죠? 준비됐으면 시작하세요.",
+   "en": "Next is Jun's presentation, right? Start when you're ready."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 교수님. 제 발표 주제는 한국의 명절 음식입니다.",
+   "en": "Yes, professor. My topic is Korean holiday food."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "좋아요. 화면이 잘 안 보이는데, 불 좀 꺼 줄래요?",
+   "en": "Good. The screen's hard to see, could you turn off the lights?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "네, 제가 끌게요. 먼저 설날에는 떡국을 먹습니다.",
+   "en": "Sure, I'll get them. First, on Lunar New Year we eat rice cake soup."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "떡국을 먹으면 어떻게 된다고 하죠?",
+   "en": "What do they say happens when you eat it?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "한 살 더 먹는다고 합니다. 그래서 저는 작년에 두 그릇 먹었습니다.",
+   "en": "They say you get a year older. So last year I ate two bowls."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "하하, 그럼 지금 몇 살이에요?",
+   "en": "Haha, so how old are you now?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "마음은 벌써 서른입니다.",
+   "en": "In spirit, I'm already thirty."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "하하, 재치 있네요. 계속하세요.",
+   "en": "Haha, witty. Go on."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "다음은 추석입니다. 송편을 예쁘게 빚으면 예쁜 딸을 낳는다는 말이 있습니다.",
+   "en": "Next is Chuseok. There's a saying that if you shape songpyeon prettily, you'll have a pretty daughter."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "혹시 직접 만들어 본 적 있어요?",
+   "en": "Have you ever made them yourself?"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "네, 작년에 할머니랑 만들었습니다. 여기 사진도 있습니다.",
+   "en": "Yes, I made them with Grandma last year. Here's a photo."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "음... 이건 송편이 아니라 만두 같은데요?",
+   "en": "Hmm... these look more like dumplings than songpyeon."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "그래서 할머니가 저는 아들만 낳을 거라고 하셨습니다.",
+   "en": "That's why Grandma said I'll only have sons."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "하하, 재미있네요. 근데 시간 관계상 마무리해 줄래요?",
+   "en": "Haha, very fun. But given the time, could you wrap up?"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "네. 명절 음식에는 가족의 기도와 소원이 담겨 있습니다. 감사합니다.",
+   "en": "Sure. Holiday food holds a family's prayers and wishes. Thank you."
+  }
+ ],
+ "key": [
+  {
+   "expr": "한 살 더 먹다",
+   "ko": "나이가 한 살 많아지다",
+   "en": "turn a year older"
+  },
+  {
+   "expr": "시간 관계상",
+   "ko": "시간이 부족해서",
+   "en": "given the time"
+  },
+  {
+   "expr": "담겨 있다",
+   "ko": "안에 들어 있다",
+   "en": "be held in, contain"
+  }
+ ],
+ "dictation": [
+  2,
+  16
+ ]
+}

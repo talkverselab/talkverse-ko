@@ -1,0 +1,108 @@
+{
+ "id": "n_l2_30",
+ "level": "L2",
+ "title": "축사 부탁",
+ "scene": "결혼을 앞둔 친구가 가장 친한 친구에게 축사를 부탁하는 채팅",
+ "goal": "Asking your best friend to give a wedding speech",
+ "register": "casual",
+ "speakers": {
+  "A": "아름",
+  "B": "보람"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "보람아, 부탁 하나만 해도 돼?",
+   "en": "Boram, can I ask you a favor?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "뭔데? 너 결혼식 준비로 정신없는 거 아니었어?",
+   "en": "What is it? Aren't you swamped with wedding prep?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그러니까. 결혼식 때 축사 좀 해 줄 수 있어?",
+   "en": "That's the thing. Could you give a speech at the wedding?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "내가? 나 사람들 앞에 서면 목소리 떨리는 거 알잖아.",
+   "en": "Me? You know my voice shakes when I stand in front of people."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "알지. 근데 우리 둘 제일 잘 아는 사람이 너밖에 없어.",
+   "en": "I know. But nobody knows the two of us better than you."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그건 맞지. 너희 처음 만난 날 내가 소개해 줬으니까.",
+   "en": "That's true. I'm the one who introduced you two."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "맞아. 그 얘기 해 주면 다들 좋아할 거야.",
+   "en": "Right. Everyone would love it if you told that story."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "근데 처음에 네가 그 사람 별로라고 했던 것도 말해도 돼?",
+   "en": "But can I also mention you thought he was kind of meh at first?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "야, 그건 빼! 그 사람 아직도 몰라.",
+   "en": "Hey, leave that out! He still doesn't know."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "하하, 알았어. 대신 내가 울어도 책임 못 진다.",
+   "en": "Haha, okay. But I'm not responsible if I cry."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "괜찮아. 나도 분명히 울 거니까.",
+   "en": "That's fine. I'm definitely going to cry too."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "그럼 휴지 두 통 챙겨 갈게. 진심으로 축하해.",
+   "en": "Then I'll bring two packs of tissues. Congratulations, from the bottom of my heart."
+  }
+ ],
+ "key": [
+  {
+   "expr": "축사",
+   "ko": "결혼식 같은 좋은 날에 축하하며 하는 말",
+   "en": "congratulatory speech"
+  },
+  {
+   "expr": "그건 빼",
+   "ko": "그 이야기는 하지 말라는 말",
+   "en": "leave that out"
+  },
+  {
+   "expr": "책임 못 진다",
+   "ko": "무슨 일이 생겨도 내 탓이 아니라는 말",
+   "en": "I'm not responsible"
+  }
+ ],
+ "dictation": [
+  5,
+  12
+ ]
+}

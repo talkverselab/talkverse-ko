@@ -1,0 +1,108 @@
+{
+ "id": "n_l2_23",
+ "level": "L2",
+ "title": "영수증 수사",
+ "scene": "남자 친구 바지 주머니에서 반지 가게 영수증을 찾은 여자 친구의 대화",
+ "goal": "The receipt in his pocket",
+ "register": "casual",
+ "speakers": {
+  "A": "지민",
+  "B": "준호"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "준호야, 잠깐 앉아 봐. 물어볼 게 있어.",
+   "en": "Junho, sit down for a sec. I need to ask you something."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "왜 이렇게 무섭게 그래? 형사 같아.",
+   "en": "Why are you being so scary? You're like a detective."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "네 바지 주머니에서 이게 나왔어. 반지 가게 영수증.",
+   "en": "This came out of your pants pocket. A receipt from a ring shop."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아, 그게 그러니까.",
+   "en": "Oh, that's, um, well."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "날짜는 지난주 토요일. 그날 너 친구 만난다고 했잖아.",
+   "en": "The date's last Saturday. You said you were meeting a friend that day."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "만났어! 그 친구랑 같이 간 거야. 의심하지 마.",
+   "en": "I did! I went with that friend. Don't be suspicious."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그럼 그 반지는 누구 건데? 솔직하게 진실을 밝혀.",
+   "en": "Then who's the ring for? Tell me the truth."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "아, 진짜 다음 달 기념일까지 숨기려고 했는데.",
+   "en": "Ugh, I really wanted to keep it hidden until our anniversary next month."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "어? 기념일?",
+   "en": "Huh? Our anniversary?"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "응. 네 거야. 손가락 크기를 몰라서 손이 너랑 비슷한 친구랑 간 거야.",
+   "en": "Yeah. It's yours. I didn't know your ring size, so I went with a friend whose hands are like yours."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "어떡해. 나 완전히 나쁜 사람 됐네.",
+   "en": "Oh no. I totally became the bad guy."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "괜찮아. 대신 기념일에는 처음 보는 척 깜짝 놀라 줘야 돼.",
+   "en": "It's okay. But on our anniversary you have to act surprised, like you've never seen it."
+  }
+ ],
+ "key": [
+  {
+   "expr": "의심하다",
+   "ko": "사실인지 아닌지 믿지 못하다",
+   "en": "to be suspicious"
+  },
+  {
+   "expr": "어떡해",
+   "ko": "곤란하거나 미안할 때 하는 말",
+   "en": "oh no, what do I do"
+  },
+  {
+   "expr": "처음 보는 척",
+   "ko": "이미 알지만 모르는 것처럼 행동하기",
+   "en": "act like it's the first time you see it"
+  }
+ ],
+ "dictation": [
+  6,
+  12
+ ]
+}

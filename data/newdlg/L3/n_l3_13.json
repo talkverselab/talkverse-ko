@@ -1,0 +1,120 @@
+{
+ "id": "n_l3_13",
+ "level": "L3",
+ "title": "밤 열한 시의 쿵쿵",
+ "scene": "아랫집 사람이 윗집에 층간 소음 이야기를 하러 간 대화",
+ "goal": "Talking to the upstairs neighbor about noise",
+ "register": "polite",
+ "speakers": {
+  "A": "아랫집",
+  "B": "윗집"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "저, 늦은 시간에 죄송해요. 아랫집이에요.",
+   "en": "Um, sorry to bother you so late. I'm from downstairs."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아, 네. 무슨 일이세요?",
+   "en": "Oh, yes. What is it?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "요즘 밤마다 쿵쿵거리는 소리가 나서요. 특히 열한 시 넘어서요.",
+   "en": "Lately there's been thumping every night. Especially after eleven."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "저희 집에서요? 저희 애들은 아홉 시면 자는데요.",
+   "en": "From our place? Our kids are asleep by nine."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그래요? 근데 소리가 바로 위에서 나거든요.",
+   "en": "Really? But the sound comes from right above."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "어떤 소리 같은데요? 뛰는 소리요?",
+   "en": "What does it sound like? Running?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "네, 누가 뛰다가 뭘 떨어뜨리는 것 같아요.",
+   "en": "Yes, like someone jumping and then dropping something."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "아, 혹시 열한 시부터 삼십 분 정도요?",
+   "en": "Oh, from eleven for about thirty minutes, by any chance?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "맞아요! 정확히 그 시간이에요.",
+   "en": "Yes! That's exactly the time."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "죄송해요, 그거 저예요. 요즘 운동 영상 보면서 따라 하거든요.",
+   "en": "I'm so sorry, that's me. I've been following workout videos lately."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "아, 애들이 아니라 어른이셨구나.",
+   "en": "Oh, so it wasn't the kids, it was a grown-up."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "애들 재우고 나서야 시간이 나서요. 매트를 깔긴 했는데 모자랐나 봐요.",
+   "en": "I only get time after the kids are asleep. I put down a mat, but I guess it wasn't enough."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "사실 저도 운동해야 되는데 부럽네요. 시간만 좀 당겨 주시면 안 될까요?",
+   "en": "Honestly, I should work out too, so I'm jealous. Could you just do it earlier?"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "그럼 내일부터는 낮에 공원에서 할게요. 같이 하실래요?",
+   "en": "Then from tomorrow I'll do it at the park during the day. Want to join me?"
+  }
+ ],
+ "key": [
+  {
+   "expr": "쿵쿵거리다",
+   "ko": "무거운 것이 바닥에 자꾸 부딪히는 소리가 나다",
+   "en": "thump"
+  },
+  {
+   "expr": "정확히",
+   "ko": "조금도 틀리지 않게",
+   "en": "exactly"
+  },
+  {
+   "expr": "시간을 당기다",
+   "ko": "정한 시간을 더 이르게 하다",
+   "en": "move something earlier"
+  }
+ ],
+ "dictation": [
+  3,
+  13
+ ]
+}

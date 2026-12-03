@@ -1,0 +1,431 @@
+@ n_l3_21 | L3 | 면접 날 | 회사 면접에서 지원자가 실수를 들키는 대화 | Getting through a job interview | polite | A=면접관, B=지원자
+A: 들어오세요. 편하게 앉으셔도 됩니다. / Come in. Please, have a seat and relax.
+B: 감사합니다. 안녕하십니까, 김지호입니다. / Thank you. Hello, I'm Kim Jiho.
+A: 많이 떨리시죠? 물 한잔 드시고 천천히 하세요. / You must be nervous. Have some water and take your time.
+B: 네, 솔직히 손이 좀 떨리네요. / Yes, honestly, my hands are shaking a little.
+A: 괜찮아요. 먼저 우리 회사에 지원한 이유부터 말씀해 주시겠어요? / That's okay. Could you start by telling us why you applied here?
+B: 평소에 이 회사 제품을 아껴 쓰는 팬이었거든요. 직접 만드는 사람이 되고 싶었습니다. / I've always been a fan who takes good care of your products. I wanted to be someone who makes them.
+A: 그렇군요. 그럼 본인의 가장 큰 장점은 뭐라고 생각하세요? / I see. Then what would you say is your biggest strength?
+B: 판단이 빠르고 정확하다는 말을 자주 듣습니다. / I often hear that my judgment is quick and accurate.
+A: 좋네요. 그런데 이력서 사진이 다른 분 같은데요? / Good. But the photo on your resume looks like someone else.
+B: 네? 아, 어이구... 친형 사진을 잘못 넣었나 봐요. / Sorry? Oh no... I must have put in my older brother's photo by mistake.
+A: 하하, 판단이 빠르다고 하셨는데요. / Haha, and you said your judgment was quick.
+B: 죄송합니다. 이건 확실히 서두르다가 생긴 실수입니다. / I'm sorry. This was definitely a mistake from rushing.
+A: 형제분이 많이 닮으셨네요. 다음 주까지 수정해서 다시 보내 주세요. / You two really look alike. Please fix it and send it again by next week.
+B: 네, 꼭 그러겠습니다. 기회 주셔서 감사합니다. / Yes, I definitely will. Thank you for the chance.
+* 떨리다 / 긴장해서 몸이나 목소리가 흔들리다 / be nervous, shake
+* 평소에 / 특별한 때가 아닌 보통 때에 / usually, normally
+* 서두르다 / 빨리 하려고 급하게 움직이다 / rush, hurry
+# 4,12
+
+@ n_l3_22 | L3 | 보고서 숫자 | 회의 전에 대리가 차장에게 보고서를 보고하는 대화 | Reporting before a meeting | polite | A=차장, B=박 대리
+A: 박 대리, 어제 말한 보고서 다 됐어요? / Mr. Park, is the report I mentioned yesterday done?
+B: 네, 차장님. 근데 숫자 하나가 좀 이상해서 다시 체크하고 있었어요. / Yes, sir. But one number looked off, so I was checking it again.
+A: 어떤 숫자요? 회의가 두 시인데. / Which number? The meeting's at two.
+B: 지난달 배달 주문이 갑자기 세 배로 뛰었더라고요. / Last month's delivery orders suddenly tripled.
+A: 세 배요? 그건 좀 말이 안 되는데요. / Triple? That doesn't really make sense.
+B: 그렇죠? 그래서 시스템 오류가 발생한 건지 확인 중이에요. / Right? So I'm checking whether there was a system error.
+A: 잘했어요. 이상한 숫자를 그대로 올리면 곤란하잖아요. / Good call. We'd be in trouble if we put up a weird number as is.
+B: 아, 찾았어요! 누가 영을 하나 더 쳤네요. / Oh, found it! Someone typed an extra zero.
+A: 누가요? / Who?
+B: 음... 그게... 저네요. / Um... well... it was me.
+A: 하하, 하여튼 본인이 찾았으니까 다행이에요. / Haha, anyway, good thing you caught it yourself.
+B: 지금 바로 수정해서 열두 시 전까지 보내 드릴게요. / I'll fix it right now and send it before twelve.
+A: 그래요. 회의 때 질문 나올 거 대비해서 자료도 하나 더 챙기고요. / Okay. And bring one more document in case questions come up.
+B: 네, 알겠습니다. 이번엔 영 개수부터 셀게요. / Yes, got it. This time I'll count the zeros first.
+* 말이 안 되다 / 이치에 맞지 않다 / not make sense
+* 하여튼 / 어쨌든, 이러나저러나 / anyway
+* 대비하다 / 앞으로 생길 일을 미리 준비하다 / prepare for
+# 6,12
+
+@ n_l3_23 | L3 | 에어컨 전쟁 | 사무실 에어컨 때문에 동료끼리 부딪히는 대화 | Sorting out an office AC fight | polite | A=수진, B=민호
+A: 민호 씨, 혹시 에어컨 또 끄셨어요? / Minho, did you turn the AC off again?
+B: 네, 너무 추워서요. 제 자리가 바로 아래라서 바람이 다 저한테 오거든요. / Yes, it's too cold. My seat is right under it, so all the air hits me.
+A: 근데 지금 사무실이 너무 덥잖아요. 다들 땀 흘리고 있어요. / But the office is so hot right now. Everyone's sweating.
+B: 저는 오늘 아침에도 감기약 먹고 왔다니까요. / I'm telling you, I took cold medicine this morning too.
+A: 그건 아는데, 말도 없이 끄시니까 좀 답답해서요. / I know, but it's frustrating when you turn it off without a word.
+B: 아, 그건 제가 잘못했네요. 미리 말씀드릴 걸 그랬어요. / Ah, that's on me. I should have said something first.
+A: 아니에요. 따지려는 건 아니고요. 같이 방법을 찾아보자는 거죠. / No, I'm not trying to argue. I just mean let's find a solution together.
+B: 그럼 온도를 조금 올려서 켜는 건 어때요? / Then how about turning it on with the temperature a bit higher?
+A: 좋아요. 바람 방향도 창문 쪽으로 돌리면 되겠네요. / Good. We can point the air toward the window too.
+B: 오, 그러면 저도 안 춥겠네요. / Oh, then I won't be cold either.
+A: 근데 리모컨은 어디 있어요? 아까부터 안 보이던데. / But where's the remote? I haven't seen it since earlier.
+B: 아... 그게, 제 서랍에 몰래 넣어 놨어요. / Ah... well, I secretly put it in my drawer.
+A: 세상에, 그래서 아무도 못 찾았구나! / Oh my gosh, so that's why no one could find it!
+B: 죄송해요. 오늘 점심은 제가 살게요. / Sorry. Lunch is on me today.
+* 답답하다 / 마음대로 안 돼서 속이 막힌 듯 괴롭다 / frustrating
+* 따지다 / 잘잘못을 하나하나 묻다 / argue, call someone out
+* 몰래 / 남이 모르게 / secretly
+# 3,6
+
+@ n_l3_24 | L3 | 알바 첫날 | 김밥집 아르바이트 첫날 사장님에게 배우는 대화 | First day at a part-time job | polite | A=사장님, B=알바생
+A: 오늘이 첫날이죠? 긴장하지 말고 천천히 해요. / Today's your first day, right? Don't be nervous, take it slow.
+B: 네, 사장님. 열심히 하겠습니다. 뭐부터 하면 될까요? / Yes, boss. I'll work hard. What should I start with?
+A: 일단 김밥 싸는 것부터 배워 봐요. 밥을 김 위에 얇게 까는 게 중요해요. / First, learn to roll gimbap. Spreading the rice thin on the seaweed is key.
+B: 이렇게요? 생각보다 어렵네요. / Like this? It's harder than I thought.
+A: 밥이 너무 많아요. 욕심내면 다 터져요. / Too much rice. If you get greedy, it all bursts.
+B: 아, 네. 재료는 어디에다 놓으면 돼요? / Oh, okay. Where do I put the fillings?
+A: 가운데에 한 줄로요. 그리고 힘을 줘서 꽉 말면 돼요. / In a line in the middle. Then roll it up tight.
+B: 됐다! 사장님, 이거 완벽하지 않아요? / Done! Boss, isn't this perfect?
+A: 오, 처음치고 실력이 좋네요. 근데 단무지를 안 넣었네요. / Oh, pretty skilled for a first try. But you left out the pickled radish.
+B: 어? 어쩐지 노란색이 하나도 안 보이더라고요. / Huh? No wonder I couldn't see any yellow.
+A: 하하, 괜찮아요. 그건 학생이 먹어요. / Haha, it's fine. You can eat that one.
+B: 진짜요? 그럼 일부러 하나 더 틀려도 돼요? / Really? Then can I mess up one more on purpose?
+A: 어허, 그건 안 되지. 이제 손님 오실 시간이에요. / Hey now, no way. Customers are about to come in.
+B: 네, 이번엔 확실히 넣을게요! / Okay, I'll definitely put it in this time!
+* 욕심내다 / 필요보다 더 많이 가지려고 하다 / be greedy
+* 처음치고 / 처음인 것을 생각하면 / for a first time
+* 어쩐지 / 이유를 알고 나서 「그래서 그랬구나」 할 때 / no wonder
+# 3,5
+
+@ n_l3_25 | L3 | 조별 과제 | 발표를 일주일 앞두고 주제가 바뀐 조원끼리의 대화 | Rescuing a group project | casual | A=지은, B=태현
+A: 태현아, 발표 자료 어디까지 했어? / Taehyun, how far did you get on the slides?
+B: 아직 시작 못 했어. 주제부터 다시 정해야 할 것 같아서. / Haven't started. I think we need to pick the topic again.
+A: 뭐? 주제는 지난주에 다 같이 정했잖아. / What? We all decided the topic last week.
+B: 그게, 교수님이 다른 조랑 겹친다고 하셨대. / Well, apparently the professor said it overlaps with another group.
+A: 세상에, 발표가 일주일밖에 안 남았는데. / Oh my god, the presentation's only a week away.
+B: 그러니까. 게다가 민수는 연락도 안 돼. / I know. Plus, Minsu isn't even answering.
+A: 걔 또 잠수 탔어? 하여튼 매번 그래. / He went MIA again? Seriously, every single time.
+B: 그래도 조건은 하나야. 이번 주 안에 자료 조사 끝내기. / Still, there's one condition. Finish the research this week.
+A: 좋아. 그럼 주제는 대학생과 배달 음식 어때? / Okay. Then how about college students and delivery food?
+B: 오, 재미있겠다. 우리 둘 다 전문가잖아. / Oh, that'd be fun. We're both experts.
+A: 하하, 맞아. 나 어제도 떡볶이 시켰거든. / Haha, true. I ordered tteokbokki yesterday too.
+B: 그럼 민수한테는 사진이랑 표 만드는 거 맡기자. / Then let's give Minsu the photos and charts.
+A: 어? 마침 민수한테 문자 왔다. / Oh? Minsu just texted.
+B: 뭐래? 또 아프대? / What'd he say? Sick again?
+A: 아니, 주제를 배달 음식으로 하면 좋겠대. / No, he says delivery food would make a good topic.
+B: 하하, 이번엔 걔가 제일 빠르네. / Haha, this time he's the fastest one.
+* 잠수 타다 / 연락을 끊고 사라지다 / go MIA, ghost
+* 게다가 / 그것뿐만 아니라 더 / on top of that
+* 맡기다 / 일을 다른 사람에게 하게 하다 / leave it to, assign
+# 5,8
+
+@ n_l3_26 | L3 | 사진 동아리 | 신입생이 사진 동아리에 가입하러 온 대화 | Joining a campus club | polite | A=선배, B=신입생
+A: 사진 동아리 보러 왔어요? 몇 학년이에요? / Here to check out the photo club? What year are you?
+B: 네, 1학년이에요. 근데 저 카메라가 없어서요. / Yes, I'm a freshman. But I don't have a camera.
+A: 상관없어요. 처음엔 휴대폰으로 찍어도 돼요. / That doesn't matter. At first you can shoot with your phone.
+B: 정말요? 다행이다. 다들 비싼 거 쓰는 줄 알았어요. / Really? What a relief. I thought everyone used expensive ones.
+A: 동아리 카메라도 있어서 빌려 쓰면 돼요. 대신 아껴 써야 돼요. / The club has cameras you can borrow. But you have to treat them with care.
+B: 그럼요. 활동은 주로 뭐 해요? / Of course. What do you usually do?
+A: 한 달에 한 번 사진 찍으러 나가요. 다음 달엔 바다 쪽으로 가고요. / We go out shooting once a month. Next month we're heading to the coast.
+B: 와, 좋다. 저 사진 실력은 하나도 없는데 괜찮을까요? / Wow, nice. I have zero photo skills, is that okay?
+A: 저도 처음엔 나무만 찍었어요. 움직이지 않으니까. / I only shot trees at first too. Because they don't move.
+B: 하하, 저는 고양이만 찍을 것 같아요. 동네에 세 마리가 있거든요. / Haha, I'll probably only shoot cats. There are three in my neighborhood.
+A: 고양이 사진은 반응이 좋아요. 전시회 때 인기 최고예요. / Cat photos get great reactions. They're the hit of our exhibition.
+B: 그럼 지금 바로 가입할게요! 여기 이름 쓰면 돼요? / Then I'll join right now! Do I write my name here?
+A: 아, 잠깐만요. 거기는 탈퇴하는 사람 쓰는 칸이에요. / Oh, wait. That's the column for people leaving the club.
+B: 네? 가입도 하기 전에 나갈 뻔했네요. / What? I almost quit before I even joined.
+A: 하하, 이것도 인연이에요. 이쪽 위에 다시 써 주세요. / Haha, must be fate. Write it again up here.
+B: 네, 잘 부탁드립니다, 선배님! / Okay, I'm in your hands!
+* 상관없다 / 아무 문제가 되지 않다 / doesn't matter
+* 아껴 쓰다 / 망가지지 않게 조심해서 쓰다 / use with care
+* 잘 부탁드립니다 / 새로 함께하게 된 사람에게 하는 인사 / I look forward to working with you
+# 3,5
+
+@ n_l3_27 | L3 | 날짜를 잘못 눌렀어요 | 여행지 숙소에서 예약 날짜가 틀린 걸 알게 된 대화 | Checking in with a wrong booking | polite | A=손님, B=직원
+A: 안녕하세요. 오늘부터 이틀 묵기로 예약한 사람인데요. / Hello. I booked a two-night stay starting today.
+B: 네, 성함이 어떻게 되세요? / Yes, may I have your name?
+A: 이서연이요. 바다 보이는 방으로 했어요. / Lee Seoyeon. I booked an ocean-view room.
+B: 잠시만요... 이서연 님 예약은 내일부터로 돼 있는데요. / One moment... Your reservation starts tomorrow.
+A: 네? 그럴 리가요. 제가 몇 번이나 체크했는데. / What? That can't be. I checked it several times.
+B: 여기 보시면 날짜가 12일로 돼 있어요. / If you look here, the date says the twelfth.
+A: 어... 오늘이 11일이죠? 세상에, 제가 잘못 눌렀네요. / Uh... today's the eleventh, right? Oh no, I pressed the wrong one.
+B: 괜찮습니다. 오늘 빈방이 있는지 확인해 볼게요. / That's alright. Let me check if there's a room free tonight.
+A: 감사합니다. 방 크기는 상관없어요. 잘 수만 있으면 돼요. / Thank you. The size doesn't matter. I just need somewhere to sleep.
+B: 다행히 하나 남았네요. 근데 바다 대신 주차장이 보이는 방이에요. / Luckily there's one left. But it faces the parking lot instead of the sea.
+A: 하하, 차량 구경도 나쁘지 않죠. / Haha, watching cars isn't so bad.
+B: 대신 내일은 원래 예약하신 방으로 옮겨 드릴게요. / Then tomorrow we'll move you to the room you originally booked.
+A: 정말요? 짐은 어떻게 하죠? / Really? What about my luggage?
+B: 내일 아침에 프런트에 맡기시면 저희가 옮겨 드려요. / Just leave it at the front desk tomorrow morning and we'll move it.
+A: 너무 친절하시네요. 덕분에 살았어요. / You're so kind. You're a lifesaver.
+B: 아니에요. 편히 쉬세요. 조식은 일곱 시부터예요. / Not at all. Rest well. Breakfast is from seven.
+* 묵다 / 여행 중에 어떤 곳에서 지내다 / stay (at a hotel)
+* 그럴 리가요 / 그런 일이 있을 수 없다는 놀람 / that can't be
+* 덕분에 살았어요 / 도움을 받아 큰 걱정을 덜었다는 감사 / you saved me
+# 1,7
+
+@ n_l3_28 | L3 | 큰 나무에서 왼쪽 | 여행객이 동네 아저씨에게 시장 가는 길을 묻는 대화 | Asking for directions | polite | A=여행객, B=동네 아저씨
+A: 저, 실례합니다. 혹시 이 근처에 시장이 어디 있는지 아세요? / Excuse me. Do you happen to know where the market is around here?
+B: 시장이요? 전통 시장 말하는 거죠? / The market? You mean the traditional market, right?
+A: 네, 거기 김밥이 유명하다고 해서요. / Yes, I heard the gimbap there is famous.
+B: 아, 거기 맛있죠. 여기서 쭉 가다가 큰 나무 나오면 왼쪽으로 꺾어요. / Ah, it's good. Go straight, and when you see a big tree, turn left.
+A: 큰 나무요? 나무가 많아서 헷갈릴 것 같은데요. / A big tree? There are lots of trees, it might be confusing.
+B: 하하, 보면 알아요. 이 동네에서 제일 오래된 나무거든요. / Haha, you'll know it when you see it. It's the oldest tree in the neighborhood.
+A: 걸어서 얼마나 걸려요? / How long does it take on foot?
+B: 한 10분? 근데 오늘 날씨가 더워서 좀 힘들 거예요. / About ten minutes? But it's hot today, so it might be tough.
+A: 괜찮아요. 많이 먹으려면 좀 걸어야죠. / That's okay. If I want to eat a lot, I should walk a bit.
+B: 하하, 맞는 말이네. 가면 매운 김밥도 꼭 먹어 봐요. / Haha, fair enough. When you're there, be sure to try the spicy gimbap.
+A: 많이 매워요? 제가 매운 걸 잘 못 먹어서요. / Is it very spicy? I'm not great with spicy food.
+B: 혀가 좀 얼얼할 거예요. 그래도 맥주랑 먹으면 딱이에요. / Your tongue will tingle a bit. But it's perfect with beer.
+A: 그럼 시원한 맥주도 하나 사야겠네요. / Then I'll grab a cold beer too.
+B: 아, 잠깐만. 생각해 보니 오늘 월요일이죠? / Oh, wait. Come to think of it, today's Monday, right?
+A: 네, 왜요? / Yes, why?
+B: 그 김밥집 월요일마다 쉬어요. 대신 옆집 떡볶이도 맛있어요! / That gimbap place closes every Monday. But the tteokbokki next door is good too!
+* 쭉 가다가 / 방향을 바꾸지 말고 계속 가다가 / go straight and then
+* 헷갈리다 / 비슷해서 구별하기 어렵다 / be confusing
+* 딱이에요 / 아주 잘 맞는다 / it's perfect
+# 4,12
+
+@ n_l3_29 | L3 | 두고 내린 카메라 | 여행 중 지하철에 카메라를 두고 내려 분실물 센터에 간 대화 | Recovering a lost camera | polite | A=여행객, B=직원
+A: 저기요, 카메라를 잃어버렸는데 여기서 찾을 수 있을까요? / Excuse me, I lost my camera. Could I find it here?
+B: 네, 언제 어디서 잃어버리셨어요? / Sure. When and where did you lose it?
+A: 한 시간 전쯤 지하철에서요. 의자에 두고 내린 것 같아요. / About an hour ago on the subway. I think I left it on the seat.
+B: 몇 호선이었는지 기억나세요? / Do you remember which line it was?
+A: 2호선이요. 초록색이요. / Line 2. The green one.
+B: 카메라 색이랑 특징을 말씀해 주시겠어요? / Could you describe its color and any features?
+A: 검은색이고, 아래쪽에 작은 곰 스티커가 붙어 있어요. / It's black, and there's a little bear sticker on the bottom.
+B: 혹시 본인 카메라라는 걸 증명할 수 있는 게 있을까요? / Is there anything that can prove it's yours?
+A: 사진이요! 안에 제 얼굴 사진이 엄청 많거든요. / The photos! There are tons of pictures of my face in it.
+B: 잠시만요... 이 카메라 맞으세요? / One moment... Is this the one?
+A: 네, 맞아요! 세상에, 다시 못 찾는 줄 알았어요. / Yes, that's it! Oh my gosh, I thought I'd never see it again.
+B: 확인을 위해 한번 켜 볼게요. / Let me turn it on to confirm.
+A: 아, 잠깐만요! 그 안에 좀 이상한 표정도 있어서... / Oh, wait! There are some weird faces in there too...
+B: 하하, 걱정 마세요. 첫 장만 볼게요. / Haha, don't worry. I'll only look at the first one.
+A: 감사합니다. 여기 이름이랑 연락처 쓰면 되죠? / Thank you. I just write my name and number here, right?
+B: 네. 앞으로는 내리실 때 꼭 한 번 더 체크하세요. / Yes. From now on, be sure to check once more when you get off.
+* 두고 내리다 / 물건을 챙기지 않고 차에서 내리다 / leave something behind (on a ride)
+* 증명하다 / 사실이라는 것을 보여 주다 / prove
+* 못 찾는 줄 알았어요 / 찾지 못할 거라고 생각했다 / I thought I'd never find it
+# 3,8
+
+@ n_l3_30 | L3 | 김치는 못 버려요 | 공항에서 짐 무게가 넘은 승객과 직원의 대화 | Overweight luggage at the airport | polite | A=직원, B=승객
+A: 다음 분 오세요. 여권 보여 주시겠어요? / Next, please. May I see your passport?
+B: 네, 여기요. 짐은 이 가방 하나예요. / Here you go. I just have this one bag.
+A: 저울 위에 올려 주세요. 음... 무게가 좀 넘네요. / Please put it on the scale. Hmm... it's a bit overweight.
+B: 네? 얼마나요? 집에서 쟀을 땐 괜찮았거든요. / What? By how much? It was fine when I weighed it at home.
+A: 3킬로 넘어요. 추가 요금을 내셔야 해요. / Three kilos over. You'll have to pay an extra fee.
+B: 아, 곤란한데요. 혹시 짐을 좀 빼도 될까요? / Oh, that's a problem. Could I take some things out?
+A: 네, 옆에서 정리하고 다시 오세요. / Sure, sort it out to the side and come back.
+B: 다 뺐어요. 이번엔 괜찮을까요? / I took it all out. Is it okay this time?
+A: 네, 딱 맞네요. 근데 들고 계신 가방이 아까보다 훨씬 커졌는데요. / Yes, just right. But the bag you're holding got a lot bigger.
+B: 하하, 눈치채셨어요? 엄마가 싸 준 반찬이 다 여기 들어 있어요. / Haha, you noticed? All the side dishes my mom packed are in here.
+A: 반찬이요? 국물 있는 건 기내에 못 가지고 타세요. / Side dishes? You can't take anything with liquid on board.
+B: 세상에, 김치도 안 돼요? / Oh no, not even kimchi?
+A: 네, 김치도 액체로 봐요. 아까 그 가방에 다시 담으셔야 돼요. / No, kimchi counts as liquid. You'll have to put it back in the other bag.
+B: 그럼 또 무게가 넘잖아요. / But then it'll be overweight again.
+A: 그러게요. 김치를 포기하시든지 요금을 내시든지요. / Exactly. Either give up the kimchi or pay the fee.
+B: 김치는 못 버려요. 그냥 요금 낼게요. / I can't throw away the kimchi. I'll just pay.
+* 곤란하다 / 어떻게 해야 할지 몰라 난처하다 / be in a tough spot
+* 눈치채다 / 말하지 않아도 알아차리다 / notice, catch on
+* -든지 -든지 / 둘 중 하나를 고르라고 할 때 / either ... or
+# 4,13
+
+@ n_l3_31 | L3 | 설날 잔소리 | 설날에 큰엄마가 조카에게 연애 질문을 하는 대화 | Dodging questions at New Year's | polite | A=큰엄마, B=민지
+A: 어이구, 우리 민지 왔구나! 설인데도 얼굴 보기 진짜 힘들다. / Oh my, our Minji's here! So hard to see your face even at New Year's.
+B: 큰엄마, 새해 복 많이 받으세요. 절 받으세요. / Auntie, Happy New Year. Please accept my bow.
+A: 그래, 그래. 올해도 건강하고. 요즘 회사는 다닐 만해? / Yes, yes. Stay healthy this year. Is work going okay these days?
+B: 네, 일이 좀 많긴 한데 재미있어요. / Yes, there's a lot of work, but it's fun.
+A: 다행이다. 근데 남친은 있니? / Good. So do you have a boyfriend?
+B: 아, 큰엄마... 그 질문 나올 줄 알았어요. / Oh, Auntie... I knew that question was coming.
+A: 왜, 궁금하잖아. 사촌 언니는 벌써 애가 둘인데. / Why, I'm curious. Your cousin already has two kids.
+B: 저는 지금 혼자가 편해요. 자유가 최고예요. / I'm comfortable on my own right now. Freedom is the best.
+A: 그래도 나이 들면 외로워. 큰엄마가 좋은 사람 소개해 줄까? / Still, you get lonely as you age. Want me to introduce you to someone nice?
+B: 괜찮아요. 아, 큰엄마! 전 부치는 거 도와드릴게요. / I'm fine. Oh, Auntie! Let me help you fry the jeon.
+A: 어허, 말 돌리지 말고. 우리 교회 집사님 아들이 있는데... / Hey, don't change the subject. There's a deacon at my church with a son...
+B: 어, 큰엄마, 기름 튀어요! 불 좀 줄이세요! / Oh, Auntie, the oil's splattering! Turn down the heat!
+A: 어머, 어머! 하여튼 너 때문에 정신이 없다. / Oh my, oh my! Honestly, you've got me all flustered.
+B: 하하, 제가 여기서 할게요. 큰엄마는 좀 쉬세요. / Haha, I'll do it here. You take a break, Auntie.
+A: 그래, 대신 집사님 아들 얘기는 밥 먹고 마저 하자. / Fine, but we'll finish the deacon's son talk after we eat.
+B: 아이고... 오늘 전 많이 부쳐야겠네요. / Oh boy... looks like I'll be frying a lot of jeon today.
+* 다닐 만하다 / 다니기에 그럭저럭 괜찮다 / manageable, not bad to attend
+* 말 돌리다 / 대답하기 싫어서 다른 이야기를 하다 / change the subject
+* 정신이 없다 / 너무 바쁘거나 혼란스럽다 / be flustered, hectic
+# 1,8
+
+@ n_l3_32 | L3 | 친구 결혼식 | 대학 동기의 결혼식장에서 만난 두 친구의 대화 | Catching up at a friend's wedding | casual | A=준호, B=하은
+A: 하은아, 여기! 너도 신부 쪽 손님이지? / Haeun, over here! You're on the bride's side too, right?
+B: 응, 준호야 오랜만이다. 축의금 냈어? / Yeah, Junho, long time no see. Did you give your gift money?
+A: 방금 냈어. 근데 봉투에 이름 쓰는 걸 깜빡했어. / Just did. But I forgot to write my name on the envelope.
+B: 뭐? 그럼 누가 냈는지 모르잖아. / What? Then they won't know who gave it.
+A: 그러니까. 지금 가서 말하기도 좀 그렇고. / I know. It's kind of awkward to go say something now.
+B: 나중에 수정이한테 몰래 말해. 걔는 웃고 넘어갈 거야. / Tell Sujeong quietly later. She'll laugh it off.
+A: 그래야겠다. 근데 신랑은 어떻게 만났대? / Guess I'll have to. So how did she meet the groom?
+B: 비행기에서 옆자리였대. 진짜 인연이지. / They sat next to each other on a plane. Real destiny.
+A: 와, 드라마 같다. 나는 비행기 타면 옆에 아저씨만 앉던데. / Wow, like a drama. Whenever I fly, some middle-aged guy sits next to me.
+B: 하하, 그 아저씨도 너랑 똑같이 생각했을걸. / Haha, I bet he thought the same about you.
+A: 야! 아, 신부 입장한다. 와, 진짜 예쁘다. / Hey! Oh, here comes the bride. Wow, she's gorgeous.
+B: 그러게. 수정이 저렇게 웃는 거 처음 봐. / Right. I've never seen Sujeong smile like that.
+A: 근데 부케는 누가 받아? / So who's catching the bouquet?
+B: 나. 수정이가 나한테 꼭 받으래. / Me. Sujeong said I have to catch it.
+A: 남친도 없으면서? / You don't even have a boyfriend.
+B: 그러니까 받는 거지. 받으면 6개월 안에 생긴대. / That's exactly why. They say you get one within six months.
+* 깜빡하다 / 잠깐 잊어버리다 / forget, slip one's mind
+* 웃고 넘어가다 / 크게 생각하지 않고 웃으며 지나가다 / laugh it off
+* 인연 / 사람 사이에 맺어지는 특별한 관계 / fate, destined connection
+# 3,8
+
+@ n_l3_33 | L3 | 집들이 요리 | 친구 집들이에서 처음 요리해 본 친구의 음식을 먹는 대화 | Surviving a housewarming dinner | casual | A=유나, B=소희
+A: 어서 와! 집 찾기 어렵지 않았어? / Come in! Was it hard to find?
+B: 아니, 지도 보고 바로 왔어. 와, 집 진짜 좋다! / No, I came straight with the map. Wow, your place is so nice!
+A: 좁은데 뭘. 그래도 낮에는 햇빛이 잘 들어와. / It's tiny. But it gets good sunlight during the day.
+B: 이거 집들이 선물. 휴지랑 세제야. / Here's a housewarming gift. Toilet paper and detergent.
+A: 역시 집들이엔 휴지지! 고마워. 앉아, 내가 요리했어. / Toilet paper, the classic! Thanks. Sit down, I cooked.
+B: 네가 직접? 너 라면도 못 끓이잖아. / You, yourself? You can't even make ramen.
+A: 어허, 사람 무시하지 마. 요즘 영상 보면서 연습했거든. / Hey, don't underestimate me. I've been practicing with videos.
+B: 오, 냄새는 좋다. 이건 무슨 요리야? / Oh, it smells good. What dish is this?
+A: 닭볶음탕. 고춧가루를 좀 많이 넣었어. / Spicy braised chicken. I put in a lot of chili powder.
+B: 음, 맛있... 잠깐, 이거 진짜 맵다! 혀에 불났어. / Mm, it's good... wait, this is really spicy! My tongue's on fire.
+A: 그래? 레시피에 한 숟가락이라고 해서 국자로 한 번 넣었는데. / Really? The recipe said one spoonful, so I put in one ladle.
+B: 국자는 숟가락이 아니잖아! 물 좀 줘. / A ladle isn't a spoon! Give me some water.
+A: 미안, 미안. 시원한 맥주도 있어. / Sorry, sorry. There's cold beer too.
+B: 맥주 말고 우유 줘. 매울 땐 우유가 최고야. / Not beer, milk. Milk's the best when it's spicy.
+A: 우유는... 없네. 그냥 배달시킬까? / Milk... we don't have. Should we just order in?
+B: 그래, 집들이 기념으로 짜장면 시키자. 요리는 다음에 또 도전해. / Yeah, let's get jajangmyeon to celebrate. Try cooking again next time.
+* 사람 무시하지 마 / 나를 얕보지 말라는 말 / don't underestimate me
+* 혀에 불나다 / 너무 매워서 혀가 뜨겁다 / my tongue's on fire
+* 기념으로 / 어떤 일을 기억하려고 / to celebrate, as a memento
+# 3,12
+
+@ n_l3_34 | L3 | 이삿날 | 형제가 둘이서 이삿짐을 나르는 대화 | Moving day with your brother | casual | A=형, B=동생
+A: 야, 이 상자 무거워. 아래 좀 잡아 봐. / Hey, this box is heavy. Grab the bottom.
+B: 형, 도대체 뭘 담았길래 이렇게 무거워? / Bro, what on earth did you pack that it's this heavy?
+A: 책이야. 대학교 때 책 다 버리기 아까워서. / Books. It felt like a waste to toss all my college books.
+B: 형이 그 책 다시 펼 일은 절대 없을걸. / You're never going to open those again.
+A: 그래도 추억이잖아. 조심해, 계단이야. / Still, they're memories. Careful, stairs.
+B: 이삿짐센터 부르자니까 왜 굳이 우리가 해? / I said call movers, why do we have to do it ourselves?
+A: 그 돈 아껴서 너 고기 사 주려고 그러지. / I'm saving that money to buy you meat.
+B: 고기 한 번에 내 허리를 거래한 거네. / So you traded my back for one barbecue.
+A: 하하, 엄살 부리지 마. 이제 냉장고만 남았어. / Haha, quit whining. Only the fridge is left.
+B: 냉장고? 그건 진짜 둘이서 못 들어. / The fridge? We seriously can't lift that with two people.
+A: 걱정 마. 옆집 아저씨가 도와주시기로 했어. / Don't worry. The guy next door said he'd help.
+B: 언제 그렇게 친해졌어? 어제 이사 왔잖아. / When did you get so close? You moved in yesterday.
+A: 어제 떡 돌리면서 인사했거든. 아저씨가 원래 이삿짐센터 사장님이래. / I said hi when I handed out rice cakes. Turns out he runs a moving company.
+B: 뭐? 그럼 처음부터 그분한테 부탁하지! / What? Then you should've asked him from the start!
+A: 그러게... 그 생각을 못 했네. / Yeah... didn't think of that.
+B: 형, 오늘 고기는 두 번 사야 돼. / Bro, you owe me meat twice today.
+* 버리기 아깝다 / 아직 쓸모가 있어서 버리고 싶지 않다 / too good to throw away
+* 엄살 부리다 / 아픈 것이나 힘든 것을 크게 부풀려 말하다 / make a fuss, whine
+* 떡을 돌리다 / 이사 와서 이웃에게 떡을 나눠 주며 인사하다 / hand out rice cakes to neighbors
+# 3,13
+
+@ n_l3_35 | L3 | 신입 환영회 | 회식 자리에서 신입 사원이 술을 거절하는 대화 | Saying no to drinks at a team dinner | polite | A=차장, B=신입 사원
+A: 자, 오늘 신입 환영회니까 다들 한 잔씩 받아요. / Alright, it's the welcome party for our newcomers, so everyone take a glass.
+B: 차장님, 죄송한데 저는 술을 잘 못 마셔서요. / Sir, I'm sorry, but I can't really drink.
+A: 아, 그래요? 괜찮아요. 요즘은 억지로 안 마셔요. / Oh, really? That's fine. Nobody forces it these days.
+B: 감사합니다. 거절하기가 좀 두려웠거든요. / Thank you. I was a little scared to say no.
+A: 에이, 우리 팀 그런 데 아니에요. 음료수 시켜요. / Come on, our team isn't like that. Order a soft drink.
+B: 네. 그럼 저는 사이다로 할게요. / Okay. Then I'll have a soda.
+A: 그래요. 그나저나 첫 주 업무는 어땠어요? / Good. By the way, how was your first week of work?
+B: 배울 게 많아서 정신없었어요. 그래도 다들 잘해 주셔서 좋았어요. / So much to learn, it was hectic. But everyone was kind, so it was nice.
+A: 다행이네. 모르는 건 언제든지 물어봐요. 질문은 공짜니까. / Glad to hear. Ask me anything anytime. Questions are free.
+B: 네, 그럼 하나 여쭤봐도 될까요? / Then may I ask one thing?
+A: 그럼요. 뭐든지요. / Of course. Anything.
+B: 차장님 잔에 있는 거, 물 맞죠? 아까부터 물병에서 따르시던데요. / What's in your glass is water, right? You've been pouring from the water bottle.
+A: 쉿! 그건 비밀이에요. 나도 술 약하거든요. / Shh! That's a secret. I can't hold my liquor either.
+B: 하하, 저도 다음부터 그렇게 할게요. / Haha, I'll do the same next time.
+A: 대신 노래방 가면 한 곡은 꼭 불러야 돼요. 그건 못 피해요. / But at karaoke you have to sing one song. No escaping that.
+B: 아... 차라리 술을 마실게요. / Ah... I'd rather drink.
+* 억지로 / 하기 싫은데 무리해서 / by force, against one's will
+* 그나저나 / 이야기를 바꿀 때 「그건 그렇고」 / by the way
+* 차라리 / 둘 다 싫지만 그나마 이쪽이 낫다 / would rather
+# 4,9
+
+@ n_l3_36 | L3 | 명절 음식 발표 | 외국 학생이 수업 시간에 한국 명절 음식을 발표하는 대화 | Giving a class presentation | polite | A=교수님, B=학생
+A: 다음은 준 학생 발표죠? 준비됐으면 시작하세요. / Next is Jun's presentation, right? Start when you're ready.
+B: 네, 교수님. 제 발표 주제는 한국의 명절 음식입니다. / Yes, professor. My topic is Korean holiday food.
+A: 좋아요. 화면이 잘 안 보이는데, 불 좀 꺼 줄래요? / Good. The screen's hard to see, could you turn off the lights?
+B: 네, 제가 끌게요. 먼저 설날에는 떡국을 먹습니다. / Sure, I'll get them. First, on Lunar New Year we eat rice cake soup.
+A: 떡국을 먹으면 어떻게 된다고 하죠? / What do they say happens when you eat it?
+B: 한 살 더 먹는다고 합니다. 그래서 저는 작년에 두 그릇 먹었습니다. / They say you get a year older. So last year I ate two bowls.
+A: 하하, 그럼 지금 몇 살이에요? / Haha, so how old are you now?
+B: 마음은 벌써 서른입니다. / In spirit, I'm already thirty.
+A: 하하, 재치 있네요. 계속하세요. / Haha, witty. Go on.
+B: 다음은 추석입니다. 송편을 예쁘게 빚으면 예쁜 딸을 낳는다는 말이 있습니다. / Next is Chuseok. There's a saying that if you shape songpyeon prettily, you'll have a pretty daughter.
+A: 혹시 직접 만들어 본 적 있어요? / Have you ever made them yourself?
+B: 네, 작년에 할머니랑 만들었습니다. 여기 사진도 있습니다. / Yes, I made them with Grandma last year. Here's a photo.
+A: 음... 이건 송편이 아니라 만두 같은데요? / Hmm... these look more like dumplings than songpyeon.
+B: 그래서 할머니가 저는 아들만 낳을 거라고 하셨습니다. / That's why Grandma said I'll only have sons.
+A: 하하, 재미있네요. 근데 시간 관계상 마무리해 줄래요? / Haha, very fun. But given the time, could you wrap up?
+B: 네. 명절 음식에는 가족의 기도와 소원이 담겨 있습니다. 감사합니다. / Sure. Holiday food holds a family's prayers and wishes. Thank you.
+* 한 살 더 먹다 / 나이가 한 살 많아지다 / turn a year older
+* 시간 관계상 / 시간이 부족해서 / given the time
+* 담겨 있다 / 안에 들어 있다 / be held in, contain
+# 2,16
+
+@ n_l3_37 | L3 | 휴가 신청 | 직원이 팀장에게 일주일 휴가를 신청하는 대화 | Asking the boss for vacation | polite | A=지수, B=팀장
+A: 팀장님, 잠깐 시간 괜찮으세요? / Do you have a moment?
+B: 네, 지수 씨. 무슨 일이에요? / Sure, Jisu. What's up?
+A: 다음 달 둘째 주에 휴가를 좀 쓰고 싶어서요. / I'd like to take some time off the second week of next month.
+B: 둘째 주요? 그때 큰 거래처 미팅 있지 않아요? / The second week? Don't we have a big client meeting then?
+A: 그건 첫째 주로 당겨졌어요. 어제 연락 왔어요. / That got moved up to the first week. They told us yesterday.
+B: 아, 그래요? 다행이네. 며칠이나 쓰려고요? / Oh, really? Good. How many days are you thinking?
+A: 일주일이요. 남편이랑 결혼 10주년 여행을 가기로 해서요. / A week. My husband and I are taking a tenth-anniversary trip.
+B: 세상에, 벌써 10년이에요? 부부 사이가 참 좋네요. / Wow, ten years already? You two must get along so well.
+A: 하하, 그냥 싸우면 빨리 사과하는 편이에요. / Haha, we just tend to apologize fast when we fight.
+B: 그게 비결이네요. 업무는 누가 대신 봐 줄 수 있어요? / That's the secret. Who can cover your work?
+A: 민재 씨가 맡아 주기로 했어요. 인수인계 자료도 만들어 놨어요. / Minjae agreed to take it. I've already made handover notes.
+B: 완벽하네요. 시스템에 올려요. 바로 승인할게요. / Perfect. Put it in the system. I'll approve it right away.
+A: 감사합니다! 사실 거절하시면 어쩌나 걱정했어요. / Thank you! Actually, I was worried you'd say no.
+B: 내가 그렇게 무서워요? 나도 그때 와이프랑 여행 가는데. / Am I that scary? I'm going on a trip with my wife then too.
+A: 네? 그럼 저희 둘 다 없는 거예요? / What? Then we'll both be gone?
+B: 그러니까 민재 씨한테 커피 많이 사 줍시다. / So let's buy Minjae lots of coffee.
+* 휴가를 쓰다 / 쉬는 날을 신청해서 쉬다 / take time off
+* 당겨지다 / 정해진 날짜가 더 빨라지다 / be moved up
+* 맡다 / 어떤 일을 책임지고 하다 / take charge of, cover
+# 3,11
+
+@ n_l3_38 | L3 | 시댁 가기 전날 | 추석 전날 부부가 시댁에 갈 준비를 하는 대화 | Planning a holiday visit to the in-laws | casual | A=아내, B=남편
+A: 여보, 내일 어머님 댁 가는데 선물 뭐 살까? / Honey, we're going to your mom's tomorrow. What should we get?
+B: 그냥 과일 사 가자. 엄마가 사과 좋아하시잖아. / Let's just bring fruit. Mom likes apples.
+A: 작년에도 사과였잖아. 올해는 좀 다르게 하고 싶어. / It was apples last year too. I want to do something different this year.
+B: 엄마는 뭘 사 가도 반응이 똑같아. 뭘 이런 걸 사 왔냐고. / Whatever we bring, Mom reacts the same. "Why'd you buy this?"
+A: 하하, 맞아. 그래도 속으로는 좋아하시잖아. / Haha, true. But deep down she loves it.
+B: 그럼 아버지 건강식품은 어때? 요즘 허리가 안 좋으시대. / Then how about a health supplement for Dad? I hear his back's been bad.
+A: 좋다. 근데 차 막힐 테니까 일찍 출발해야 돼. / Good. But traffic will be bad, so we need to leave early.
+B: 여섯 시? 고속도로에 차량이 장난 아닐 거야. / Six? The highway's going to be packed.
+A: 다섯 시. 그리고 이번엔 전 부치는 거 당신도 같이해. / Five. And this time, you're frying the jeon with me.
+B: 알았어. 근데 저번에 내가 다 태워서 엄마가 하지 말래. / Okay. But last time I burned it all, so Mom told me not to.
+A: 혹시 그거 일부러 태운 거 아니야? / Wait, didn't you burn it on purpose?
+B: 에이, 무슨 소리야. 내가 그럴 사람이야? / Come on, what are you saying? Am I that kind of guy?
+A: 응, 그럴 사람이야. 이번엔 내가 옆에서 지켜볼 거야. / Yes, you are. This time I'm watching you.
+B: 알았어, 알았어. 대신 설거지는 당신이 해. / Okay, okay. But you do the dishes.
+A: 그건 거래가 아니라 협박이지. / That's not a deal, that's a threat.
+B: 하하, 그럼 둘 다 내가 할게. 이제 됐지? / Haha, then I'll do both. Happy now?
+* 속으로는 / 겉으로 말은 안 해도 마음속으로는 / deep down
+* 장난 아니다 / 정도가 아주 심하다 / it's no joke, insane
+* 내가 그럴 사람이야? / 나는 그런 일을 할 사람이 아니라는 말 / do I look like that kind of person?
+# 2,7
+
+@ n_l3_39 | L3 | 잘못 보낸 메일 | 인턴이 실수로 보낸 메일 때문에 선배에게 도움을 청하는 대화 | Fixing an email mistake at work | polite | A=인턴, B=대리
+A: 대리님, 큰일 났어요. 제가 메일을 잘못 보냈어요. / Big trouble. I sent an email to the wrong people.
+B: 일단 진정하고요. 누구한테 뭘 보냈는데요? / First, calm down. What did you send to whom?
+A: 거래처에 보낼 견적서를 팀 전체에 보냈어요. / I sent the quote meant for the client to the whole team.
+B: 아, 그 정도면 괜찮아요. 피해는 없잖아요. / Ah, that's fine. No harm done.
+A: 근데 메일 끝에 쓴 한 마디가 문제예요. 또 수정이래요, 힘들어요, 라고 썼거든요. / But the problem is one line at the end. I wrote, "Another revision, I'm so tired."
+B: 아... 부장님도 받으셨겠네요. / Ah... so the department head got it too.
+A: 네. 메일 취소할 방법 없을까요? / Yes. Is there any way to cancel it?
+B: 회사 메일이니까 회수 기능을 써 봐요. 아직 안 읽었으면 돼요. / It's company mail, so try the recall feature. It works if it's still unread.
+A: 잠시만요... 부장님은 벌써 읽음으로 떠 있어요. / One moment... it already shows he's read it.
+B: 음... 그럼 먼저 가서 솔직하게 말씀드리는 게 나아요. / Hmm... then it's better to go first and be honest.
+A: 너무 두려워요. 혼나겠죠? / I'm so scared. I'll get chewed out, right?
+B: 부장님은 평소에 그런 걸로 화내는 분 아니에요. 같이 가 줄게요. / He's not the type to get angry over that. I'll come with you.
+A: 어? 부장님한테 답장 왔어요. / Huh? He replied.
+B: 뭐라고 하셨어요? / What did he say?
+A: 고생했어요, 근데 이번 것도 수정할 거 있어요, 라고요. / "Good work. But this one needs revising too."
+B: 하하, 역시 부장님이네요. 같이 고쳐 봅시다. / Haha, classic him. Let's fix it together.
+* 큰일 났어요 / 아주 곤란한 일이 생겼다 / I'm in big trouble
+* 진정하다 / 흥분한 마음을 가라앉히다 / calm down
+* 솔직하게 / 숨기지 않고 있는 그대로 / honestly
+# 2,10
+
+@ n_l3_40 | L3 | 처음 간 찜질방 | 한국 친구가 외국인 친구를 찜질방에 데려간 대화 | A first trip to a Korean sauna | casual | A=서준, B=마크
+A: 마크, 여기가 찜질방이야. 주말에 사람들 많이 와. / Mark, this is a jjimjilbang. Lots of people come on weekends.
+B: 와, 생각보다 크네. 근데 다들 똑같은 옷을 입고 있어. / Wow, bigger than I thought. But everyone's wearing the same clothes.
+A: 들어올 때 받은 옷이야. 너도 갈아입어. / That's what they give you at the door. Change into yours.
+B: 이거 감옥 옷 같은데? 하하. / These look like prison clothes, haha.
+A: 그런 말 하지 마. 편해서 다들 좋아해. / Don't say that. Everyone loves them because they're comfy.
+B: 알았어. 저 뜨거운 방은 뭐야? 문이 나무로 돼 있네. / Okay. What's that hot room? The door's made of wood.
+A: 불가마야. 엄청 뜨거우니까 5분만 있어. / That's the kiln room. It's super hot, so only stay five minutes.
+B: 5분? 난 강하니까 30분도 괜찮아. / Five minutes? I'm tough, thirty's fine.
+A: 다들 처음엔 그렇게 말해. 땀 엄청 흘릴걸. / Everyone says that at first. You'll sweat buckets.
+B: 서준아, 나 살았어... 겨우 나왔어. / Seojun, I made it... I barely got out.
+A: 몇 분 있었는데? / How long were you in?
+B: 3분. 진짜 죽는 줄 알았어. / Three minutes. I really thought I was going to die.
+A: 하하, 그럴 줄 알았어. 자, 식혜 마시고 계란 먹어. / Haha, I knew it. Here, drink some sikhye and have an egg.
+B: 계란을 왜 여기서 먹어? / Why do you eat eggs here?
+A: 몰라, 찜질방에선 원래 다 먹어. 이마에 깨서 먹는 게 진짜 한국식이야. / Dunno, everyone just does at a jjimjilbang. Cracking it on your forehead is the real Korean way.
+B: 이마에? 아야! 생각보다 엄청 아픈데? / On my forehead? Ouch! That hurts way more than I thought!
+* 갈아입다 / 입고 있던 옷을 벗고 다른 옷을 입다 / change clothes
+* 죽는 줄 알았어 / 아주 힘들었다는 것을 크게 말할 때 / I thought I was going to die
+* 원래 / 처음부터 그렇게 되어 있음 / originally, just the way it is
+# 3,12

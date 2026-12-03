@@ -1,0 +1,132 @@
+{
+ "id": "n_l3_02",
+ "level": "L3",
+ "title": "멈추지 않는 기침",
+ "scene": "기침이 오래가는 환자가 동네 내과에서 진료를 받는 대화",
+ "goal": "Seeing a doctor about a cough",
+ "register": "polite",
+ "speakers": {
+  "A": "의사",
+  "B": "환자"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "어디가 불편해서 오셨어요?",
+   "en": "What brings you in today?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "기침이 이 주째 안 멈춰서요. 밤에 특히 심해요.",
+   "en": "I've had a cough for two weeks that won't stop. It's especially bad at night."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "열은요? 최근에 감기 걸린 적 있으세요?",
+   "en": "Any fever? Have you had a cold recently?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "열은 없어요. 근데 목이 계속 간지럽더라고요.",
+   "en": "No fever. But my throat keeps tickling."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "혹시 담배 피우세요?",
+   "en": "Do you smoke, by any chance?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아뇨, 끊은 지 삼 개월 됐어요.",
+   "en": "No, I quit three months ago."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "잘하셨네요. 그럼 숨 크게 한번 쉬어 보세요.",
+   "en": "Good for you. Then take a deep breath for me."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "후우, 이렇게요?",
+   "en": "Hoo, like this?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "네. 소리는 정상이에요. 폐는 깨끗하네요.",
+   "en": "Yes. It sounds normal. Your lungs are clear."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "다행이네요. 근데 왜 이렇게 기침이 날까요?",
+   "en": "That's a relief. But why do I keep coughing?"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "요즘 집에서 먼지 많이 나는 일 하셨어요?",
+   "en": "Have you been doing anything dusty at home lately?"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "아, 담배 끊고 할 게 없어서 매일 대청소를 했어요.",
+   "en": "Oh, since I quit smoking I had nothing to do, so I've been deep cleaning every day."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "하하, 그게 원인일 수도 있겠네요. 청소는 마스크 쓰고 하세요.",
+   "en": "Haha, that might be the cause. Wear a mask when you clean."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "담배 끊었더니 이번엔 먼지네요. 약은 며칠 치 주세요?",
+   "en": "I quit cigarettes and now it's dust. How many days of medicine are you giving me?"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "일단 닷새 치 드릴게요. 그래도 여전하면 다시 오세요.",
+   "en": "Five days for now. If it's still the same, come back."
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "네, 감사합니다. 청소는 좀 쉬어야겠네요.",
+   "en": "Okay, thank you. I guess I'll take a break from cleaning."
+  }
+ ],
+ "key": [
+  {
+   "expr": "이 주째",
+   "ko": "이 주 동안 계속 이어지고 있다",
+   "en": "for two weeks now"
+  },
+  {
+   "expr": "끊은 지 삼 개월 됐어요",
+   "ko": "그만둔 지 삼 개월이 지났다",
+   "en": "it's been three months since I quit"
+  },
+  {
+   "expr": "여전하다",
+   "ko": "전과 똑같다",
+   "en": "be still the same"
+  }
+ ],
+ "dictation": [
+  2,
+  6
+ ]
+}

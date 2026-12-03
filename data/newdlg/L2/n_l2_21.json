@@ -1,0 +1,108 @@
+{
+ "id": "n_l2_21",
+ "level": "L2",
+ "title": "물병 쪽지",
+ "scene": "러닝 동호회에서 마음에 드는 사람이 생긴 친구의 채팅",
+ "goal": "A crush at the running club",
+ "register": "casual",
+ "speakers": {
+  "A": "유나",
+  "B": "소희"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "소희야, 나 러닝 동호회 나간 지 한 달 됐잖아.",
+   "en": "Sohee, you know it's been a month since I joined the running club."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "응, 그 새벽에 달리는 거? 아직도 나가? 대단하다.",
+   "en": "Yeah, the early-morning one? You still go? Impressive."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "거기 어떤 사람이 있는데, 자꾸 눈에 밟혀.",
+   "en": "There's this guy there, and I can't stop thinking about him."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "오, 뭐야. 어떤 스타일인데?",
+   "en": "Ooh, what? What's he like?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "키 크고 말이 별로 없어. 근데 내가 뒤처지면 꼭 속도 맞춰서 같이 달려 줘.",
+   "en": "He's tall and quiet. But whenever I fall behind, he always slows down and runs with me."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그건 그냥 착한 거 아니야? 다른 사람한테도 그러는지 잘 봐.",
+   "en": "Isn't he just being nice? See if he does that for other people too."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "내가 쭉 지켜봤는데, 나한테만 그래.",
+   "en": "I've been watching the whole time, and it's only me."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "너 지금 형사처럼 수사했구나. 증거는 확실해?",
+   "en": "So you've been investigating like a detective. Is the evidence solid?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "결정적인 증거도 있어. 어제 내 물병에 쪽지가 붙어 있었거든.",
+   "en": "I've got hard evidence too. Yesterday there was a note stuck to my water bottle."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "헐, 뭐라고 쓰여 있었는데?",
+   "en": "Whoa, what did it say?"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "\"같이 아침 먹을래요?\" 근데 이름이 없어.",
+   "en": "\"Want to get breakfast together?\" But there's no name."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "범인 찾기 시작이네. 내일 그 쪽지 들고 가서 직접 물어봐!",
+   "en": "The hunt for the culprit begins. Take that note tomorrow and ask him yourself!"
+  }
+ ],
+ "key": [
+  {
+   "expr": "눈에 밟히다",
+   "ko": "자꾸 생각나고 잊히지 않다",
+   "en": "can't get someone out of your head"
+  },
+  {
+   "expr": "속도를 맞추다",
+   "ko": "다른 사람과 같은 빠르기로 하다",
+   "en": "to match someone's pace"
+  },
+  {
+   "expr": "지켜보다",
+   "ko": "주의해서 계속 보다",
+   "en": "to watch closely"
+  }
+ ],
+ "dictation": [
+  5,
+  11
+ ]
+}

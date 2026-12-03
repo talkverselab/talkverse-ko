@@ -1,0 +1,269 @@
+@ n_l2_01 | L2 | 자꾸 생각나 | 썸 타는 두 사람이 밤늦게 나누는 채팅 | Late-night texting with a crush | casual | A=지민, B=현우
+A: 아직 안 자? 자꾸 폰만 보게 되네. / Still up? I keep checking my phone.
+B: 응, 안 자. 사실 너 연락 기다리고 있었거든. / Yeah, I'm up. Actually, I was waiting for you to text.
+A: 진짜? 괜히 설레게 왜 그래. / Really? Why are you making my heart flutter like that?
+B: 솔직히 말할까? 오늘 카페에서 너 웃는 순간 좀 반했어. / Want me to be honest? When you laughed at the café today, I kind of fell for you.
+A: 헐, 그때 나 커피 흘려서 웃은 건데? / What? I was laughing because I spilled my coffee.
+B: 그래서 더 이뻤어. 바보 같아서. / That's why you were even cuter. Like a little dork.
+A: 칭찬이야, 욕이야? 대체 뭐야. / Is that a compliment or an insult? What even is that?
+B: 칭찬이지. 나 너한테 관심 있는 거 티 났어? / A compliment, obviously. Was it obvious I'm into you?
+A: 글쎄, 모르는 척했지. 나도 비슷하거든. / Well, I pretended not to notice. Because I feel the same way.
+B: 와, 가슴이 너무 뛰어서 오늘 잠 다 잤다. / Wow, my heart's pounding so hard, there's no way I'm sleeping tonight.
+A: 그럼 내일 저녁 같이 먹으면서 마저 얘기해. / Then let's finish this conversation over dinner tomorrow.
+B: 좋아. 내일 반드시 나와야 돼. / Deal. You'd better show up tomorrow, no matter what.
+* 괜히 / 별 이유 없이, 쓸데없이 / for no reason
+* 티 나다 / 숨기려던 마음이 겉으로 드러나다 / be obvious, show
+* 잠 다 잤다 / 오늘은 잠을 잘 수 없게 되었다는 말 / there's no way I'm sleeping now
+# 2,4
+
+@ n_l2_02 | L2 | 소개팅 후기 | 소개팅을 마친 친구에게 결과를 묻는 채팅 | Debriefing a blind date | casual | A=수아, B=예린
+A: 소개팅 어땠어? 빨리 말해 봐. / How was the blind date? Tell me, quick.
+B: 음, 처음엔 너무 긴장해서 물만 세 잔 마셨어. / Um, at first I was so nervous I drank three glasses of water.
+A: 하하, 상대는? 사진이랑 똑같아? / Haha, and him? Does he look like his photos?
+B: 사진보다 낫더라. 표정이 되게 순하고. / Better than his photos. He has a really gentle face.
+A: 오, 분위기 좋았네. 식사는 뭐 했어? / Ooh, sounds like it went well. What did you eat?
+B: 파스타. 근데 소스가 걔 셔츠에 튀었어. / Pasta. But sauce splattered onto his shirt.
+A: 헐, 망했다. 그래서 어떻게 됐어? / Oh no, disaster. So what happened?
+B: 걔가 웃으면서 이게 운명의 표시래. / He laughed and said it was a sign of fate.
+A: 뭐야, 말도 잘하네. 다음 약속은 잡았어? / Wow, smooth talker. Did you set up another date?
+B: 응, 토요일에 시장 구경 가기로 했어. / Yeah, we're going to check out a market on Saturday.
+A: 어차피 잘될 줄 알았어. 기대된다! / I knew it'd work out anyway. I'm so excited for you!
+B: 아직 몰라. 근데 솔직히 좀 기대하고 있어. / It's too early to tell. But honestly, I'm kind of hoping.
+* 망했다 / 일이 크게 잘못됐다는 뜻의 반말 / disaster, I'm doomed
+* 말도 잘하네 / 말을 재치 있게 잘한다는 뜻 / what a smooth talker
+* 약속을 잡다 / 다음에 만날 날을 정하다 / set up a date
+# 2,9
+
+@ n_l2_03 | L2 | 퇴근길 고백 | 같은 회사 동기가 퇴근길에 마음을 고백하는 대화 | Confessing on the way home from work | casual | A=민준, B=서연
+A: 서연아, 잠깐 걸을래? 할 말 있어. / Seoyeon, want to walk for a bit? I have something to tell you.
+B: 갑자기 왜 이렇게 진지해? 무슨 사고 쳤어? / Why so serious all of a sudden? Did you mess something up?
+A: 아니, 사고는 아니고. 그동안 계속 고민했던 거야. / No, nothing like that. It's something I've been thinking about for a while.
+B: 뭔데? 너 표정 보니까 나까지 긴장돼. / What is it? Your face is making me nervous too.
+A: 나 너 좋아해. 입사 첫날부터 쭉. / I like you. Ever since our first day at the company.
+B: 뭐? 첫날이면 일 년도 넘었잖아. / What? Our first day was over a year ago.
+A: 응, 기회를 계속 놓쳤어. 오늘은 꼭 말하려고. / Yeah, I kept missing my chance. I was determined to say it today.
+B: 바보야, 왜 이제 말해. 나 그동안 혼자 오해한 줄 알았잖아. / You dummy, why are you only saying this now? I thought I'd been reading it all wrong.
+A: 잠깐, 그 말은... 너도? / Wait, does that mean... you too?
+B: 응. 그래서 매일 네 책상에 커피 올려 뒀잖아. / Yeah. That's why I left coffee on your desk every day.
+A: 그거 팀장님이 주신 줄 알았는데! / I thought our team leader was giving me those!
+B: 하여튼. 이제 알았으면 저녁이나 사. / Honestly. Now that you know, buy me dinner.
+* 사고 치다 / 문제를 일으키다 / mess up, cause trouble
+* 기회를 놓치다 / 좋은 때를 그냥 보내 버리다 / miss one's chance
+* 하여튼 / 어이없지만 어쨌든 하고 말을 정리할 때 / honestly, anyway
+# 5,7
+
+@ n_l2_04 | L2 | 또 못 온다고? | 데이트를 또 취소한 남자 친구와 다투는 채팅 | Fighting over a canceled date | casual | A=하은, B=도윤
+A: 오늘 또 못 온다고? 이번 달만 세 번째야. / You can't make it again today? That's the third time this month.
+B: 미안해. 본부장님이 갑자기 회의를 잡으셨어. / I'm sorry. The division head suddenly called a meeting.
+A: 맨날 회사 탓이잖아. 나는 그럼 뭔데? / It's always the company's fault. Then what am I?
+B: 그런 뜻 아니야. 나도 진짜 억울해. / That's not what I mean. I feel really wronged too.
+A: 억울한 건 나지. 예약까지 다 해 놨는데. / I'm the one who should feel wronged. I'd even made the reservation.
+B: 알아. 무시하려던 거 절대 아니야. 내 설명 좀 들어 줘. / I know. I never meant to blow you off. Please just hear me out.
+A: 알았어. 진정하고 들을게. 말해 봐. / Fine. I'll calm down and listen. Go ahead.
+B: 다음 달에 팀을 옮기거든. 그래서 요즘 마무리할 일이 많았어. / I'm moving to another team next month. So I've had a lot to wrap up lately.
+A: 그걸 왜 이제 말해? 미리 말했으면 이해했지. / Why are you only telling me now? I'd have understood if you'd told me earlier.
+B: 걱정할까 봐 그랬어. 그것도 내 잘못인 거 인정할게. / I didn't want you to worry. I admit that was my fault too.
+A: 됐어. 대신 주말은 무조건 내 거야. / Fine. But the weekend is mine, no matter what.
+B: 당연하지. 주말엔 폰도 꺼 놓을게. / Of course. I'll even turn my phone off this weekend.
+* 탓 / 잘못된 일의 이유나 책임 / fault, blame
+* 억울하다 / 잘못이 없는데 손해를 봐서 속상하다 / feel wronged
+* 무조건 / 어떤 일이 있어도 / no matter what
+# 1,9
+
+@ n_l2_05 | L2 | 화해의 떡볶이 | 다툰 다음 날 밤 연인이 먼저 화해를 청하는 채팅 | Making up the night after a fight | casual | A=태오, B=유나
+A: 자? 어제 일은 내가 너무 심했어. / Asleep? I went too far yesterday.
+B: 안 자. 나도 괜히 소리 질러서 미안해. / Not asleep. I'm sorry I yelled for no reason, too.
+A: 아니야, 네 말 다 맞았어. 밤새 생각해 봤어. / No, you were right about everything. I thought about it all night.
+B: 굳이 밤까지 새울 필요는 없었는데. / You didn't have to stay up all night over it.
+A: 그만큼 신경 쓰였어. 용서해 줄 거야? / That's how much it bothered me. Will you forgive me?
+B: 음... 조건이 하나 있어. / Hmm... on one condition.
+A: 뭐든지 말해. 최선을 다할게. / Name it. I'll do my best.
+B: 지금 떡볶이 사 와. 제일 매운 걸로. / Bring me tteokbokki right now. The spiciest one.
+A: 지금? 밤 열두 시인데? / Now? It's midnight.
+B: 싫으면 말고. 화해는 내일 하든지. / If you don't want to, never mind. We can make up tomorrow or whatever.
+A: 아니야, 당장 나갈게! 십 분만 기다려. / No, I'm heading out right now! Give me ten minutes.
+B: 하긴, 이래서 내가 너한테 화를 못 내. 조심해서 와. / Well, this is why I can never stay mad at you. Get here safe.
+* 너무 심했어 / 정도가 지나쳤다고 사과하는 말 / I went too far
+* 싫으면 말고 / 원하지 않으면 안 해도 된다는 가벼운 말 / if not, never mind
+* 당장 / 바로 지금 / right now
+# 1,7
+
+@ n_l2_06 | L2 | 동아리 선배 | 같은 동아리 선배를 짝사랑하는 친구의 채팅 | Confiding a secret crush | casual | A=채원, B=지우
+A: 나 큰일 났어. 동아리 선배가 자꾸 눈에 밟혀. / I'm in trouble. I can't stop thinking about this senior from my club.
+B: 혹시 그 기타 치는 선배? 쟤 인기 엄청 많잖아. / The one who plays guitar, by any chance? He's super popular.
+A: 응... 오늘 나한테 물 건네주는데 손이 닿았어. / Yeah... he handed me some water today and our hands touched.
+B: 그래서 그 순간 심장 멈췄구나. / So your heart stopped at that moment.
+A: 멈추기만 했으면 다행이게? 물을 바닥에 다 쏟았어. / If only it had just stopped. I spilled all the water on the floor.
+B: 하하, 바보. 선배 표정은 어땠는데? / Haha, you dork. What was his face like?
+A: 웃으면서 휴지 주더라. 근데 그게 더 부끄러웠어. / He laughed and handed me tissues. That was even more embarrassing.
+B: 내가 보기엔 선배도 너한테 관심 있는 모양이야. / If you ask me, he seems interested in you too.
+A: 에이, 워낙 아무한테나 친절한 사람이거든. 괜히 기대하면 안 돼. / Nah, he's just nice to everyone. I shouldn't get my hopes up.
+B: 그럼 내가 알아볼게. 내 남자 친구가 그 선배랑 친하잖아. / Then I'll find out. My boyfriend's close with him, you know.
+A: 절대 티 내지 마! 몰래, 아주 조용히. / Don't let it show! Secretly, really quietly.
+B: 걱정 마. 정보만 슬쩍 캐 올게. / Don't worry. I'll just quietly dig up some info.
+* 눈에 밟히다 / 자꾸 생각나서 잊히지 않다 / can't get someone out of one's head
+* 모양이다 / 겉으로 보니 그런 것 같다 / it seems
+* 티 내다 / 마음을 겉으로 드러내다 / let it show
+# 3,8
+
+@ n_l2_07 | L2 | 십 년 친구 | 오래된 남사친이 여사친에게 마음을 털어놓는 대화 | When an old friend becomes more | casual | A=준호, B=소희
+A: 우리 처음 만난 게 벌써 십 년 전이네. / It's already been ten years since we first met.
+B: 그러게. 너 그때 진짜 키 작았는데. / I know. You were so short back then.
+A: 그만 까. 너도 맨날 울보였잖아. / Stop roasting me. You were always a crybaby too.
+B: 하하, 그동안 우리 참 많이 변했다. / Haha, we've really changed a lot over the years.
+A: 근데 하나는 안 변했어. 네가 항상 내 곁에 있었다는 거. / But one thing hasn't changed. You've always been by my side.
+B: 갑자기 왜 그래? 장난치는 거지? / Why are you acting like this all of a sudden? You're joking, right?
+A: 장난 아니야. 요즘 너 보면 이상하게 설레. / I'm not joking. Lately, whenever I see you, my heart flutters for some reason.
+B: 야, 그 말 하려고 굳이 나를 여기까지 데려온 거야? / Hey, you dragged me all the way out here just to say that?
+A: 응. 우리 처음 만난 놀이터잖아. / Yeah. This is the playground where we first met.
+B: 와, 생각보다 꽤 로맨틱하네. 근데 그네가 너무 작다. / Wow, more romantic than I expected. But the swing's way too small.
+A: 그네 얘기 말고 대답이나 해 줘. / Forget the swing and give me an answer.
+B: 드디어 말했네. 나 이 말 평생 기다릴 뻔했어. / Finally, you said it. I almost spent my whole life waiting for this.
+* 까다 / 남의 흠을 들추어 놀리는 말(속된 말) / roast, tease
+* 곁에 있다 / 가까이에서 늘 함께하다 / be by one's side
+* 드디어 / 오래 기다린 끝에 마침내 / finally
+# 5,7
+
+@ n_l2_08 | L2 | 첫 데이트 코스 | 첫 데이트 장소를 함께 정하는 두 사람의 채팅 | Planning a first date | polite | A=건우, B=다은
+A: 다은 씨, 토요일에 가고 싶은 데 있어요? / Daeun, is there anywhere you'd like to go on Saturday?
+B: 음, 건우 씨는요? 저는 아무 데나 좋아요. / Hmm, what about you, Geonu? Anywhere is fine with me.
+A: 그럼 우선 미술관에서 작품 보고, 저녁 먹는 거 어때요? / Then how about seeing some art at a museum first, and then dinner?
+B: 좋아요! 사실 저 그림 보는 거 진짜 좋아하거든요. / Sounds great! Actually, I really love looking at paintings.
+A: 다행이다. 제가 어제 밤새 알아봤어요. / Phew. I spent all last night looking into it.
+B: 밤새요? 데이트 하나에 그렇게까지요? / All night? For one date?
+A: 첫 데이트잖아요. 분위기 좋은 식당도 찾아 놨어요. / It's our first date. I even found a restaurant with a nice vibe.
+B: 와, 기대돼요. 근데 저 매운 건 잘 못 먹어요. / Wow, I can't wait. But I can't really handle spicy food.
+A: 아... 거기 매운 갈비찜 집인데요. / Oh... it's a spicy braised short rib place.
+B: 하하, 괜찮아요. 안 매운 메뉴도 있겠죠. / Haha, it's fine. They must have something that's not spicy.
+A: 아니에요, 다시 찾을게요. 이번엔 무조건 안 매운 걸로요. / No, I'll look again. Definitely something not spicy this time.
+B: 그 마음만으로도 벌써 멋진데요? / Just that thought is already pretty sweet, you know?
+* 아무 데나 / 어느 곳이라도 상관없이 / anywhere at all
+* 알아보다 / 정보를 찾아서 확인하다 / look into
+* 마음만으로도 / 실제로 하지 않아도 그 생각만으로 / just the thought alone
+# 3,7
+
+@ n_l2_09 | L2 | 전 남친의 문자 | 헤어진 전 남자 친구에게 연락이 와서 친구에게 털어놓는 채팅 | When an ex texts out of the blue | casual | A=나래, B=보람
+A: 나 방금 전 남친한테 문자 왔어. / I just got a text from my ex.
+B: 뭐? 헤어진 지 반년 넘었잖아. 웬일이래? / What? You broke up over six months ago. What's that about?
+A: 잘 지내냐고, 얼굴 한번 보자고. / He asked if I'm doing okay and said we should meet up.
+B: 그 사람이 너 찬 거 잊었어? 그때 너 매일 울었잖아. / Did you forget he dumped you? You cried every day back then.
+A: 알아. 근데 막상 이름 보니까 가슴이 좀 철렁했어. / I know. But seeing his name actually made my heart drop a little.
+B: 그건 미련 아니고 그냥 놀란 거야. / That's not lingering feelings, you were just startled.
+A: 그런가? 만약 다시 만나자고 하면 어떡하지? / You think? What if he asks to get back together?
+B: 결정은 네가 하는 거지만, 나라면 차라리 차단해. / It's your call, but if it were me, I'd rather just block him.
+A: 하긴, 이제 좀 행복해졌는데 굳이 흔들릴 필요 없지. / True, I've finally gotten happier, no need to get shaken up again.
+B: 그렇지. 네 선택이면 무조건 응원해. / Exactly. Whatever you choose, I've got your back.
+A: 고마워. 답장 안 하고 연락 끊을래. / Thanks. I'm not replying. I'm cutting him off.
+B: 잘했어. 오늘 맛있는 거 먹으러 가자. 내가 쏠게. / Good call. Let's go get something good to eat today. My treat.
+* 웬일이래 / 뜻밖의 일에 놀라서 하는 말 / what's that about?
+* 가슴이 철렁하다 / 깜짝 놀라 마음이 내려앉다 / one's heart drops
+* 연락을 끊다 / 더 이상 연락하지 않다 / cut off contact
+# 4,11
+
+@ n_l2_10 | L2 | 백일 | 사귄 지 백일을 깜빡한 남자 친구와 여자 친구의 채팅 | Forgetting the 100-day anniversary | casual | A=여자 친구, B=남자 친구
+A: 오늘 무슨 날인지 알지? / You know what day it is today, right?
+B: 당연히 알지. 오늘... 목요일? / Of course I do. Today is... Thursday?
+A: 장난하지 마. 진짜 몰라? / Don't mess with me. You really don't know?
+B: 잠깐만, 힌트 하나만 줘. 아주 작은 걸로. / Wait, give me one hint. Just a tiny one.
+A: 우리가 사귄 지 딱... 이제 알겠어? / It's been exactly... since we started dating. Get it now?
+B: 아, 백일! 분명히 달력에 적어 놨는데. / Oh, our hundred days! I definitely wrote it on my calendar.
+A: 적어 놓기만 하면 뭐 해. 나 좀 서운하다. / What's the point of just writing it down? I'm kind of hurt.
+B: 미안해. 대신 지금 당장 회사 앞으로 갈게. / I'm sorry. To make up for it, I'll come to your office right now.
+A: 됐어, 오늘 야근이야. 늦게 끝나. / Forget it, I'm working late tonight. I'll get off late.
+B: 그럼 끝날 때까지 건물 밑에서 기다릴게. 꽃 들고. / Then I'll wait downstairs until you're done. With flowers.
+A: 꽃집은 벌써 다 닫았을걸? / The flower shops are probably all closed already.
+B: 어떻게든 구할게. 우리 백일인데 그 정도 노력은 해야지. / I'll find some somehow. It's our hundredth day, the least I can do is try.
+* 장난하지 마 / 농담하지 말라는 말 / don't mess with me
+* 서운하다 / 기대만큼 해 주지 않아 마음이 섭섭하다 / feel hurt, let down
+* 어떻게든 / 무슨 방법을 써서라도 / somehow
+# 6,10
+
+@ n_l2_11 | L2 | 회사 그만둘까 | 퇴사를 고민하는 친구와 나누는 채팅 | Thinking about quitting | casual | A=승민, B=재현
+A: 나 진짜 회사 그만둘까 봐. / I'm seriously thinking about quitting.
+B: 또? 저번 달에도 그 말 했잖아. / Again? You said that last month too.
+A: 이번엔 진짜야. 매일 출근하는 게 지옥 같아. / This time I mean it. Going to work every day feels like hell.
+B: 무슨 일 있었어? 실장님이 또 뭐라고 했어? / What happened? Did your manager say something again?
+A: 내 기획안을 자기 이름으로 올렸어. / He submitted my proposal under his own name.
+B: 와, 그건 진짜 심하다. 아무리 그래도 그렇지. / Wow, that's really too much. No matter what, that's not okay.
+A: 그래서 차라리 가게 차려서 장사나 할까 싶어. / So I'm thinking I'd rather open a shop and run my own business.
+B: 장사? 너 라면도 못 끓이잖아. / A business? You can't even make ramen.
+A: 아, 그건 그렇네... 그럼 뭐 하지. / Ah, that's true... then what do I do.
+B: 결정은 천천히 해. 우선 다른 회사부터 알아보는 건 어때? / Take your time deciding. How about looking at other companies first?
+A: 그래, 네 말이 맞다. 홧김에 그만두면 안 되지. / Yeah, you're right. I shouldn't quit in a fit of anger.
+B: 그렇지. 오늘은 일단 한잔하면서 실장님 욕이나 하자. / Right. For tonight, let's grab a drink and trash-talk your manager.
+* 그만둘까 봐 / 그만두려고 생각 중이라는 말 / I'm thinking of quitting
+* 아무리 그래도 그렇지 / 이유가 있어도 너무하다는 말 / even so, that's not right
+* 홧김에 / 화가 난 김에 깊이 생각하지 않고 / in a fit of anger
+# 3,7
+
+@ n_l2_12 | L2 | 친구의 가게 | 작은 카페를 여는 친구를 응원하는 채팅 | Cheering on a friend's new café | casual | A=민지, B=하린
+A: 드디어 내일 가게 문 열어! 너무 떨려. / I'm finally opening the shop tomorrow! I'm so nervous.
+B: 와, 축하해! 그동안 준비하느라 고생 많았어. / Wow, congrats! You worked so hard getting ready.
+A: 고마워. 근데 손님이 하나도 안 오면 어떡하지? / Thanks. But what if not a single customer comes?
+B: 걱정 마. 내가 첫 손님 할게. 회사 사람들도 데려갈게. / Don't worry. I'll be your first customer. I'll bring people from work too.
+A: 진짜? 너 없었으면 어쩔 뻔했니. / Really? What would I do without you?
+B: 대신 커피 값은 싸게 해 주는 거지? / But you'll give me a discount on coffee, right?
+A: 무슨 소리야. 친구끼리는 제값 내야지. / What are you talking about? Friends pay full price.
+B: 와, 벌써 사장님 다 됐네. / Wow, you've already turned into a real boss.
+A: 농담이야. 대신 케이크는 공짜로 줄게. / Just kidding. The cake's on the house.
+B: 좋아. 그럼 내가 사진 찍어서 많이 올려 줄게. / Great. Then I'll take lots of pictures and post them.
+A: 고마워. 꼭 성공해서 다 갚을게. / Thanks. I'll make it big and pay you back for everything.
+B: 성공 안 해도 돼. 행복하게만 해. / You don't have to make it big. Just be happy.
+* 고생 많았어 / 힘든 일을 해낸 사람을 위로하는 말 / you worked so hard
+* 어쩔 뻔했니 / 상대가 없었으면 큰일 났을 거라는 말 / what would I have done
+* 제값 / 깎지 않은 원래 값 / full price
+# 2,7
+
+@ n_l2_13 | L2 | 서먹해진 친구 | 오해로 멀어진 친구에게 먼저 연락하는 채팅 | Reaching out after a misunderstanding | casual | A=유진, B=세영
+A: 세영아, 잘 지내? 갑자기 연락해서 미안. / Seyoung, how are you? Sorry to message out of nowhere.
+B: 유진이네. 웬일이야, 몇 달 만이지? / Oh, Yujin. What's up? It's been months, right?
+A: 응. 그때 생일 파티 일 때문에 계속 마음이 불편했어. / Yeah. I've felt uneasy ever since the birthday party thing.
+B: 아... 내가 너 안 불러서 서운했지? / Ah... you were hurt that I didn't invite you, right?
+A: 솔직히 좀. 일부러 뺀 줄 알았거든. / Honestly, a little. I thought you left me out on purpose.
+B: 아니야, 그거 오해야. 초대 문자가 너한테만 안 갔어. / No, that's a misunderstanding. The invite text just never got to you.
+A: 진짜? 나 그동안 혼자 엄청 삐져 있었는데. / Really? I've been sulking all by myself this whole time.
+B: 나도 네가 답이 없길래 화난 줄 알았어. 서로 바보였네. / And I thought you were mad because you didn't reply. We were both idiots.
+A: 하하, 그러게. 괜히 몇 달을 날렸다. / Haha, I know. We wasted months for nothing.
+B: 그러니까. 이번 주말에 밥 먹자. 내가 살게. / Seriously. Let's eat this weekend. My treat.
+A: 아니야, 이번엔 내가 살게. 오해한 값이야. / No, this one's on me. Call it the price of my misunderstanding.
+B: 좋아. 대신 이번엔 문자 꼭 확인해. / Deal. But this time, make sure you check your texts.
+* 마음이 불편하다 / 신경이 쓰여 마음이 편하지 않다 / feel uneasy
+* 삐지다 / 서운해서 토라지다 / sulk
+* 날리다 / 시간이나 기회를 헛되이 잃다 / waste, blow
+# 3,6
+
+@ n_l2_14 | L2 | 이사 도와줘 | 이사하는 친구 집에 짐을 옮기러 간 대화 | Helping a friend move | casual | A=동현, B=지훈
+A: 와 줘서 고마워. 혼자서는 도저히 못 하겠더라. / Thanks for coming. There was no way I could do it alone.
+B: 이게 다 네 물건이야? 생각보다 엄청 많네. / All of this is your stuff? Way more than I thought.
+A: 미리 정리 좀 하려고 했는데 결국 못 했어. / I meant to sort it out beforehand, but I never got around to it.
+B: 우선 무거운 거부터 옮기자. 이 상자는 뭐야? / Let's move the heavy stuff first. What's in this box?
+A: 아, 그거 건드리지 마! 옛날 일기장이야. / Oh, don't touch that! It's my old diaries.
+B: 일기장? 너 그런 것도 써? 한 장만 보자. / Diaries? You write stuff like that? Let me read one page.
+A: 절대 안 돼. 그거 보면 우리 우정 끝이야. / Absolutely not. If you read that, our friendship is over.
+B: 알았어, 알았어. 대신 짜장면은 네가 사. / Okay, okay. But you're buying the jajangmyeon.
+A: 당연하지. 탕수육도 시킬게. / Of course. I'll order sweet and sour pork too.
+B: 좋아. 그럼 침대는 우리 둘이 같이 들자. / Great. Then let's lift the bed together.
+A: 하나, 둘, 셋! 와, 진짜 무겁다. / One, two, three! Whoa, this is really heavy.
+B: 조심해, 바닥 긁히겠다. 천천히 밀자. / Careful, you'll scratch the floor. Let's push it slowly.
+* 도저히 / 아무리 해도 / no way, not at all
+* 결국 / 일의 마지막에 가서 / in the end
+* 건드리지 마 / 손대지 말라는 말 / don't touch it
+# 4,12
+
+@ n_l2_15 | L2 | 결혼식 전날 밤 | 결혼을 앞둔 친구와 단짝 친구가 나누는 채팅 | The night before a best friend's wedding | casual | A=수빈, B=가영
+A: 내일이 결혼식인데 하나도 실감이 안 나. / The wedding's tomorrow and it doesn't feel real at all.
+B: 네가 신부라니 나도 안 믿겨. 고등학교 때 반장이던 애가. / I can't believe you're a bride either. The girl who was class president in high school.
+A: 그 얘기는 왜 해. 근데 나 너무 긴장돼서 잠이 안 와. / Why bring that up? Anyway, I'm so nervous I can't sleep.
+B: 당연하지. 평생 한 번 있는 날이잖아. / Of course. It's a once-in-a-lifetime day.
+A: 혹시 내일 입장하다가 넘어지면 어떡해? / What if I trip walking down the aisle tomorrow?
+B: 그럼 내가 영상 찍어서 평생 놀릴게. / Then I'll film it and tease you about it forever.
+A: 야! 너 진짜 친구 맞아? / Hey! Are you really my friend?
+B: 농담이야. 넘어지면 내가 제일 먼저 달려갈게. / Just kidding. If you fall, I'll be the first one to run to you.
+A: 고마워. 너 없었으면 이 결혼도 없었을 거야. / Thanks. Without you, this wedding wouldn't be happening.
+B: 맞아, 내가 소개해 줬잖아. 그러니까 꼭 행복해야 돼. / Right, I'm the one who set you two up. So you'd better be happy.
+A: 응, 약속할게. 내일 제일 아름다운 신부가 될게. / Okay, I promise. I'll be the most beautiful bride tomorrow.
+B: 그럼 이제 자. 눈 부으면 큰일 나. / Then go to sleep now. If your eyes get puffy, it's a disaster.
+* 실감이 안 나다 / 실제로 일어나는 일처럼 느껴지지 않다 / doesn't feel real
+* 평생 한 번 / 살면서 단 한 번 / once in a lifetime
+* 큰일 나다 / 곤란한 일이 생기다 / be a disaster, be in big trouble
+# 1,4

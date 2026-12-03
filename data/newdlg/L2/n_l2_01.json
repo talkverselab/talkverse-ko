@@ -1,0 +1,108 @@
+{
+ "id": "n_l2_01",
+ "level": "L2",
+ "title": "자꾸 생각나",
+ "scene": "썸 타는 두 사람이 밤늦게 나누는 채팅",
+ "goal": "Late-night texting with a crush",
+ "register": "casual",
+ "speakers": {
+  "A": "지민",
+  "B": "현우"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "아직 안 자? 자꾸 폰만 보게 되네.",
+   "en": "Still up? I keep checking my phone."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "응, 안 자. 사실 너 연락 기다리고 있었거든.",
+   "en": "Yeah, I'm up. Actually, I was waiting for you to text."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "진짜? 괜히 설레게 왜 그래.",
+   "en": "Really? Why are you making my heart flutter like that?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "솔직히 말할까? 오늘 카페에서 너 웃는 순간 좀 반했어.",
+   "en": "Want me to be honest? When you laughed at the café today, I kind of fell for you."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "헐, 그때 나 커피 흘려서 웃은 건데?",
+   "en": "What? I was laughing because I spilled my coffee."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그래서 더 이뻤어. 바보 같아서.",
+   "en": "That's why you were even cuter. Like a little dork."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "칭찬이야, 욕이야? 대체 뭐야.",
+   "en": "Is that a compliment or an insult? What even is that?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "칭찬이지. 나 너한테 관심 있는 거 티 났어?",
+   "en": "A compliment, obviously. Was it obvious I'm into you?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "글쎄, 모르는 척했지. 나도 비슷하거든.",
+   "en": "Well, I pretended not to notice. Because I feel the same way."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "와, 가슴이 너무 뛰어서 오늘 잠 다 잤다.",
+   "en": "Wow, my heart's pounding so hard, there's no way I'm sleeping tonight."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그럼 내일 저녁 같이 먹으면서 마저 얘기해.",
+   "en": "Then let's finish this conversation over dinner tomorrow."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "좋아. 내일 반드시 나와야 돼.",
+   "en": "Deal. You'd better show up tomorrow, no matter what."
+  }
+ ],
+ "key": [
+  {
+   "expr": "괜히",
+   "ko": "별 이유 없이, 쓸데없이",
+   "en": "for no reason"
+  },
+  {
+   "expr": "티 나다",
+   "ko": "숨기려던 마음이 겉으로 드러나다",
+   "en": "be obvious, show"
+  },
+  {
+   "expr": "잠 다 잤다",
+   "ko": "오늘은 잠을 잘 수 없게 되었다는 말",
+   "en": "there's no way I'm sleeping now"
+  }
+ ],
+ "dictation": [
+  2,
+  4
+ ]
+}

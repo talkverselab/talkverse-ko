@@ -1,0 +1,108 @@
+{
+ "id": "n_l2_25",
+ "level": "L2",
+ "title": "일 주년 사진",
+ "scene": "사귄 지 일 년 된 커플이 사진관에서 기념 촬영을 하는 대화",
+ "goal": "First-anniversary photo shoot",
+ "register": "casual",
+ "speakers": {
+  "A": "소연",
+  "B": "재원"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "오빠, 표정이 왜 그래? 촬영 왔으면 웃어야지.",
+   "en": "Babe, what's with that face? We came for a photo shoot, you've got to smile."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "나 원래 사진 찍는 거 싫어하잖아. 얼굴이 굳어.",
+   "en": "You know I hate getting my picture taken. My face goes stiff."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "작가님이 자연스럽게 하래. 그냥 나만 보고 있어.",
+   "en": "The photographer says to be natural. Just keep looking at me."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "너만 보면 웃음이 나와서 더 이상해지는데.",
+   "en": "If I look at you I start laughing and it gets even weirder."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그게 좋은 거야. 자, 내 손 잡고.",
+   "en": "That's a good thing. Now, take my hand."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "근데 이 옷 진짜 나한테 어울려? 너무 어려 보이는 거 아니야?",
+   "en": "But does this outfit really suit me? Doesn't it look too young?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "오빠 아직 젊거든요. 완전 멋있어.",
+   "en": "Excuse me, you are still young. You look so cool."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그 말 들으니까 좀 자신감 생긴다.",
+   "en": "Hearing that gives me a little confidence."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "봐, 방금 그 표정 좋았어. 작가님도 엄지 올렸어.",
+   "en": "See, that look just now was great. The photographer gave a thumbs-up too."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "진짜? 그럼 한 장만 더 찍자. 이번엔 내가 포즈 정할게.",
+   "en": "Really? Then let's take one more. This time I'll pick the pose."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "웬일이야? 아까는 그렇게 싫다더니.",
+   "en": "What's gotten into you? You hated it so much a minute ago."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "너랑 찍으니까 생각보다 재밌네. 내년에 또 오자.",
+   "en": "Taking pictures with you is more fun than I thought. Let's come back next year."
+  }
+ ],
+ "key": [
+  {
+   "expr": "어울리다",
+   "ko": "옷이나 모습이 그 사람과 잘 맞다",
+   "en": "to suit someone"
+  },
+  {
+   "expr": "웬일이야",
+   "ko": "평소와 달라서 놀랄 때 하는 말",
+   "en": "what's gotten into you?"
+  },
+  {
+   "expr": "생각보다",
+   "ko": "예상했던 것과 비교해서",
+   "en": "more than I thought"
+  }
+ ],
+ "dictation": [
+  4,
+  12
+ ]
+}

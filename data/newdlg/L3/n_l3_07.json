@@ -1,0 +1,120 @@
+{
+ "id": "n_l3_07",
+ "level": "L3",
+ "title": "위층 사는 사람",
+ "scene": "세입자가 집주인에게 화장실 누수를 알리는 전화",
+ "goal": "Reporting a leak to the landlord",
+ "register": "polite",
+ "speakers": {
+  "A": "세입자",
+  "B": "집주인"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "사장님, 안녕하세요. 삼백이 호예요.",
+   "en": "Hello, sir. It's unit 302."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아, 네. 무슨 일 있어요?",
+   "en": "Oh, yes. Is something wrong?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "화장실 천장에서 물이 새거든요. 벌써 이틀째예요.",
+   "en": "Water's leaking from the bathroom ceiling. It's already been two days."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그래요? 위층에서 샤워할 때만 그래요?",
+   "en": "Really? Only when the people upstairs shower?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그것까진 모르겠어요. 아무튼 밤새 똑똑 떨어지더라고요.",
+   "en": "I'm not sure about that. Anyway, it was dripping all night."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아이고, 일단 양동이 받쳐 놓으세요. 내가 기사 불러 볼게요.",
+   "en": "Oh my, put a bucket under it for now. I'll call a repairman."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "감사합니다. 언제쯤 오실 수 있을까요?",
+   "en": "Thank you. Around when could they come?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "내일 오전에 되는지 물어볼게요. 집에 누구 있어요?",
+   "en": "I'll ask if tomorrow morning works. Will anyone be home?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "저는 출근하는데, 비밀번호 알려 드릴까요?",
+   "en": "I'll be at work. Should I give you the door code?"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "아니요, 그건 됐고요. 시간 맞춰서 잠깐 와 주면 좋겠어요.",
+   "en": "No, that's okay. It'd be good if you could pop by at the right time."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "네, 최대한 맞춰 볼게요. 그리고 수리비는요?",
+   "en": "Okay, I'll do my best to make it. And the repair cost?"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "걱정 마요. 당연히 내가 내죠. 위층도 내 집이거든요.",
+   "en": "Don't worry. Of course I'll pay. The upstairs unit is mine too."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "아, 그럼 위층에 사시는 분이…",
+   "en": "Oh, then the person living upstairs is..."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "네, 나예요. 오늘은 샤워 좀 덜 할게요.",
+   "en": "Yes, it's me. I'll go easy on the showers today."
+  }
+ ],
+ "key": [
+  {
+   "expr": "물이 새다",
+   "ko": "물이 조금씩 흘러나오다",
+   "en": "leak"
+  },
+  {
+   "expr": "받쳐 놓다",
+   "ko": "떨어지는 것을 받으려고 아래에 두다",
+   "en": "put something underneath"
+  },
+  {
+   "expr": "최대한",
+   "ko": "할 수 있는 만큼 많이",
+   "en": "as much as possible"
+  }
+ ],
+ "dictation": [
+  3,
+  11
+ ]
+}

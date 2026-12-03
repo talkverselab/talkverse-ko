@@ -1,0 +1,108 @@
+{
+ "id": "n_l2_09",
+ "level": "L2",
+ "title": "전 남친의 문자",
+ "scene": "헤어진 전 남자 친구에게 연락이 와서 친구에게 털어놓는 채팅",
+ "goal": "When an ex texts out of the blue",
+ "register": "casual",
+ "speakers": {
+  "A": "나래",
+  "B": "보람"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "나 방금 전 남친한테 문자 왔어.",
+   "en": "I just got a text from my ex."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "뭐? 헤어진 지 반년 넘었잖아. 웬일이래?",
+   "en": "What? You broke up over six months ago. What's that about?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "잘 지내냐고, 얼굴 한번 보자고.",
+   "en": "He asked if I'm doing okay and said we should meet up."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그 사람이 너 찬 거 잊었어? 그때 너 매일 울었잖아.",
+   "en": "Did you forget he dumped you? You cried every day back then."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "알아. 근데 막상 이름 보니까 가슴이 좀 철렁했어.",
+   "en": "I know. But seeing his name actually made my heart drop a little."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그건 미련 아니고 그냥 놀란 거야.",
+   "en": "That's not lingering feelings, you were just startled."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그런가? 만약 다시 만나자고 하면 어떡하지?",
+   "en": "You think? What if he asks to get back together?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "결정은 네가 하는 거지만, 나라면 차라리 차단해.",
+   "en": "It's your call, but if it were me, I'd rather just block him."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "하긴, 이제 좀 행복해졌는데 굳이 흔들릴 필요 없지.",
+   "en": "True, I've finally gotten happier, no need to get shaken up again."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "그렇지. 네 선택이면 무조건 응원해.",
+   "en": "Exactly. Whatever you choose, I've got your back."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "고마워. 답장 안 하고 연락 끊을래.",
+   "en": "Thanks. I'm not replying. I'm cutting him off."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "잘했어. 오늘 맛있는 거 먹으러 가자. 내가 쏠게.",
+   "en": "Good call. Let's go get something good to eat today. My treat."
+  }
+ ],
+ "key": [
+  {
+   "expr": "웬일이래",
+   "ko": "뜻밖의 일에 놀라서 하는 말",
+   "en": "what's that about?"
+  },
+  {
+   "expr": "가슴이 철렁하다",
+   "ko": "깜짝 놀라 마음이 내려앉다",
+   "en": "one's heart drops"
+  },
+  {
+   "expr": "연락을 끊다",
+   "ko": "더 이상 연락하지 않다",
+   "en": "cut off contact"
+  }
+ ],
+ "dictation": [
+  4,
+  11
+ ]
+}

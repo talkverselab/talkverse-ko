@@ -1,0 +1,120 @@
+{
+ "id": "n_l3_01",
+ "level": "L3",
+ "title": "데인 손",
+ "scene": "요리하다 손을 덴 손님이 약국에서 연고를 사는 대화",
+ "goal": "Getting ointment for a burn",
+ "register": "polite",
+ "speakers": {
+  "A": "손님",
+  "B": "약사"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "안녕하세요. 어제 요리하다가 손을 좀 데었거든요.",
+   "en": "Hi. I burned my hand a bit while cooking yesterday."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아이구, 어디 좀 볼게요. 물집은 안 잡혔네요.",
+   "en": "Oh dear, let me take a look. No blisters, at least."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "처음엔 괜찮았는데 밤에 점점 따가워지더라고요.",
+   "en": "It was fine at first, but it kept stinging more and more at night."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "찬물에는 충분히 대셨어요?",
+   "en": "Did you run it under cold water long enough?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "아뇨, 그냥 대충 휴지로 덮어 놓고 잤어요.",
+   "en": "No, I just sort of covered it with a tissue and went to sleep."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그럼 오늘부터 이 연고를 하루에 세 번 바르세요.",
+   "en": "Then starting today, put this ointment on three times a day."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "바르고 나서 밴드는 붙여도 되나요?",
+   "en": "Can I put a bandage on after applying it?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "네, 특히 설거지할 때는 꼭 가리고 하세요.",
+   "en": "Yes, and be sure to cover it, especially when you do the dishes."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "아, 설거지는 남편 담당이라 괜찮아요.",
+   "en": "Oh, dishes are my husband's job, so I'm fine."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "하하, 그럼 요리도 남편분이 하시고요?",
+   "en": "Haha, so does your husband do the cooking too?"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "네, 어제도 남편이 했어요. 저는 옆에서 구경만 했고요.",
+   "en": "Yes, he cooked yesterday too. I was just watching."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "네? 그런데 손님이 데셨어요?",
+   "en": "What? And you're the one who got burned?"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "냄비가 뜨거운 줄 모르고 탁 잡았거든요.",
+   "en": "I grabbed the pot without realizing it was hot."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "다음부터는 구경도 조금 떨어져서 하세요. 칠천 원입니다.",
+   "en": "Next time, watch from a little farther away. That's seven thousand won."
+  }
+ ],
+ "key": [
+  {
+   "expr": "점점 따가워지더라고요",
+   "ko": "시간이 갈수록 더 아팠던 경험을 말할 때",
+   "en": "it kept stinging more and more"
+  },
+  {
+   "expr": "대충",
+   "ko": "꼼꼼하지 않게 적당히",
+   "en": "roughly, sort of"
+  },
+  {
+   "expr": "담당",
+   "ko": "어떤 일을 맡아서 하는 사람",
+   "en": "the one in charge"
+  }
+ ],
+ "dictation": [
+  3,
+  6
+ ]
+}

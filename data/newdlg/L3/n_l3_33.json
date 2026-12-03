@@ -1,0 +1,132 @@
+{
+ "id": "n_l3_33",
+ "level": "L3",
+ "title": "집들이 요리",
+ "scene": "친구 집들이에서 처음 요리해 본 친구의 음식을 먹는 대화",
+ "goal": "Surviving a housewarming dinner",
+ "register": "casual",
+ "speakers": {
+  "A": "유나",
+  "B": "소희"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "어서 와! 집 찾기 어렵지 않았어?",
+   "en": "Come in! Was it hard to find?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아니, 지도 보고 바로 왔어. 와, 집 진짜 좋다!",
+   "en": "No, I came straight with the map. Wow, your place is so nice!"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "좁은데 뭘. 그래도 낮에는 햇빛이 잘 들어와.",
+   "en": "It's tiny. But it gets good sunlight during the day."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "이거 집들이 선물. 휴지랑 세제야.",
+   "en": "Here's a housewarming gift. Toilet paper and detergent."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "역시 집들이엔 휴지지! 고마워. 앉아, 내가 요리했어.",
+   "en": "Toilet paper, the classic! Thanks. Sit down, I cooked."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "네가 직접? 너 라면도 못 끓이잖아.",
+   "en": "You, yourself? You can't even make ramen."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "어허, 사람 무시하지 마. 요즘 영상 보면서 연습했거든.",
+   "en": "Hey, don't underestimate me. I've been practicing with videos."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "오, 냄새는 좋다. 이건 무슨 요리야?",
+   "en": "Oh, it smells good. What dish is this?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "닭볶음탕. 고춧가루를 좀 많이 넣었어.",
+   "en": "Spicy braised chicken. I put in a lot of chili powder."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "음, 맛있... 잠깐, 이거 진짜 맵다! 혀에 불났어.",
+   "en": "Mm, it's good... wait, this is really spicy! My tongue's on fire."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그래? 레시피에 한 숟가락이라고 해서 국자로 한 번 넣었는데.",
+   "en": "Really? The recipe said one spoonful, so I put in one ladle."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "국자는 숟가락이 아니잖아! 물 좀 줘.",
+   "en": "A ladle isn't a spoon! Give me some water."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "미안, 미안. 시원한 맥주도 있어.",
+   "en": "Sorry, sorry. There's cold beer too."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "맥주 말고 우유 줘. 매울 땐 우유가 최고야.",
+   "en": "Not beer, milk. Milk's the best when it's spicy."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "우유는... 없네. 그냥 배달시킬까?",
+   "en": "Milk... we don't have. Should we just order in?"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "그래, 집들이 기념으로 짜장면 시키자. 요리는 다음에 또 도전해.",
+   "en": "Yeah, let's get jajangmyeon to celebrate. Try cooking again next time."
+  }
+ ],
+ "key": [
+  {
+   "expr": "사람 무시하지 마",
+   "ko": "나를 얕보지 말라는 말",
+   "en": "don't underestimate me"
+  },
+  {
+   "expr": "혀에 불나다",
+   "ko": "너무 매워서 혀가 뜨겁다",
+   "en": "my tongue's on fire"
+  },
+  {
+   "expr": "기념으로",
+   "ko": "어떤 일을 기억하려고",
+   "en": "to celebrate, as a memento"
+  }
+ ],
+ "dictation": [
+  3,
+  12
+ ]
+}

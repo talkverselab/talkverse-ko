@@ -1,0 +1,132 @@
+{
+ "id": "n_l3_29",
+ "level": "L3",
+ "title": "두고 내린 카메라",
+ "scene": "여행 중 지하철에 카메라를 두고 내려 분실물 센터에 간 대화",
+ "goal": "Recovering a lost camera",
+ "register": "polite",
+ "speakers": {
+  "A": "여행객",
+  "B": "직원"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "저기요, 카메라를 잃어버렸는데 여기서 찾을 수 있을까요?",
+   "en": "Excuse me, I lost my camera. Could I find it here?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 언제 어디서 잃어버리셨어요?",
+   "en": "Sure. When and where did you lose it?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "한 시간 전쯤 지하철에서요. 의자에 두고 내린 것 같아요.",
+   "en": "About an hour ago on the subway. I think I left it on the seat."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "몇 호선이었는지 기억나세요?",
+   "en": "Do you remember which line it was?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "2호선이요. 초록색이요.",
+   "en": "Line 2. The green one."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "카메라 색이랑 특징을 말씀해 주시겠어요?",
+   "en": "Could you describe its color and any features?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "검은색이고, 아래쪽에 작은 곰 스티커가 붙어 있어요.",
+   "en": "It's black, and there's a little bear sticker on the bottom."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "혹시 본인 카메라라는 걸 증명할 수 있는 게 있을까요?",
+   "en": "Is there anything that can prove it's yours?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "사진이요! 안에 제 얼굴 사진이 엄청 많거든요.",
+   "en": "The photos! There are tons of pictures of my face in it."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "잠시만요... 이 카메라 맞으세요?",
+   "en": "One moment... Is this the one?"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "네, 맞아요! 세상에, 다시 못 찾는 줄 알았어요.",
+   "en": "Yes, that's it! Oh my gosh, I thought I'd never see it again."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "확인을 위해 한번 켜 볼게요.",
+   "en": "Let me turn it on to confirm."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "아, 잠깐만요! 그 안에 좀 이상한 표정도 있어서...",
+   "en": "Oh, wait! There are some weird faces in there too..."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "하하, 걱정 마세요. 첫 장만 볼게요.",
+   "en": "Haha, don't worry. I'll only look at the first one."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "감사합니다. 여기 이름이랑 연락처 쓰면 되죠?",
+   "en": "Thank you. I just write my name and number here, right?"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "네. 앞으로는 내리실 때 꼭 한 번 더 체크하세요.",
+   "en": "Yes. From now on, be sure to check once more when you get off."
+  }
+ ],
+ "key": [
+  {
+   "expr": "두고 내리다",
+   "ko": "물건을 챙기지 않고 차에서 내리다",
+   "en": "leave something behind (on a ride)"
+  },
+  {
+   "expr": "증명하다",
+   "ko": "사실이라는 것을 보여 주다",
+   "en": "prove"
+  },
+  {
+   "expr": "못 찾는 줄 알았어요",
+   "ko": "찾지 못할 거라고 생각했다",
+   "en": "I thought I'd never find it"
+  }
+ ],
+ "dictation": [
+  3,
+  8
+ ]
+}

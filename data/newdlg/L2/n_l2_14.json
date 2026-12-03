@@ -1,0 +1,108 @@
+{
+ "id": "n_l2_14",
+ "level": "L2",
+ "title": "이사 도와줘",
+ "scene": "이사하는 친구 집에 짐을 옮기러 간 대화",
+ "goal": "Helping a friend move",
+ "register": "casual",
+ "speakers": {
+  "A": "동현",
+  "B": "지훈"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "와 줘서 고마워. 혼자서는 도저히 못 하겠더라.",
+   "en": "Thanks for coming. There was no way I could do it alone."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "이게 다 네 물건이야? 생각보다 엄청 많네.",
+   "en": "All of this is your stuff? Way more than I thought."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "미리 정리 좀 하려고 했는데 결국 못 했어.",
+   "en": "I meant to sort it out beforehand, but I never got around to it."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "우선 무거운 거부터 옮기자. 이 상자는 뭐야?",
+   "en": "Let's move the heavy stuff first. What's in this box?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "아, 그거 건드리지 마! 옛날 일기장이야.",
+   "en": "Oh, don't touch that! It's my old diaries."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "일기장? 너 그런 것도 써? 한 장만 보자.",
+   "en": "Diaries? You write stuff like that? Let me read one page."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "절대 안 돼. 그거 보면 우리 우정 끝이야.",
+   "en": "Absolutely not. If you read that, our friendship is over."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "알았어, 알았어. 대신 짜장면은 네가 사.",
+   "en": "Okay, okay. But you're buying the jajangmyeon."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "당연하지. 탕수육도 시킬게.",
+   "en": "Of course. I'll order sweet and sour pork too."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "좋아. 그럼 침대는 우리 둘이 같이 들자.",
+   "en": "Great. Then let's lift the bed together."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "하나, 둘, 셋! 와, 진짜 무겁다.",
+   "en": "One, two, three! Whoa, this is really heavy."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "조심해, 바닥 긁히겠다. 천천히 밀자.",
+   "en": "Careful, you'll scratch the floor. Let's push it slowly."
+  }
+ ],
+ "key": [
+  {
+   "expr": "도저히",
+   "ko": "아무리 해도",
+   "en": "no way, not at all"
+  },
+  {
+   "expr": "결국",
+   "ko": "일의 마지막에 가서",
+   "en": "in the end"
+  },
+  {
+   "expr": "건드리지 마",
+   "ko": "손대지 말라는 말",
+   "en": "don't touch it"
+  }
+ ],
+ "dictation": [
+  4,
+  12
+ ]
+}

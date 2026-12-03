@@ -1,0 +1,120 @@
+{
+ "id": "n_l3_23",
+ "level": "L3",
+ "title": "에어컨 전쟁",
+ "scene": "사무실 에어컨 때문에 동료끼리 부딪히는 대화",
+ "goal": "Sorting out an office AC fight",
+ "register": "polite",
+ "speakers": {
+  "A": "수진",
+  "B": "민호"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "민호 씨, 혹시 에어컨 또 끄셨어요?",
+   "en": "Minho, did you turn the AC off again?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 너무 추워서요. 제 자리가 바로 아래라서 바람이 다 저한테 오거든요.",
+   "en": "Yes, it's too cold. My seat is right under it, so all the air hits me."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "근데 지금 사무실이 너무 덥잖아요. 다들 땀 흘리고 있어요.",
+   "en": "But the office is so hot right now. Everyone's sweating."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "저는 오늘 아침에도 감기약 먹고 왔다니까요.",
+   "en": "I'm telling you, I took cold medicine this morning too."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그건 아는데, 말도 없이 끄시니까 좀 답답해서요.",
+   "en": "I know, but it's frustrating when you turn it off without a word."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아, 그건 제가 잘못했네요. 미리 말씀드릴 걸 그랬어요.",
+   "en": "Ah, that's on me. I should have said something first."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "아니에요. 따지려는 건 아니고요. 같이 방법을 찾아보자는 거죠.",
+   "en": "No, I'm not trying to argue. I just mean let's find a solution together."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그럼 온도를 조금 올려서 켜는 건 어때요?",
+   "en": "Then how about turning it on with the temperature a bit higher?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "좋아요. 바람 방향도 창문 쪽으로 돌리면 되겠네요.",
+   "en": "Good. We can point the air toward the window too."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "오, 그러면 저도 안 춥겠네요.",
+   "en": "Oh, then I won't be cold either."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "근데 리모컨은 어디 있어요? 아까부터 안 보이던데.",
+   "en": "But where's the remote? I haven't seen it since earlier."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "아... 그게, 제 서랍에 몰래 넣어 놨어요.",
+   "en": "Ah... well, I secretly put it in my drawer."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "세상에, 그래서 아무도 못 찾았구나!",
+   "en": "Oh my gosh, so that's why no one could find it!"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "죄송해요. 오늘 점심은 제가 살게요.",
+   "en": "Sorry. Lunch is on me today."
+  }
+ ],
+ "key": [
+  {
+   "expr": "답답하다",
+   "ko": "마음대로 안 돼서 속이 막힌 듯 괴롭다",
+   "en": "frustrating"
+  },
+  {
+   "expr": "따지다",
+   "ko": "잘잘못을 하나하나 묻다",
+   "en": "argue, call someone out"
+  },
+  {
+   "expr": "몰래",
+   "ko": "남이 모르게",
+   "en": "secretly"
+  }
+ ],
+ "dictation": [
+  3,
+  6
+ ]
+}

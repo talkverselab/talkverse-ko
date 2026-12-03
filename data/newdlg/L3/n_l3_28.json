@@ -1,0 +1,132 @@
+{
+ "id": "n_l3_28",
+ "level": "L3",
+ "title": "큰 나무에서 왼쪽",
+ "scene": "여행객이 동네 아저씨에게 시장 가는 길을 묻는 대화",
+ "goal": "Asking for directions",
+ "register": "polite",
+ "speakers": {
+  "A": "여행객",
+  "B": "동네 아저씨"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "저, 실례합니다. 혹시 이 근처에 시장이 어디 있는지 아세요?",
+   "en": "Excuse me. Do you happen to know where the market is around here?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "시장이요? 전통 시장 말하는 거죠?",
+   "en": "The market? You mean the traditional market, right?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "네, 거기 김밥이 유명하다고 해서요.",
+   "en": "Yes, I heard the gimbap there is famous."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아, 거기 맛있죠. 여기서 쭉 가다가 큰 나무 나오면 왼쪽으로 꺾어요.",
+   "en": "Ah, it's good. Go straight, and when you see a big tree, turn left."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "큰 나무요? 나무가 많아서 헷갈릴 것 같은데요.",
+   "en": "A big tree? There are lots of trees, it might be confusing."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "하하, 보면 알아요. 이 동네에서 제일 오래된 나무거든요.",
+   "en": "Haha, you'll know it when you see it. It's the oldest tree in the neighborhood."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "걸어서 얼마나 걸려요?",
+   "en": "How long does it take on foot?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "한 10분? 근데 오늘 날씨가 더워서 좀 힘들 거예요.",
+   "en": "About ten minutes? But it's hot today, so it might be tough."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "괜찮아요. 많이 먹으려면 좀 걸어야죠.",
+   "en": "That's okay. If I want to eat a lot, I should walk a bit."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "하하, 맞는 말이네. 가면 매운 김밥도 꼭 먹어 봐요.",
+   "en": "Haha, fair enough. When you're there, be sure to try the spicy gimbap."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "많이 매워요? 제가 매운 걸 잘 못 먹어서요.",
+   "en": "Is it very spicy? I'm not great with spicy food."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "혀가 좀 얼얼할 거예요. 그래도 맥주랑 먹으면 딱이에요.",
+   "en": "Your tongue will tingle a bit. But it's perfect with beer."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "그럼 시원한 맥주도 하나 사야겠네요.",
+   "en": "Then I'll grab a cold beer too."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "아, 잠깐만. 생각해 보니 오늘 월요일이죠?",
+   "en": "Oh, wait. Come to think of it, today's Monday, right?"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "네, 왜요?",
+   "en": "Yes, why?"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "그 김밥집 월요일마다 쉬어요. 대신 옆집 떡볶이도 맛있어요!",
+   "en": "That gimbap place closes every Monday. But the tteokbokki next door is good too!"
+  }
+ ],
+ "key": [
+  {
+   "expr": "쭉 가다가",
+   "ko": "방향을 바꾸지 말고 계속 가다가",
+   "en": "go straight and then"
+  },
+  {
+   "expr": "헷갈리다",
+   "ko": "비슷해서 구별하기 어렵다",
+   "en": "be confusing"
+  },
+  {
+   "expr": "딱이에요",
+   "ko": "아주 잘 맞는다",
+   "en": "it's perfect"
+  }
+ ],
+ "dictation": [
+  4,
+  12
+ ]
+}

@@ -1,0 +1,412 @@
+@ n_l3_01 | L3 | 데인 손 | 요리하다 손을 덴 손님이 약국에서 연고를 사는 대화 | Getting ointment for a burn | polite | A=손님, B=약사
+A: 안녕하세요. 어제 요리하다가 손을 좀 데었거든요. / Hi. I burned my hand a bit while cooking yesterday.
+B: 아이구, 어디 좀 볼게요. 물집은 안 잡혔네요. / Oh dear, let me take a look. No blisters, at least.
+A: 처음엔 괜찮았는데 밤에 점점 따가워지더라고요. / It was fine at first, but it kept stinging more and more at night.
+B: 찬물에는 충분히 대셨어요? / Did you run it under cold water long enough?
+A: 아뇨, 그냥 대충 휴지로 덮어 놓고 잤어요. / No, I just sort of covered it with a tissue and went to sleep.
+B: 그럼 오늘부터 이 연고를 하루에 세 번 바르세요. / Then starting today, put this ointment on three times a day.
+A: 바르고 나서 밴드는 붙여도 되나요? / Can I put a bandage on after applying it?
+B: 네, 특히 설거지할 때는 꼭 가리고 하세요. / Yes, and be sure to cover it, especially when you do the dishes.
+A: 아, 설거지는 남편 담당이라 괜찮아요. / Oh, dishes are my husband's job, so I'm fine.
+B: 하하, 그럼 요리도 남편분이 하시고요? / Haha, so does your husband do the cooking too?
+A: 네, 어제도 남편이 했어요. 저는 옆에서 구경만 했고요. / Yes, he cooked yesterday too. I was just watching.
+B: 네? 그런데 손님이 데셨어요? / What? And you're the one who got burned?
+A: 냄비가 뜨거운 줄 모르고 탁 잡았거든요. / I grabbed the pot without realizing it was hot.
+B: 다음부터는 구경도 조금 떨어져서 하세요. 칠천 원입니다. / Next time, watch from a little farther away. That's seven thousand won.
+* 점점 따가워지더라고요 / 시간이 갈수록 더 아팠던 경험을 말할 때 / it kept stinging more and more
+* 대충 / 꼼꼼하지 않게 적당히 / roughly, sort of
+* 담당 / 어떤 일을 맡아서 하는 사람 / the one in charge
+# 3,6
+
+@ n_l3_02 | L3 | 멈추지 않는 기침 | 기침이 오래가는 환자가 동네 내과에서 진료를 받는 대화 | Seeing a doctor about a cough | polite | A=의사, B=환자
+A: 어디가 불편해서 오셨어요? / What brings you in today?
+B: 기침이 이 주째 안 멈춰서요. 밤에 특히 심해요. / I've had a cough for two weeks that won't stop. It's especially bad at night.
+A: 열은요? 최근에 감기 걸린 적 있으세요? / Any fever? Have you had a cold recently?
+B: 열은 없어요. 근데 목이 계속 간지럽더라고요. / No fever. But my throat keeps tickling.
+A: 혹시 담배 피우세요? / Do you smoke, by any chance?
+B: 아뇨, 끊은 지 삼 개월 됐어요. / No, I quit three months ago.
+A: 잘하셨네요. 그럼 숨 크게 한번 쉬어 보세요. / Good for you. Then take a deep breath for me.
+B: 후우, 이렇게요? / Hoo, like this?
+A: 네. 소리는 정상이에요. 폐는 깨끗하네요. / Yes. It sounds normal. Your lungs are clear.
+B: 다행이네요. 근데 왜 이렇게 기침이 날까요? / That's a relief. But why do I keep coughing?
+A: 요즘 집에서 먼지 많이 나는 일 하셨어요? / Have you been doing anything dusty at home lately?
+B: 아, 담배 끊고 할 게 없어서 매일 대청소를 했어요. / Oh, since I quit smoking I had nothing to do, so I've been deep cleaning every day.
+A: 하하, 그게 원인일 수도 있겠네요. 청소는 마스크 쓰고 하세요. / Haha, that might be the cause. Wear a mask when you clean.
+B: 담배 끊었더니 이번엔 먼지네요. 약은 며칠 치 주세요? / I quit cigarettes and now it's dust. How many days of medicine are you giving me?
+A: 일단 닷새 치 드릴게요. 그래도 여전하면 다시 오세요. / Five days for now. If it's still the same, come back.
+B: 네, 감사합니다. 청소는 좀 쉬어야겠네요. / Okay, thank you. I guess I'll take a break from cleaning.
+* 이 주째 / 이 주 동안 계속 이어지고 있다 / for two weeks now
+* 끊은 지 삼 개월 됐어요 / 그만둔 지 삼 개월이 지났다 / it's been three months since I quit
+* 여전하다 / 전과 똑같다 / be still the same
+# 2,6
+
+@ n_l3_03 | L3 | 시럽 커피 | 이가 시린 직장인이 치과에서 진료를 받는 대화 | Finding out about a cavity | polite | A=치과 의사, B=환자
+A: 아, 하고 입 크게 벌려 보세요. / Say "ah" and open wide.
+B: 아. 왼쪽 위가 찬 거 먹을 때마다 찌르듯이 아파요. / Ah. The upper left hurts like a stab every time I eat something cold.
+A: 네, 여기 하나 썩었네요. 꽤 오래된 것 같은데요. / Yes, there's a cavity here. Looks like it's been a while.
+B: 그럴 리가요. 저 하루에 세 번 꼬박꼬박 닦거든요. / That can't be. I brush three times a day without fail.
+A: 혹시 단 음료 자주 드세요? / Do you drink sugary drinks often?
+B: 음, 커피에 시럽은 좀 넣어요. 하루 네 잔 정도? / Hmm, I put some syrup in my coffee. About four cups a day?
+A: 아, 그게 원인이네요. 솔직히 네 잔은 좀 무리예요. / Ah, that's the cause. Honestly, four cups is a bit much.
+B: 회사 다니면 그 정도는 마셔야 집중이 되잖아요. / When you work at a company, you need that much to focus, you know.
+A: 이해는 하는데요, 이가 못 버텨요. / I get it, but your teeth can't take it.
+B: 그럼 오늘 바로 치료할 수 있어요? / Then can you treat it today?
+A: 네, 금방 끝나요. 마취하면 덜 아프실 거예요. / Yes, it'll be quick. With anesthesia it'll hurt less.
+B: 끝나고 커피 마셔도 되죠? / I can drink coffee afterward, right?
+A: 두 시간은 참으세요. 그리고 시럽은 빼시고요. / Hold off for two hours. And skip the syrup.
+B: 시럽 없는 커피는 커피가 아닌데요. / Coffee without syrup isn't coffee, though.
+* 그럴 리가요 / 그럴 수 없다고 놀라며 하는 말 / no way, that can't be
+* 꼬박꼬박 / 한 번도 빼먹지 않고 / without fail
+* 무리예요 / 정도가 지나치다 / it's too much
+# 2,7
+
+@ n_l3_04 | L3 | 형한테 진 빚 | 손님이 은행 창구에서 전세 대출 상담을 받는 대화 | Asking about a housing loan | polite | A=은행 직원, B=손님
+A: 어서 오세요. 어떤 업무 보러 오셨어요? / Welcome. What can I help you with today?
+B: 전세 대출 때문에 상담 좀 받으려고요. / I'd like some advice on a jeonse loan.
+A: 네, 계약서랑 재직 증명서 같은 서류는 가져오셨어요? / Sure. Did you bring documents like the lease and proof of employment?
+B: 네, 계약서 챙겼구요, 증명서도 여기 있어요. / Yes, I've got the lease, and here's the certificate too.
+A: 감사합니다. 확인해 볼게요. / Thank you. Let me check them.
+B: 근데 요즘 이자율은 어느 정도예요? / By the way, what are interest rates like these days?
+A: 최근에 조금 올라서요, 정확히는 심사가 끝나야 알 수 있어요. / They went up a bit recently, so we'll only know exactly after the review.
+B: 아, 혹시 다른 데 빚이 있으면 불리한가요? / Oh, if I have debt somewhere else, is that bad for me?
+A: 금액에 따라 달라요. 어떤 빚이 있으세요? / It depends on the amount. What kind of debt do you have?
+B: 형한테 빌린 오십만 원이요. / Five hundred thousand won I borrowed from my brother.
+A: 하하, 그건 저희가 알 수가 없어서 괜찮습니다. / Haha, we have no way of knowing about that, so it's fine.
+B: 다행이네요. 형은 매일 문자로 알려 주는데. / That's a relief. My brother reminds me by text every day.
+A: 그럼 신청서 작성해 주시면 이틀 안에 결과 연락드릴게요. / Then fill out the application, and we'll let you know the result within two days.
+B: 생각보다 빠르네요. 대출 나오면 형 돈부터 갚아야겠어요. / Faster than I thought. When the loan comes through, I'll pay my brother back first.
+A: 그 돈은 전세금으로만 쓰셔야 해요. / That money can only be used for the deposit.
+B: 아, 그렇군요. 그럼 형은 좀 더 기다려야겠네요. / Oh, I see. Then my brother will have to wait a bit longer.
+* 업무를 보다 / 은행 같은 곳에서 일을 처리하다 / take care of business
+* 정확히는 / 딱 맞게 말하면 / to be exact
+* 대출이 나오다 / 은행이 돈을 빌려주기로 하다 / the loan comes through
+# 7,13
+
+@ n_l3_05 | L3 | 차가운 카드 | 카드를 잃어버린 손님이 은행 고객 센터에 전화하는 대화 | Reporting a lost card | polite | A=상담원, B=손님
+A: 네, 고객 센터입니다. 무엇을 도와드릴까요? / Hello, customer center. How can I help you?
+B: 체크카드를 잃어버린 것 같아서요. 빨리 좀 막아 주세요. / I think I lost my debit card. Please block it quickly.
+A: 네, 본인 확인 먼저 할게요. 성함과 생년월일 말씀해 주세요. / Sure, let me verify your identity first. Your name and date of birth, please.
+B: 김지수, 구십이 년 삼월 오일이요. / Kim Jisu, March 5th, 1992.
+A: 확인됐습니다. 마지막으로 쓰신 게 언제쯤이세요? / Verified. Around when did you last use it?
+B: 어제 저녁에 동네 마트에서요. 그 뒤로는 기억이 안 나요. / Yesterday evening at the neighborhood mart. I can't remember after that.
+A: 최근 결제 내역에 수상한 건은 없네요. 바로 정지해 드릴까요? / There's nothing suspicious in your recent payments. Shall I suspend it right away?
+B: 네, 해 주세요. 재발급은 얼마나 걸려요? / Yes, please. How long does a reissue take?
+A: 신청하시면 일주일 정도 걸려요. 지점에서 받으시면 바로 되고요. / About a week after you apply. Same day if you pick it up at a branch.
+B: 잠깐만요. 어, 이거 뭐지? / Hold on. Huh, what's this?
+A: 고객님? 괜찮으세요? / Ma'am? Are you okay?
+B: 장바구니에 우유랑 같이 들어 있었어요. 냉장고 안에서요. / It was in the shopping bag with the milk. Inside the fridge.
+A: 하하, 그럼 정지는 취소해 드릴까요? / Haha, then shall I cancel the suspension?
+B: 네, 죄송해요. 카드가 차가워서 오히려 정신이 번쩍 드네요. / Yes, sorry. The card's so cold it actually woke me right up.
+A: 무사히 찾으셔서 다행입니다. 좋은 하루 되세요. / Glad you found it safe. Have a good day.
+* 막아 주세요 / 카드를 못 쓰게 해 달라는 말 / please block it
+* 정신이 번쩍 들다 / 갑자기 정신이 확 깨다 / snap awake
+* 무사히 / 아무 일 없이 안전하게 / safely
+# 2,9
+
+@ n_l3_06 | L3 | 걸어서 오 분 | 집을 구하는 손님이 중개사와 원룸을 보러 간 대화 | Viewing an apartment | polite | A=중개사, B=손님
+A: 이 집이에요. 지은 지 오 년밖에 안 돼서 굉장히 깨끗해요. / This is the place. It's only five years old, so it's really clean.
+B: 와, 사진보다 넓네요. 햇빛도 잘 들고요. / Wow, it's bigger than in the photos. And it gets good sunlight.
+A: 그렇죠? 남향이라 겨울에도 따뜻해요. / Right? It faces south, so it's warm even in winter.
+B: 근데 역까지 거리는 얼마나 돼요? / But how far is it to the station?
+A: 걸어서 십 분이요. 버스 정류장은 바로 앞이고요. / Ten minutes on foot. And the bus stop's right out front.
+B: 광고에는 오 분이라고 돼 있던데요? / The ad said five minutes, though?
+A: 아, 그건 제가 걸었을 때고요. 제가 걸음이 좀 빨라요. / Oh, that's when I walked it. I walk kind of fast.
+B: 하하, 그럼 저는 십오 분이겠네요. 수납공간은 충분해요? / Haha, then for me it'll be fifteen. Is there enough storage?
+A: 네, 붙박이장 있고 베란다도 따로 있어요. / Yes, there's a built-in closet and a separate balcony.
+B: 관리비는 한 달에 어느 정도 나와요? / How much is the maintenance fee each month?
+A: 평균 십오만 원 정도예요. 겨울엔 조금 더 나오고요. / About 150,000 won on average. A bit more in winter.
+B: 생각보다 괜찮네요. 이 정도면 금방 나가겠죠? / Better than I thought. At this price it'll go fast, right?
+A: 네, 오늘만 세 팀 더 보러 와요. 타이밍이 중요해요. / Yes, three more people are coming to see it today. Timing matters.
+B: 그럼 저녁까지 연락드릴게요. 역까지 직접 걸어 보고요. / Then I'll call you by this evening. After I walk to the station myself.
+* 햇빛이 잘 들다 / 집 안에 해가 많이 들어오다 / get a lot of sunlight
+* 금방 나가다 / 집이 빨리 계약되다 / get snapped up
+* 타이밍 / 무엇을 하기에 알맞은 때 / timing
+# 4,12
+
+@ n_l3_07 | L3 | 위층 사는 사람 | 세입자가 집주인에게 화장실 누수를 알리는 전화 | Reporting a leak to the landlord | polite | A=세입자, B=집주인
+A: 사장님, 안녕하세요. 삼백이 호예요. / Hello, sir. It's unit 302.
+B: 아, 네. 무슨 일 있어요? / Oh, yes. Is something wrong?
+A: 화장실 천장에서 물이 새거든요. 벌써 이틀째예요. / Water's leaking from the bathroom ceiling. It's already been two days.
+B: 그래요? 위층에서 샤워할 때만 그래요? / Really? Only when the people upstairs shower?
+A: 그것까진 모르겠어요. 아무튼 밤새 똑똑 떨어지더라고요. / I'm not sure about that. Anyway, it was dripping all night.
+B: 아이고, 일단 양동이 받쳐 놓으세요. 내가 기사 불러 볼게요. / Oh my, put a bucket under it for now. I'll call a repairman.
+A: 감사합니다. 언제쯤 오실 수 있을까요? / Thank you. Around when could they come?
+B: 내일 오전에 되는지 물어볼게요. 집에 누구 있어요? / I'll ask if tomorrow morning works. Will anyone be home?
+A: 저는 출근하는데, 비밀번호 알려 드릴까요? / I'll be at work. Should I give you the door code?
+B: 아니요, 그건 됐고요. 시간 맞춰서 잠깐 와 주면 좋겠어요. / No, that's okay. It'd be good if you could pop by at the right time.
+A: 네, 최대한 맞춰 볼게요. 그리고 수리비는요? / Okay, I'll do my best to make it. And the repair cost?
+B: 걱정 마요. 당연히 내가 내죠. 위층도 내 집이거든요. / Don't worry. Of course I'll pay. The upstairs unit is mine too.
+A: 아, 그럼 위층에 사시는 분이… / Oh, then the person living upstairs is...
+B: 네, 나예요. 오늘은 샤워 좀 덜 할게요. / Yes, it's me. I'll go easy on the showers today.
+* 물이 새다 / 물이 조금씩 흘러나오다 / leak
+* 받쳐 놓다 / 떨어지는 것을 받으려고 아래에 두다 / put something underneath
+* 최대한 / 할 수 있는 만큼 많이 / as much as possible
+# 3,11
+
+@ n_l3_08 | L3 | 신부보다 예쁘게 | 머리를 다듬으러 간 손님과 미용사의 대화 | Getting a trim that goes wrong | polite | A=미용사, B=손님
+A: 오늘 어떻게 해 드릴까요? / What are we doing today?
+B: 다듬기만 해 주세요. 끝만 살짝요. / Just a trim, please. Only the ends, a little.
+A: 네, 길이는 그대로 두고 상한 데만 자를게요. / Okay, I'll keep the length and only cut the damaged parts.
+B: 네, 요즘 머리 기르는 중이거든요. 결혼식이 있어서요. / Yes, I'm growing it out right now. I've got a wedding.
+A: 어머, 축하드려요! 언제예요? / Oh, congratulations! When is it?
+B: 아뇨, 제 거 말고 친구 거요. 사진 찍을 때 묶으려고요. / No, not mine, my friend's. I want to tie it up for the photos.
+A: 아, 그렇구나. 그럼 묶기 좋게 해 드릴게요. / Oh, I see. Then I'll make it easy to tie up.
+B: 근데 왜 이렇게 많이 떨어지죠? / But why is so much hair falling?
+A: 숱을 좀 쳤어요. 머리숱이 굉장히 많으셔서요. / I thinned it out a bit. Your hair is really thick.
+B: 잠깐만요, 거울 좀요. 어, 이거 묶일까요? / Wait, let me see the mirror. Uh, can this even be tied?
+A: 아, 앞머리 길이를 전체 길이로 착각했네요. / Oh, I mistook the bangs length for the overall length.
+B: 결혼식이 다음 주인데 어떡해요. / The wedding's next week, what do I do?
+A: 정말 죄송해요. 오늘은 돈 안 받을게요. 결혼식 날 아침에 무료로 올림머리 해 드릴게요. / I'm really sorry. No charge today. I'll do an updo for free on the morning of the wedding.
+B: 음, 그럼 신부보다 예쁘게 해 주세요. 그 정도는 받아야겠어요. / Hmm, then make me prettier than the bride. I deserve at least that.
+* 다듬다 / 머리를 조금 잘라 모양을 정리하다 / trim
+* 숱을 치다 / 머리카락 양을 줄이다 / thin out hair
+* 착각하다 / 다른 것으로 잘못 알다 / mix up, mistake
+# 2,11
+
+@ n_l3_09 | L3 | 깜짝 파티 예약 | 부모님 결혼기념일 저녁을 식당에 예약하는 전화 | Booking a surprise dinner | polite | A=식당 직원, B=손님
+A: 네, 한식당 소담입니다. / Hello, Sodam Korean restaurant.
+B: 안녕하세요. 이번 주 토요일 저녁에 예약 좀 하려고요. / Hi. I'd like to make a reservation for this Saturday evening.
+A: 몇 분이세요? / For how many?
+B: 열두 명이요. 부모님 결혼 사십 주년이라서요. / Twelve. It's my parents' fortieth anniversary.
+A: 축하드려요. 그럼 룸으로 해 드릴까요? / Congratulations. Shall I give you a private room?
+B: 네, 좋아요. 그리고 식구 중에 해산물 못 드시는 분이 있어요. / Yes, great. And someone in the family can't eat seafood.
+A: 네, 따로 메모해 둘게요. 혹시 또 가리시는 거 있으세요? / Sure, I'll note that. Anything else anyone avoids?
+B: 아버지가 매운 걸 못 드세요. 근데 본인은 잘 드신다고 우기세요. / My dad can't handle spicy food. But he insists he can.
+A: 하하, 그럼 모르시게 덜 맵게 해 드릴게요. / Haha, then we'll make it less spicy without him noticing.
+B: 감사해요. 그리고 케이크 가져가도 될까요? / Thank you. And can we bring a cake?
+A: 그럼요. 촛불은 저희가 준비해 드릴게요. / Of course. We'll have candles ready.
+B: 아, 그리고 아버지는 모르는 깜짝 파티예요. / Oh, and it's a surprise party. Dad doesn't know.
+A: 네, 비밀 꼭 지킬게요. 예약자 성함은요? / Got it, we'll keep it secret. And the name for the reservation?
+B: 아버지 성함으로 해 주세요. 그게 편해서요. / Put it under my dad's name. That's easier.
+A: 그럼 확인 문자가 아버님 휴대폰으로 가는데 괜찮으세요? / Then the confirmation text will go to your father's phone. Is that okay?
+B: 아, 안 돼요! 제 이름으로 해 주세요. 큰일 날 뻔했네요. / Oh, no! Put it under my name. That was a close one.
+* 가리다 / 어떤 음식을 골라서 안 먹다 / be picky about, avoid
+* 우기다 / 고집스럽게 자기 말이 맞다고 하다 / insist
+* 큰일 날 뻔했다 / 나쁜 일이 거의 생길 뻔했다 / that was a close call
+# 4,9
+
+@ n_l3_10 | L3 | 볶음밥이 더 유명해요 | 주문과 다른 음식이 나와 손님이 직원을 부르는 대화 | Complaining about a wrong order | polite | A=손님, B=직원
+A: 저기요, 이거 제가 시킨 게 아닌 것 같은데요. / Excuse me, I don't think this is what I ordered.
+B: 아, 그래요? 뭘 시키셨죠? / Oh, really? What did you order?
+A: 비빔밥이요. 근데 이건 볶음밥이잖아요. / Bibimbap. But this is fried rice.
+B: 정말 죄송합니다. 주방에 전달이 잘못됐나 봐요. / I'm so sorry. The order must have gotten mixed up in the kitchen.
+A: 그리고 아까 물도 부탁드렸는데 아직 안 왔어요. / And I asked for water earlier, and it still hasn't come.
+B: 아이구, 바로 갖다드릴게요. 오늘 손님이 너무 많아서요. / Oh dear, I'll bring it right away. We're really busy today.
+A: 바쁘신 건 아는데, 이십 분째 기다렸거든요. / I know you're busy, but I've been waiting twenty minutes.
+B: 네, 최대한 빨리 다시 해 드릴게요. 볶음밥은 그냥 드셔도 돼요. / Yes, I'll get it redone as fast as I can. You can have the fried rice on us.
+A: 아, 그럼… 사실 볶음밥도 맛있어 보이긴 하네요. / Oh, well... actually the fried rice does look good.
+B: 저희 집은 볶음밥이 비빔밥보다 더 유명해요. / Our fried rice is actually more famous than our bibimbap.
+A: 그래요? 그럼 비빔밥 취소하고 이거 먹을게요. / Really? Then cancel the bibimbap and I'll eat this.
+B: 아, 비빔밥은 벌써 들어갔는데요. / Oh, the bibimbap's already being made.
+A: 그럼 둘 다 먹죠, 뭐. 대신 물은 꼭 두 잔이요. / Then I'll just eat both. But definitely two glasses of water.
+B: 네! 볶음밥 값은 안 받을게요. / Yes! We won't charge for the fried rice.
+* 시키다 / 음식을 주문하다 / order
+* 전달이 잘못되다 / 말이 다르게 전해지다 / get miscommunicated
+* 둘 다 먹죠, 뭐 / 어쩔 수 없다는 듯 가볍게 정할 때 / I'll just have both, then
+# 4,7
+
+@ n_l3_11 | L3 | 출발역이 달라요 | 기차 시간에 쫓기는 승객과 택시 기사의 대화 | Rushing to the train station | polite | A=택시 기사, B=승객
+A: 어서 오세요. 어디로 모실까요? / Hello. Where can I take you?
+B: 서울역이요. 기차가 사십 분 뒤에 출발하거든요. / Seoul Station. My train leaves in forty minutes.
+A: 사십 분이요? 이 시간엔 좀 빠듯한데요. / Forty minutes? That's a bit tight at this hour.
+B: 네? 지도 앱엔 이십오 분이라고 나오던데요. / What? The map app says twenty-five minutes.
+A: 그건 길이 안 막힐 때고요. 지금 퇴근 시간이잖아요. / That's when there's no traffic. It's rush hour now.
+B: 아, 그럼 최대한 빨리 가 주세요. / Oh, then please go as fast as you can.
+A: 네, 꽉 잡으세요. 제가 아는 길로 갈게요. / Okay, hold on tight. I'll take a shortcut I know.
+B: 와, 이런 골목도 있었어요? / Wow, there was an alley like this?
+A: 이 일만 이십 년 했어요. 이 동네는 손바닥 보듯 훤해요. / I've done this job for twenty years. I know this area like the back of my hand.
+B: 대단하세요. 벌써 역이 보이네요! / Amazing. I can already see the station!
+A: 거봐요, 이십 분 만에 왔죠? / See? Made it in twenty minutes, right?
+B: 감사합니다! 근데 잠깐만요, 표를 다시 보니까… / Thank you! But wait, looking at my ticket again...
+A: 왜요? 시간 잘못 봤어요? / What? Did you read the time wrong?
+B: 용산역 출발이네요. / It leaves from Yongsan Station.
+A: 아이구, 다시 타세요. 이번엔 진짜 꽉 잡으시고요. / Oh boy, get back in. And this time really hold on tight.
+* 빠듯하다 / 시간이나 돈이 겨우 될 만큼이다 / tight, barely enough
+* 꽉 잡다 / 놓치지 않게 세게 잡다 / hold on tight
+* 손바닥 보듯 훤하다 / 아주 잘 알다 / know like the back of one's hand
+# 3,7
+
+@ n_l3_12 | L3 | 종점이 목적지 | 기차를 놓친 승객이 역 창구에서 표를 바꾸는 대화 | Changing a missed train ticket | polite | A=역무원, B=승객
+A: 다음 분이요. 어떻게 도와드릴까요? / Next, please. How can I help?
+B: 이 표 환불 좀 하고 싶은데요. 출발한 지 십 분 지났거든요. / I'd like to refund this ticket. It left ten minutes ago.
+A: 출발 후에는 수수료가 좀 나와요. 지금은 십오 퍼센트예요. / There's a fee after departure. Right now it's fifteen percent.
+B: 아, 그래도 괜찮아요. 늦은 건 제 잘못이니까요. / Oh, that's fine. Being late is my fault.
+A: 무슨 일 있으셨어요? 표정이 좀 안 좋으세요. / Did something happen? You don't look so good.
+B: 지하철에서 졸다가 종점까지 갔어요. 거기서 다시 돌아왔고요. / I dozed off on the subway and rode to the last stop. Then came all the way back.
+A: 아이고, 고생하셨네요. 다음 열차로 바꿔 드릴 수도 있어요. / Oh, that must have been rough. I can also switch you to the next train.
+B: 오, 그게 더 낫겠네요. 몇 시 거 있어요? / Oh, that'd be better. What times are there?
+A: 삼십 분 뒤 거요. 근데 창가 자리는 다 나갔어요. / One in thirty minutes. But the window seats are all gone.
+B: 상관없어요. 또 졸면 안 되니까 오히려 통로가 나아요. / Doesn't matter. I can't doze off again, so an aisle seat is actually better.
+A: 하하, 이번엔 알람 맞추세요. 도착역 방송도 잘 들으시고요. / Haha, set an alarm this time. And listen for your stop.
+B: 괜찮아요. 이번엔 종점이 제 목적지거든요. / It's fine. This time the last stop is my destination.
+A: 그러네요. 여기 새 표입니다. 즐거운 여행 되세요. / So it is. Here's your new ticket. Have a nice trip.
+B: 감사합니다. 커피부터 사야겠어요. / Thanks. I'd better get some coffee first.
+* 수수료 / 일을 처리해 주고 받는 돈 / fee
+* 종점 / 버스나 지하철이 마지막으로 서는 곳 / last stop
+* 오히려 / 생각과 반대로 더 / actually, if anything
+# 3,10
+
+@ n_l3_13 | L3 | 밤 열한 시의 쿵쿵 | 아랫집 사람이 윗집에 층간 소음 이야기를 하러 간 대화 | Talking to the upstairs neighbor about noise | polite | A=아랫집, B=윗집
+A: 저, 늦은 시간에 죄송해요. 아랫집이에요. / Um, sorry to bother you so late. I'm from downstairs.
+B: 아, 네. 무슨 일이세요? / Oh, yes. What is it?
+A: 요즘 밤마다 쿵쿵거리는 소리가 나서요. 특히 열한 시 넘어서요. / Lately there's been thumping every night. Especially after eleven.
+B: 저희 집에서요? 저희 애들은 아홉 시면 자는데요. / From our place? Our kids are asleep by nine.
+A: 그래요? 근데 소리가 바로 위에서 나거든요. / Really? But the sound comes from right above.
+B: 어떤 소리 같은데요? 뛰는 소리요? / What does it sound like? Running?
+A: 네, 누가 뛰다가 뭘 떨어뜨리는 것 같아요. / Yes, like someone jumping and then dropping something.
+B: 아, 혹시 열한 시부터 삼십 분 정도요? / Oh, from eleven for about thirty minutes, by any chance?
+A: 맞아요! 정확히 그 시간이에요. / Yes! That's exactly the time.
+B: 죄송해요, 그거 저예요. 요즘 운동 영상 보면서 따라 하거든요. / I'm so sorry, that's me. I've been following workout videos lately.
+A: 아, 애들이 아니라 어른이셨구나. / Oh, so it wasn't the kids, it was a grown-up.
+B: 애들 재우고 나서야 시간이 나서요. 매트를 깔긴 했는데 모자랐나 봐요. / I only get time after the kids are asleep. I put down a mat, but I guess it wasn't enough.
+A: 사실 저도 운동해야 되는데 부럽네요. 시간만 좀 당겨 주시면 안 될까요? / Honestly, I should work out too, so I'm jealous. Could you just do it earlier?
+B: 그럼 내일부터는 낮에 공원에서 할게요. 같이 하실래요? / Then from tomorrow I'll do it at the park during the day. Want to join me?
+* 쿵쿵거리다 / 무거운 것이 바닥에 자꾸 부딪히는 소리가 나다 / thump
+* 정확히 / 조금도 틀리지 않게 / exactly
+* 시간을 당기다 / 정한 시간을 더 이르게 하다 / move something earlier
+# 3,13
+
+@ n_l3_14 | L3 | 파란 잠옷 | 담배 냄새 때문에 주민이 관리사무소를 찾아간 대화 | Complaining about smoke at the management office | polite | A=주민, B=관리사무소 직원
+A: 안녕하세요. 팔백오 호인데요, 담배 냄새 때문에 좀 왔어요. / Hello. I'm in unit 805. I came about cigarette smoke.
+B: 아, 또 그 문제군요. 요즘 그런 민원이 굉장히 많아요. / Ah, that again. We've been getting a lot of complaints like that lately.
+A: 밤마다 베란다로 냄새가 올라와요. 애기가 있어서 창문을 못 열어요. / Every night the smell comes up to the balcony. I have a baby, so I can't open the windows.
+B: 아래층 어느 집인지 혹시 아세요? / Do you happen to know which unit below?
+A: 정확히는 모르겠어요. 칠 층 아니면 육 층 같아요. / Not exactly. I think it's the seventh or sixth floor.
+B: 그럼 일단 방송을 한번 할게요. 베란다 흡연은 자제해 달라고요. / Then we'll make an announcement first. Asking people not to smoke on balconies.
+A: 방송은 지난달에도 하셨잖아요. 그래도 여전하던데요. / You made an announcement last month too. Nothing changed.
+B: 그렇긴 하죠. 그럼 엘리베이터에 안내문도 붙일게요. / That's true. Then I'll also put up a notice in the elevator.
+A: 네, 이번엔 크게 써 주세요. 특히 애기 있는 집이 있다고요. / Okay, make it big this time. Especially say there's a family with a baby.
+B: 알겠습니다. 근데 저, 남편분은 혹시 담배 피우세요? / Understood. But um, does your husband smoke, by any chance?
+A: 저희 남편이요? 끊었어요. 애기 생기자마자요. / My husband? He quit. As soon as we had the baby.
+B: 아, 그럼 어젯밤에 놀이터 뒤에서 본 분은 다른 분인가 보네요. / Oh, then the man I saw behind the playground last night must be someone else.
+A: 그 사람 혹시 파란 잠옷 입고 있었어요? / Was he wearing blue pajamas, by any chance?
+B: 안내문은 일단 보류할게요. 집에서 먼저 대화 나눠 보세요. / I'll hold off on the notice for now. Have a talk at home first.
+* 민원 / 관청이나 관리사무소에 내는 불편 신고 / complaint
+* 자제하다 / 하고 싶어도 참다 / refrain from
+* 보류하다 / 바로 하지 않고 미루다 / put on hold
+# 3,7
+
+@ n_l3_15 | L3 | 안주머니의 복권 | 면접 정장을 맡기러 간 손님과 세탁소 사장의 대화 | Dropping off a suit at the dry cleaner | polite | A=손님, B=세탁소 사장
+A: 사장님, 이 정장 좀 맡기려고요. / Hi, I'd like to drop off this suit.
+B: 네, 어디 묻은 데 있어요? / Sure, is there a stain anywhere?
+A: 소매에 커피를 쏟았거든요. 빨리 닦긴 했는데 자국이 남았어요. / I spilled coffee on the sleeve. I wiped it fast, but it left a mark.
+B: 음, 이 정도는 빠질 거예요. 언제까지 필요해요? / Hmm, this will come out. When do you need it by?
+A: 모레 면접이 있어서요. 내일 저녁까지 될까요? / I have an interview the day after tomorrow. Could it be ready by tomorrow evening?
+B: 빠듯하긴 한데 해 볼게요. 주머니에 뭐 없죠? / It's tight, but I'll try. Nothing in the pockets, right?
+A: 네, 다 뺐어요. / Right, I emptied them.
+B: 어, 안주머니에 뭐가 있는데요? 복권이네요. / Uh, there's something in the inside pocket. A lottery ticket.
+A: 아, 그거 지난달에 사 놓고 잊어버렸어요! / Oh, I bought that last month and forgot all about it!
+B: 번호 맞춰 봤어요? 지금 휴대폰으로 찾아보면 되잖아요. / Did you check the numbers? You can look them up on your phone right now.
+A: 잠깐만요. 어? 세 개 맞았어요! / Hold on. Huh? Three numbers match!
+B: 와, 운이 좋네요. 세 개면 오천 원이죠? / Wow, lucky you. Three is five thousand won, right?
+A: 네! 세탁비가 얼마예요? / Yes! How much is the cleaning?
+B: 팔천 원이요. 나머지 삼천 원만 내세요. / Eight thousand won. Just pay the remaining three thousand.
+A: 하하, 면접도 이렇게 운이 좋았으면 좋겠네요. / Haha, I hope the interview goes this lucky too.
+B: 정장만 깔끔해도 반은 붙은 거예요. 내일 일곱 시에 와요. / A sharp suit gets you halfway there. Come at seven tomorrow.
+* 맡기다 / 물건을 남에게 처리해 달라고 두다 / leave something with someone
+* 자국이 남다 / 흔적이 그대로 있다 / leave a mark
+* 운이 좋다 / 일이 우연히 잘 풀리다 / be lucky
+# 3,14
+
+@ n_l3_16 | L3 | 십 년 전 사진 | 주민센터에서 등본을 떼는 민원인과 직원의 대화 | Getting a certificate at the community center | polite | A=주민센터 직원, B=민원인
+A: 칠십삼 번 고객님, 이쪽으로 오세요. / Number seventy-three, this way, please.
+B: 안녕하세요. 주민 등록 등본 한 통 떼려고요. / Hello. I'd like a copy of my resident registration.
+A: 네, 신분증 주시겠어요? / Sure, may I have your ID?
+B: 여기요. 사진이 좀 오래된 거라서요. / Here. The photo's a bit old.
+A: 음, 본인 맞으시죠? 머리 스타일이 많이 다르시네요. / Hmm, this is you, right? Your hairstyle's really different.
+B: 네, 십 년 전 거예요. 그땐 머리숱이 좀 있었죠. / Yes, it's from ten years ago. I had a bit more hair back then.
+A: 하하, 얼굴은 그대로세요. 등본은 어디 내실 거예요? / Haha, your face is the same. Where are you submitting it?
+B: 은행이요. 대출 서류에 필요하대요. / The bank. They need it for loan paperwork.
+A: 그럼 주소 변동 내역까지 나오게 해 드릴까요? / Then should I include your address history?
+B: 아, 그런 게 필요한지는 모르겠는데요. / Oh, I'm not sure if I need that.
+A: 은행은 보통 요청해요. 다시 오시면 번거로우니까 넣어 드릴게요. / Banks usually ask for it. Coming back would be a hassle, so I'll include it.
+B: 감사해요. 그리고 신분증 사진도 바꿀 수 있어요? / Thanks. And can I change my ID photo too?
+A: 네, 재발급 신청하시면 돼요. 사진 한 장 가져오세요. / Yes, just apply for a reissue. Bring one photo.
+B: 그럼 다음 주에 올게요. 이번엔 모자 쓰고 찍을까 봐요. / Then I'll come next week. Maybe I'll wear a hat in the photo this time.
+A: 신분증 사진은 모자 쓰시면 안 돼요. 있는 그대로가 제일 좋아요. / You can't wear a hat in ID photos. Just as you are is best.
+* 등본을 떼다 / 관청에서 서류를 발급받다 / get a certificate issued
+* 번거롭다 / 일이 귀찮고 복잡하다 / be a hassle
+* 있는 그대로 / 꾸미거나 바꾸지 않은 모습 / just as it is
+# 2,11
+
+@ n_l3_17 | L3 | 빠진 코드 | 보일러가 고장 난 집에 수리 기사가 온 대화 | A repairman checks the boiler | polite | A=수리 기사, B=집에 사는 사람
+A: 안녕하세요, 보일러 때문에 연락 주셨죠? / Hello, you called about the boiler?
+B: 네, 어제부터 뜨거운 물이 안 나와요. 난방도 안 되고요. / Yes, there's been no hot water since yesterday. No heat either.
+A: 보일러 어디 있어요? 한번 볼게요. / Where's the boiler? Let me take a look.
+B: 베란다에 있어요. 오래돼서 그런 걸까요? / It's on the balcony. Could it be because it's old?
+A: 몇 년 쓰셨어요? 십 년 넘으면 바꾸시는 게 나아요. / How long have you had it? After ten years, it's better to replace it.
+B: 이사 올 때부터 있었으니까… 잘 모르겠어요. / It was here when I moved in, so... I'm not sure.
+A: 화면에 에러 번호가 떠 있네요. 가스는 정상인데요. / There's an error code on the screen. The gas is fine, though.
+B: 그럼 큰 고장이에요? 비싸게 나오면 어쩌죠? / So is it a big problem? What if it's expensive?
+A: 잠깐만요. 아, 이거 전원 코드가 빠져 있었네요. / Hold on. Oh, the power cord was unplugged.
+B: 네? 그게 다예요? / What? That's it?
+A: 네, 누가 청소하다가 건드렸나 봐요. / Yeah, someone must have bumped it while cleaning.
+B: 아, 어제 제가 베란다 대청소를 했거든요. 부끄럽네요. / Oh, I deep cleaned the balcony yesterday. How embarrassing.
+A: 괜찮아요. 이런 경우 의외로 많아요. 출장비만 받을게요. / It's okay. This happens more than you'd think. I'll just charge the call-out fee.
+B: 네, 당연히 드려야죠. 커피라도 한잔하고 가세요. / Of course, I should pay that. At least have a cup of coffee before you go.
+* 고장 / 기계가 망가져 작동하지 않는 것 / breakdown
+* 건드리다 / 손이나 몸을 살짝 대다 / touch, bump
+* 출장비 / 집에 와서 일해 준 대가로 내는 돈 / call-out fee
+# 2,9
+
+@ n_l3_18 | L3 | 비싸야 나와요 | 운동을 처음 하는 손님이 헬스장에서 등록 상담을 받는 대화 | Signing up at a gym | polite | A=트레이너, B=손님
+A: 안녕하세요. 상담 받으러 오셨어요? / Hello. Here for a consultation?
+B: 네, 등록하려고요. 근데 운동은 거의 처음이에요. / Yes, I want to sign up. But I'm pretty much new to working out.
+A: 괜찮아요. 운동하시는 목적이 있으세요? 살 빼기나 근육 같은 거요. / That's fine. Do you have a goal? Like losing weight or building muscle.
+B: 솔직히 계단 오를 때 숨이 너무 차서요. 체력이 약해요. / Honestly, I get really out of breath on stairs. My stamina is weak.
+A: 그럼 체력부터 기르면 되겠네요. 몇 개월 생각하세요? / Then let's start with stamina. How many months are you thinking?
+B: 일단 한 달만 해 보려고요. / Just one month for now.
+A: 한 달은 십만 원이고요, 육 개월 하시면 반값이에요. / One month is 100,000 won, and if you do six months, it's half price.
+B: 와, 육 개월짜리가 훨씬 싸네요. / Wow, the six-month one is way cheaper.
+A: 네, 대신 환불은 안 돼요. / Yes, but there are no refunds.
+B: 음, 제가 작년에도 일 년짜리 끊고 세 번 왔거든요. / Hmm, last year I signed up for a year and came three times.
+A: 하하, 솔직하시네요. 그런 분 많아요. / Haha, you're honest. A lot of people are like that.
+B: 그래서 이번엔 매달 끊으려고요. 비싸야 나와요, 제가. / So this time I'll pay month to month. I only show up if it's expensive.
+A: 그것도 방법이네요. 그럼 오늘 바로 해 볼래요? / That's one way to do it. Want to start today, then?
+B: 오늘은 상담만… 아, 이게 바로 문제인가 봐요. 지금 할게요! / Just the consultation today... oh, I guess this is exactly the problem. I'll do it now!
+* 숨이 차다 / 숨쉬기가 힘들어 헉헉거리다 / be out of breath
+* 끊다 / 이용권이나 표를 사다 / buy a pass, sign up
+* 그것도 방법이네요 / 남의 생각을 좋게 받아 줄 때 / that's one way to do it
+# 4,12
+
+@ n_l3_19 | L3 | 기운은 충분해요 | 밥을 안 먹는 고양이를 데리고 동물병원에 온 대화 | Taking a cat to the vet | polite | A=수의사, B=보호자
+A: 어떻게 오셨어요? / What brings you in?
+B: 우리 고양이가 어제부터 밥을 잘 안 먹어요. 기운도 없고요. / My cat hasn't been eating well since yesterday. And she has no energy.
+A: 그래요? 몇 살이에요? / Really? How old is she?
+B: 다섯 살이요. 원래 엄청 잘 먹는 앤데요. / Five. She usually eats like crazy.
+A: 혹시 최근에 바뀐 게 있어요? 사료나 집 환경 같은 거요. / Has anything changed recently? Her food or things at home?
+B: 사료는 그대로예요. 아, 지난주에 소파를 새로 샀어요. / Her food's the same. Oh, I bought a new sofa last week.
+A: 고양이들이 그런 변화에 예민하거든요. 일단 좀 볼게요. / Cats are sensitive to changes like that. Let me take a look first.
+B: 조심하세요. 낯선 사람은 잘 물어요. / Careful. She bites strangers.
+A: 괜찮아요, 익숙해요. 아야! / It's okay, I'm used to it. Ouch!
+B: 아이구, 죄송해요! 괜찮으세요? / Oh no, I'm so sorry! Are you okay?
+A: 네, 괜찮아요. 무는 걸 보니까 기운은 충분하네요. / Yes, I'm fine. Judging by that bite, she has plenty of energy.
+B: 그럼 왜 밥을 안 먹을까요? / Then why won't she eat?
+A: 배를 만져 보니 별문제는 없어요. 혹시 간식 많이 주셨어요? / Her belly feels fine. Have you been giving her a lot of treats?
+B: 아, 새 소파를 안 긁으면 간식을 줬어요. 하루에 열 번쯤요? / Oh, I gave her a treat every time she didn't scratch the new sofa. About ten times a day?
+A: 그게 답이네요. 배가 불러서 밥을 안 먹는 거예요. 간식은 줄이세요. / There's your answer. She's full, so she's skipping meals. Cut back on the treats.
+* 기운이 없다 / 힘이 없어 보이다 / have no energy
+* 예민하다 / 작은 것에도 쉽게 반응하다 / be sensitive
+* 배가 부르다 / 많이 먹어서 더 먹을 수 없다 / be full
+# 2,7
+
+@ n_l3_20 | L3 | 사진 삼만 장 | 화면이 깨진 휴대폰을 들고 수리점에 간 대화 | Getting a cracked phone screen fixed | polite | A=손님, B=수리 기사
+A: 안녕하세요. 화면이 깨져서 왔어요. / Hello. My screen is cracked.
+B: 어디 좀 볼게요. 와, 꽤 많이 깨졌네요. 떨어뜨리셨어요? / Let me see. Wow, that's cracked pretty badly. Did you drop it?
+A: 네, 버스에서 내리다가요. 하필 계단에 탁 떨어졌어요. / Yes, getting off the bus. Of all places, it smacked right onto the steps.
+B: 터치는 돼요? 한번 눌러 보세요. / Does the touch work? Try pressing it.
+A: 위쪽은 되는데 아래쪽은 잘 안 돼요. / The top works, but the bottom doesn't really.
+B: 그럼 화면 전체를 바꿔야 돼요. 이십만 원 정도 나와요. / Then the whole screen has to be replaced. It'll be about 200,000 won.
+A: 이십만 원이요? 생각보다 비싸네요. / 200,000 won? That's more than I thought.
+B: 정품이라서요. 싼 부품도 있는데 오래 못 써요. / It's an original part. There are cheaper parts, but they don't last.
+A: 음, 시간은 얼마나 걸려요? / Hmm, how long does it take?
+B: 한 시간이면 돼요. 그 전에 사진은 백업해 두셨어요? / About an hour. Have you backed up your photos first?
+A: 백업이요? 안 하면 다 없어져요? / Backed up? If I don't, will it all disappear?
+B: 보통은 괜찮은데, 혹시 모르니까요. / Usually it's fine, but just in case.
+A: 그럼 맡기기 전에 사진부터 정리할게요. 삼만 장이라서… / Then I'll sort out my photos before I leave it. There are thirty thousand, so...
+B: 삼만 장이요? 그거 정리하다가 하루 다 가요. / Thirty thousand? Sorting those will take you all day.
+A: 그래서 지금까지 못 했잖아요. 그냥 맡길게요. 운에 맡기죠, 뭐. / That's why I never have. I'll just leave it with you. I'll leave it to luck.
+* 하필 / 많은 경우 중에 왜 꼭 / of all things
+* 혹시 모르니까 / 만약을 생각해서 / just in case
+* 운에 맡기다 / 결과를 운이 정하게 두다 / leave it to luck
+# 3,10

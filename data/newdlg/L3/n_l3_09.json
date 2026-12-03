@@ -1,0 +1,132 @@
+{
+ "id": "n_l3_09",
+ "level": "L3",
+ "title": "깜짝 파티 예약",
+ "scene": "부모님 결혼기념일 저녁을 식당에 예약하는 전화",
+ "goal": "Booking a surprise dinner",
+ "register": "polite",
+ "speakers": {
+  "A": "식당 직원",
+  "B": "손님"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "네, 한식당 소담입니다.",
+   "en": "Hello, Sodam Korean restaurant."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "안녕하세요. 이번 주 토요일 저녁에 예약 좀 하려고요.",
+   "en": "Hi. I'd like to make a reservation for this Saturday evening."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "몇 분이세요?",
+   "en": "For how many?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "열두 명이요. 부모님 결혼 사십 주년이라서요.",
+   "en": "Twelve. It's my parents' fortieth anniversary."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "축하드려요. 그럼 룸으로 해 드릴까요?",
+   "en": "Congratulations. Shall I give you a private room?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "네, 좋아요. 그리고 식구 중에 해산물 못 드시는 분이 있어요.",
+   "en": "Yes, great. And someone in the family can't eat seafood."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "네, 따로 메모해 둘게요. 혹시 또 가리시는 거 있으세요?",
+   "en": "Sure, I'll note that. Anything else anyone avoids?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "아버지가 매운 걸 못 드세요. 근데 본인은 잘 드신다고 우기세요.",
+   "en": "My dad can't handle spicy food. But he insists he can."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "하하, 그럼 모르시게 덜 맵게 해 드릴게요.",
+   "en": "Haha, then we'll make it less spicy without him noticing."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "감사해요. 그리고 케이크 가져가도 될까요?",
+   "en": "Thank you. And can we bring a cake?"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그럼요. 촛불은 저희가 준비해 드릴게요.",
+   "en": "Of course. We'll have candles ready."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "아, 그리고 아버지는 모르는 깜짝 파티예요.",
+   "en": "Oh, and it's a surprise party. Dad doesn't know."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "네, 비밀 꼭 지킬게요. 예약자 성함은요?",
+   "en": "Got it, we'll keep it secret. And the name for the reservation?"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "아버지 성함으로 해 주세요. 그게 편해서요.",
+   "en": "Put it under my dad's name. That's easier."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "그럼 확인 문자가 아버님 휴대폰으로 가는데 괜찮으세요?",
+   "en": "Then the confirmation text will go to your father's phone. Is that okay?"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "아, 안 돼요! 제 이름으로 해 주세요. 큰일 날 뻔했네요.",
+   "en": "Oh, no! Put it under my name. That was a close one."
+  }
+ ],
+ "key": [
+  {
+   "expr": "가리다",
+   "ko": "어떤 음식을 골라서 안 먹다",
+   "en": "be picky about, avoid"
+  },
+  {
+   "expr": "우기다",
+   "ko": "고집스럽게 자기 말이 맞다고 하다",
+   "en": "insist"
+  },
+  {
+   "expr": "큰일 날 뻔했다",
+   "ko": "나쁜 일이 거의 생길 뻔했다",
+   "en": "that was a close call"
+  }
+ ],
+ "dictation": [
+  4,
+  9
+ ]
+}

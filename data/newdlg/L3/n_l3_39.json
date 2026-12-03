@@ -1,0 +1,132 @@
+{
+ "id": "n_l3_39",
+ "level": "L3",
+ "title": "잘못 보낸 메일",
+ "scene": "인턴이 실수로 보낸 메일 때문에 선배에게 도움을 청하는 대화",
+ "goal": "Fixing an email mistake at work",
+ "register": "polite",
+ "speakers": {
+  "A": "인턴",
+  "B": "대리"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "대리님, 큰일 났어요. 제가 메일을 잘못 보냈어요.",
+   "en": "Big trouble. I sent an email to the wrong people."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "일단 진정하고요. 누구한테 뭘 보냈는데요?",
+   "en": "First, calm down. What did you send to whom?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "거래처에 보낼 견적서를 팀 전체에 보냈어요.",
+   "en": "I sent the quote meant for the client to the whole team."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아, 그 정도면 괜찮아요. 피해는 없잖아요.",
+   "en": "Ah, that's fine. No harm done."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "근데 메일 끝에 쓴 한 마디가 문제예요. 또 수정이래요, 힘들어요, 라고 썼거든요.",
+   "en": "But the problem is one line at the end. I wrote, \"Another revision, I'm so tired.\""
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아... 부장님도 받으셨겠네요.",
+   "en": "Ah... so the department head got it too."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "네. 메일 취소할 방법 없을까요?",
+   "en": "Yes. Is there any way to cancel it?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "회사 메일이니까 회수 기능을 써 봐요. 아직 안 읽었으면 돼요.",
+   "en": "It's company mail, so try the recall feature. It works if it's still unread."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "잠시만요... 부장님은 벌써 읽음으로 떠 있어요.",
+   "en": "One moment... it already shows he's read it."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "음... 그럼 먼저 가서 솔직하게 말씀드리는 게 나아요.",
+   "en": "Hmm... then it's better to go first and be honest."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "너무 두려워요. 혼나겠죠?",
+   "en": "I'm so scared. I'll get chewed out, right?"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "부장님은 평소에 그런 걸로 화내는 분 아니에요. 같이 가 줄게요.",
+   "en": "He's not the type to get angry over that. I'll come with you."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "어? 부장님한테 답장 왔어요.",
+   "en": "Huh? He replied."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "뭐라고 하셨어요?",
+   "en": "What did he say?"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "고생했어요, 근데 이번 것도 수정할 거 있어요, 라고요.",
+   "en": "\"Good work. But this one needs revising too.\""
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "하하, 역시 부장님이네요. 같이 고쳐 봅시다.",
+   "en": "Haha, classic him. Let's fix it together."
+  }
+ ],
+ "key": [
+  {
+   "expr": "큰일 났어요",
+   "ko": "아주 곤란한 일이 생겼다",
+   "en": "I'm in big trouble"
+  },
+  {
+   "expr": "진정하다",
+   "ko": "흥분한 마음을 가라앉히다",
+   "en": "calm down"
+  },
+  {
+   "expr": "솔직하게",
+   "ko": "숨기지 않고 있는 그대로",
+   "en": "honestly"
+  }
+ ],
+ "dictation": [
+  2,
+  10
+ ]
+}
