@@ -4,6 +4,7 @@ import 'package:k_universe/ui/theme.dart';
 import 'core/l10n.dart';
 import 'review/review_ui.dart';
 import 'screens/sync_screen.dart';
+import 'screens/ui_lang_select_screen.dart';
 
 class KUniverseApp extends StatelessWidget {
   final bool syncFirst;
@@ -16,13 +17,15 @@ class KUniverseApp extends StatelessWidget {
       valueListenable: AppLangPrefs.lang,
       builder: (context, lang, _) {
         ReviewText.en = lang != AppLang.ko;
+        // 처음 켤 때 화면 언어를 고르고(uk c9ea6be2) 그다음 원래 첫 화면으로
+        final Widget first = syncFirst ? const SyncScreen(next: MainShell()) : const MainShell();
         return MaterialApp(
         key: ValueKey(lang),
         title: 'Korean-Universe',
         debugShowCheckedModeBanner: false,
         theme: buildLightTheme(),
         darkTheme: buildDarkTheme(),
-        home: syncFirst ? const SyncScreen(next: MainShell()) : const MainShell(),
+        home: AppLangPrefs.chosen ? first : _FirstLang(next: first),
         // 아이폰 Dynamic Type·갤럭시 글자 크기 설정이 커도 타일이 깨지지 않게 1.2배까지만
         builder: (context, child) {
           final mq = MediaQuery.of(context);
@@ -37,4 +40,14 @@ class KUniverseApp extends StatelessWidget {
       },
     );
   }
+}
+
+/// 첫 실행의 화면 언어 고르기 — 고르면 원래 첫 화면으로 바꾼다.
+class _FirstLang extends StatelessWidget {
+  final Widget next;
+  const _FirstLang({required this.next});
+  @override
+  Widget build(BuildContext context) => UiLangSelectScreen(
+        onDone: () => Navigator.of(context).pushReplacement(MaterialPageRoute(builder: (_) => next)),
+      );
 }

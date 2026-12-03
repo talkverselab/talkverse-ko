@@ -1,0 +1,35 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:k_universe/core/l10n.dart';
+
+void main() {
+  test('화면 언어 21개 + 한국어는 맨 끝, 묶음마다 자리표·한글 검사', () {
+    expect(AppLang.all.length, 22);
+    expect(AppLang.all.last, AppLang.ko);
+    expect(AppLang.all.first, AppLang.en);
+    final src = [for (final r in (json.decode(File('data/i18n/ui_src.json').readAsStringSync())['s'] as List)) r['ko'] as String];
+    final ph = RegExp(r'\{\d+\}');
+    for (final l in AppLang.all.where((l) => l != AppLang.ko)) {
+      final f = File('assets/data/i18n/${l.code}.json');
+      if (!f.existsSync()) continue;
+      final s = (json.decode(f.readAsStringSync())['s'] as Map).cast<String, String>();
+      for (final e in s.entries) {
+        expect(src, contains(e.key), reason: '${l.code} ${e.key}');
+        expect((ph.allMatches(e.value).map((m) => m[0]).toList()..sort()), (ph.allMatches(e.key).map((m) => m[0]).toList()..sort()), reason: '${l.code} ${e.key}');
+      }
+    }
+  });
+
+  test('번역이 없으면 영어, 묶음이 있으면 묶음', () async {
+    AppLangPrefs.lang.value = const AppLang('th', 'ไทย');
+    AppLangPrefs.setBundleForTest({'배우기': 'เรียน'});
+    expect(tr('배우기'), 'เรียน');
+    expect(tr('복습'), 'Review');
+    expect(trf('{0}초', [3]), '3s');
+    AppLangPrefs.setBundleForTest({});
+    AppLangPrefs.lang.value = AppLang.ko;
+    expect(tr('배우기'), '배우기');
+  });
+}

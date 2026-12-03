@@ -5,6 +5,7 @@ import 'package:package_info_plus/package_info_plus.dart';
 import '../../core/embed_env.dart';
 import '../../core/pane.dart';
 import '../../screens/about_screen.dart';
+import '../../screens/ui_lang_select_screen.dart';
 import 'package:k_universe/ui/colors.dart';
 import 'package:k_universe/ui/spacing.dart';
 import '../../core/l10n.dart';
@@ -30,12 +31,12 @@ class ProfileScreen extends StatelessWidget {
       const SizedBox(height: KSpace.lg),
       _SectionLabel(label: tr('설정')),
       InkWell(
-        onTap: AppLangPrefs.next,
+        onTap: () => openPane(context, (_) => const UiLangSelectScreen()),
         child: _SettingRow(
           emoji: '🌐',
           tile: KColors.tileLavender,
           title: tr('Language / 언어'),
-          subtitle: 'Tap to switch: ${AppLangPrefs.peekNext().label}',
+          subtitle: tr('화면 언어 · 메뉴와 설명이 이 말로 나와요'),
           trailing: Text(AppLangPrefs.lang.value.label, style: const TextStyle(fontWeight: FontWeight.w700)),
         ),
       ),

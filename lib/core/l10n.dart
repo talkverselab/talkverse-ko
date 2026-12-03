@@ -1,66 +1,130 @@
+import 'dart:convert';
+
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../services/script_sync.dart';
 import 'l10n_dict.dart';
 
-/// 앱 표시 언어 — 한국어(기본) / English / 日本語 / 中文.
-/// 화면 문구(메뉴·버튼·안내)만 바뀐다. 회화·단어 콘텐츠는 그대로.
-enum AppLang {
-  ko('한국어'),
-  en('English'),
-  ja('日本語'),
-  zh('中文');
+/// 화면 언어(설명 언어) — 출시 43개국에서 쓰는 말 21개(uk 공지 c9ea6be2, vi d0b2495 와 같은 목록).
+/// 화면 문구(메뉴·버튼·안내)만 바뀐다. 회화·단어 콘텐츠(한국어)는 그대로.
+/// 한국어앱은 가르치는 말이 원문 언어라 「한국어」는 목록 맨 끝(사용자 12-03).
+class AppLang {
+  final String code, label;
+  const AppLang(this.code, this.label);
 
-  final String label;
-  const AppLang(this.label);
+  static const ko = AppLang('ko', '한국어');
+  static const en = AppLang('en', 'English');
+
+  /// (코드, 그 언어로 쓴 이름) — 고르기 화면의 차례.
+  static const all = <AppLang>[
+    en,
+    AppLang('ja', '日本語'),
+    AppLang('zh-Hant', '繁體中文'),
+    AppLang('vi', 'Tiếng Việt'),
+    AppLang('th', 'ไทย'),
+    AppLang('id', 'Bahasa Indonesia'),
+    AppLang('ms', 'Bahasa Melayu'),
+    AppLang('fil', 'Filipino'),
+    AppLang('my', 'မြန်မာ'),
+    AppLang('km', 'ខ្មែរ'),
+    AppLang('lo', 'ລາວ'),
+    AppLang('hi', 'हिन्दी'),
+    AppLang('uz', 'Oʻzbekcha'),
+    AppLang('kk', 'Қазақша'),
+    AppLang('mn', 'Монгол'),
+    AppLang('es', 'Español'),
+    AppLang('pt', 'Português'),
+    AppLang('de', 'Deutsch'),
+    AppLang('fr', 'Français'),
+    AppLang('it', 'Italiano'),
+    AppLang('nl', 'Nederlands'),
+    ko,
+  ];
+
+  static AppLang of(String code) => all.firstWhere((l) => l.code == code, orElse: () => en);
+
+  @override
+  bool operator ==(Object o) => o is AppLang && o.code == code;
+  @override
+  int get hashCode => code.hashCode;
 }
 
-/// 표시 언어 전역 설정. 프로필에서 바꾸면 앱 루트가 통째로 다시 그려진다.
+/// 표시 언어 전역 설정. 바꾸면 앱 루트가 통째로 다시 그려진다.
 class AppLangPrefs {
   AppLangPrefs._();
 
   static const _key = 'app_lang';
   static final ValueNotifier<AppLang> lang = ValueNotifier<AppLang>(AppLang.ko);
 
+  /// 사용자가 화면 언어를 고른 적이 있는지 — 없으면 처음 켤 때 고르기 화면을 띄운다.
+  static bool chosen = true;
+
   static bool get isKo => lang.value == AppLang.ko;
   static bool get isEn => lang.value == AppLang.en;
 
+  /// 기기 언어에서 짐작한 첫 제안 — 목록에 없으면 English(사용자 12-03 「폰 언어, 없으면 영어」).
+  static AppLang guess() {
+    final l = PlatformDispatcher.instance.locale;
+    final c = switch (l.languageCode) { 'zh' => 'zh-Hant', 'tl' => 'fil', final x => x };
+    return AppLang.all.firstWhere((x) => x.code == c, orElse: () => AppLang.en);
+  }
+
   static Future<void> load() async {
     final p = await SharedPreferences.getInstance();
-    // 처음 켜면 기기 언어를 따른다(영어권 학습자 앱 — 그 밖의 언어는 English).
-    final dev = PlatformDispatcher.instance.locale.languageCode;
-    final v = p.getString(_key) ?? (const {'ko', 'ja', 'zh'}.contains(dev) ? dev : 'en');
-    lang.value = AppLang.values.firstWhere((l) => l.name == v, orElse: () => AppLang.ko);
+    var v = p.getString(_key);
+    if (v == 'zh') v = 'zh-Hant'; // 옛 「中文」(간체) → 번체(대만 표기)
+    chosen = v != null;
+    final l = v == null ? guess() : AppLang.of(v);
+    await _loadBundle(l.code);
+    lang.value = l;
   }
 
   static Future<void> set(AppLang l) async {
+    chosen = true;
+    await _loadBundle(l.code);
     lang.value = l;
     final p = await SharedPreferences.getInstance();
-    await p.setString(_key, l.name);
+    await p.setString(_key, l.code);
   }
 
-  /// 다음 순서의 언어 (프로필 부제목용).
-  static AppLang peekNext() => AppLang.values[(lang.value.index + 1) % AppLang.values.length];
+  /// 번역 묶음 `i18n/<코드>.json` = {"s": {한국어: 번역}} — 앱 안 + 서버 원고(빌드 없이 고침).
+  static Map<String, String> _bundle = const {};
+  static Future<void> _loadBundle(String code) async {
+    _bundle = const {};
+    if (code == 'ko') return;
+    try {
+      final j = json.decode(await ScriptSync.instance.load('i18n/$code.json')) as Map<String, dynamic>;
+      _bundle = {
+        for (final e in (j['s'] as Map<String, dynamic>? ?? const {}).entries)
+          if (e.value is String && (e.value as String).isNotEmpty) e.key: e.value as String,
+      };
+    } catch (_) {/* 묶음이 없으면 앱 안 사전 → 영어 */}
+  }
 
-  /// 한국어 → English → 日本語 → 中文 → 한국어 … 순환.
-  static Future<void> next() =>
-      set(AppLang.values[(lang.value.index + 1) % AppLang.values.length]);
+  @visibleForTesting
+  static void setBundleForTest(Map<String, String> b) => _bundle = b;
 }
 
-Map<String, String>? _dictFor(AppLang l) => switch (l) {
-      AppLang.ko => null,
-      AppLang.en => kDictEn,
-      AppLang.ja => kDictJa,
-      AppLang.zh => kDictZh,
-    };
+String? _lookup(String ko) {
+  final l = AppLangPrefs.lang.value;
+  if (l == AppLang.ko) return null;
+  return AppLangPrefs._bundle[ko] ??
+      switch (l.code) {
+        'ja' => kDictJa[ko],
+        'zh-Hant' => null, // 앱 안 中文 사전은 간체라 번체 묶음이 없으면 영어로
+        _ => null,
+      } ??
+      kDictEn[ko]; // 번역이 없으면 영어(한국어보다 학습자가 읽기 쉽다)
+}
 
-/// UI 문구 — 현재 언어 사전에서 찾고, 없으면 한국어 그대로.
-String tr(String ko) => _dictFor(AppLangPrefs.lang.value)?[ko] ?? ko;
+/// UI 문구 — 현재 언어 묶음 → 앱 안 사전 → 영어 → 한국어 그대로.
+String tr(String ko) => _lookup(ko) ?? ko;
 
 /// 보간 문구 — 템플릿의 `{0}`, `{1}`… 자리에 값을 채운다.
 /// 예) trf('{0}단계 · 문장당 {1}초', [stage, sec])
 String trf(String template, List<Object?> args) {
-  var s = _dictFor(AppLangPrefs.lang.value)?[template] ?? template;
+  var s = _lookup(template) ?? template;
   for (var i = 0; i < args.length; i++) {
     s = s.replaceAll('{$i}', '${args[i]}');
   }
