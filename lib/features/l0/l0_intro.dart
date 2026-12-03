@@ -18,7 +18,8 @@ import 'l0_course_screen.dart';
 class L0Point {
   final String id, title, ko, en;
   final RegExp re;
-  const L0Point(this.id, this.title, this.ko, this.en, this.re);
+  final int eps; // 회화 전체에서 나오는 편 수 — 적을수록 앞에(사용자 12-03 「드문 것 먼저」)
+  const L0Point(this.id, this.title, this.ko, this.en, this.re, [this.eps = 1 << 20]);
 }
 
 class L0Grammar {
@@ -38,7 +39,7 @@ class L0Grammar {
     final out = <L0Point>[];
     for (final p in ((jsonDecode(raw) as Map<String, dynamic>)['points'] as List).cast<Map<String, dynamic>>()) {
       try {
-        out.add(L0Point(p['id'] as String, p['title'] as String, p['ko'] as String? ?? '', p['en'] as String? ?? '', RegExp(expand(p['re'] as String))));
+        out.add(L0Point(p['id'] as String, p['title'] as String, p['ko'] as String? ?? '', p['en'] as String? ?? '', RegExp(expand(p['re'] as String)), (p['eps'] as num?)?.toInt() ?? 1 << 20));
       } catch (_) {} // 정규식이 이 엔진에서 안 되면 그 사항만 뺀다
     }
     return out;
@@ -48,13 +49,13 @@ class L0Grammar {
   static void clear() => _f = null;
   static Future<List<L0Point>> load() => _f ??= ScriptSync.instance.load(asset).then(parse).catchError((Object _) => const <L0Point>[]);
 
-  /// 묶음 문장에서 많이 나온 사항부터 [max]개 — 사항마다 보기 문장을 함께.
+  /// 드문 사항부터 [max]개(같으면 묶음 문장에 많이 나온 것) — 사항마다 보기 문장을 함께.
   static List<(L0Point, List<L0Item>)> pick(List<L0Point> points, List<L0Item> items, {int max = 4}) {
     final hits = <(L0Point, List<L0Item>)>[
       for (final p in points)
         if (items.where((x) => p.re.hasMatch(x.ko)).toList() case final ex when ex.isNotEmpty) (p, ex),
     ];
-    hits.sort((a, b) => b.$2.length.compareTo(a.$2.length));
+    hits.sort((a, b) => a.$1.eps != b.$1.eps ? a.$1.eps.compareTo(b.$1.eps) : b.$2.length.compareTo(a.$2.length));
     return hits.take(max).toList();
   }
 }

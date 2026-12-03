@@ -48,13 +48,18 @@ void main() {
     expect(n, greaterThan(100));
   });
 
-  test('문법 한 장: 소개팅 편(-습니다 인사)에서 격식체·과거를 찾고 예문 자리를 안다', () {
+  test('문법 한 장: 소개팅 편에서 드문 사항부터 찾고 예문 자리를 안다', () {
     final points = EpisodeGrammarIntro.parse(File('assets/data/grammar/points_ko.json').readAsStringSync());
     final hits = EpisodeGrammarIntro.hitsOf(_ep('assets/data/dialogues/R1/love/r1_love_a1.json'), points);
     final ids = hits.map((h) => h.point.id).toList();
-    expect(ids, contains('formal'));
-    final formal = hits.firstWhere((h) => h.point.id == 'formal');
-    expect(formal.turn.ko, contains(formal.match));
+    expect(ids, isNotEmpty);
+    // 드문 사항부터(사용자 12-03) — 회화 전체에서 나오는 편 수가 줄지 않는 차례
+    for (var i = 1; i < hits.length; i++) {
+      expect(hits[i].point.eps, greaterThanOrEqualTo(hits[i - 1].point.eps));
+    }
+    for (final h in hits) {
+      expect(h.turn.ko, contains(h.match));
+    }
   });
 
   testWidgets('새 단어: 한 칸씩 넘기고, 마지막에서 다음을 누르면 끝', (t) async {

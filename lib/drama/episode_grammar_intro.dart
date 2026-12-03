@@ -13,7 +13,8 @@ import 'drama_theme.dart';
 class GrammarPoint {
   final String id, title, ko, en;
   final RegExp re;
-  const GrammarPoint(this.id, this.title, this.ko, this.en, this.re);
+  final int eps; // 이 사항이 나오는 회화 편 수(tools/grammar_rarity.py) — 적을수록 앞에
+  const GrammarPoint(this.id, this.title, this.ko, this.en, this.re, [this.eps = 1 << 20]);
 
   /// 화면 언어가 한국어면 한국어 설명, 아니면 영어(회화 메모와 같이 영어가 기본 콘텐츠).
   String get explain => AppLangPrefs.isKo ? ko : en;
@@ -49,7 +50,7 @@ class EpisodeGrammarIntro extends StatefulWidget {
     final out = <GrammarPoint>[];
     for (final p in (j['points'] as List).cast<Map<String, dynamic>>()) {
       try {
-        out.add(GrammarPoint(p['id'] as String, p['title'] as String, p['ko'] as String? ?? '', p['en'] as String? ?? '', RegExp(expand(p['re'] as String), unicode: true)));
+        out.add(GrammarPoint(p['id'] as String, p['title'] as String, p['ko'] as String? ?? '', p['en'] as String? ?? '', RegExp(expand(p['re'] as String), unicode: true), (p['eps'] as num?)?.toInt() ?? 1 << 20));
       } catch (_) {} // 깨진 식 하나는 건너뛴다
     }
     return out;
@@ -69,7 +70,7 @@ class EpisodeGrammarIntro extends StatefulWidget {
   /// 찾을 때의 대사 — 변수 자리는 기호 하나로(이름 뒤 씨 같은 것을 맞추려고).
   static String _plain(String ko) => ko.replaceAll(RegExp(r'\{[a-z_]+\}'), '○');
 
-  /// 이 편의 문법 사항 — 나온 횟수가 많은 것부터, 같으면 표의 차례대로.
+  /// 이 편의 문법 사항 — 드문 것부터(사용자 12-03: 회화 전체에서 나오는 편 수가 적은 것 먼저), 같으면 이 편에 많이 나온 것, 그다음 표의 차례.
   static List<GrammarHit> hitsOf(DramaEpisode ep, List<GrammarPoint> points, {DramaTurn Function(DramaTurn)? view}) {
     final turns = [for (final t in ep.turns) view == null ? t : view(t)];
     final hits = <GrammarHit>[];
@@ -89,7 +90,11 @@ class EpisodeGrammarIntro extends StatefulWidget {
       if (first != null) hits.add(GrammarHit(p, first, match, n));
     }
     final order = {for (var i = 0; i < points.length; i++) points[i].id: i};
-    hits.sort((a, b) => a.count != b.count ? b.count.compareTo(a.count) : order[a.point.id]!.compareTo(order[b.point.id]!));
+    hits.sort((a, b) => a.point.eps != b.point.eps
+        ? a.point.eps.compareTo(b.point.eps)
+        : a.count != b.count
+            ? b.count.compareTo(a.count)
+            : order[a.point.id]!.compareTo(order[b.point.id]!));
     return hits.take(max).toList();
   }
 
