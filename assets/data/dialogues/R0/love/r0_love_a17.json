@@ -204,5 +204,6 @@
    "lemmas": []
   }
  ],
- "learner_gender": "M"
+ "learner_gender": "M",
+ "free": true
 }

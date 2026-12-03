@@ -198,5 +198,6 @@
    "lemmas": []
   }
  ],
- "twist_type": "reveal"
+ "twist_type": "reveal",
+ "free": true
 }

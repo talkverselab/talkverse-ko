@@ -2,7 +2,7 @@
 """화면 열람 목록 내보내기 → tool/usage_catalog.json (uk 가 서버에 올린다: tools/usage_catalog.sh ko <파일>).
 
 page ID 는 lib/data/usage_pages.dart 와 글자까지 같다. tier 는 lib/data/entitlement.dart 의 잠금 기준:
-  회화 편 ep/<id>      — R0·R1 free, 그 밖 pro
+  회화 편 ep/<id>      — 편 파일 free:true 면 free, 그 밖 pro(tools/set_free.py)
   언어감각 sense/<id>  — 보이는 급(내용 있는 회차가 있는 급) 순서로 freeSenseLevels 급까지 free, 그 밖 pro
   L0 자주 쓰는 문장 l0/day<N> — free
   나머지(기본 회화 장면·단어·조사·외래어·한자·한글) — free
@@ -46,8 +46,7 @@ def main():
     pages = []
     for p in sorted(glob.glob(os.path.join(ROOT, 'assets/data/dialogues/R[0-4]/*/*.json'))):
         e = json.load(open(p, encoding='utf-8'))
-        region = e.get('region') or 'R1'
-        pages.append({'page': f"ep/{e['id']}", 'tier': 'free' if region in ('R0', 'R1') else 'pro', 'title': e.get('title', '')})
+        pages.append({'page': f"ep/{e['id']}", 'tier': 'free' if e.get('free') is True else 'pro', 'title': e.get('title', '')})
     free_sense = int(load('assets/curriculum_ko.json').get('freeSenseLevels', 5))
     vis = 0
     for lv in load('assets/data/grammar/sense_course.json').get('levels', []):

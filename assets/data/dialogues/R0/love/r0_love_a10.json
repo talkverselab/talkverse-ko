@@ -199,5 +199,6 @@
    ]
   }
  ],
- "learner_gender": "F"
+ "learner_gender": "F",
+ "free": true
 }

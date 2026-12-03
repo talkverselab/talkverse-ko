@@ -7,7 +7,7 @@ import '../drama/drama_service.dart';
 import '../screens/paywall_screen.dart';
 
 /// 이용권 — Talkverse 계정 이용권(lang 'ko') OR 이 기기에서 산·복원한 스토어 구매(lang_ko_* · all_*).
-/// 무료/유료 범위 = ~/talkverse/PAYWALL_SPEC.md §2(uk, 2026-11-23): 무료 = 커리큘럼 1단계·회화 R0·R1·글자/발음/단어 기본·언어감각 S1~S5(전 언어 통일 2026-11-29).
+/// 무료/유료 범위 = ~/talkverse/PAYWALL_SPEC.md §2(uk, 2026-11-23): 무료 = 커리큘럼 1단계·회화는 편별 free(L1 절반·L2~L4 다섯 편씩, 12-03 vi 와 같게)·글자/발음/단어 기본·언어감각 S1~S5(전 언어 통일 2026-11-29).
 /// 잠긴 곳은 숨기지 않고 자물쇠 → 결제 화면. 무료 한도는 서버 단계표(free·freeSenseLevels)가 정한다.
 class Entitlement {
   Entitlement._();
@@ -18,9 +18,8 @@ class Entitlement {
 
   static Future<void> showPaywall(BuildContext context) => PaywallScreen.show(context);
 
-  /// 회화 편: R0·R1 은 무료, R2 이상은 이용권.
-  static bool freeRegion(String region) => region == 'R0' || region == 'R1';
-  static bool canOpenEpisode(DramaEpisode e) => premium || freeRegion(e.region);
+  /// 회화 편: 편 파일의 free 표시가 있는 편만 무료(L1 절반·L2~L4 다섯 편씩, 사용자 12-03 「vi와 같게」). 나머지는 이용권.
+  static bool canOpenEpisode(DramaEpisode e) => premium || e.free;
 
   /// 커리큘럼 단계.
   static bool canOpenStage(CurStage s) => premium || s.free;

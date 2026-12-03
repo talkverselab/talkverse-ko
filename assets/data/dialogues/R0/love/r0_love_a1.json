@@ -225,5 +225,6 @@
   }
  ],
  "learner_gender": "M",
- "twist_type": "emotion"
+ "twist_type": "emotion",
+ "free": true
 }

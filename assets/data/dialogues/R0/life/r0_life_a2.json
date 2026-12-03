@@ -204,5 +204,6 @@
    ]
   }
  ],
- "twist_type": "slip"
+ "twist_type": "slip",
+ "free": true
 }
