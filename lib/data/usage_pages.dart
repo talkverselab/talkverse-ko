@@ -16,6 +16,7 @@ class UsagePages {
   static String sense(String lessonId) => 'sense/$lessonId'; // 언어감각 회차(freeSenseLevels 급까지 무료)
   static String scenario(String id) => 'scn/$id'; // 기본 회화 장면(무료)
   static String l0Day(int day) => 'l0/day$day'; // L0 자주 쓰는 문장 하루치(무료)
+  static String topik(String id) => 'topik/$id'; // TOPIK 말하기 실전연습 주제(첫 주제 무료, 그 밖 이용권)
   static const vocab = 'vocab', particles = 'particles', loanwords = 'loanwords', loanwordQuiz = 'loanwords/quiz', hanja = 'hanja', hangul = 'hangul';
 
   static void view(String page) {
