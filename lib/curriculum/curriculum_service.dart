@@ -8,6 +8,7 @@ import 'package:flutter/services.dart' show rootBundle;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../core/embed_env.dart';
+import '../data/entitlement.dart';
 import '../drama/drama_service.dart';
 
 /// 토크버스 커리큘럼 — 전 언어 공통 기준(`~/talkverse/CURRICULUM_SPEC.md`, 2026-11-22).
@@ -451,7 +452,7 @@ class CurriculumService {
   String stageTitle(String? key) => stage(key)?.title ?? (key ?? '');
 
   /// 오답 보기용 — 같은 회화 레벨 다른 편(§10).
-  List<DramaEpisode> poolFor(DramaEpisode d) => DramaService.instance.list(d.region);
+  List<DramaEpisode> poolFor(DramaEpisode d) => DramaService.instance.list(d.region).where(Entitlement.canOpenEpisode).toList();
 
   Future<void> save() async {
     _syncDaily();
@@ -459,8 +460,9 @@ class CurriculumService {
     changed.value++;
   }
 
-  /// 단계의 편(앱에 없는 id 는 건너뜀).
-  List<DramaEpisode> levelList([String? level]) => [for (final id in stage(level ?? state.level)?.ids ?? const <String>[]) ?DramaService.instance.byId(id)];
+  /// 단계의 편(앱에 없는 id·잠긴 편은 건너뜀) — 이용권이 없으면 열 수 있는 편만으로 코스를 고르고 단계를 마친다(vi cec7ff7·uk 73c5ddb2). 이용권을 사면 전편.
+  List<DramaEpisode> levelList([String? level]) =>
+      [for (final id in stage(level ?? state.level)?.ids ?? const <String>[]) ?DramaService.instance.byId(id)].where(Entitlement.canOpenEpisode).toList();
 
   /// 레벨의 편을 모두 통과했나.
   bool levelDone(String level) {

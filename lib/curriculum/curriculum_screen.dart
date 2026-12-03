@@ -289,7 +289,9 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       ];
     }
     if (_picking || c == null) return _picker();
-    final ds = [for (final id in c.dialogueIds) DramaService.instance.byId(id)].whereType<DramaEpisode>().toList();
+    final ds = [for (final id in c.dialogueIds) DramaService.instance.byId(id)].whereType<DramaEpisode>().where(Entitlement.canOpenEpisode).toList();
+    // 시험 열림 = 코스에 든 편 가운데 지금 열 수 있는 편을 모두 연습했을 때(잠긴 편이 섞인 옛 코스도 막히지 않게, vi _examReady)
+    final examReady = ds.isNotEmpty && ds.every((d) => c.practiced.contains(d.id));
     final lv = _st.level!;
     return [
       Row(children: [
@@ -320,9 +322,9 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
         width: double.infinity,
         child: FilledButton.icon(
           style: FilledButton.styleFrom(backgroundColor: DramaColors.ink, padding: const EdgeInsets.symmetric(vertical: 12)),
-          onPressed: c.allPracticed && ds.isNotEmpty ? _exam : null,
+          onPressed: examReady ? _exam : null,
           icon: const Icon(Icons.flag, size: 18),
-          label: Text(c.allPracticed ? trf('코스 시험 보기 ({0}% 이상 통과)', [_svc.passPct]) : tr('모든 편을 연습하면 시험이 열려요')),
+          label: Text(examReady ? trf('코스 시험 보기 ({0}% 이상 통과)', [_svc.passPct]) : tr('모든 편을 연습하면 시험이 열려요')),
         ),
       ),
       if (_svc.levelDone(lv) && _svc.nextLevel(lv) != null) ...[
