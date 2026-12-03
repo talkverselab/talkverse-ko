@@ -1,7 +1,6 @@
 {
  "ends": {
-  "L0A": 63,
-  "L0B": 84,
+  "L0": 84,
   "L1": 417,
   "L2": 1350,
   "L3": 1754,
@@ -26,19 +25,11 @@
   "dropped": 3.3,
   "rows": [
    {
-    "level": "L0A",
+    "level": "L0",
     "from": 1,
-    "to": 152,
-    "words": 152,
-    "share": 54.95,
-    "cum": 54.95
-   },
-   {
-    "level": "L0B",
-    "from": 153,
     "to": 216,
-    "words": 64,
-    "share": 5.05,
+    "words": 216,
+    "share": 59.99,
     "cum": 59.99
    },
    {
@@ -79,34 +70,19 @@
  "turns": 2286,
  "merged": [
   {
-   "level": "L0A",
+   "level": "L0",
    "from": 1,
-   "to": 63,
-   "words": 63,
-   "share": 53.03,
-   "cum": 53.03,
-   "tcum": 54.93,
-   "per100": 84.17,
-   "known": 49.8,
-   "lines": 1.2,
-   "c_first": 994158,
-   "c_last": 59686,
-   "in_conv": 100.0
-  },
-  {
-   "level": "L0B",
-   "from": 64,
    "to": 84,
-   "words": 21,
-   "share": 4.87,
+   "words": 84,
+   "share": 57.9,
    "cum": 57.9,
    "tcum": 59.98,
-   "per100": 23.21,
-   "known": 55.3,
+   "per100": 68.93,
+   "known": 55.4,
    "lines": 2.8,
-   "c_first": 59319,
+   "c_first": 994158,
    "c_last": 41748,
-   "in_conv": 90.5
+   "in_conv": 97.6
   },
   {
    "level": "L1",
@@ -117,7 +93,7 @@
    "cum": 79.16,
    "tcum": 81.99,
    "per100": 6.38,
-   "known": 78.5,
+   "known": 78.6,
    "lines": 20.4,
    "c_first": 41332,
    "c_last": 5643,
@@ -133,7 +109,7 @@
    "tcum": 92.79,
    "per100": 1.12,
    "known": 88.7,
-   "lines": 42.8,
+   "lines": 42.7,
    "c_first": 5634,
    "c_last": 1194,
    "in_conv": 49.7
@@ -148,7 +124,7 @@
    "tcum": 94.59,
    "per100": 0.43,
    "known": 90.3,
-   "lines": 48.6,
+   "lines": 48.5,
    "c_first": 1190,
    "c_last": 814,
    "in_conv": 25.0
@@ -163,10 +139,10 @@
    "tcum": 96.75,
    "per100": 0.28,
    "known": 93.1,
-   "lines": 60.5,
+   "lines": 60.3,
    "c_first": 813,
    "c_last": 503,
-   "in_conv": 18.2
+   "in_conv": 18.0
   },
   {
    "level": "학습범위 밖",
@@ -178,39 +154,25 @@
    "tcum": 100.0,
    "per100": 0.13,
    "known": 96.0,
-   "lines": 74.0,
+   "lines": 73.8,
    "c_first": 502,
    "c_last": 168,
-   "in_conv": 9.8
+   "in_conv": 9.7
   }
  ],
  "g1": [
   {
-   "level": "L0A",
+   "level": "L0",
    "from": 1,
-   "to": 63,
-   "words": 63,
-   "share": 53.03,
-   "cum": 53.03,
-   "tcum": 54.93,
-   "per100": 84.17,
-   "known": 49.8,
-   "lines": 1.2,
-   "c_first": 994158,
-   "c_last": 59686
-  },
-  {
-   "level": "L0B",
-   "from": 64,
    "to": 84,
-   "words": 21,
-   "share": 4.87,
+   "words": 84,
+   "share": 57.9,
    "cum": 57.9,
    "tcum": 59.98,
-   "per100": 23.21,
-   "known": 55.3,
+   "per100": 68.93,
+   "known": 55.4,
    "lines": 2.8,
-   "c_first": 59319,
+   "c_first": 994158,
    "c_last": 41748
   },
   {
@@ -251,7 +213,7 @@
    "tcum": 100.0,
    "per100": 0.42,
    "known": 96.0,
-   "lines": 74.0,
+   "lines": 73.8,
    "c_first": 7320,
    "c_last": 168
   }
@@ -266,7 +228,7 @@
    "cum": 79.16,
    "tcum": 81.99,
    "per100": 6.38,
-   "known": 78.5,
+   "known": 78.6,
    "lines": 20.4,
    "c_first": 41332,
    "c_last": 5643,
@@ -281,8 +243,8 @@
    "cum": 81.08,
    "tcum": 83.98,
    "per100": 2.21,
-   "known": 80.6,
-   "lines": 23.0,
+   "known": 80.7,
+   "lines": 23.1,
    "c_first": 5634,
    "c_last": 4513,
    "rest_cum": 60.0
@@ -297,7 +259,7 @@
    "tcum": 87.99,
    "per100": 1.52,
    "known": 84.2,
-   "lines": 29.5,
+   "lines": 29.6,
    "c_first": 4502,
    "c_last": 2655,
    "rest_cum": 70.0
@@ -312,7 +274,7 @@
    "tcum": 91.99,
    "per100": 0.85,
    "known": 88.1,
-   "lines": 40.6,
+   "lines": 40.5,
    "c_first": 2651,
    "c_last": 1387,
    "rest_cum": 80.0
@@ -327,7 +289,7 @@
    "tcum": 100.0,
    "per100": 0.2,
    "known": 96.0,
-   "lines": 74.0,
+   "lines": 73.8,
    "c_first": 1387,
    "c_last": 168,
    "rest_cum": 100.0
@@ -359,7 +321,7 @@
    "tcum": 92.79,
    "per100": 0.57,
    "known": 88.7,
-   "lines": 42.8,
+   "lines": 42.7,
    "c_first": 1416,
    "c_last": 1194,
    "rest_cum": 60.0
@@ -374,7 +336,7 @@
    "tcum": 94.59,
    "per100": 0.43,
    "known": 90.3,
-   "lines": 48.6,
+   "lines": 48.5,
    "c_first": 1190,
    "c_last": 814,
    "rest_cum": 70.0
@@ -389,7 +351,7 @@
    "tcum": 96.4,
    "per100": 0.29,
    "known": 92.8,
-   "lines": 59.4,
+   "lines": 59.2,
    "c_first": 813,
    "c_last": 544,
    "rest_cum": 80.0
@@ -404,7 +366,7 @@
    "tcum": 100.0,
    "per100": 0.13,
    "known": 96.0,
-   "lines": 74.0,
+   "lines": 73.8,
    "c_first": 544,
    "c_last": 168,
    "rest_cum": 100.0
@@ -421,7 +383,7 @@
    "tcum": 96.75,
    "per100": 0.33,
    "known": 93.1,
-   "lines": 60.5,
+   "lines": 60.3,
    "c_first": 1190,
    "c_last": 503,
    "rest_cum": 55.0
@@ -436,7 +398,7 @@
    "tcum": 97.12,
    "per100": 0.21,
    "known": 93.4,
-   "lines": 61.6,
+   "lines": 61.5,
    "c_first": 502,
    "c_last": 448,
    "rest_cum": 60.0
@@ -451,7 +413,7 @@
    "tcum": 97.84,
    "per100": 0.18,
    "known": 94.2,
-   "lines": 64.7,
+   "lines": 64.6,
    "c_first": 448,
    "c_last": 360,
    "rest_cum": 70.0
@@ -466,7 +428,7 @@
    "tcum": 98.56,
    "per100": 0.14,
    "known": 94.9,
-   "lines": 68.5,
+   "lines": 68.4,
    "c_first": 360,
    "c_last": 286,
    "rest_cum": 80.0
@@ -481,7 +443,7 @@
    "tcum": 100.0,
    "per100": 0.1,
    "known": 96.0,
-   "lines": 74.0,
+   "lines": 73.8,
    "c_first": 286,
    "c_last": 168,
    "rest_cum": 100.0
@@ -518,10 +480,6 @@
    "n": 82,
    "known": [
     [
-     49.6,
-     2.1
-    ],
-    [
      55.6,
      5.0
     ],
@@ -550,10 +508,6 @@
   "R1": {
    "n": 111,
    "known": [
-    [
-     49.4,
-     0.8
-    ],
     [
      55.3,
      1.9
@@ -584,32 +538,28 @@
    "n": 39,
    "known": [
     [
-     50.2,
-     0.6
-    ],
-    [
      55.0,
      1.7
     ],
     [
-     79.0,
+     79.1,
      15.8
     ],
     [
-     89.5,
-     37.5
+     89.6,
+     37.3
     ],
     [
      91.4,
-     44.3
+     43.9
     ],
     [
      93.5,
-     55.5
+     54.8
     ],
     [
-     96.3,
-     71.3
+     96.2,
+     70.9
     ]
    ]
   },
@@ -617,15 +567,11 @@
    "n": 18,
    "known": [
     [
-     50.7,
-     1.4
-    ],
-    [
      55.7,
      1.8
     ],
     [
-     78.9,
+     79.0,
      18.4
     ],
     [
@@ -633,16 +579,16 @@
      39.7
     ],
     [
-     90.8,
-     44.8
+     90.7,
+     44.4
     ],
     [
-     93.3,
-     54.9
+     93.2,
+     54.5
     ],
     [
      96.1,
-     69.0
+     68.6
     ]
    ]
   }
@@ -849,14 +795,15 @@
    512
   ]
  ],
- "_meta": "한국어 절벽구간 확정안(사용자 2026-12-01): 형태소 단위·이름과 5회차 미만 뺌·상위 5,000어를 100%로, 끝 63·84·417·1,350·1,754·2,503(L4 끝까지 학습 범위), 그 뒤는 학습범위 밖. 분석만 — 앱 구간은 그대로.",
+ "_meta": "한국어 절벽구간 확정안(사용자 2026-12-01, 12-03 L0A·L0B 를 L0 하나로): 형태소 단위·이름과 5회차 미만 뺌·상위 5,000어를 100%로, 끝 84·417·1,350·1,754·2,503(L4 끝까지 학습 범위), 그 뒤는 학습범위 밖. 분석만 — 앱 구간 끝값은 그대로.",
  "place": [
   {
    "id": "r0_culture_a1",
    "region": "R0",
+   "island": "culture",
+   "title": "최애가 누구야?",
    "level": "L4",
    "pc": [
-    44.0,
     54.0,
     74.0,
     86.0,
@@ -868,9 +815,10 @@
   {
    "id": "r0_culture_a2",
    "region": "R0",
+   "island": "culture",
+   "title": "손하트",
    "level": "학습범위 밖",
    "pc": [
-    40.4,
     51.1,
     76.6,
     78.7,
@@ -882,9 +830,10 @@
   {
    "id": "r0_culture_a3",
    "region": "R0",
+   "island": "culture",
+   "title": "진짜 매워",
    "level": "L4",
    "pc": [
-    41.9,
     48.8,
     74.4,
     81.4,
@@ -896,9 +845,10 @@
   {
    "id": "r0_culture_a4",
    "region": "R0",
+   "island": "culture",
+   "title": "한복 사진",
    "level": "L3",
    "pc": [
-    44.4,
     47.6,
     76.2,
     88.9,
@@ -910,9 +860,10 @@
   {
    "id": "r0_culture_a5",
    "region": "R0",
+   "island": "culture",
+   "title": "떡 선물",
    "level": "L1",
    "pc": [
-    56.1,
     61.4,
     91.2,
     96.5,
@@ -924,9 +875,10 @@
   {
    "id": "r0_culture_a6",
    "region": "R0",
+   "island": "culture",
+   "title": "노래방 탬버린",
    "level": "L4",
    "pc": [
-    47.2,
     58.3,
     77.8,
     83.3,
@@ -938,9 +890,10 @@
   {
    "id": "r0_culture_a7",
    "region": "R0",
+   "island": "culture",
+   "title": "한강 치맥",
    "level": "학습범위 밖",
    "pc": [
-    27.8,
     38.9,
     66.7,
     72.2,
@@ -952,9 +905,10 @@
   {
    "id": "r0_friends_a1",
    "region": "R0",
+   "island": "friends",
+   "title": "밥 먹었어?",
    "level": "L2",
    "pc": [
-    35.7,
     47.6,
     85.7,
     97.6,
@@ -966,9 +920,10 @@
   {
    "id": "r0_friends_a2",
    "region": "R0",
+   "island": "friends",
+   "title": "브이",
    "level": "학습범위 밖",
    "pc": [
-    60.3,
     65.1,
     84.1,
     87.3,
@@ -980,9 +935,10 @@
   {
    "id": "r0_friends_a3",
    "region": "R0",
+   "island": "friends",
+   "title": "마지막 한 조각",
    "level": "L4",
    "pc": [
-    50.0,
     54.2,
     75.0,
     83.3,
@@ -994,9 +950,10 @@
   {
    "id": "r0_friends_a4",
    "region": "R0",
+   "island": "friends",
+   "title": "생일 케이크",
    "level": "L3",
    "pc": [
-    52.9,
     56.9,
     70.6,
     86.3,
@@ -1008,9 +965,10 @@
   {
    "id": "r0_friends_a5",
    "region": "R0",
+   "island": "friends",
+   "title": "노래방 점수",
    "level": "학습범위 밖",
    "pc": [
-    38.5,
     46.2,
     56.4,
     74.4,
@@ -1022,9 +980,10 @@
   {
    "id": "r0_friends_a6",
    "region": "R0",
+   "island": "friends",
+   "title": "PC방",
    "level": "학습범위 밖",
    "pc": [
-    25.0,
     36.1,
     66.7,
     77.8,
@@ -1036,9 +995,10 @@
   {
    "id": "r0_friends_a7",
    "region": "R0",
+   "island": "friends",
+   "title": "MBTI 뭐야",
    "level": "L2",
    "pc": [
-    53.5,
     60.5,
     88.4,
     97.7,
@@ -1050,9 +1010,10 @@
   {
    "id": "r0_friends_c1",
    "region": "R0",
+   "island": "friends",
+   "title": "생일 축하해",
    "level": "L4",
    "pc": [
-    55.9,
     61.8,
     70.6,
     85.3,
@@ -1064,9 +1025,10 @@
   {
    "id": "r0_life_a1",
    "region": "R0",
+   "island": "life",
+   "title": "분리수거",
    "level": "L3",
    "pc": [
-    50.0,
     55.4,
     71.4,
     89.3,
@@ -1078,9 +1040,10 @@
   {
    "id": "r0_life_a10",
    "region": "R0",
+   "island": "life",
+   "title": "반찬 나눠 먹기",
    "level": "학습범위 밖",
    "pc": [
-    52.2,
     54.3,
     69.6,
     80.4,
@@ -1092,9 +1055,10 @@
   {
    "id": "r0_life_a2",
    "region": "R0",
+   "island": "life",
+   "title": "문 앞에 놔 주세요",
    "level": "L2",
    "pc": [
-    42.5,
     47.5,
     82.5,
     90.0,
@@ -1106,9 +1070,10 @@
   {
    "id": "r0_life_a3",
    "region": "R0",
+   "island": "life",
+   "title": "엘리베이터",
    "level": "L4 밖",
    "pc": [
-    42.9,
     42.9,
     52.4,
     83.3,
@@ -1120,9 +1085,10 @@
   {
    "id": "r0_life_a4",
    "region": "R0",
+   "island": "life",
+   "title": "우산 빌려줄게요",
    "level": "L2",
    "pc": [
-    48.9,
     53.2,
     85.1,
     95.7,
@@ -1134,9 +1100,10 @@
   {
    "id": "r0_life_a5",
    "region": "R0",
+   "island": "life",
+   "title": "층간 택배",
    "level": "L2",
    "pc": [
-    57.9,
     63.2,
     82.5,
     93.0,
@@ -1148,9 +1115,10 @@
   {
    "id": "r0_life_a6",
    "region": "R0",
+   "island": "life",
+   "title": "라면 반 개",
    "level": "L4",
    "pc": [
-    50.9,
     56.6,
     69.8,
     83.0,
@@ -1162,9 +1130,10 @@
   {
    "id": "r0_life_a7",
    "region": "R0",
+   "island": "life",
+   "title": "쓰레기 요일",
    "level": "L2",
    "pc": [
-    52.5,
     55.9,
     84.7,
     91.5,
@@ -1176,9 +1145,10 @@
   {
    "id": "r0_life_a8",
    "region": "R0",
+   "island": "life",
+   "title": "벌레!",
    "level": "학습범위 밖",
    "pc": [
-    40.6,
     43.8,
     65.6,
     71.9,
@@ -1190,9 +1160,10 @@
   {
    "id": "r0_life_a9",
    "region": "R0",
+   "island": "life",
+   "title": "택배 왔어요",
    "level": "L4",
    "pc": [
-    50.0,
     53.4,
     79.3,
     89.7,
@@ -1204,9 +1175,10 @@
   {
    "id": "r0_love_a1",
    "region": "R0",
+   "island": "love",
+   "title": "우산, 하나",
    "level": "L4",
    "pc": [
-    47.9,
     50.0,
     77.1,
     87.5,
@@ -1218,9 +1190,10 @@
   {
    "id": "r0_love_a10",
    "region": "R0",
+   "island": "love",
+   "title": "모자 쓴 사람",
    "level": "L4",
    "pc": [
-    41.2,
     50.0,
     70.6,
     82.4,
@@ -1232,9 +1205,10 @@
   {
    "id": "r0_love_a11",
    "region": "R0",
+   "island": "love",
+   "title": "머리에 뭐 묻었어",
    "level": "L2",
    "pc": [
-    60.5,
     65.1,
     83.7,
     95.3,
@@ -1246,9 +1220,10 @@
   {
    "id": "r0_love_a12",
    "region": "R0",
+   "island": "love",
+   "title": "같은 책",
    "level": "L2",
    "pc": [
-    45.2,
     53.2,
     79.0,
     95.2,
@@ -1260,9 +1235,10 @@
   {
    "id": "r0_love_a13",
    "region": "R0",
+   "island": "love",
+   "title": "같이 갈래요?",
    "level": "L2",
    "pc": [
-    51.1,
     57.4,
     89.4,
     95.7,
@@ -1274,9 +1250,10 @@
   {
    "id": "r0_love_a14",
    "region": "R0",
+   "island": "love",
+   "title": "네 거 맛있어?",
    "level": "L2",
    "pc": [
-    57.1,
     65.7,
     85.7,
     91.4,
@@ -1288,9 +1265,10 @@
   {
    "id": "r0_love_a15",
    "region": "R0",
+   "island": "love",
+   "title": "엘리베이터 고장",
    "level": "L3",
    "pc": [
-    50.0,
     53.7,
     77.8,
     88.9,
@@ -1302,9 +1280,10 @@
   {
    "id": "r0_love_a16",
    "region": "R0",
+   "island": "love",
+   "title": "대신 들어 줄게",
    "level": "L2",
    "pc": [
-    58.1,
     61.3,
     83.9,
     96.8,
@@ -1316,9 +1295,10 @@
   {
    "id": "r0_love_a17",
    "region": "R0",
+   "island": "love",
+   "title": "어깨 기대도 돼?",
    "level": "L2",
    "pc": [
-    44.7,
     46.8,
     80.9,
     91.5,
@@ -1330,9 +1310,10 @@
   {
    "id": "r0_love_a18",
    "region": "R0",
+   "island": "love",
+   "title": "우산 빼앗기",
    "level": "L4",
    "pc": [
-    46.2,
     56.4,
     79.5,
     89.7,
@@ -1344,9 +1325,10 @@
   {
    "id": "r0_love_a19",
    "region": "R0",
+   "island": "love",
+   "title": "다이어트",
    "level": "L2",
    "pc": [
-    46.0,
     58.0,
     84.0,
     90.0,
@@ -1358,9 +1340,10 @@
   {
    "id": "r0_love_a2",
    "region": "R0",
+   "island": "love",
+   "title": "번호 줄래요?",
    "level": "L2",
    "pc": [
-    48.6,
     51.4,
     78.4,
     94.6,
@@ -1372,9 +1355,10 @@
   {
    "id": "r0_love_a20",
    "region": "R0",
+   "island": "love",
+   "title": "같이 사진",
    "level": "학습범위 밖",
    "pc": [
-    40.9,
     45.5,
     75.0,
     77.3,
@@ -1386,9 +1370,10 @@
   {
    "id": "r0_love_a21",
    "region": "R0",
+   "island": "love",
+   "title": "첫 데이트 옷",
    "level": "L4",
    "pc": [
-    53.8,
     55.8,
     75.0,
     88.5,
@@ -1400,9 +1385,10 @@
   {
    "id": "r0_love_a22",
    "region": "R0",
+   "island": "love",
+   "title": "번호 바꿨어요",
    "level": "L2",
    "pc": [
-    72.2,
     75.9,
     88.9,
     94.4,
@@ -1414,9 +1400,10 @@
   {
    "id": "r0_love_a3",
    "region": "R0",
+   "island": "love",
+   "title": "자리 있어요?",
    "level": "L1",
    "pc": [
-    51.1,
     53.3,
     91.1,
     97.8,
@@ -1428,9 +1415,10 @@
   {
    "id": "r0_love_a4",
    "region": "R0",
+   "island": "love",
+   "title": "펜 빌려줘요",
    "level": "L2",
    "pc": [
-    49.0,
     52.9,
     80.4,
     92.2,
@@ -1442,9 +1430,10 @@
   {
    "id": "r0_love_a5",
    "region": "R0",
+   "island": "love",
+   "title": "사인해 주세요",
    "level": "L2",
    "pc": [
-    48.3,
     58.3,
     80.0,
     90.0,
@@ -1456,9 +1445,10 @@
   {
    "id": "r0_love_a6",
    "region": "R0",
+   "island": "love",
+   "title": "귀여워요",
    "level": "L2",
    "pc": [
-    45.9,
     54.1,
     81.1,
     91.9,
@@ -1470,9 +1460,10 @@
   {
    "id": "r0_love_a7",
    "region": "R0",
+   "island": "love",
+   "title": "손 차가워",
    "level": "L2",
    "pc": [
-    42.9,
     51.4,
     85.7,
     91.4,
@@ -1484,9 +1475,10 @@
   {
    "id": "r0_love_a8",
    "region": "R0",
+   "island": "love",
+   "title": "커피 쾅",
    "level": "L2",
    "pc": [
-    48.8,
     53.7,
     78.0,
     90.2,
@@ -1498,9 +1490,10 @@
   {
    "id": "r0_love_a9",
    "region": "R0",
+   "island": "love",
+   "title": "번호 저장",
    "level": "L3",
    "pc": [
-    57.5,
     62.5,
     80.0,
     87.5,
@@ -1512,9 +1505,10 @@
   {
    "id": "r0_love_c1",
    "region": "R0",
+   "island": "love",
+   "title": "자?",
    "level": "L2",
    "pc": [
-    61.8,
     73.5,
     88.2,
     94.1,
@@ -1526,9 +1520,10 @@
   {
    "id": "r0_love_c2",
    "region": "R0",
+   "island": "love",
+   "title": "사진 보내 줘",
    "level": "L2",
    "pc": [
-    64.5,
     67.7,
     83.9,
     96.8,
@@ -1540,9 +1535,10 @@
   {
    "id": "r0_love_c3",
    "region": "R0",
+   "island": "love",
+   "title": "보고 싶어",
    "level": "L1",
    "pc": [
-    66.7,
     71.4,
     95.2,
     100.0,
@@ -1554,9 +1550,10 @@
   {
    "id": "r0_love_c4",
    "region": "R0",
+   "island": "love",
+   "title": "이모티콘 폭탄",
    "level": "L3",
    "pc": [
-    46.7,
     50.0,
     76.7,
     86.7,
@@ -1568,9 +1565,10 @@
   {
    "id": "r0_love_c5",
    "region": "R0",
+   "island": "love",
+   "title": "지금 나와",
    "level": "L1",
    "pc": [
-    53.3,
     63.3,
     90.0,
     96.7,
@@ -1582,9 +1580,10 @@
   {
    "id": "r0_love_c6",
    "region": "R0",
+   "island": "love",
+   "title": "도착했어?",
    "level": "L1",
    "pc": [
-    55.8,
     60.5,
     90.7,
     95.3,
@@ -1596,9 +1595,10 @@
   {
    "id": "r0_love_c7",
    "region": "R0",
+   "island": "love",
+   "title": "오늘 예뻤어",
    "level": "L2",
    "pc": [
-    40.0,
     48.6,
     80.0,
     97.1,
@@ -1610,9 +1610,10 @@
   {
    "id": "r0_love_c8",
    "region": "R0",
+   "island": "love",
+   "title": "잘못 보낸 하트",
    "level": "L2",
    "pc": [
-    62.5,
     71.9,
     81.2,
     93.8,
@@ -1624,9 +1625,10 @@
   {
    "id": "r0_love_c9",
    "region": "R0",
+   "island": "love",
+   "title": "배고파",
    "level": "L3",
    "pc": [
-    50.0,
     56.8,
     81.8,
     88.6,
@@ -1638,9 +1640,10 @@
   {
    "id": "r0_study_a1",
    "region": "R0",
+   "island": "study",
+   "title": "출석",
    "level": "학습범위 밖",
    "pc": [
-    50.0,
     60.0,
     80.0,
     80.0,
@@ -1652,9 +1655,10 @@
   {
    "id": "r0_study_a2",
    "region": "R0",
+   "island": "study",
+   "title": "온라인 발표",
    "level": "L4",
    "pc": [
-    56.1,
     61.0,
     68.3,
     80.5,
@@ -1666,9 +1670,10 @@
   {
    "id": "r0_study_a3",
    "region": "R0",
+   "island": "study",
+   "title": "숙제 했어요?",
    "level": "L3",
    "pc": [
-    58.8,
     62.7,
     86.3,
     88.2,
@@ -1680,9 +1685,10 @@
   {
    "id": "r0_study_a4",
    "region": "R0",
+   "island": "study",
+   "title": "받아쓰기",
    "level": "L2",
    "pc": [
-    52.9,
     58.8,
     78.4,
     92.2,
@@ -1694,9 +1700,10 @@
   {
    "id": "r0_study_a5",
    "region": "R0",
+   "island": "study",
+   "title": "지각",
    "level": "L2",
    "pc": [
-    58.7,
     61.9,
     84.1,
     92.1,
@@ -1708,9 +1715,10 @@
   {
    "id": "r0_study_a6",
    "region": "R0",
+   "island": "study",
+   "title": "칠판",
    "level": "L1",
    "pc": [
-    54.9,
     60.8,
     92.2,
     98.0,
@@ -1722,9 +1730,10 @@
   {
    "id": "r0_survival_s1",
    "region": "R0",
+   "island": "survival",
+   "title": "물은 셀프",
    "level": "L4",
    "pc": [
-    60.0,
     62.5,
     82.5,
     87.5,
@@ -1736,9 +1745,10 @@
   {
    "id": "r0_survival_s2",
    "region": "R0",
+   "island": "survival",
+   "title": "키오스크",
    "level": "학습범위 밖",
    "pc": [
-    45.5,
     48.5,
     75.8,
     78.8,
@@ -1750,9 +1760,10 @@
   {
    "id": "r0_survival_s3",
    "region": "R0",
+   "island": "survival",
+   "title": "화장실 어디예요?",
    "level": "L4",
    "pc": [
-    40.4,
     44.7,
     68.1,
     89.4,
@@ -1764,9 +1775,10 @@
   {
    "id": "r0_survival_s4",
    "region": "R0",
+   "island": "survival",
+   "title": "교통카드",
    "level": "L2",
    "pc": [
-    55.8,
     60.5,
     83.7,
     93.0,
@@ -1778,9 +1790,10 @@
   {
    "id": "r0_survival_s5",
    "region": "R0",
+   "island": "survival",
+   "title": "포장이요",
    "level": "학습범위 밖",
    "pc": [
-    40.5,
     50.0,
     64.3,
     81.0,
@@ -1792,9 +1805,10 @@
   {
    "id": "r0_survival_s6",
    "region": "R0",
+   "island": "survival",
+   "title": "얼마예요?",
    "level": "학습범위 밖",
    "pc": [
-    40.4,
     48.1,
     73.1,
     82.7,
@@ -1806,9 +1820,10 @@
   {
    "id": "r0_travel_a1",
    "region": "R0",
+   "island": "travel",
+   "title": "택시",
    "level": "L2",
    "pc": [
-    48.8,
     53.5,
     81.4,
     90.7,
@@ -1820,9 +1835,10 @@
   {
    "id": "r0_travel_a2",
    "region": "R0",
+   "island": "travel",
+   "title": "깎아 주세요",
    "level": "L4 밖",
    "pc": [
-    34.7,
     44.9,
     71.4,
     85.7,
@@ -1834,9 +1850,10 @@
   {
    "id": "r0_travel_a3",
    "region": "R0",
+   "island": "travel",
+   "title": "내려요!",
    "level": "L2",
    "pc": [
-    47.6,
     52.4,
     78.6,
     97.6,
@@ -1848,9 +1865,10 @@
   {
    "id": "r0_travel_a4",
    "region": "R0",
+   "island": "travel",
+   "title": "사진 찍어 주세요",
    "level": "L2",
    "pc": [
-    42.1,
     54.4,
     80.7,
     94.7,
@@ -1862,9 +1880,10 @@
   {
    "id": "r0_travel_a5",
    "region": "R0",
+   "island": "travel",
+   "title": "제주 귤",
    "level": "L4",
    "pc": [
-    41.3,
     50.0,
     80.4,
     89.1,
@@ -1876,9 +1895,10 @@
   {
    "id": "r0_travel_a6",
    "region": "R0",
+   "island": "travel",
+   "title": "길 잃었어요",
    "level": "L4 밖",
    "pc": [
-    38.2,
     50.0,
     64.7,
     79.4,
@@ -1890,9 +1910,10 @@
   {
    "id": "r0_travel_a7",
    "region": "R0",
+   "island": "travel",
+   "title": "버스 반대",
    "level": "L4",
    "pc": [
-    55.6,
     63.0,
     81.5,
     88.9,
@@ -1904,9 +1925,10 @@
   {
    "id": "r0_travel_a8",
    "region": "R0",
+   "island": "travel",
+   "title": "찜질방 계란",
    "level": "L4",
    "pc": [
-    46.9,
     57.1,
     79.6,
     85.7,
@@ -1918,9 +1940,10 @@
   {
    "id": "r0_work_a1",
    "region": "R0",
+   "island": "work",
+   "title": "첫 출근",
    "level": "L1",
    "pc": [
-    55.3,
     61.7,
     91.5,
     97.9,
@@ -1932,9 +1955,10 @@
   {
    "id": "r0_work_a2",
    "region": "R0",
+   "island": "work",
+   "title": "커피 두 잔",
    "level": "L1",
    "pc": [
-    53.7,
     61.0,
     90.2,
     97.6,
@@ -1946,9 +1970,10 @@
   {
    "id": "r0_work_a3",
    "region": "R0",
+   "island": "work",
+   "title": "점심 메뉴",
    "level": "L2",
    "pc": [
-    46.5,
     53.5,
     79.1,
     95.3,
@@ -1960,9 +1985,10 @@
   {
    "id": "r0_work_a4",
    "region": "R0",
+   "island": "work",
+   "title": "이름표",
    "level": "L4",
    "pc": [
-    58.1,
     58.1,
     81.4,
     88.4,
@@ -1974,9 +2000,10 @@
   {
    "id": "r0_work_a5",
    "region": "R0",
+   "island": "work",
+   "title": "회의실 예약",
    "level": "L2",
    "pc": [
-    52.3,
     54.5,
     86.4,
     95.5,
@@ -1988,9 +2015,10 @@
   {
    "id": "r0_work_a6",
    "region": "R0",
+   "island": "work",
+   "title": "첫 월급",
    "level": "L2",
    "pc": [
-    51.2,
     55.8,
     81.4,
     93.0,
@@ -2002,9 +2030,10 @@
   {
    "id": "r1_culture_a1",
    "region": "R1",
+   "island": "culture",
+   "title": "티켓팅",
    "level": "L3",
    "pc": [
-    50.7,
     57.5,
     78.1,
     84.9,
@@ -2016,9 +2045,10 @@
   {
    "id": "r1_culture_a2",
    "region": "R1",
+   "island": "culture",
+   "title": "응원봉",
    "level": "L4",
    "pc": [
-    50.0,
     53.1,
     78.1,
     84.4,
@@ -2030,9 +2060,10 @@
   {
    "id": "r1_culture_a3",
    "region": "R1",
+   "island": "culture",
+   "title": "직캠에 나왔어",
    "level": "L4",
    "pc": [
-    56.6,
     58.5,
     75.5,
     84.9,
@@ -2044,9 +2075,10 @@
   {
    "id": "r1_culture_a4",
    "region": "R1",
+   "island": "culture",
+   "title": "팬미팅 줄",
    "level": "L4",
    "pc": [
-    47.2,
     50.0,
     73.6,
     87.5,
@@ -2058,9 +2090,10 @@
   {
    "id": "r1_culture_a5",
    "region": "R1",
+   "island": "culture",
+   "title": "막걸리 비 오는 날",
    "level": "학습범위 밖",
    "pc": [
-    50.0,
     55.7,
     72.9,
     85.7,
@@ -2072,9 +2105,10 @@
   {
    "id": "r1_culture_a6",
    "region": "R1",
+   "island": "culture",
+   "title": "추석 송편",
    "level": "학습범위 밖",
    "pc": [
-    43.0,
     49.5,
     74.2,
     83.9,
@@ -2086,9 +2120,10 @@
   {
    "id": "r1_culture_a7",
    "region": "R1",
+   "island": "culture",
+   "title": "응원법",
    "level": "학습범위 밖",
    "pc": [
-    38.8,
     43.5,
     74.1,
     81.2,
@@ -2100,9 +2135,10 @@
   {
    "id": "r1_culture_a8",
    "region": "R1",
+   "island": "culture",
+   "title": "김장",
    "level": "학습범위 밖",
    "pc": [
-    45.1,
     51.6,
     67.0,
     80.2,
@@ -2114,9 +2150,10 @@
   {
    "id": "r1_culture_c1",
    "region": "R1",
+   "island": "culture",
+   "title": "컴백 D-day",
    "level": "L2",
    "pc": [
-    56.4,
     60.0,
     80.0,
     92.7,
@@ -2128,9 +2165,10 @@
   {
    "id": "r1_culture_c2",
    "region": "R1",
+   "island": "culture",
+   "title": "데뷔 날",
    "level": "L3",
    "pc": [
-    43.2,
     47.7,
     77.3,
     84.1,
@@ -2142,9 +2180,10 @@
   {
    "id": "r1_culture_c3",
    "region": "R1",
+   "island": "culture",
+   "title": "드라마 스포",
    "level": "L4",
    "pc": [
-    46.6,
     52.3,
     75.0,
     89.8,
@@ -2156,9 +2195,10 @@
   {
    "id": "r1_friends_a1",
    "region": "R1",
+   "island": "friends",
+   "title": "나이가 어떻게 돼?",
    "level": "L2",
    "pc": [
-    38.6,
     47.4,
     78.9,
     94.7,
@@ -2170,9 +2210,10 @@
   {
    "id": "r1_friends_a10",
    "region": "R1",
+   "island": "friends",
+   "title": "다 같이 다이어트",
    "level": "L4",
    "pc": [
-    45.0,
     50.0,
     70.0,
     83.3,
@@ -2184,9 +2225,10 @@
   {
    "id": "r1_friends_a11",
    "region": "R1",
+   "island": "friends",
+   "title": "눈싸움",
    "level": "학습범위 밖",
    "pc": [
-    52.6,
     57.9,
     78.9,
     86.8,
@@ -2198,9 +2240,10 @@
   {
    "id": "r1_friends_a2",
    "region": "R1",
+   "island": "friends",
+   "title": "노래방 마지막 곡",
    "level": "L2",
    "pc": [
-    60.0,
     63.3,
     85.0,
     96.7,
@@ -2212,9 +2255,10 @@
   {
    "id": "r1_friends_a3",
    "region": "R1",
+   "island": "friends",
+   "title": "셀카 한 장",
    "level": "L4",
    "pc": [
-    44.2,
     46.2,
     73.1,
     82.7,
@@ -2226,9 +2270,10 @@
   {
    "id": "r1_friends_a4",
    "region": "R1",
+   "island": "friends",
+   "title": "택시 전쟁",
    "level": "L2",
    "pc": [
-    56.7,
     58.3,
     85.0,
     93.3,
@@ -2240,9 +2285,10 @@
   {
    "id": "r1_friends_a5",
    "region": "R1",
+   "island": "friends",
+   "title": "연습실 간식",
    "level": "L3",
    "pc": [
-    41.0,
     42.6,
     70.5,
     86.9,
@@ -2254,9 +2300,10 @@
   {
    "id": "r1_friends_a6",
    "region": "R1",
+   "island": "friends",
+   "title": "방탈출",
    "level": "L2",
    "pc": [
-    51.6,
     54.7,
     78.1,
     95.3,
@@ -2268,9 +2315,10 @@
   {
    "id": "r1_friends_a7",
    "region": "R1",
+   "island": "friends",
+   "title": "롤링페이퍼",
    "level": "L2",
    "pc": [
-    58.3,
     68.3,
     83.3,
     93.3,
@@ -2282,9 +2330,10 @@
   {
    "id": "r1_friends_a8",
    "region": "R1",
+   "island": "friends",
+   "title": "군대 휴가",
    "level": "L3",
    "pc": [
-    46.3,
     47.6,
     72.0,
     86.6,
@@ -2296,9 +2345,10 @@
   {
    "id": "r1_friends_a9",
    "region": "R1",
+   "island": "friends",
+   "title": "계모임",
    "level": "L4",
    "pc": [
-    45.8,
     48.6,
     75.0,
     84.7,
@@ -2310,9 +2360,10 @@
   {
    "id": "r1_friends_c1",
    "region": "R1",
+   "island": "friends",
+   "title": "ㅇㅇ",
    "level": "L4",
    "pc": [
-    57.1,
     57.1,
     82.9,
     88.6,
@@ -2324,9 +2375,10 @@
   {
    "id": "r1_friends_c2",
    "region": "R1",
+   "island": "friends",
+   "title": "단톡방 생일",
    "level": "L4",
    "pc": [
-    52.3,
     56.9,
     67.7,
     87.7,
@@ -2338,9 +2390,10 @@
   {
    "id": "r1_friends_c3",
    "region": "R1",
+   "island": "friends",
+   "title": "단톡 투표",
    "level": "L4",
    "pc": [
-    28.6,
     28.6,
     57.1,
     82.9,
@@ -2352,9 +2405,10 @@
   {
    "id": "r1_friends_c4",
    "region": "R1",
+   "island": "friends",
+   "title": "짤 보내기",
    "level": "L4",
    "pc": [
-    44.1,
     54.4,
     75.0,
     89.7,
@@ -2366,9 +2420,10 @@
   {
    "id": "r1_life_a1",
    "region": "R1",
+   "island": "life",
+   "title": "배달 시킬까?",
    "level": "L2",
    "pc": [
-    51.7,
     56.7,
     76.7,
     90.0,
@@ -2380,9 +2435,10 @@
   {
    "id": "r1_life_a2",
    "region": "R1",
+   "island": "life",
+   "title": "원 플러스 원",
    "level": "L4 밖",
    "pc": [
-    35.9,
     42.2,
     70.3,
     78.1,
@@ -2394,9 +2450,10 @@
   {
    "id": "r1_life_a3",
    "region": "R1",
+   "island": "life",
+   "title": "거품",
    "level": "L4 밖",
    "pc": [
-    35.7,
     40.5,
     69.0,
     73.8,
@@ -2408,9 +2465,10 @@
   {
    "id": "r1_life_a4",
    "region": "R1",
+   "island": "life",
+   "title": "에어컨 리모컨",
    "level": "학습범위 밖",
    "pc": [
-    53.0,
     57.6,
     74.2,
     80.3,
@@ -2422,9 +2480,10 @@
   {
    "id": "r1_life_a5",
    "region": "R1",
+   "island": "life",
+   "title": "관리비",
    "level": "L4",
    "pc": [
-    45.6,
     49.1,
     71.9,
     86.0,
@@ -2436,9 +2495,10 @@
   {
    "id": "r1_life_a6",
    "region": "R1",
+   "island": "life",
+   "title": "집들이",
    "level": "L4 밖",
    "pc": [
-    50.5,
     55.4,
     72.3,
     81.2,
@@ -2450,9 +2510,10 @@
   {
    "id": "r1_life_a7",
    "region": "R1",
+   "island": "life",
+   "title": "관리실 방송",
    "level": "L2",
    "pc": [
-    53.9,
     55.9,
     84.3,
     97.1,
@@ -2464,9 +2525,10 @@
   {
    "id": "r1_life_a8",
    "region": "R1",
+   "island": "life",
+   "title": "이웃 와이파이",
    "level": "L2",
    "pc": [
-    51.4,
     55.7,
     80.0,
     91.4,
@@ -2478,9 +2540,10 @@
   {
    "id": "r1_life_a9",
    "region": "R1",
+   "island": "life",
+   "title": "반상회",
    "level": "L4",
    "pc": [
-    52.1,
     61.7,
     78.7,
     89.4,
@@ -2492,9 +2555,10 @@
   {
    "id": "r1_life_c1",
    "region": "R1",
+   "island": "life",
+   "title": "보일러",
    "level": "학습범위 밖",
    "pc": [
-    46.8,
     48.4,
     62.9,
     71.0,
@@ -2506,9 +2570,10 @@
   {
    "id": "r1_life_c2",
    "region": "R1",
+   "island": "life",
+   "title": "집주인 문자",
    "level": "L3",
    "pc": [
-    46.8,
     50.0,
     77.4,
     88.7,
@@ -2520,9 +2585,10 @@
   {
    "id": "r1_life_c3",
    "region": "R1",
+   "island": "life",
+   "title": "택배 대참사",
    "level": "L4",
    "pc": [
-    41.3,
     46.0,
     73.0,
     87.3,
@@ -2534,9 +2600,10 @@
   {
    "id": "r1_life_c4",
    "region": "R1",
+   "island": "life",
+   "title": "택배 도둑?",
    "level": "L4",
    "pc": [
-    54.7,
     58.1,
     74.4,
     84.9,
@@ -2548,9 +2615,10 @@
   {
    "id": "r1_love_a1",
    "region": "R1",
+   "island": "love",
+   "title": "군대 왔어요?",
    "level": "L2",
    "pc": [
-    52.2,
     59.4,
     79.7,
     94.2,
@@ -2562,9 +2630,10 @@
   {
    "id": "r1_love_a10",
    "region": "R1",
+   "island": "love",
+   "title": "이어폰 한쪽",
    "level": "L2",
    "pc": [
-    52.9,
     62.7,
     86.3,
     94.1,
@@ -2576,9 +2645,10 @@
   {
    "id": "r1_love_a11",
    "region": "R1",
+   "island": "love",
+   "title": "비밀번호",
    "level": "L2",
    "pc": [
-    59.6,
     63.5,
     82.7,
     94.2,
@@ -2590,9 +2660,10 @@
   {
    "id": "r1_love_a12",
    "region": "R1",
+   "island": "love",
+   "title": "소나기",
    "level": "L3",
    "pc": [
-    50.9,
     58.5,
     84.9,
     86.8,
@@ -2604,9 +2675,10 @@
   {
    "id": "r1_love_a13",
    "region": "R1",
+   "island": "love",
+   "title": "택시 같이 타요",
    "level": "L4",
    "pc": [
-    51.0,
     55.1,
     81.6,
     89.8,
@@ -2618,9 +2690,10 @@
   {
    "id": "r1_love_a14",
    "region": "R1",
+   "island": "love",
+   "title": "연습 상대",
    "level": "L4",
    "pc": [
-    49.2,
     54.2,
     79.7,
     86.4,
@@ -2632,9 +2705,10 @@
   {
    "id": "r1_love_a15",
    "region": "R1",
+   "island": "love",
+   "title": "편의점 고백",
    "level": "L4",
    "pc": [
-    45.7,
     54.3,
     80.4,
     87.0,
@@ -2646,9 +2720,10 @@
   {
    "id": "r1_love_a16",
    "region": "R1",
+   "island": "love",
+   "title": "편의점 알바",
    "level": "학습범위 밖",
    "pc": [
-    54.8,
     60.3,
     78.1,
     80.8,
@@ -2660,9 +2735,10 @@
   {
    "id": "r1_love_a17",
    "region": "R1",
+   "island": "love",
+   "title": "실수로 고백",
    "level": "L3",
    "pc": [
-    54.2,
     56.9,
     76.4,
     83.3,
@@ -2674,9 +2750,10 @@
   {
    "id": "r1_love_a18",
    "region": "R1",
+   "island": "love",
+   "title": "지하철 졸음",
    "level": "L4",
    "pc": [
-    60.0,
     62.7,
     78.7,
     86.7,
@@ -2688,9 +2765,10 @@
   {
    "id": "r1_love_a19",
    "region": "R1",
+   "island": "love",
+   "title": "동생이 끼었다",
    "level": "L1",
    "pc": [
-    52.9,
     58.8,
     95.6,
     98.5,
@@ -2702,9 +2780,10 @@
   {
    "id": "r1_love_a2",
    "region": "R1",
+   "island": "love",
+   "title": "팝콘",
    "level": "L4",
    "pc": [
-    44.2,
     55.8,
     81.4,
     83.7,
@@ -2716,9 +2795,10 @@
   {
    "id": "r1_love_a20",
    "region": "R1",
+   "island": "love",
+   "title": "과외 선생님",
    "level": "L2",
    "pc": [
-    63.5,
     67.6,
     83.8,
     90.5,
@@ -2730,9 +2810,10 @@
   {
    "id": "r1_love_a21",
    "region": "R1",
+   "island": "love",
+   "title": "길 막아서기",
    "level": "L4",
    "pc": [
-    47.6,
     57.1,
     75.0,
     81.0,
@@ -2744,9 +2825,10 @@
   {
    "id": "r1_love_a22",
    "region": "R1",
+   "island": "love",
+   "title": "첫 손잡기",
    "level": "L3",
    "pc": [
-    41.8,
     53.7,
     83.6,
     89.6,
@@ -2758,9 +2840,10 @@
   {
    "id": "r1_love_a23",
    "region": "R1",
+   "island": "love",
+   "title": "같은 노래",
    "level": "L3",
    "pc": [
-    54.2,
     57.6,
     79.7,
     88.1,
@@ -2772,9 +2855,10 @@
   {
    "id": "r1_love_a3",
    "region": "R1",
+   "island": "love",
+   "title": "오늘부터 1일",
    "level": "L2",
    "pc": [
-    63.0,
     72.2,
     85.2,
     96.3,
@@ -2786,9 +2870,10 @@
   {
    "id": "r1_love_a4",
    "region": "R1",
+   "island": "love",
+   "title": "컵에 적힌 말",
    "level": "L4",
    "pc": [
-    53.2,
     58.4,
     77.9,
     85.7,
@@ -2800,9 +2885,10 @@
   {
    "id": "r1_love_a5",
    "region": "R1",
+   "island": "love",
+   "title": "춤 출래요?",
    "level": "L4",
    "pc": [
-    51.0,
     54.9,
     74.5,
     86.3,
@@ -2814,9 +2900,10 @@
   {
    "id": "r1_love_a6",
    "region": "R1",
+   "island": "love",
+   "title": "소개팅 관객",
    "level": "L2",
    "pc": [
-    46.7,
     56.7,
     83.3,
     96.7,
@@ -2828,9 +2915,10 @@
   {
    "id": "r1_love_a7",
    "region": "R1",
+   "island": "love",
+   "title": "밥 한번 먹어요",
    "level": "L1",
    "pc": [
-    46.8,
     63.8,
     91.5,
     97.9,
@@ -2842,9 +2930,10 @@
   {
    "id": "r1_love_a8",
    "region": "R1",
+   "island": "love",
+   "title": "눈 감아 봐",
    "level": "L3",
    "pc": [
-    48.9,
     53.2,
     80.9,
     89.4,
@@ -2856,9 +2945,10 @@
   {
    "id": "r1_love_a9",
    "region": "R1",
+   "island": "love",
+   "title": "목도리 반쪽",
    "level": "L2",
    "pc": [
-    42.9,
     45.2,
     78.6,
     90.5,
@@ -2870,9 +2960,10 @@
   {
    "id": "r1_love_b1",
    "region": "R1",
+   "island": "love",
+   "title": "커플티",
    "level": "L4",
    "pc": [
-    47.8,
     56.5,
     65.2,
     85.5,
@@ -2884,9 +2975,10 @@
   {
    "id": "r1_love_c1",
    "region": "R1",
+   "island": "love",
+   "title": "하트 세 개",
    "level": "L4",
    "pc": [
-    46.4,
     55.1,
     82.6,
     87.0,
@@ -2898,9 +2990,10 @@
   {
    "id": "r1_love_c10",
    "region": "R1",
+   "island": "love",
+   "title": "사진 보정",
    "level": "L4",
    "pc": [
-    46.6,
     53.4,
     70.7,
     87.9,
@@ -2912,9 +3005,10 @@
   {
    "id": "r1_love_c11",
    "region": "R1",
+   "island": "love",
+   "title": "사진 한 장만",
    "level": "L2",
    "pc": [
-    50.8,
     58.7,
     85.7,
     96.8,
@@ -2926,9 +3020,10 @@
   {
    "id": "r1_love_c12",
    "region": "R1",
+   "island": "love",
+   "title": "질투",
    "level": "L2",
    "pc": [
-    48.8,
     53.5,
     74.4,
     91.9,
@@ -2940,9 +3035,10 @@
   {
    "id": "r1_love_c13",
    "region": "R1",
+   "island": "love",
+   "title": "오늘 뭐 입어?",
    "level": "L4 밖",
    "pc": [
-    45.3,
     49.3,
     73.3,
     85.3,
@@ -2954,9 +3050,10 @@
   {
    "id": "r1_love_c2",
    "region": "R1",
+   "island": "love",
+   "title": "D-1",
    "level": "L2",
    "pc": [
-    58.8,
     58.8,
     76.5,
     90.2,
@@ -2968,9 +3065,10 @@
   {
    "id": "r1_love_c3",
    "region": "R1",
+   "island": "love",
+   "title": "어제 버스킹",
    "level": "L3",
    "pc": [
-    55.9,
     59.3,
     84.7,
     89.8,
@@ -2982,9 +3080,10 @@
   {
    "id": "r1_love_c4",
    "region": "R1",
+   "island": "love",
+   "title": "연습 끝났어?",
    "level": "L4",
    "pc": [
-    47.1,
     54.9,
     80.4,
     88.2,
@@ -2996,9 +3095,10 @@
   {
    "id": "r1_love_c5",
    "region": "R1",
+   "island": "love",
+   "title": "잘 자 대신",
    "level": "L2",
    "pc": [
-    61.0,
     65.9,
     85.4,
     90.2,
@@ -3010,9 +3110,10 @@
   {
    "id": "r1_love_c6",
    "region": "R1",
+   "island": "love",
+   "title": "엄마한테 보냈다",
    "level": "L2",
    "pc": [
-    44.1,
     50.8,
     86.4,
     96.6,
@@ -3024,9 +3125,10 @@
   {
    "id": "r1_love_c7",
    "region": "R1",
+   "island": "love",
+   "title": "뒤 돌아봐",
    "level": "L2",
    "pc": [
-    60.9,
     65.2,
     84.8,
     91.3,
@@ -3038,9 +3140,10 @@
   {
    "id": "r1_love_c8",
    "region": "R1",
+   "island": "love",
+   "title": "오타",
    "level": "L2",
    "pc": [
-    50.9,
     62.3,
     83.0,
     90.6,
@@ -3052,9 +3155,10 @@
   {
    "id": "r1_love_c9",
    "region": "R1",
+   "island": "love",
+   "title": "첫 데이트 전날",
    "level": "L2",
    "pc": [
-    36.6,
     46.3,
     80.5,
     92.7,
@@ -3066,9 +3170,10 @@
   {
    "id": "r1_study_a1",
    "region": "R1",
+   "island": "study",
+   "title": "받침",
    "level": "L4",
    "pc": [
-    54.8,
     66.1,
     79.0,
     87.1,
@@ -3080,9 +3185,10 @@
   {
    "id": "r1_study_a2",
    "region": "R1",
+   "island": "study",
+   "title": "반말이야?",
    "level": "L2",
    "pc": [
-    56.4,
     67.3,
     89.1,
     94.5,
@@ -3094,9 +3200,10 @@
   {
    "id": "r1_study_a3",
    "region": "R1",
+   "island": "study",
+   "title": "도서관 쪽지",
    "level": "L2",
    "pc": [
-    56.4,
     60.0,
     83.6,
     96.4,
@@ -3108,9 +3215,10 @@
   {
    "id": "r1_study_a4",
    "region": "R1",
+   "island": "study",
+   "title": "발표 대본",
    "level": "L4",
    "pc": [
-    44.4,
     54.0,
     81.0,
     82.5,
@@ -3122,9 +3230,10 @@
   {
    "id": "r1_study_a5",
    "region": "R1",
+   "island": "study",
+   "title": "도서관 자리 2",
    "level": "L1",
    "pc": [
-    63.5,
     66.7,
     90.5,
     98.4,
@@ -3136,9 +3245,10 @@
   {
    "id": "r1_study_a6",
    "region": "R1",
+   "island": "study",
+   "title": "도서관 코골이",
    "level": "L4 밖",
    "pc": [
-    48.3,
     53.3,
     65.0,
     78.3,
@@ -3150,9 +3260,10 @@
   {
    "id": "r1_study_c1",
    "region": "R1",
+   "island": "study",
+   "title": "23시 59분",
    "level": "학습범위 밖",
    "pc": [
-    50.7,
     56.3,
     74.6,
     77.5,
@@ -3164,9 +3275,10 @@
   {
    "id": "r1_study_c2",
    "region": "R1",
+   "island": "study",
+   "title": "교수님 답장",
    "level": "학습범위 밖",
    "pc": [
-    60.0,
     64.8,
     81.0,
     84.8,
@@ -3178,9 +3290,10 @@
   {
    "id": "r1_survival_s1",
    "region": "R1",
+   "island": "survival",
+   "title": "천천히 말해 주세요",
    "level": "학습범위 밖",
    "pc": [
-    51.4,
     60.8,
     82.4,
     86.5,
@@ -3192,9 +3305,10 @@
   {
    "id": "r1_survival_s2",
    "region": "R1",
+   "island": "survival",
+   "title": "이거 한국어로 뭐예요?",
    "level": "L4 밖",
    "pc": [
-    38.9,
     48.1,
     70.4,
     79.6,
@@ -3206,9 +3320,10 @@
   {
    "id": "r1_survival_s3",
    "region": "R1",
+   "island": "survival",
+   "title": "여기가 어디예요?",
    "level": "L4 밖",
    "pc": [
-    43.4,
     52.8,
     71.7,
     84.9,
@@ -3220,9 +3335,10 @@
   {
    "id": "r1_survival_s4",
    "region": "R1",
+   "island": "survival",
+   "title": "길 좀 물을게요",
    "level": "L2",
    "pc": [
-    48.3,
     56.7,
     81.7,
     90.0,
@@ -3234,9 +3350,10 @@
   {
    "id": "r1_survival_s5",
    "region": "R1",
+   "island": "survival",
+   "title": "조금만 맵게",
    "level": "L4",
    "pc": [
-    40.7,
     50.0,
     74.1,
     79.6,
@@ -3248,9 +3365,10 @@
   {
    "id": "r1_survival_s6",
    "region": "R1",
+   "island": "survival",
+   "title": "약국",
    "level": "학습범위 밖",
    "pc": [
-    50.0,
     57.4,
     72.2,
     88.9,
@@ -3262,9 +3380,10 @@
   {
    "id": "r1_survival_s7",
    "region": "R1",
+   "island": "survival",
+   "title": "길에서 넘어졌어요",
    "level": "L2",
    "pc": [
-    40.4,
     44.2,
     82.7,
     90.4,
@@ -3276,9 +3395,10 @@
   {
    "id": "r1_survival_s8",
    "region": "R1",
+   "island": "survival",
+   "title": "병원 접수",
    "level": "L3",
    "pc": [
-    43.5,
     50.0,
     77.8,
     89.8,
@@ -3290,9 +3410,10 @@
   {
    "id": "r1_survival_s9",
    "region": "R1",
+   "island": "survival",
+   "title": "은행 통장",
    "level": "L2",
    "pc": [
-    45.5,
     49.5,
     81.2,
     92.1,
@@ -3304,9 +3425,10 @@
   {
    "id": "r1_travel_a1",
    "region": "R1",
+   "island": "travel",
+   "title": "찜질방",
    "level": "L4",
    "pc": [
-    56.5,
     62.3,
     81.2,
     87.0,
@@ -3318,9 +3440,10 @@
   {
    "id": "r1_travel_a2",
    "region": "R1",
+   "island": "travel",
+   "title": "따릉이",
    "level": "L4",
    "pc": [
-    36.7,
     48.3,
     76.7,
     88.3,
@@ -3332,9 +3455,10 @@
   {
    "id": "r1_travel_a3",
    "region": "R1",
+   "island": "travel",
+   "title": "바뀐 캐리어",
    "level": "L2",
    "pc": [
-    58.1,
     61.3,
     83.9,
     90.3,
@@ -3346,9 +3470,10 @@
   {
    "id": "r1_travel_a4",
    "region": "R1",
+   "island": "travel",
+   "title": "부산 사투리",
    "level": "L2",
    "pc": [
-    63.5,
     67.3,
     82.7,
     92.3,
@@ -3360,9 +3485,10 @@
   {
    "id": "r1_travel_a5",
    "region": "R1",
+   "island": "travel",
+   "title": "강릉 바다",
    "level": "L3",
    "pc": [
-    38.9,
     46.3,
     72.2,
     88.9,
@@ -3374,9 +3500,10 @@
   {
    "id": "r1_travel_a6",
    "region": "R1",
+   "island": "travel",
+   "title": "부산 어묵",
    "level": "학습범위 밖",
    "pc": [
-    42.6,
     48.5,
     79.4,
     83.8,
@@ -3388,9 +3515,10 @@
   {
    "id": "r1_travel_a7",
    "region": "R1",
+   "island": "travel",
+   "title": "경주 자전거",
    "level": "L3",
    "pc": [
-    49.1,
     61.1,
     74.1,
     88.0,
@@ -3402,9 +3530,10 @@
   {
    "id": "r1_travel_c1",
    "region": "R1",
+   "island": "travel",
+   "title": "KTX 놓쳤어",
    "level": "L4",
    "pc": [
-    40.7,
     48.1,
     75.9,
     88.9,
@@ -3416,9 +3545,10 @@
   {
    "id": "r1_travel_c2",
    "region": "R1",
+   "island": "travel",
+   "title": "비행기 지연",
    "level": "L4",
    "pc": [
-    55.1,
     59.4,
     79.7,
     85.5,
@@ -3430,9 +3560,10 @@
   {
    "id": "r1_work_a1",
    "region": "R1",
+   "island": "work",
+   "title": "알바 면접",
    "level": "L3",
    "pc": [
-    50.0,
     58.1,
     80.6,
     88.7,
@@ -3444,9 +3575,10 @@
   {
    "id": "r1_work_a2",
    "region": "R1",
+   "island": "work",
+   "title": "복사기",
    "level": "학습범위 밖",
    "pc": [
-    48.2,
     50.0,
     64.3,
     78.6,
@@ -3458,9 +3590,10 @@
   {
    "id": "r1_work_a3",
    "region": "R1",
+   "island": "work",
+   "title": "화면 공유",
    "level": "학습범위 밖",
    "pc": [
-    44.8,
     51.7,
     75.9,
     82.8,
@@ -3472,9 +3605,10 @@
   {
    "id": "r1_work_a4",
    "region": "R1",
+   "island": "work",
+   "title": "엘리베이터 팀장님",
    "level": "L2",
    "pc": [
-    44.9,
     59.2,
     81.6,
     95.9,
@@ -3486,9 +3620,10 @@
   {
    "id": "r1_work_a5",
    "region": "R1",
+   "island": "work",
+   "title": "회식 메뉴",
    "level": "학습범위 밖",
    "pc": [
-    42.6,
     50.8,
     78.7,
     85.2,
@@ -3500,9 +3635,10 @@
   {
    "id": "r1_work_a6",
    "region": "R1",
+   "island": "work",
+   "title": "이름 실수",
    "level": "L4 밖",
    "pc": [
-    53.5,
     59.6,
     79.8,
     83.8,
@@ -3514,9 +3650,10 @@
   {
    "id": "r1_work_c1",
    "region": "R1",
+   "island": "work",
+   "title": "넵",
    "level": "L4 밖",
    "pc": [
-    46.2,
     56.4,
     71.8,
     79.5,
@@ -3528,9 +3665,10 @@
   {
    "id": "r1_work_c2",
    "region": "R1",
+   "island": "work",
+   "title": "퇴근 5분 전",
    "level": "L4",
    "pc": [
-    48.4,
     51.6,
     83.9,
     88.7,
@@ -3542,9 +3680,10 @@
   {
    "id": "r1_work_c3",
    "region": "R1",
+   "island": "work",
+   "title": "단톡 실수",
    "level": "L4",
    "pc": [
-    50.0,
     52.0,
     69.6,
     85.3,
@@ -3556,9 +3695,10 @@
   {
    "id": "r2_culture_b1",
    "region": "R2",
+   "island": "culture",
+   "title": "드라마 1화만",
    "level": "L2",
    "pc": [
-    55.8,
     59.6,
     76.9,
     92.3,
@@ -3570,9 +3710,10 @@
   {
    "id": "r2_culture_b2",
    "region": "R2",
+   "island": "culture",
+   "title": "연습생 하루",
    "level": "L4 밖",
    "pc": [
-    44.8,
     50.0,
     68.8,
     78.1,
@@ -3584,9 +3725,10 @@
   {
    "id": "r2_culture_b3",
    "region": "R2",
+   "island": "culture",
+   "title": "세뱃돈",
    "level": "L4",
    "pc": [
-    44.0,
     50.5,
     77.1,
     86.2,
@@ -3598,9 +3740,10 @@
   {
    "id": "r2_culture_b4",
    "region": "R2",
+   "island": "culture",
+   "title": "노래방 탬버린",
    "level": "L4",
    "pc": [
-    46.1,
     49.4,
     78.7,
     83.1,
@@ -3612,9 +3755,10 @@
   {
    "id": "r2_culture_b5",
    "region": "R2",
+   "island": "culture",
+   "title": "팬사인회 당첨",
    "level": "L3",
    "pc": [
-    49.3,
     52.6,
     78.3,
     88.2,
@@ -3626,9 +3770,10 @@
   {
    "id": "r2_friends_b1",
    "region": "R2",
+   "island": "friends",
+   "title": "2차 가자",
    "level": "L1",
    "pc": [
-    54.3,
     58.5,
     91.5,
     95.7,
@@ -3640,9 +3785,10 @@
   {
    "id": "r2_friends_b2",
    "region": "R2",
+   "island": "friends",
+   "title": "MBTI 뭐야?",
    "level": "L1",
    "pc": [
-    60.4,
     65.1,
     90.6,
     98.1,
@@ -3654,9 +3800,10 @@
   {
    "id": "r2_friends_b3",
    "region": "R2",
+   "island": "friends",
+   "title": "군대 간대",
    "level": "L3",
    "pc": [
-    46.8,
     51.1,
     75.5,
     88.3,
@@ -3668,9 +3815,10 @@
   {
    "id": "r2_friends_b4",
    "region": "R2",
+   "island": "friends",
+   "title": "이사 도와줘",
    "level": "L2",
    "pc": [
-    45.2,
     51.9,
     73.1,
     90.4,
@@ -3682,9 +3830,10 @@
   {
    "id": "r2_friends_b5",
    "region": "R2",
+   "island": "friends",
+   "title": "첫 노래방 회식",
    "level": "L2",
    "pc": [
-    55.9,
     56.6,
     75.5,
     93.0,
@@ -3696,9 +3845,10 @@
   {
    "id": "r2_life_b1",
    "region": "R2",
+   "island": "life",
+   "title": "전세가 뭐야?",
    "level": "L2",
    "pc": [
-    51.6,
     54.8,
     80.2,
     90.5,
@@ -3710,9 +3860,10 @@
   {
    "id": "r2_life_b2",
    "region": "R2",
+   "island": "life",
+   "title": "조금만 다듬어 주세요",
    "level": "L3",
    "pc": [
-    46.1,
     52.8,
     78.7,
     89.9,
@@ -3724,9 +3875,10 @@
   {
    "id": "r2_life_b3",
    "region": "R2",
+   "island": "life",
+   "title": "이삿날",
    "level": "학습범위 밖",
    "pc": [
-    45.5,
     50.0,
     70.5,
     85.2,
@@ -3738,9 +3890,10 @@
   {
    "id": "r2_life_b4",
    "region": "R2",
+   "island": "life",
+   "title": "윗집 강아지",
    "level": "L4",
    "pc": [
-    49.0,
     54.8,
     78.8,
     88.5,
@@ -3752,9 +3905,10 @@
   {
    "id": "r2_life_b5",
    "region": "R2",
+   "island": "life",
+   "title": "전기 끊김",
    "level": "학습범위 밖",
    "pc": [
-    47.1,
     52.9,
     75.2,
     86.9,
@@ -3766,9 +3920,10 @@
   {
    "id": "r2_love_b1",
    "region": "R2",
+   "island": "love",
+   "title": "먼저 들어가",
    "level": "L2",
    "pc": [
-    57.1,
     61.3,
     89.9,
     96.6,
@@ -3780,9 +3935,10 @@
   {
    "id": "r2_love_b10",
    "region": "R2",
+   "island": "love",
+   "title": "계약 연애",
    "level": "L2",
    "pc": [
-    48.1,
     51.9,
     80.5,
     93.2,
@@ -3794,9 +3950,10 @@
   {
    "id": "r2_love_b11",
    "region": "R2",
+   "island": "love",
+   "title": "엄마랑 영상 통화",
    "level": "L2",
    "pc": [
-    54.3,
     60.3,
     88.8,
     94.0,
@@ -3808,9 +3965,10 @@
   {
    "id": "r2_love_b12",
    "region": "R2",
+   "island": "love",
+   "title": "재벌 2세?",
    "level": "L4",
    "pc": [
-    48.1,
     53.5,
     78.3,
     88.4,
@@ -3822,23 +3980,25 @@
   {
    "id": "r2_love_b2",
    "region": "R2",
+   "island": "love",
+   "title": "졸려서 그래",
    "level": "L1",
    "pc": [
-    65.3,
-    72.6,
-    91.6,
-    95.8,
-    98.9,
-    98.9,
+    72.3,
+    90.1,
+    96.0,
+    98.0,
+    98.0,
     100.0
    ]
   },
   {
    "id": "r2_love_b3",
    "region": "R2",
+   "island": "love",
+   "title": "아무거나",
    "level": "학습범위 밖",
    "pc": [
-    41.2,
     47.1,
     80.9,
     86.8,
@@ -3850,9 +4010,10 @@
   {
    "id": "r2_love_b4",
    "region": "R2",
+   "island": "love",
+   "title": "충전기",
    "level": "학습범위 밖",
    "pc": [
-    44.8,
     50.9,
     74.1,
     87.1,
@@ -3864,9 +4025,10 @@
   {
    "id": "r2_love_b5",
    "region": "R2",
+   "island": "love",
+   "title": "합석",
    "level": "L2",
    "pc": [
-    49.0,
     55.0,
     84.0,
     92.0,
@@ -3878,9 +4040,10 @@
   {
    "id": "r2_love_b6",
    "region": "R2",
+   "island": "love",
+   "title": "헬스장",
    "level": "L3",
    "pc": [
-    48.9,
     54.5,
     77.3,
     89.8,
@@ -3892,9 +4055,10 @@
   {
    "id": "r2_love_b7",
    "region": "R2",
+   "island": "love",
+   "title": "우산 두 개",
    "level": "L2",
    "pc": [
-    52.1,
     57.3,
     80.2,
     92.7,
@@ -3906,9 +4070,10 @@
   {
    "id": "r2_love_b8",
    "region": "R2",
+   "island": "love",
+   "title": "계산은 누가?",
    "level": "L2",
    "pc": [
-    57.0,
     61.3,
     84.9,
     95.7,
@@ -3920,9 +4085,10 @@
   {
    "id": "r2_love_b9",
    "region": "R2",
+   "island": "love",
+   "title": "들키면 안 돼",
    "level": "L4",
    "pc": [
-    51.1,
     52.2,
     78.3,
     85.9,
@@ -3934,9 +4100,10 @@
   {
    "id": "r2_study_b1",
    "region": "R2",
+   "island": "study",
+   "title": "조별 과제",
    "level": "L3",
    "pc": [
-    62.5,
     62.5,
     77.1,
     88.5,
@@ -3948,9 +4115,10 @@
   {
    "id": "r2_study_b2",
    "region": "R2",
+   "island": "study",
+   "title": "자리 있어요",
    "level": "L2",
    "pc": [
-    53.1,
     58.4,
     85.8,
     96.5,
@@ -3962,9 +4130,10 @@
   {
    "id": "r2_study_b3",
    "region": "R2",
+   "island": "study",
+   "title": "조별 과제 2",
    "level": "L4",
    "pc": [
-    48.8,
     52.7,
     76.7,
     86.0,
@@ -3976,9 +4145,10 @@
   {
    "id": "r2_survival_b1",
    "region": "R2",
+   "island": "survival",
+   "title": "외국인등록증",
    "level": "L3",
    "pc": [
-    50.3,
     56.6,
     79.9,
     89.9,
@@ -3990,9 +4160,10 @@
   {
    "id": "r2_travel_b1",
    "region": "R2",
+   "island": "travel",
+   "title": "제주도 흑돼지",
    "level": "L4 밖",
    "pc": [
-    43.9,
     49.5,
     67.3,
     75.7,
@@ -4004,9 +4175,10 @@
   {
    "id": "r2_travel_b2",
    "region": "R2",
+   "island": "travel",
+   "title": "한복 대여",
    "level": "L4 밖",
    "pc": [
-    37.1,
     42.9,
     63.8,
     76.2,
@@ -4018,9 +4190,10 @@
   {
    "id": "r2_travel_b3",
    "region": "R2",
+   "island": "travel",
+   "title": "캠핑",
    "level": "학습범위 밖",
    "pc": [
-    49.4,
     51.9,
     69.1,
     84.0,
@@ -4032,9 +4205,10 @@
   {
    "id": "r2_travel_b4",
    "region": "R2",
+   "island": "travel",
+   "title": "공항 이별",
    "level": "L2",
    "pc": [
-    53.7,
     62.7,
     82.1,
     95.5,
@@ -4046,23 +4220,25 @@
   {
    "id": "r2_work_b1",
    "region": "R2",
-   "level": "L3",
+   "island": "work",
+   "title": "회식",
+   "level": "L2",
    "pc": [
-    55.6,
-    59.6,
-    83.8,
-    89.9,
-    90.9,
-    94.9,
-    98.0
+    58.2,
+    85.5,
+    91.8,
+    92.7,
+    95.5,
+    96.4
    ]
   },
   {
    "id": "r2_work_b2",
    "region": "R2",
+   "island": "work",
+   "title": "연차 쓰기",
    "level": "L3",
    "pc": [
-    51.3,
     54.8,
     80.9,
     88.7,
@@ -4074,9 +4250,10 @@
   {
    "id": "r2_work_b3",
    "region": "R2",
+   "island": "work",
+   "title": "비밀 연애",
    "level": "학습범위 밖",
    "pc": [
-    40.3,
     44.2,
     64.9,
     85.7,
@@ -4088,9 +4265,10 @@
   {
    "id": "r2_work_b4",
    "region": "R2",
+   "island": "work",
+   "title": "퇴사 선언",
    "level": "L2",
    "pc": [
-    46.1,
     53.9,
     87.3,
     95.1,
@@ -4102,9 +4280,10 @@
   {
    "id": "r3_culture_b1",
    "region": "R3",
+   "island": "culture",
+   "title": "팬사인회",
    "level": "L2",
    "pc": [
-    54.7,
     60.9,
     76.6,
     90.6,
@@ -4116,9 +4295,10 @@
   {
    "id": "r3_culture_b2",
    "region": "R3",
+   "island": "culture",
+   "title": "엑스트라",
    "level": "학습범위 밖",
    "pc": [
-    42.1,
     46.7,
     70.4,
     77.0,
@@ -4130,9 +4310,10 @@
   {
    "id": "r3_culture_b3",
    "region": "R3",
+   "island": "culture",
+   "title": "설날 귀성길",
    "level": "학습범위 밖",
    "pc": [
-    46.7,
     51.1,
     73.1,
     85.7,
@@ -4144,9 +4325,10 @@
   {
    "id": "r3_friends_b1",
    "region": "R3",
+   "island": "friends",
+   "title": "정이 뭐야?",
    "level": "L2",
    "pc": [
-    49.0,
     55.7,
     80.5,
     91.3,
@@ -4158,9 +4340,10 @@
   {
    "id": "r3_friends_b3",
    "region": "R3",
+   "island": "friends",
+   "title": "10년 뒤 편지",
    "level": "L2",
    "pc": [
-    52.8,
     54.9,
     76.4,
     90.8,
@@ -4172,9 +4355,10 @@
   {
    "id": "r3_life_b1",
    "region": "R3",
+   "island": "life",
+   "title": "층간소음",
    "level": "L2",
    "pc": [
-    49.7,
     56.1,
     74.2,
     91.0,
@@ -4186,9 +4370,10 @@
   {
    "id": "r3_love_b1",
    "region": "R3",
+   "island": "love",
+   "title": "첫눈 오는 날",
    "level": "L2",
    "pc": [
-    55.7,
     61.1,
     83.9,
     96.0,
@@ -4200,9 +4385,10 @@
   {
    "id": "r3_love_b2",
    "region": "R3",
+   "island": "love",
+   "title": "돈봉투",
    "level": "L4",
    "pc": [
-    40.0,
     46.4,
     77.6,
     88.8,
@@ -4214,23 +4400,25 @@
   {
    "id": "r3_love_b3",
    "region": "R3",
+   "island": "love",
+   "title": "작업 멘트",
    "level": "L2",
    "pc": [
-    56.6,
-    59.9,
-    84.2,
-    94.7,
-    96.7,
-    98.0,
-    99.3
+    60.9,
+    84.6,
+    94.9,
+    96.2,
+    97.4,
+    98.7
    ]
   },
   {
    "id": "r3_love_b4",
    "region": "R3",
+   "island": "love",
+   "title": "밤 버스",
    "level": "L2",
    "pc": [
-    51.8,
     55.3,
     79.8,
     90.4,
@@ -4242,9 +4430,10 @@
   {
    "id": "r3_love_b5",
    "region": "R3",
+   "island": "love",
+   "title": "깜짝 파티",
    "level": "L4",
    "pc": [
-    49.1,
     53.1,
     74.5,
     87.3,
@@ -4256,9 +4445,10 @@
   {
    "id": "r3_love_b6",
    "region": "R3",
+   "island": "love",
+   "title": "열애설",
    "level": "L2",
    "pc": [
-    54.7,
     61.5,
     84.6,
     94.0,
@@ -4270,9 +4460,10 @@
   {
    "id": "r3_love_b7",
    "region": "R3",
+   "island": "love",
+   "title": "기억상실",
    "level": "L2",
    "pc": [
-    52.0,
     60.2,
     83.6,
     93.0,
@@ -4284,9 +4475,10 @@
   {
    "id": "r3_love_b8",
    "region": "R3",
+   "island": "love",
+   "title": "소개 시켜 줘",
    "level": "L3",
    "pc": [
-    51.5,
     55.3,
     81.1,
     88.6,
@@ -4298,9 +4490,10 @@
   {
    "id": "r3_study_b1",
    "region": "R3",
+   "island": "study",
+   "title": "교수님 메일",
    "level": "학습범위 밖",
    "pc": [
-    49.3,
     54.3,
     80.0,
     82.9,
@@ -4312,9 +4505,10 @@
   {
    "id": "r3_travel_b1",
    "region": "R3",
+   "island": "travel",
+   "title": "템플스테이",
    "level": "학습범위 밖",
    "pc": [
-    53.2,
     58.3,
     77.0,
     85.6,
@@ -4326,9 +4520,10 @@
   {
    "id": "r3_work_b1",
    "region": "R3",
+   "island": "work",
+   "title": "퇴근 안 하세요?",
    "level": "L2",
    "pc": [
-    61.3,
     64.8,
     89.4,
     95.8,
@@ -4340,9 +4535,10 @@
   {
    "id": "r3_work_b2",
    "region": "R3",
+   "island": "work",
+   "title": "프로젝트 발표",
    "level": "L2",
    "pc": [
-    44.9,
     49.4,
     78.7,
     90.4,
