@@ -1,7 +1,7 @@
+import '../../services/script_sync.dart';
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart' show rootBundle;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../core/embed_env.dart';
@@ -26,7 +26,7 @@ class L0Data {
   static const perDay = 20;
   static const asset = 'assets/data/sentences/ko_l0_sentences.json';
   static Future<List<L0Item>>? _f;
-  static Future<List<L0Item>> load() => _f ??= rootBundle.loadString(assetPath(asset)).then(parse);
+  static Future<List<L0Item>> load() => _f ??= ScriptSync.instance.load('sentences/ko_l0_sentences.json').then(parse); // 서버 원고가 있으면 그것(vi 체크리스트 1-3)
 
   static List<L0Item> parse(String raw) => [
         for (final s in (jsonDecode(raw) as Map<String, dynamic>)['sets'] as List)

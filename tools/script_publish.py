@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """원고를 서버에 올려 깔린 앱이 심사·새 빌드 없이 받게 한다(사용자 지시 2026-11-17). 규격 = docs/CONTENT_SYNC.md §6.
 
-대상: 회화 편 `assets/data/dialogues/R0~R4/**.json`(일본어앱에서 옮김 2026-11-18).
+대상: 회화 편 `assets/data/dialogues/R0~R4/**.json`(일본어앱에서 옮김 2026-11-18) + grammar·sentences·freq·vocab·hanja 폴더(12-03).
+원본 = 이 저장소의 assets/data 파일들(다른 도구로 만든 옛 사본으로 덮어쓰지 말 것).
 앱 안 기준표 `assets/data/script_rev.json`(rev·파일별 sha1 앞 12자리)과 지금 파일을 견주어 바뀐 것만 올린다.
 
   python3 tools/script_publish.py             # 무엇이 바뀌었는지만 본다(아무것도 안 올림)
@@ -28,7 +29,11 @@ PREFIX = 'script/ko'
 
 
 def current():
-    paths = sorted(glob.glob(str(DATA / 'dialogues/R[0-4]/*/*.json'))) + [str(DATA / 'grammar/sense_course.json')]
+    # 서버에서 바뀌는 원고 폴더(vi 체크리스트 1-3, 12-03): 회화 · 언어감각 · L0 문장 · 절벽 낱말 · 외래어 · 한자.
+    # 앱 쪽은 이 파일들을 ScriptSync.instance.load('<폴더>/<파일>') 로 읽는다 — 새 폴더를 넣으면 앱 코드도 그렇게 바꿀 것.
+    paths = sorted(glob.glob(str(DATA / 'dialogues/R[0-4]/*/*.json')))
+    for d in ('grammar', 'sentences', 'freq', 'vocab', 'hanja'):
+        paths += sorted(glob.glob(str(DATA / d / '*.json')))
     out = {}
     for p in paths:
         b = Path(p).read_bytes()

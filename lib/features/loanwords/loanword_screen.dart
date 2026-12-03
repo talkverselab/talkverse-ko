@@ -1,9 +1,8 @@
+import '../../services/script_sync.dart';
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart' show rootBundle;
 
-import '../../core/embed_env.dart';
 import '../../core/l10n.dart';
 import '../../core/pane.dart';
 import '../../core/platform.dart';
@@ -57,7 +56,7 @@ class _LoanwordScreenState extends State<LoanwordScreen> {
   }
 
   Future<void> _load() async {
-    final j = json.decode(utf8.decode((await rootBundle.load(assetPath('assets/data/vocab/loanwords.json'))).buffer.asUint8List()) /* loadString 은 큰 파일을 다른 isolate 에서 풀어 위젯 테스트가 멈춘다 */) as Map<String, dynamic>;
+    final j = json.decode(await ScriptSync.instance.load('vocab/loanwords.json')) as Map<String, dynamic>;
     final branches = [
       for (final b in (j['branches'] as List).cast<Map<String, dynamic>>())
         _Branch(b['id'] as String, b['title'] as String, (b['emoji'] as String?) ?? '', (b['rule'] as String?) ?? '', [

@@ -1,8 +1,8 @@
+import '../../services/script_sync.dart';
 import 'dart:convert';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart' show rootBundle;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../core/embed_env.dart';
@@ -41,7 +41,7 @@ class HanjaPractice {
 
   static Future<List<List<HFamily>>> days() async {
     if (_days != null) return _days!;
-    final j = json.decode(utf8.decode((await rootBundle.load(assetPath('assets/data/hanja/families_ko.json'))).buffer.asUint8List()) /* loadString 은 큰 파일을 다른 isolate 에서 풀어 위젯 테스트가 멈춘다 */) as Map<String, dynamic>;
+    final j = json.decode(await ScriptSync.instance.load('hanja/families_ko.json')) as Map<String, dynamic>;
     final fams = [
       for (final f in (j['families'] as List).cast<Map<String, dynamic>>())
         HFamily(f['root'] as String, (f['hun'] as String?) ?? '', (f['en'] as String?) ?? '', [
