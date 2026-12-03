@@ -137,21 +137,23 @@ void main() {
       await tap('한글과 발음');
       await _settle(t, 8);
       await _shot(t, '${e.key}_h1_hangul');
-      await t.tap(find.text('ㄱ').first);
-      await _settle(t, 15);
-      await _shot(t, '${e.key}_h2_sheet');
-      t.state<NavigatorState>(find.ancestor(of: find.byType(DraggableScrollableSheet), matching: find.byType(Navigator)).first).pop();
+      // 한글과 발음 개편(vi 2-14): 단계 줄 → 글자 띠 → 아래 칸. 음절표는 앱바 버튼.
+      await t.tap(find.byKey(const ValueKey('hangul-step-2')));
       await _settle(t);
-      await t.tap(find.text('모음 21'));
+      await t.tap(find.byKey(const ValueKey('hangul-pick-plain-ㄱ')));
+      await _settle(t, 8);
+      expect(find.text('ㄱ · 기역'), findsOneWidget);
+      await _shot(t, '${e.key}_h2_letter');
+      await t.tap(find.byKey(const ValueKey('hangul-step-1')));
       await _settle(t);
-      await t.tap(find.text('ㅡ').first);
-      await _settle(t, 15);
+      await t.tap(find.byKey(const ValueKey('hangul-pick-vowel-ㅡ')));
+      await _settle(t, 8);
       await _shot(t, '${e.key}_h3_vowel');
-      t.state<NavigatorState>(find.ancestor(of: find.byType(DraggableScrollableSheet), matching: find.byType(Navigator)).first).pop();
-      await _settle(t);
-      await t.tap(find.text('음절표'));
+      await t.tap(find.byKey(const ValueKey('hangul-syllables')));
       await _settle(t, 8);
       await _shot(t, '${e.key}_h4_syll');
+      t.state<NavigatorState>(find.ancestor(of: find.byType(HangulSyllableTableScreen), matching: find.byType(Navigator)).first).maybePop();
+      await _settle(t);
       t.state<NavigatorState>(find.ancestor(of: find.byType(HangulChartScreen), matching: find.byType(Navigator)).first).maybePop();
       await _settle(t);
 
