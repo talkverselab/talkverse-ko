@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import '../../core/l10n.dart';
 import '../../core/platform.dart';
 import '../../drama/drama_theme.dart';
+import '../../services/achievements.dart';
 import '../../services/tts_service.dart';
 import 'hangul_phonetics.dart';
 import 'vowel_compare_chart.dart';
@@ -35,6 +36,7 @@ class _SheetState extends State<_Sheet> {
   void initState() {
     super.initState();
     _auto = Timer(const Duration(seconds: 1), () => TtsService.instance.speak(widget.syllable));
+    Achieve.mark('hangul', Achieve.jamoId(widget.j)); // 달성률 — 들어 본 자모 칸
   }
 
   @override

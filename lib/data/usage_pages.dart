@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:http/http.dart' as http;
 
+import '../services/achievements.dart';
 import '../usage_log.dart';
 import 'account.dart';
 
@@ -17,7 +18,10 @@ class UsagePages {
   static String l0Day(int day) => 'l0/day$day'; // L0 자주 쓰는 문장 하루치(무료)
   static const vocab = 'vocab', particles = 'particles', loanwords = 'loanwords', loanwordQuiz = 'loanwords/quiz', hanja = 'hanja', hangul = 'hangul';
 
-  static void view(String page) => UsageLog.view(page);
+  static void view(String page) {
+    UsageLog.view(page);
+    Achieve.touch(); // 달성률 — 공부한 날(연속 일수)
+  }
 }
 
 /// 환불 기준 숫자의 기본값(서버 rule.none_from 을 받으면 그 값)은 여기 한 곳(사용자가 바꿀 수 있음 — 서버 REFUND_RULE·talkverse.uk/refund/ 와 함께 고칠 것).
