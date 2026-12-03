@@ -409,5 +409,6 @@
  ],
  "initiator": "A",
  "learner_gender": "M",
- "twist_type": "emotion"
+ "twist_type": "emotion",
+ "written_by": "x"
 }

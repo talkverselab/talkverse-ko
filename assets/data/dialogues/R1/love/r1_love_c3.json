@@ -258,5 +258,6 @@
  ],
  "initiator": "B",
  "learner_gender": "M",
- "twist_type": "reveal"
+ "twist_type": "reveal",
+ "written_by": "x"
 }

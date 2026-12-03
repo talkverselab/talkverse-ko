@@ -205,5 +205,6 @@
   }
  ],
  "twist_type": "emotion",
- "free": true
+ "free": true,
+ "written_by": "x"
 }

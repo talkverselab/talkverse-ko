@@ -194,5 +194,6 @@
  ],
  "learner_gender": "M",
  "twist_type": "reveal",
- "free": true
+ "free": true,
+ "written_by": "x"
 }
