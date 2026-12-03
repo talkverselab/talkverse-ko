@@ -8,12 +8,14 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-BUILD = '안드로이드 57 · iOS 2612031757 (12-03)'
+BUILD = '안드로이드 58 · iOS 2612032008 (12-03)'
+BUILD_TOP = '58 끝 — 안드로이드 https://apps.talkverse.uk/w4ymk/943 · iOS TestFlight 2612032008'
 ASK = [
     'TOPIK 말하기 답안의 「확인 필요」 6개 검토',
     'TOPIK I 실제 어휘 목록을 쓸지(지금은 앱 자체 빈도표)',
     '프로+TOPIK 이용권 스토어 등록·서버 반영 확인',
-    '새 회화 110편 밑글 확정 — 사용자 검토 뒤 음성·그림·앱에 넣을지',
+    '새 회화 110편 — 음성(나중에 한 번에)·그림은 아직',
+    '화면 문구 다시 옮기기 — 14개 언어 끝, 남은 7개(일본어·몽골어·포르투갈어·독일어·프랑스어·이탈리아어·네덜란드어)는 12-08 뒤',
     '서버 원고 올리기(무료 표시·고쳐 쓴 5편·TOPIK·화면 언어 묶음)',
     'L4 구간 끝값 — 다시 산정 중',
 ]
@@ -65,12 +67,13 @@ def main(man, page):
     nd = {d: len(glob.glob(str(ROOT / f'data/newdlg/{d}/*.json'))) for d in ('L1', 'L2', 'L3')}
     para = {d: len(glob.glob(str(ROOT / f'data/newdlg/para/n_{d.lower()}_*.json'))) for d in nd}
     rev = {d: len(glob.glob(str(ROOT / f'data/newdlg/reviewed/n_{d.lower()}_*.json'))) for d in nd}
+    inapp = {d: len(glob.glob(str(ROOT / f'assets/data/dialogues/R{d[1]}/*/n_{d.lower()}_*.json'))) for d in nd}
     src = Counter()
     for f in glob.glob(str(ROOT / 'data/newdlg/reviewed/*.json')):
         for t in json.load(open(f)).get('lines', []):
             src[t.get('from', '')] += 1
     keep, fixed, base, bfix = src['젬마 그대로'], src['젬마를 Claude 가 고침'], src['밑글'], src['밑글을 Claude 가 고침']
-    r2 = ''.join(f'<tr><th><span class="dot {DOT[k]}"></span>{k}</th><td>{lv[k]}편</td><td>{free[k]}편</td><td>{nd.get(k, 0)}편</td><td>{para.get(k, 0)}편</td><td>{rev.get(k, 0)}편</td><td>0편</td></tr>' for k in ('L1', 'L2', 'L3', 'L4'))
+    r2 = ''.join(f'<tr><th><span class="dot {DOT[k]}"></span>{k}</th><td>{lv[k]}편</td><td>{free[k]}편</td><td>{nd.get(k, 0)}편</td><td>{para.get(k, 0)}편</td><td>{rev.get(k, 0)}편</td><td>{inapp.get(k, 0)}편</td></tr>' for k in ('L1', 'L2', 'L3', 'L4'))
     # ③ 화면 목록
     cat = json.load(open(ROOT / 'tool/usage_catalog.json'))
     tiers = Counter(p.get('tier') for p in (cat['pages'] if isinstance(cat, dict) else cat))
@@ -83,11 +86,12 @@ def main(man, page):
     tot = sum(len(e['turns']) for e in eps)
     l0rec = sum(len({x['turn'] for x in v}) for k, v in a.items() if k.startswith('l0'))
     sec = f'''<section id="status"><style>#status h3{{font-size:15px;margin:18px 0 8px}}#status ul{{margin:6px 0 0 18px;padding:0}}</style><h2>지금 현황 — 12-03</h2>
+<p><b>회화: 다 씀 {sum(inapp.values())}편</b> (새 회화 L1 40 · L2 30 · L3 40 — 앱에 든 회화는 모두 {len(eps)}편)<br><b>빌드: {BUILD_TOP}</b></p>
 <h3>① 구간별 낱말과 커버률 (L0 문장 + 회화 {len(eps)}편, 형태소 기준)</h3>
 <div class="tw"><table><thead><tr><th>구간</th><th>빈도 순위</th><th>학습 낱말</th><th style="text-align:left">회화·L0 문장에 나온 낱말</th></tr></thead><tbody>{''.join(r1)}</tbody></table></div>
 <h3>② 회화 편 수</h3>
 <div class="tw"><table><thead><tr><th>레벨</th><th>앱에 든 편</th><th>그중 무료</th><th>새로 쓴 밑글</th><th>바꿔쓰기 모델을 거친 편</th><th>밑글 확정</th><th>앱에 넣은 새 편</th></tr></thead><tbody>{r2}</tbody></table></div>
-<p class="mut">새 회화 밑글 110편(L1 40 · L2 30 · L3 40) 밑글 확정 {sum(rev.values())}/{sum(nd.values())}편. 앞 {sum(para.values())}편은 바꿔쓰기 모델을 거쳤고, 나머지는 사용자 지시(12-03)로 Claude 밑글을 그대로 본문으로 삼아 한 번 더 읽고 어색한 줄만 고쳤습니다. {keep + fixed + base + bfix}줄 = 바꿔쓰기 모델 그대로 {keep} · 그것을 고침 {fixed} · 밑글 그대로 {base} · 밑글을 고침 {bfix}. 사용자 검토 전이라 앱·음성·그림에는 아직 넣지 않았습니다. L0 문장 200개는 앱에 들어가 있습니다.</p>
+<p class="mut">새 회화 밑글 110편(L1 40 · L2 30 · L3 40) 밑글 확정 {sum(rev.values())}/{sum(nd.values())}편. 앞 {sum(para.values())}편은 바꿔쓰기 모델을 거쳤고, 나머지는 사용자 지시(12-03)로 Claude 밑글을 그대로 본문으로 삼아 한 번 더 읽고 어색한 줄만 고쳤습니다. {keep + fixed + base + bfix}줄 = 바꿔쓰기 모델 그대로 {keep} · 그것을 고침 {fixed} · 밑글 그대로 {base} · 밑글을 고침 {bfix}. 확정한 {sum(inapp.values())}편은 앱에 넣었습니다(12-03, 음성은 녹음 전이라 기기 음성으로 나오고 그림은 아직 없습니다). L0 문장 200개는 앱에 들어가 있습니다.</p>
 <h3>③ 무료 범위와 화면 목록</h3>
 <p>무료 = L0 문장 전부 · L1 회화 절반({free["L1"]}/{lv["L1"]}편) · L2 {free["L2"]}편 · L3 {free["L3"]}편 · TOPIK 말하기 첫 주제. 화면 목록 {n(sum(tiers.values()))}개 = 무료 {tiers["free"]} · 이용권 {tiers["pro"]} · 시험(프로+TOPIK) {tiers["exam"]}.</p>
 <h3>④ 화면 언어</h3>
