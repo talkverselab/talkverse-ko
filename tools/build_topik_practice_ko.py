@@ -8,7 +8,10 @@
   {칸}        고른 보기의 ko(영어 틀은 en)
   {칸:꼴}     보기의 f[꼴](영어 틀은 fe[꼴], 없으면 en)
   {칸}[이/가] 뒤 조사를 받침에 맞춰 — "받침 있을 때/없을 때"(이/가 · 을/를 · 은/는 · 이에요/예요 · 으로/로 · 이고/고 · 과/와)
-보기의 when = {"다른 칸": "그 칸에서 고른 ko"} — 그 답일 때만 보인다(의견 문제에서 고른 쪽에 맞는 이유만).
+보기의 when = {"다른 칸": "그 칸에서 고른 ko" 또는 [ko, ko, …]} — 그 답(들 중 하나)일 때만 보인다
+  (의견 문제에서 고른 쪽에 맞는 이유만, 앞 칸과 어긋나는 조합 막기 — 예: '사이즈가 작아서' 뒤에 '한 사이즈 작은 걸로'는 안 보임).
+5단계(자료 설명하기) charts = [{type: bar|line, title, title_en, labels, labels_en, values, unit, unit_en, note, note_en}] — 앱이 직접 그린다.
+3단계(그림 보고 이야기하기) images = 네 컷 경로(지금은 빈 목록 → 앱은 info 의 장면 설명 네 줄을 보여 준다. 그림은 나중에 그린다).
 쓰는 법: python3 tools/build_topik_practice_ko.py
 """
 import json, os, re
@@ -36,6 +39,13 @@ def L(ko, en):
     return {'ko': ko, 'en': en}
 
 
+def C(type, title, title_en, labels, labels_en, values, unit, unit_en):
+    """5단계 자료 그래프 — 앱이 그린다(그림 파일 아님). 숫자는 연습용 가상 자료."""
+    assert type in ('bar', 'line') and len(labels) == len(labels_en) == len(values)
+    return {'type': type, 'title': title, 'title_en': title_en, 'labels': labels, 'labels_en': labels_en, 'values': values,
+            'unit': unit, 'unit_en': unit_en, 'note': '연습용 가상 자료', 'note_en': 'Made-up practice data'}
+
+
 NAME = S('name', '이름을 골라요', 'Pick your name', [O('알렉스', 'Alex'), O('스텔라', 'Stella')])
 
 TASKS = [
@@ -60,7 +70,7 @@ TOPICS = [
                 O('대학교에서 공부하러', 'to study at a university'), O('친구를 만나러', 'to visit a friend')]),
             S('hobby', '취미가 뭐예요?', 'What is your hobby?', [
                 O('영화 보기', 'watching movies', {'ing': '영화를 보는'}), O('사진 찍기', 'taking photos', {'ing': '사진을 찍는'}),
-                O('요리하기', 'cooking', {'ing': '요리를 하는'}), O('등산하기', 'hiking', {'ing': '산에 올라가는'})]),
+                O('요리', 'cooking', {'ing': '요리하는'}), O('등산', 'hiking', {'ing': '등산하는'})]),
             S('stay', '한국에 온 지 얼마나 됐어요?', 'How long have you been in Korea?', [
                 O('한 달', 'a month'), O('석 달', 'three months'), O('반년', 'half a year'), O('일 년', 'a year')]),
         ],
@@ -72,12 +82,12 @@ TOPICS = [
             L('만나서 반가워요.', 'Nice to meet you.'),
         ],
         'upgraded': [
-            L('안녕하세요. 제 이름은 {name}[이고/고], {country}에서 왔습니다.', "Hello. My name is {name}, and I'm from {country}."),
-            L('한국에 온 지는 {stay}쯤 됐어요.', "I've been in Korea for about {stay}."),
-            L('처음에는 {purpose} 왔는데, 지금은 한국 생활이 정말 재미있어요.', 'At first I came {purpose}, but now I really enjoy life in Korea.'),
+            L('안녕하세요. 제 이름은 {name}[이고/고], {country}에서 왔어요.', "Hello. My name is {name}, and I'm from {country}."),
+            L('한국에 온 지 {stay}쯤 됐어요.', "I've been in Korea for about {stay}."),
+            L('{purpose} 왔는데, 생각보다 한국 생활이 훨씬 재미있어요.', 'I came {purpose}, and life in Korea is much more fun than I expected.'),
             L('시간이 있을 때는 주로 {hobby:ing} 것을 좋아해요.', 'When I have time, I usually like {hobby}.'),
             L('앞으로 한국어를 더 열심히 공부해서 한국 친구들과 자유롭게 이야기하고 싶어요.', 'I want to study Korean harder so I can talk freely with Korean friends.'),
-            L('잘 부탁드립니다.', 'I look forward to getting to know you.'),
+            L('잘 부탁드려요.', 'I look forward to getting to know you.'),
         ],
     },
     {
@@ -105,7 +115,7 @@ TOPICS = [
             L('그래서 주말이 정말 좋아요.', 'So I really like weekends.'),
         ],
         'upgraded': [
-            L('평일에는 바빠서 주말에는 조금 늦게, {wake}쯤 일어나요.', "I'm busy on weekdays, so on weekends I get up a little late, around {wake}."),
+            L('평일에는 바빠서 주말에는 조금 늦게 {wake}쯤 일어나요.', "I'm busy on weekdays, so on weekends I get up a little late, around {wake}."),
             L('오전에는 보통 {act:go} 점심을 먹어요.', 'In the morning I usually {act}, and then have lunch.'),
             L('오후에는 {act2:yo}.', 'In the afternoon I {act2}.'),
             L('저녁에는 다음 주 계획을 세우면서 일찍 쉬는 편이에요.', 'In the evening I tend to rest early while planning the next week.'),
@@ -118,11 +128,13 @@ TOPICS = [
         'slots': [
             S('food', '어떤 음식을 좋아해요?', 'Which food do you like?', [
                 O('비빔밥', 'bibimbap'), O('김치찌개', 'kimchi stew'), O('떡볶이', 'tteokbokki'), O('삼계탕', 'ginseng chicken soup')]),
+            # 음식에 맞는 이유만(삼계탕은 맵지 않고, 떡볶이는 채소 음식이 아니다)
             S('reason', '왜 좋아해요?', 'Why do you like it?', [
-                O('매콤해서', "it's nicely spicy", {'reason': '매콤하기'}),
-                O('건강에 좋아서', "it's healthy", {'reason': '건강에 좋기'}),
-                O('채소가 많이 들어가서', 'it has lots of vegetables', {'reason': '채소가 많이 들어가기'}),
-                O('값이 싸고 배가 불러서', "it's cheap and filling", {'reason': '값이 싸고 배가 부르기'})]),
+                O('매콤해서', "it's nicely spicy", {'reason': '매콤하기'}, when={'food': ['비빔밥', '김치찌개', '떡볶이']}),
+                O('건강에 좋아서', "it's healthy", {'reason': '건강에 좋기'}, when={'food': ['비빔밥', '김치찌개', '삼계탕']}),
+                O('채소가 많이 들어가서', 'it has lots of vegetables', {'reason': '채소가 많이 들어가기'}, when={'food': '비빔밥'}),
+                O('값이 싸고 배가 불러서', "it's cheap and filling", {'reason': '값이 싸고 배가 부르기'}, when={'food': ['비빔밥', '김치찌개', '떡볶이']}),
+                O('먹으면 몸이 따뜻해져서', 'it warms me up', {'reason': '먹으면 몸이 따뜻해지기'}, when={'food': ['김치찌개', '삼계탕']})]),
             S('first', '어디에서 처음 먹어 봤어요?', 'Where did you first try it?', [
                 O('친구 집에서', "at a friend's home"), O('학교 식당에서', 'at the school cafeteria'), O('시장에서', 'at a market')]),
         ],
@@ -133,7 +145,7 @@ TOPICS = [
             L('일주일에 한 번쯤 먹어요.', 'I eat it about once a week.'),
         ],
         'upgraded': [
-            L('한국 음식은 다 좋아하지만, 그중에서 {food}[을/를] 제일 좋아해요.', 'I like all Korean food, but I like {food} the most.'),
+            L('한국 음식은 다 좋아하지만, 그중에서도 {food}[을/를] 제일 좋아해요.', 'I like all Korean food, but I like {food} the most.'),
             L('왜냐하면 {reason:reason} 때문이에요.', "That's because {reason}."),
             L('{first} 처음 먹어 봤는데, 그 맛을 잊을 수가 없었어요.', "I first tried it {first}, and I couldn't forget the taste."),
             L('요즘은 집에서 직접 만들어 보기도 해요.', 'These days I sometimes try making it myself at home.'),
@@ -158,7 +170,7 @@ TOPICS = [
             L('여보세요, 민수 씨? 저 {name}[이에요/예요].', "Hello, Minsu? It's {name}."),
             L('미안해요. {reason} 토요일에 영화를 못 볼 것 같아요.', "I'm sorry. I don't think I can see the movie on Saturday because {reason}."),
             L('대신 {newday}에 만날 수 있어요?', 'Can we meet {newday} instead?'),
-            L('{time}[이/가] 어때요?', 'How about {time}?'),
+            L('{time}[은/는] 어때요?', 'How about {time}?'),
             L('정말 미안해요. 그날 팝콘은 제가 살게요.', "I'm really sorry. I'll buy the popcorn that day."),
         ],
         'upgraded': [
@@ -167,7 +179,7 @@ TOPICS = [
             L('정말 미안한데, {reason} 그날은 못 갈 것 같아요.', "I'm really sorry, but I don't think I can go that day because {reason}."),
             L('혹시 {newday}에는 시간 괜찮아요?', 'Are you free {newday}, by any chance?'),
             L('괜찮으면 {time}에 영화관 앞에서 만나요.', "If that works, let's meet in front of the cinema at {time}."),
-            L('갑자기 바꿔서 미안해요. 대신 영화 보고 나서 제가 저녁 살게요.', "Sorry for the sudden change. To make up for it, I'll buy dinner after the movie."),
+            L('갑자기 바꿔서 미안해요. 대신 영화 보고 나서 제가 맛있는 거 살게요.', "Sorry for the sudden change. To make up for it, I'll treat you to something nice after the movie."),
         ],
     },
     {
@@ -179,9 +191,13 @@ TOPICS = [
             S('problem', '무슨 문제가 있어요?', "What's the problem?", [
                 O('사이즈가 좀 작아서', "it's a little too small"), O('사이즈가 좀 커서', "it's a little too big"),
                 O('여기에 얼룩이 있어서', "there's a stain here"), O('색깔이 사진하고 달라서', 'the color is different from the photo')]),
+            # 문제에 맞는 것만(작은데 '한 사이즈 작은 걸로' 같은 조합은 안 보임)
             S('want', '무엇으로 바꾸고 싶어요?', 'What would you like instead?', [
-                O('한 사이즈 큰 걸로', 'one a size bigger'), O('한 사이즈 작은 걸로', 'one a size smaller'),
-                O('같은 사이즈 새 걸로', 'a new one in the same size'), O('다른 색깔로', 'one in a different color')]),
+                O('한 사이즈 큰 걸로', 'one a size bigger', when={'problem': '사이즈가 좀 작아서'}),
+                O('한 사이즈 작은 걸로', 'one a size smaller', when={'problem': '사이즈가 좀 커서'}),
+                O('같은 사이즈 새 걸로', 'a new one in the same size', when={'problem': '여기에 얼룩이 있어서'}),
+                O('사진과 같은 색깔로', 'one in the color shown in the photo', when={'problem': '색깔이 사진하고 달라서'}),
+                O('다른 디자인으로', 'one in a different style')]),
         ],
         'basic': [
             L('저기요, 어제 여기서 이 {item}[을/를] 샀어요.', 'Excuse me, I bought this {item} here yesterday.'),
@@ -191,7 +207,7 @@ TOPICS = [
         ],
         'upgraded': [
             L('안녕하세요. 어제 여기서 이 {item}[을/를] 샀는데요.', 'Hello. I bought this {item} here yesterday.'),
-            L('집에 가서 다시 보니까 {problem} 교환하러 왔어요.', 'When I looked at it again at home, {problem}, so I came to exchange it.'),
+            L('집에 가서 확인해 보니까 {problem} 교환하러 왔어요.', 'When I checked it at home, {problem}, so I came to exchange it.'),
             L('혹시 {want} 바꿀 수 있을까요?', 'Would it be possible to get {want} instead?'),
             L('가격표도 그대로 있고, 영수증도 가지고 왔어요.', "The price tag is still on, and I've brought the receipt too."),
             L('만약 교환이 어려우면 환불도 괜찮아요.', "If an exchange is difficult, a refund is fine too."),
@@ -209,9 +225,13 @@ TOPICS = [
                 O('배탈', "I've had a stomachache and indigestion", {'yo': '배가 아프고 소화가 안 돼요', 'so': '배가 아프고 소화가 안 돼서'}),
                 O('콧물·재채기', "I've had a runny nose and been sneezing a lot", {'yo': '콧물이 나고 재채기를 많이 해요', 'so': '콧물이 나고 재채기를 많이 해서'})]),
             S('since', '언제부터 아팠어요?', 'Since when?', [O('어제부터', 'since yesterday'), O('이틀 전부터', 'for two days'), O('오늘 아침부터', 'since this morning')]),
+            # 증상에 맞는 원인만(배탈에 '비를 맞아서'는 안 보임)
             S('cause', '왜 그런 것 같아요?', 'What do you think caused it?', [
-                O('요즘 잠을 잘 못 자서', "I haven't been sleeping well lately"), O('비를 맞아서', 'I got caught in the rain'),
-                O('길거리 음식을 많이 먹어서', 'I ate a lot of street food'), O('에어컨을 세게 틀고 자서', 'I slept with the air conditioner on high')]),
+                O('요즘 잠을 잘 못 자서', "I haven't been sleeping well lately", when={'symptom': '두통·열'}),
+                O('비를 맞아서', 'I got caught in the rain', when={'symptom': ['두통·열', '기침·목', '콧물·재채기']}),
+                O('에어컨을 세게 틀고 자서', 'I slept with the air conditioner on high', when={'symptom': ['두통·열', '기침·목', '콧물·재채기']}),
+                O('길거리 음식을 많이 먹어서', 'I ate a lot of street food', when={'symptom': '배탈'}),
+                O('찬 음료를 너무 많이 마셔서', 'I drank too many cold drinks', when={'symptom': '배탈'})]),
         ],
         'basic': [
             L('안녕하세요, 선생님.', 'Hello, doctor.'),
@@ -221,7 +241,7 @@ TOPICS = [
         ],
         'upgraded': [
             L('안녕하세요, 선생님. 저는 한국에 여행하러 온 외국인이에요.', "Hello, doctor. I'm a foreigner visiting Korea."),
-            L('{since} {symptom:so} 잠을 거의 못 잤어요.', '{symptom} {since}, so I could hardly sleep.'),
+            L('{since} {symptom:so} 너무 힘들어요.', "{symptom} {since}, and it's really hard."),
             L('아마 {cause} 그런 것 같아요.', "I think it's probably because {cause}."),
             L('약을 먹으면 금방 나을까요?', 'Will I get better soon if I take medicine?'),
             L('그리고 다음 주에 비행기를 타야 하는데 괜찮을까요?', 'Also, I have to take a flight next week. Will that be okay?'),
@@ -234,31 +254,33 @@ TOPICS = [
         'q': L('그림을 보고 이야기를 해 보세요.', 'Look at the pictures and tell the story.'),
         'info': [
             L('그림 1: 버스·지하철·택시를 타고 휴대폰으로 음악을 들어요.', 'Picture 1: Riding along, listening to music on the phone.'),
-            L('그림 2: 급하게 내려요. 휴대폰은 의자 위에 있어요.', 'Picture 2: Getting off in a hurry. The phone is left on the seat.'),
+            L('그림 2: 급하게 내려요. 휴대폰은 자리에 그대로 있어요.', 'Picture 2: Getting off in a hurry. The phone is left on the seat.'),
             L('그림 3: 집에서 가방을 열어 보고 깜짝 놀라요.', 'Picture 3: At home, opening the bag in shock.'),
             L('그림 4: 휴대폰을 다시 찾고 웃어요.', 'Picture 4: Getting the phone back and smiling.'),
         ],
+        'images': [],  # 네 컷 그림(나중에 그림 — 그때까지 위 장면 설명 네 줄을 보여 준다)
         'slots': [
             NAME,
             S('veh', '무엇을 탔어요?', 'What did they ride?', [O('버스', 'bus'), O('지하철', 'subway'), O('택시', 'taxi')]),
             S('place', '어디에 가고 있었어요?', 'Where were they going?', [O('도서관에', 'to the library'), O('친구 집에', "to a friend's place"), O('시내에', 'downtown')]),
             S('found', '어떻게 찾았어요?', 'How did they get it back?', [
-                O('분실물 센터에 전화해서', 'called the lost-and-found center'),
+                O('분실물 센터에 전화해서', 'called the lost-and-found center', when={'veh': ['버스', '지하철']}),
+                O('택시 회사에 전화해서', 'called the taxi company', when={'veh': '택시'}),
                 O('친구 휴대폰으로 전화를 걸어서', "called the phone from a friend's phone"),
                 O('경찰서에 가서', 'went to the police station')]),
             S('feel', '기분이 어땠어요?', 'How did they feel?', [O('정말 기뻤어요', 'was really happy'), O('마음이 놓였어요', 'felt so relieved'), O('눈물이 날 뻔했어요', 'almost cried')]),
         ],
         'basic': [
             L('{name} 씨는 {veh}[을/를] 타고 {place} 갔어요.', '{name} took the {veh} {place}.'),
-            L('그런데 내릴 때 휴대폰을 의자 위에 두고 내렸어요.', 'But when getting off, {name} left the phone on the seat.'),
+            L('그런데 내릴 때 휴대폰을 자리에 두고 내렸어요.', 'But when getting off, {name} left the phone on the seat.'),
             L('집에 와서 휴대폰이 없는 것을 알고 깜짝 놀랐어요.', 'Back home, {name} noticed the phone was gone and was shocked.'),
             L('그래서 {found} 휴대폰을 찾았어요.', 'So {name} {found} and got it back.'),
-            L('{name} 씨는 {feel}.', '{name} {feel}.'),
+            L('휴대폰을 찾아서 {name} 씨는 {feel}.', 'Having found the phone, {name} {feel}.'),
         ],
         'upgraded': [
             L('어느 날 {name} 씨는 {veh}[을/를] 타고 {place} 가고 있었어요.', 'One day, {name} was taking the {veh} {place}.'),
             L('가는 동안 휴대폰으로 음악을 듣다가 잠깐 잠이 들었어요.', 'On the way, {name} was listening to music on the phone and dozed off.'),
-            L('깜짝 놀라 급하게 내리는 바람에 휴대폰을 의자 위에 두고 내리고 말았어요.', 'Startled awake, {name} got off in a hurry and ended up leaving the phone on the seat.'),
+            L('잠에서 깨 보니 벌써 내릴 곳이었어요. 너무 급하게 내리는 바람에 휴대폰을 자리에 두고 내리고 말았어요.', 'Waking up, {name} saw it was already the stop. Getting off in such a hurry, {name} ended up leaving the phone on the seat.'),
             L('집에 도착해서 가방을 열어 보니 휴대폰이 없었어요.', 'Arriving home and opening the bag, {name} found the phone was gone.'),
             L('다행히 {found} 휴대폰을 다시 찾을 수 있었어요.', 'Luckily, {name} {found} and was able to get the phone back.'),
             L('휴대폰을 받았을 때 {name} 씨는 {feel}. 그 뒤로는 내리기 전에 꼭 자리를 확인해요.', 'When getting the phone back, {name} {feel}. Since then, {name} always checks the seat before getting off.'),
@@ -273,26 +295,30 @@ TOPICS = [
             L('그림 3: 다 같이 뛰어서 비를 피해요.', 'Picture 3: Everyone runs to get out of the rain.'),
             L('그림 4: 젖은 옷을 입고 다 같이 웃어요.', 'Picture 4: In wet clothes, everyone is laughing together.'),
         ],
+        'images': [],  # 네 컷 그림(나중에 그림)
         'slots': [
             NAME,
             S('friend', '누구하고 갔어요?', 'Who did they go with?', [O('반 친구들과', 'with classmates'), O('룸메이트와', 'with a roommate'), O('회사 동료들과', 'with coworkers')]),
-            S('place', '어디로 갔어요?', 'Where did they go?', [O('한강 공원', 'the riverside park'), O('서울숲', 'Seoul Forest'), O('바닷가', 'the beach')]),
+            S('place', '어디로 갔어요?', 'Where did they go?', [O('한강 공원', 'the riverside park'), O('서울숲', 'Seoul Forest'), O('동네 공원', 'the neighborhood park')]),
             S('shelter', '어디로 비를 피했어요?', 'Where did they shelter?', [
                 O('근처 편의점으로', 'into a nearby convenience store'), O('작은 카페로', 'into a small café'), O('지하철역 안으로', 'into the subway station')]),
+            # 피한 곳에 맞는 것만(카페에서 라면은 안 보임). 마지막 보기 = 그림 4(젖은 옷으로 같이 웃기)
             S('after', '거기에서 뭘 했어요?', 'What did they do there?', [
-                O('라면을 먹으면서 이야기했어요', 'ate ramyeon and chatted'), O('보드게임을 했어요', 'played board games'),
-                O('비 오는 거리를 구경했어요', 'watched the rainy street')]),
+                O('라면을 먹으면서 이야기했어요', 'ate ramyeon and chatted', when={'shelter': '근처 편의점으로'}),
+                O('따뜻한 음료를 마시면서 몸을 녹였어요', 'warmed up with hot drinks', when={'shelter': ['근처 편의점으로', '작은 카페로']}),
+                O('비가 그칠 때까지 기다렸어요', 'waited until the rain stopped', when={'shelter': '지하철역 안으로'}),
+                O('서로 젖은 모습을 보고 한참 웃었어요', "looked at how soaked everyone was and laughed for a long time")]),
         ],
         'basic': [
             L('주말에 {name} 씨는 {friend} {place}[으로/로] 소풍을 갔어요.', 'On the weekend, {name} went on a picnic to {place} {friend}.'),
             L('그런데 갑자기 하늘이 어두워지고 비가 왔어요.', 'But suddenly the sky got dark and it started to rain.'),
             L('우산이 없어서 {shelter} 뛰어 들어갔어요.', 'Nobody had an umbrella, so they ran {shelter}.'),
             L('거기에서 {after}.', 'There they {after}.'),
-            L('소풍은 못 했지만 즐거운 하루였어요.', "They couldn't have the picnic, but it was a fun day."),
+            L('소풍은 제대로 못 했지만 즐거운 하루였어요.', "The picnic didn't really happen, but it was a fun day."),
         ],
         'upgraded': [
             L('날씨가 좋은 주말, {name} 씨는 {friend} {place}[으로/로] 소풍을 갔어요.', 'On a sunny weekend, {name} went on a picnic to {place} {friend}.'),
-            L('돗자리를 펴고 도시락을 꺼내려고 하는데 갑자기 하늘이 어두워졌어요.', 'Just as they spread a mat and were about to take out their lunch, the sky suddenly turned dark.'),
+            L('돗자리를 펴고 도시락을 꺼내려고 할 때 갑자기 하늘이 어두워졌어요.', 'Just as they spread a mat and were about to take out their lunch, the sky suddenly turned dark.'),
             L('곧 비가 쏟아지기 시작했고, 우산을 가져온 사람은 아무도 없었어요.', 'Soon the rain began pouring down, and nobody had brought an umbrella.'),
             L('그래서 모두 짐을 챙겨서 {shelter} 뛰어 들어갔어요.', 'So everyone grabbed their things and ran {shelter}.'),
             L('옷은 다 젖었지만 거기에서 {after}.', 'Their clothes were soaked, but there they {after}.'),
@@ -315,9 +341,9 @@ TOPICS = [
                 O('집중이 더 잘 돼서', 'I can concentrate better', {'reason': '집중이 더 잘 되기'}, when={'side': '교실 수업'})]),
             S('r2', '두 번째 이유는요?', 'Your second reason?', [
                 O('비용이 적게 들어서', 'it costs less', {'reason': '비용이 적게 들기'}, when={'side': '온라인 수업'}),
-                O('내 속도에 맞춰 공부할 수 있어서', 'I can study at my own pace', {'reason': '내 속도에 맞춰 공부할 수 있기'}, when={'side': '온라인 수업'}),
+                O('제 속도에 맞춰 공부할 수 있어서', 'I can study at my own pace', {'reason': '제 속도에 맞춰 공부할 수 있기'}, when={'side': '온라인 수업'}),
                 O('말하기 연습을 많이 할 수 있어서', 'I get more speaking practice', {'reason': '말하기 연습을 많이 할 수 있기'}, when={'side': '교실 수업'}),
-                O('생활이 규칙적으로 돼서', 'my daily routine becomes more regular', {'reason': '생활이 규칙적으로 되기'}, when={'side': '교실 수업'})]),
+                O('규칙적으로 생활할 수 있어서', 'I can keep a regular daily routine', {'reason': '규칙적으로 생활할 수 있기'}, when={'side': '교실 수업'})]),
         ],
         'basic': [
             L('저는 {side}[이/가] 더 좋다고 생각해요.', 'I think {side} are better.'),
@@ -337,7 +363,9 @@ TOPICS = [
         'id': 'city_country', 'level': 4, 'title': '도시와 시골', 'title_en': 'City or countryside',
         'q': L('도시와 시골 중에서 어디에서 살고 싶어요? 이유를 말해 보세요.', 'Would you rather live in the city or the countryside? Give your reasons.'),
         'slots': [
-            S('side', '어디에서 살고 싶어요?', 'Where would you like to live?', [O('도시', 'the city'), O('시골', 'the countryside')]),
+            S('side', '어디에서 살고 싶어요?', 'Where would you like to live?', [
+                O('도시', 'the city', {'plan': '지금처럼 도시에서 계속 살고 싶어요'}, {'plan': "I'd like to keep living in the city as I do now"}),
+                O('시골', 'the countryside', {'plan': '시골에서 한번 살아 보고 싶어요'}, {'plan': "I'd like to try living in the countryside"})]),
             S('r1', '첫 번째 이유는요?', 'Your first reason?', [
                 O('교통이 편리해서', 'transportation is convenient', {'reason': '교통이 편리하기'}, when={'side': '도시'}),
                 O('일자리가 많아서', 'there are more jobs', {'reason': '일자리가 많기'}, when={'side': '도시'}),
@@ -360,8 +388,8 @@ TOPICS = [
         'upgraded': [
             L('도시와 시골은 각각 장점이 있지만, 저는 {side}에서 사는 것이 더 좋다고 생각해요.', 'The city and the countryside each have their merits, but I think living in {side} is better.'),
             L('가장 큰 이유는 {r1:reason} 때문이에요.', 'The biggest reason is that {r1}.'),
-            L('그리고 {r2:reason} 때문에 더 만족스럽게 살 수 있어요.', 'Also, because {r2}, I can live more happily.'),
-            L('한국에서 더 오래 지내게 된다면 {side}에서 한번 살아 보고 싶어요.', 'If I end up staying in Korea longer, I would like to try living in {side}.'),
+            L('그리고 {r2:reason} 때문에 생활이 더 만족스러울 것 같아요.', 'Also, because {r2}, I think life would be more satisfying.'),
+            L('한국에서 더 오래 지내게 된다면 {side:plan}.', 'If I end up staying in Korea longer, {side:plan}.'),
         ],
     },
     # ── 5. 자료 설명하기 ──
@@ -369,10 +397,11 @@ TOPICS = [
         'id': 'free_time_survey', 'level': 5, 'title': '대학생 여가 활동 조사', 'title_en': "Survey: students' free time",
         'q': L('다음 자료를 보고 설명하십시오. 그리고 변화의 이유와 앞으로의 모습을 이야기하십시오.',
                'Explain the data below. Then talk about the reason for the change and what may happen next.'),
-        'info': [
-            L('조사 대상: 대학생 500명 (연습용 가상 자료)', 'Surveyed: 500 university students (made-up practice data)'),
-            L('여가 활동: 동영상 보기 38% · 운동 22% · 친구 만나기 20% · 게임 12% · 기타 8%', 'Free time: watching videos 38% · exercise 22% · meeting friends 20% · games 12% · other 8%'),
-            L('운동: 10년 전 12% → 올해 22%', 'Exercise: 12% ten years ago → 22% this year'),
+        'charts': [
+            C('bar', '대학생 여가 활동 (500명)', "Students' free-time activities (500 people)",
+              ['동영상 보기', '운동', '친구 만나기', '게임', '기타'], ['Watching videos', 'Exercise', 'Meeting friends', 'Games', 'Other'],
+              [38, 22, 20, 12, 8], '%', '%'),
+            C('bar', '운동하는 대학생 비율', 'Students who exercise', ['10년 전', '올해'], ['10 years ago', 'This year'], [12, 22], '%', '%'),
         ],
         'slots': [
             S('cause', '운동이 왜 늘었을까요?', 'Why did exercise go up?', [
@@ -380,7 +409,7 @@ TOPICS = [
                 O('집 근처에 운동 시설이 많아졌기', 'there are more fitness facilities near home'),
                 O('운동 영상을 보고 따라 하는 사람이 늘었기', 'more people follow along with workout videos')]),
             S('predict', '앞으로 어떻게 될까요?', 'What will happen next?', [
-                O('운동하는 학생은 계속 늘어날', 'the number of students who exercise will keep rising'),
+                O('운동하는 학생이 계속 늘어날', 'the number of students who exercise will keep rising'),
                 O('영상을 보면서 운동하는 사람이 더 많아질', 'more people will exercise while watching videos')]),
             S('mine', '나는 어때요?', 'What about you?', [
                 O('저도 요즘 운동을 자주 하는 편입니다', 'I also tend to exercise often these days'),
@@ -405,10 +434,11 @@ TOPICS = [
         'id': 'tourists', 'level': 5, 'title': '외국인 관광객 변화', 'title_en': 'Change in foreign visitors',
         'q': L('다음 자료를 보고 관광객의 변화와 원인, 앞으로 필요한 일을 설명하십시오.',
                'Explain the change in visitors, its cause, and what needs to be done next.'),
-        'info': [
-            L('한국을 찾은 외국인 관광객 (연습용 가상 자료)', 'Foreign visitors to Korea (made-up practice data)'),
-            L('관광객 수: 4년 전 300만 명 → 올해 900만 명', 'Number of visitors: 3 million four years ago → 9 million this year'),
-            L('방문 목적: 쇼핑 35% · 음식 30% · 드라마·공연 장소 20% · 자연 15%', 'Purpose: shopping 35% · food 30% · drama and concert spots 20% · nature 15%'),
+        'charts': [
+            C('line', '한국을 찾은 외국인 관광객 수', 'Foreign visitors to Korea', ['4년 전', '3년 전', '2년 전', '작년', '올해'],
+              ['4 yrs ago', '3 yrs ago', '2 yrs ago', 'Last year', 'This year'], [300, 420, 580, 750, 900], '만 명', '×10,000 people'),
+            C('bar', '방문 목적', 'Purpose of visit', ['쇼핑', '음식', '드라마·공연 장소', '자연'], ['Shopping', 'Food', 'Drama & concert spots', 'Nature'],
+              [35, 30, 20, 15], '%', '%'),
         ],
         'slots': [
             S('cause', '왜 늘었을까요?', 'Why did the number grow?', [
@@ -418,7 +448,7 @@ TOPICS = [
             S('need', '앞으로 무엇이 필요할까요?', 'What is needed next?', [
                 O('외국어 안내를 늘려야', 'we should add more foreign-language signs and guides'),
                 O('지방 관광지도 더 알려야', 'we should promote places outside the big cities more'),
-                O('교통 카드를 더 쉽게 쓰게 해야', 'we should make transit cards easier to use')]),
+                O('외국인도 교통 카드를 쉽게 쓸 수 있게 해야', 'we should make it easy for foreigners to use transit cards too')]),
         ],
         'basic': [
             L('한국을 찾는 외국인 관광객이 크게 늘었습니다.', 'The number of foreign visitors to Korea has risen sharply.'),
@@ -431,7 +461,7 @@ TOPICS = [
             L('관광객 수는 4년 전 300만 명에서 올해 900만 명으로 세 배가 되었습니다.', 'The number of visitors tripled, from 3 million four years ago to 9 million this year.'),
             L('방문 목적을 보면 쇼핑이 35%로 가장 높았고, 음식이 30%, 드라마·공연 장소가 20%로 뒤를 이었습니다.', 'Looking at the purposes, shopping was highest at 35%, followed by food at 30% and drama and concert spots at 20%.'),
             L('이렇게 관광객이 증가한 것은 {cause} 때문이라고 할 수 있습니다.', 'This increase can be explained by the fact that {cause}.'),
-            L('앞으로 관광객이 더 편하게 여행할 수 있도록 {need} 할 것입니다.', 'To help visitors travel more comfortably, {need}.'),
+            L('앞으로 더 많은 관광객이 한국을 즐길 수 있도록 {need} 할 것입니다.', 'So that more visitors can enjoy Korea, {need}.'),
         ],
     },
     # ── 6. 사회 문제 토론 ──
@@ -449,10 +479,13 @@ TOPICS = [
             S('stance', '내 의견은요?', 'Your opinion?', [
                 O('재택근무를 더 늘려야', 'working from home should be expanded'),
                 O('사무실 근무와 재택근무를 함께 해야', 'office work and working from home should be combined'),
-                O('재택근무는 필요할 때만 해야', 'working from home should be used only when needed')]),
+                O('재택근무를 필요할 때만 해야', 'working from home should be used only when needed')]),
+            # 고른 문제점에 맞는 해결책만
             S('solution', '문제를 줄이려면요?', 'How can we reduce the problems?', [
-                O('정기적으로 화상 회의를 하는', 'hold regular video meetings'), O('근무 시간을 분명하게 정하는', 'set clear working hours'),
-                O('일주일에 한두 번은 사무실에서 만나는', 'meet at the office once or twice a week')]),
+                O('정기적으로 화상 회의를 하는', 'hold regular video meetings', when={'con': ['동료와 소통하기 어렵다는', '혼자 일해서 외로움을 느낄 수 있다는']}),
+                O('근무 시간을 분명하게 정하는', 'set clear working hours', when={'con': '일과 휴식의 경계가 흐려진다는'}),
+                O('집 안에 일하는 공간을 따로 만드는', 'set aside a separate workspace at home', when={'con': '일과 휴식의 경계가 흐려진다는'}),
+                O('일주일에 한두 번은 사무실에서 만나는', 'meet at the office once or twice a week', when={'con': ['동료와 소통하기 어렵다는', '혼자 일해서 외로움을 느낄 수 있다는']})]),
         ],
         'basic': [
             L('요즘 집에서 일하는 사람이 많아졌습니다.', 'These days more people work from home.'),
@@ -465,7 +498,7 @@ TOPICS = [
             L('재택근무의 가장 큰 장점은 {pro} 점입니다.', 'The biggest advantage of working from home is that {pro}.'),
             L('반면에 {con} 단점도 있습니다.', 'On the other hand, there is the drawback that {con}.'),
             L('이러한 점을 생각해 볼 때 저는 {stance} 한다고 생각합니다.', 'Considering these points, I think {stance}.'),
-            L('그리고 문제점을 줄이려면 {solution} 노력이 필요합니다.', 'And to reduce the problems, we need to {solution}.'),
+            L('그리고 이런 문제를 줄이려면 {solution} 것이 좋겠습니다.', 'And to reduce this problem, it would be good to {solution}.'),
             L('이렇게 하면 회사와 직원 모두에게 도움이 될 것입니다.', 'This way, it will benefit both companies and employees.'),
         ],
     },
@@ -482,14 +515,14 @@ TOPICS = [
                 O('배달 음식을 시킬 때 일회용 수저를 받지 않는', 'refusing disposable cutlery with delivery food')]),
             S('gov', '정부와 기업은요?', 'And the government and companies?', [
                 O('일회용 컵 보증금 제도를 넓혀야', 'the cup deposit system should be expanded'),
-                O('재활용하기 쉬운 포장을 쓰게 해야', 'companies should be required to use easy-to-recycle packaging'),
+                O('재활용하기 쉬운 포장재를 써야', 'packaging that is easy to recycle should be used'),
                 O('친환경 제품을 파는 가게를 지원해야', 'stores selling eco-friendly products should be supported')]),
         ],
         'basic': [
             L('요즘 일회용품을 너무 많이 사용하고 있습니다.', 'These days we use far too many disposable products.'),
             L('일회용품을 많이 쓰면 {problem} 문제가 생깁니다.', 'Using many disposables causes the problem that {problem}.'),
             L('그래서 개인은 {personal} 습관을 가져야 합니다.', 'So individuals should make a habit of {personal}.'),
-            L('그리고 {gov} 합니다.', 'Also, {gov}.'),
+            L('그리고 사회적으로는 {gov} 합니다.', 'Also, as a society, {gov}.'),
         ],
         'upgraded': [
             L('편리하다는 이유로 일회용 컵과 비닐봉지를 쓰는 사람이 많습니다.', 'Many people use disposable cups and plastic bags because they are convenient.'),
@@ -506,6 +539,26 @@ REF = re.compile(r'\{(\w+)(?::(\w+))?\}(?:\[([^\]]+)\])?')
 JOSA = {'이/가', '을/를', '은/는', '이에요/예요', '으로/로', '이고/고', '과/와'}
 
 
+def opts(slot, ans):
+    """이 답(ans)에서 보이는 보기 — 앱 TopikPractice.options 와 같다."""
+    def ok(v, got):
+        return got in v if isinstance(v, list) else got == v
+    return [o for o in slot['options'] if all(ok(v, ans.get(k)) for k, v in (o.get('when') or {}).items())]
+
+
+def combos(t):
+    """고를 수 있는 모든 조합(칸 차례대로)."""
+    out = [{}]
+    for s in t['slots']:
+        nxt = []
+        for a in out:
+            os_ = opts(s, a)
+            assert os_, (t['id'], s['id'], a)  # 어떤 앞 답에서도 보기가 하나는 남는다
+            nxt += [{**a, s['id']: o['ko']} for o in os_]
+        out = nxt
+    return out
+
+
 def check():
     ids = set()
     for t in TOPICS:
@@ -517,7 +570,14 @@ def check():
             assert 2 <= len(s['options']) <= 6, (t['id'], s['id'])
             for o in s['options']:
                 for k, v in (o.get('when') or {}).items():
-                    assert v in [x['ko'] for x in slots[k]['options']], (t['id'], s['id'], k, v)
+                    assert list(slots).index(k) < list(slots).index(s['id']), (t['id'], s['id'], k)  # 앞 칸만
+                    for one in (v if isinstance(v, list) else [v]):
+                        assert one in [x['ko'] for x in slots[k]['options']], (t['id'], s['id'], k, one)
+        assert combos(t)
+        if t['level'] == 3:
+            assert isinstance(t.get('images'), list) and len(t['images']) in (0, 4), t['id']
+        if t['level'] == 5:
+            assert t.get('charts'), t['id']
         for lv in ('basic', 'upgraded'):
             for line in t[lv]:
                 for side in ('ko', 'en'):

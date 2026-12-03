@@ -35,6 +35,14 @@ void main() {
     }
   });
 
+  test('TOPIK 말하기 — 첫 주제 free, 나머지 exam(프로+TOPIK)', () {
+    final topics = (jsonDecode(File('assets/data/topik/practice_ko.json').readAsStringSync())['topics'] as List).cast<Map<String, dynamic>>();
+    expect(topics, isNotEmpty);
+    for (var i = 0; i < topics.length; i++) {
+      expect(cat[UsagePages.topik(topics[i]['id'] as String)], i < 1 ? 'free' : 'exam', reason: topics[i]['id'] as String);
+    }
+  });
+
   test('고정 화면 ID 가 목록에 있다', () {
     for (final p in [UsagePages.vocab, UsagePages.particles, UsagePages.loanwords, UsagePages.loanwordQuiz, UsagePages.hanja, UsagePages.hangul]) {
       expect(cat[p], 'free', reason: p);

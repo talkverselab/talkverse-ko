@@ -9,10 +9,12 @@ import '../../data/usage_pages.dart';
 import '../../drama/drama_theme.dart';
 import '../../services/script_sync.dart';
 import '../../services/tts_service.dart';
+import 'topik_chart.dart';
 
 /// TOPIK 말하기 실전연습(베트남어앱 OPI 실전연습을 옮김, 사용자 결정 2026-12-03 — 한국어앱의 시험 메뉴는 TOPIK 말하기).
 /// 주제마다: 기본/업그레이드 고르기 → 질문마다 보기 고르기 → 내 답안(한국어 + 영어) → 외우기(고른 말 가리기·전부 가리기).
-/// 자료 `topik/practice_ko.json`(tools/build_topik_practice_ko.py) = {tasks:[{level,ko,en,tip,tip_en}], topics:[{id,level,title,title_en,q,info?,slots,basic,upgraded}]}.
+/// 자료 `topik/practice_ko.json`(tools/build_topik_practice_ko.py) = {tasks:[{level,ko,en,tip,tip_en}], topics:[{id,level,title,title_en,q,info?,charts?,images?,slots,basic,upgraded}]}.
+/// charts(5단계) = 앱이 그리는 그래프(topik_chart.dart) · images(3단계) = 네 컷 그림 경로(비면 info 의 장면 설명을 보여 줌).
 /// 서버 원고(ScriptSync)로 바뀌므로 빌드 없이 주제를 늘릴 수 있다.
 class TopikPractice {
   TopikPractice._();
@@ -22,9 +24,9 @@ class TopikPractice {
   static void clear() => _f = null;
 
   /// 이용권 없이 열리는 주제 수 — 첫 주제만 맛보기(베트남어앱과 같게).
-  /// 지금은 프로 이용권(Entitlement.premium)이 연다. 시험 전용 상품(베트남어앱의 「프로+OPI」 같은)은 사용자 결정 뒤.
+  /// 나머지는 시험 상품 「프로+TOPIK」(Entitlement.exam)이 연다 — 프로 이용권만으로는 안 열림(uk 12-03).
   static const freeTopics = 1;
-  static bool locked(int index) => !Entitlement.premium && index >= freeTopics;
+  static bool locked(int index) => !Entitlement.exam && index >= freeTopics;
 
   static final _ref = RegExp(r'\{(\w+)(?::(\w+))?\}(?:\[([^\]]+)\])?');
 
@@ -43,10 +45,10 @@ class TopikPractice {
     return (b == 0 || (pair == '으로/로' && b == 8)) ? p[1] : p[0];
   }
 
-  /// 이 답(ans)에서 고를 수 있는 보기 — when 조건이 맞는 것만.
+  /// 이 답(ans)에서 고를 수 있는 보기 — when 조건이 맞는 것만. when 값은 ko 하나 또는 [ko, …](그중 하나면 보임).
   static List<Map<String, dynamic>> options(Map<String, dynamic> slot, Map<String, String> ans) => [
         for (final o in (slot['options'] as List).cast<Map<String, dynamic>>())
-          if (((o['when'] as Map?) ?? const {}).entries.every((e) => ans[e.key] == e.value)) o,
+          if (((o['when'] as Map?) ?? const {}).entries.every((e) => e.value is List ? (e.value as List).contains(ans[e.key]) : ans[e.key] == e.value)) o,
       ];
 
   static Map<String, dynamic>? option(Map<String, dynamic>? slot, String? key) {
@@ -212,6 +214,8 @@ class _TopikPracticeScreenState extends State<TopikPracticeScreen> {
   Widget _question() {
     final q = t['q'] as Map;
     final info = (t['info'] as List?)?.cast<Map>() ?? const [];
+    final charts = (t['charts'] as List?)?.cast<Map<String, dynamic>>() ?? const [];
+    final images = (t['images'] as List?)?.cast<String>() ?? const [];
     return Container(
       padding: const EdgeInsets.all(14),
       decoration: BoxDecoration(color: DramaColors.card, borderRadius: BorderRadius.circular(14), border: Border.all(color: DramaColors.line)),
@@ -228,7 +232,8 @@ class _TopikPracticeScreenState extends State<TopikPracticeScreen> {
           ),
         ]),
         Text(q['en'] as String, style: const TextStyle(color: DramaColors.body, fontSize: 13.5, height: 1.4)),
-        if (info.isNotEmpty) ...[
+        for (final c in charts) TopikChart(chart: c),
+        if (images.isNotEmpty) _pictures(images, info) else if (info.isNotEmpty) ...[
           const SizedBox(height: 10),
           Container(
             width: double.infinity,
@@ -249,6 +254,43 @@ class _TopikPracticeScreenState extends State<TopikPracticeScreen> {
       ]),
     );
   }
+
+  /// 3단계 네 컷 그림 — 2×2, 그림 밑에 장면 설명(info 같은 차례). 그림을 못 읽으면 설명만.
+  Widget _pictures(List<String> images, List<Map> info) => Padding(
+        padding: const EdgeInsets.only(top: 10),
+        child: GridView.count(
+          key: const ValueKey('topik-pictures'),
+          crossAxisCount: 2,
+          shrinkWrap: true,
+          physics: const NeverScrollableScrollPhysics(),
+          mainAxisSpacing: 8,
+          crossAxisSpacing: 8,
+          childAspectRatio: 0.82,
+          children: [
+            for (var i = 0; i < images.length; i++)
+              Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Expanded(
+                  child: ClipRRect(
+                    borderRadius: BorderRadius.circular(10),
+                    child: Container(
+                      width: double.infinity,
+                      color: DramaColors.jadeSoft,
+                      child: images[i].startsWith('http')
+                          ? Image.network(images[i], fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox())
+                          : Image.asset(images[i], fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox()),
+                    ),
+                  ),
+                ),
+                if (i < info.length)
+                  Padding(
+                    padding: const EdgeInsets.only(top: 4),
+                    child: Text(info[i]['ko'] as String,
+                        maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(color: DramaColors.body, fontSize: 11.5, height: 1.3)),
+                  ),
+              ]),
+          ],
+        ),
+      );
 
   List<Widget> _levelPick() => [
         Padding(

@@ -759,7 +759,7 @@
   {
    "page": "ep/r1_love_c3",
    "tier": "pro",
-   "title": "어제 클럽"
+   "title": "어제 버스킹"
   },
   {
    "page": "ep/r1_love_c4",
@@ -1064,7 +1064,7 @@
   {
    "page": "ep/r2_love_b2",
    "tier": "pro",
-   "title": "술김에"
+   "title": "졸려서 그래"
   },
   {
    "page": "ep/r2_love_b3",
@@ -1394,52 +1394,87 @@
   {
    "page": "l0/day1",
    "tier": "free",
-   "title": "L0 everyday sentences — day 1"
+   "title": "L0 everyday sentences — 1. 첫 인사"
   },
   {
    "page": "l0/day2",
    "tier": "free",
-   "title": "L0 everyday sentences — day 2"
+   "title": "L0 everyday sentences — 2. 짧은 대답"
   },
   {
    "page": "l0/day3",
    "tier": "free",
-   "title": "L0 everyday sentences — day 3"
+   "title": "L0 everyday sentences — 3. 다시 묻기"
   },
   {
    "page": "l0/day4",
    "tier": "free",
-   "title": "L0 everyday sentences — day 4"
+   "title": "L0 everyday sentences — 4. 이게 뭐예요?"
   },
   {
    "page": "l0/day5",
    "tier": "free",
-   "title": "L0 everyday sentences — day 5"
+   "title": "L0 everyday sentences — 5. 편의점에서"
   },
   {
    "page": "l0/day6",
    "tier": "free",
-   "title": "L0 everyday sentences — day 6"
+   "title": "L0 everyday sentences — 6. 식당에서"
   },
   {
    "page": "l0/day7",
    "tier": "free",
-   "title": "L0 everyday sentences — day 7"
+   "title": "L0 everyday sentences — 7. 길 찾기"
   },
   {
    "page": "l0/day8",
    "tier": "free",
-   "title": "L0 everyday sentences — day 8"
+   "title": "L0 everyday sentences — 8. 집에 놀러 가기"
   },
   {
    "page": "l0/day9",
    "tier": "free",
-   "title": "L0 everyday sentences — day 9"
+   "title": "L0 everyday sentences — 9. 약속 잡기"
   },
   {
    "page": "l0/day10",
    "tier": "free",
-   "title": "L0 everyday sentences — day 10"
+   "title": "L0 everyday sentences — 10. 헤어질 때"
+  },
+  {
+   "page": "l0/day11",
+   "tier": "free",
+   "title": "L0 everyday sentences — 11. 부탁하기"
+  },
+  {
+   "page": "l0/day12",
+   "tier": "free",
+   "title": "L0 everyday sentences — 12. 회사에서"
+  },
+  {
+   "page": "l0/day13",
+   "tier": "free",
+   "title": "L0 everyday sentences — 13. 응원할 때"
+  },
+  {
+   "page": "l0/day14",
+   "tier": "free",
+   "title": "L0 everyday sentences — 14. 아프고 힘들 때"
+  },
+  {
+   "page": "l0/day15",
+   "tier": "free",
+   "title": "L0 everyday sentences — 15. 마음 전하기"
+  },
+  {
+   "page": "l0/day16",
+   "tier": "free",
+   "title": "L0 everyday sentences — 16. 생각 말하기"
+  },
+  {
+   "page": "l0/day17",
+   "tier": "free",
+   "title": "L0 everyday sentences — 17. 아는 사이"
   },
   {
    "page": "topik/intro",
@@ -1448,67 +1483,67 @@
   },
   {
    "page": "topik/weekend",
-   "tier": "pro",
+   "tier": "exam",
    "title": "TOPIK speaking — Your weekend"
   },
   {
    "page": "topik/food",
-   "tier": "pro",
+   "tier": "exam",
    "title": "TOPIK speaking — Your favorite Korean food"
   },
   {
    "page": "topik/change_plan",
-   "tier": "pro",
+   "tier": "exam",
    "title": "TOPIK speaking — Changing plans with a friend"
   },
   {
    "page": "topik/exchange",
-   "tier": "pro",
+   "tier": "exam",
    "title": "TOPIK speaking — Exchanging an item at a store"
   },
   {
    "page": "topik/clinic",
-   "tier": "pro",
+   "tier": "exam",
    "title": "TOPIK speaking — Describing symptoms at a clinic"
   },
   {
    "page": "topik/lost_phone",
-   "tier": "pro",
+   "tier": "exam",
    "title": "TOPIK speaking — The day the phone went missing"
   },
   {
    "page": "topik/rain_picnic",
-   "tier": "pro",
+   "tier": "exam",
    "title": "TOPIK speaking — Rain on picnic day"
   },
   {
    "page": "topik/online_class",
-   "tier": "pro",
+   "tier": "exam",
    "title": "TOPIK speaking — Online vs classroom classes"
   },
   {
    "page": "topik/city_country",
-   "tier": "pro",
+   "tier": "exam",
    "title": "TOPIK speaking — City or countryside"
   },
   {
    "page": "topik/free_time_survey",
-   "tier": "pro",
+   "tier": "exam",
    "title": "TOPIK speaking — Survey: students' free time"
   },
   {
    "page": "topik/tourists",
-   "tier": "pro",
+   "tier": "exam",
    "title": "TOPIK speaking — Change in foreign visitors"
   },
   {
    "page": "topik/remote_work",
-   "tier": "pro",
+   "tier": "exam",
    "title": "TOPIK speaking — Working from home"
   },
   {
    "page": "topik/disposables",
-   "tier": "pro",
+   "tier": "exam",
    "title": "TOPIK speaking — Cutting down on disposables"
   },
   {

@@ -6,7 +6,7 @@ import '../../drama/drama_theme.dart';
 import 'topik_practice_screen.dart';
 
 /// 「TOPIK 말하기」 메뉴 — 과제 여섯 단계(질문에 답하기 → 사회 문제 토론)별 주제 목록.
-/// 첫 주제만 맛보기로 열리고, 나머지는 이용권(지금은 프로 이용권 — 시험 전용 상품은 사용자 결정 뒤)으로 열린다.
+/// 첫 주제만 맛보기로 열리고, 나머지는 시험 상품 「프로+TOPIK」(Entitlement.exam)으로 열린다 — 잠긴 주제를 누르면 결제 화면.
 class TopikMenuScreen extends StatefulWidget {
   const TopikMenuScreen({super.key});
   @override
