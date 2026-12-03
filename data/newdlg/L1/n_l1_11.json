@@ -1,0 +1,84 @@
+{
+ "id": "n_l1_11",
+ "level": "L1",
+ "title": "학원 안 간 아들",
+ "scene": "엄마가 학원에 안 간 아들에게 보내는 채팅",
+ "goal": "Mom finds out about skipped class",
+ "register": "casual",
+ "speakers": {
+  "A": "엄마",
+  "B": "아들"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "너 오늘 학원 안 갔어? 선생님한테 전화 왔어.",
+   "en": "You didn't go to the academy today? Your teacher called."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아, 그게... 배가 너무 아파서 못 갔어.",
+   "en": "Oh, that's... My stomach hurt too much, so I couldn't go."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그럼 엄마한테 먼저 말을 했어야지.",
+   "en": "Then you should've told me first."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "미안. 엄마가 걱정할까 봐 그랬어.",
+   "en": "Sorry. I didn't want you to worry."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "걱정은 말 안 해서 더 하는 거야. 지금은 괜찮아?",
+   "en": "I worry more when you don't tell me. Are you okay now?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "응, 이제 괜찮아. 집에 있어.",
+   "en": "Yeah, I'm fine now. I'm at home."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그래, 오늘은 쉬어. 다음부터는 꼭 말해.",
+   "en": "Okay, rest today. Next time, make sure you tell me."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "응, 알았어. 미안해, 엄마.",
+   "en": "Okay, got it. Sorry, Mom."
+  }
+ ],
+ "key": [
+  {
+   "expr": "했어야지",
+   "ko": "그때 했어야 했다고 아쉬워하는 말",
+   "en": "you should have"
+  },
+  {
+   "expr": "걱정할까 봐",
+   "ko": "걱정할 것 같아서",
+   "en": "in case you'd worry"
+  },
+  {
+   "expr": "다음부터는",
+   "ko": "이번 뒤로는 계속",
+   "en": "from next time on"
+  }
+ ],
+ "dictation": [
+  3,
+  7
+ ]
+}

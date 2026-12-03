@@ -1,0 +1,139 @@
+@ n_l1_21 | L1 | 아버지 생신 선물 | 남매가 아버지 생신 선물을 정하는 채팅 | Choosing Dad's birthday gift | casual | A=누나, B=남동생
+A: 다음 주 아버지 생신인데 선물 뭐 할까? / Dad's birthday is next week. What should we get him?
+B: 작년엔 지갑 드렸잖아. 이번엔 다른 거 하자. / We gave him a wallet last year. Let's do something else.
+A: 요즘 산에 자주 다니시니까 등산화 어때? / He's been hiking a lot lately, so how about hiking boots?
+B: 좋다. 근데 얼마 정도 해? / Nice. But how much are they?
+A: 괜찮은 건 십만 원 넘어. / Decent ones are over 100,000 won.
+B: 반반 내자. 나 오만 원 보낼게. / Let's split it. I'll send 50,000 won.
+A: 오케이. 그리고 어머니한테는 비밀이야. / Okay. And it's a secret from Mom.
+B: 왜? 엄마는 말해도 되잖아. / Why? We can tell Mom.
+* 드리다 / 「주다」의 높임말 / give (to elders)
+* 반반 내자 / 돈을 똑같이 나눠서 내자 / let's split it
+* 비밀이야 / 다른 사람에게 말하면 안 된다 / it's a secret
+# 3,6
+
+@ n_l1_22 | L1 | 아들 자랑 | 회사 동료가 아들 자랑을 하는 대화 | A proud dad at the office | polite | A=과장, B=동료
+A: 이것 좀 보세요. 우리 아들이 그린 그림이에요. / Look at this. My son drew this picture.
+B: 어머, 진짜 잘 그렸네요! 몇 살이에요? / Oh my, it's really good! How old is he?
+A: 이제 일곱 살이요. 매일 그림만 그려요. / He's seven now. He draws all day long.
+B: 아버지 닮아서 손이 좋은가 봐요. / He must have good hands like his dad.
+A: 하하, 저는 그림 하나도 못 그려요. / Haha, I can't draw at all.
+B: 그럼 어머니 닮았나 봐요. / Then he must take after his mom.
+A: 맞아요. 그래서 집에서 저만 그림을 못 그려요. / That's right. So I'm the only one at home who can't draw.
+B: 아이, 참. 자식 자랑은 언제 들어도 좋네요. / Oh, come on. Hearing people brag about their kids never gets old.
+* 어머 / 놀라거나 감탄할 때 (주로 여자가 씀) / oh my
+* 닮다 / 생김새나 성격이 비슷하다 / take after
+* 자식 자랑 / 자기 아이를 남에게 자랑하는 일 / bragging about your kids
+# 1,4
+
+@ n_l1_23 | L1 | 경찰이 왔대 | 아파트 이웃끼리 밤에 있었던 일을 묻는 채팅 | Police came last night? | polite | A=이웃1, B=이웃2
+A: 어젯밤에 우리 아파트에 경찰 왔었다는 거 들으셨어요? / Did you hear the police came to our apartment last night?
+B: 네? 무슨 사건 있었어요? / What? Did something happen?
+A: 큰일은 아니고, 위층 개가 너무 짖어서 신고가 들어갔대요. / Nothing big. Someone called because the upstairs dog barked too much.
+B: 아, 그 개요? 저도 밤마다 그 소리 들었어요. / Oh, that dog? I hear it every night too.
+A: 주인이 며칠 집에 없었던 거래요. / Apparently the owner wasn't home for a few days.
+B: 아이고, 개가 무서웠겠네요. / Oh no, the dog must have been scared.
+A: 그러니까요. 지금은 주인이 돌아왔대요. / Exactly. They say the owner's back now.
+B: 다행이네요. 그래도 오늘 밤은 조용하겠어요. / That's a relief. At least tonight will be quiet.
+* 들으셨어요? / 소식을 아는지 높여서 묻는 말 / did you hear?
+* 그러니까요 / 상대 말에 크게 맞장구칠 때 / exactly, I know
+* 다행이네요 / 걱정이 풀려 마음이 놓일 때 / that's a relief
+# 1,7
+
+@ n_l1_24 | L1 | 너희 집 가도 돼? | 친구 집에 놀러 가고 싶은 아이들의 채팅 | Can I come over to your place? | casual | A=친구1, B=친구2
+A: 오늘 학교 끝나고 너희 집 가도 돼? / Can I come to your place after school today?
+B: 잠깐만, 엄마한테 물어볼게. / Hang on, I'll ask my mom.
+A: 응. 게임 하고 싶어서 그래. / Okay. I just want to play games.
+B: 엄마가 숙제 먼저 하면 된대. / Mom says it's fine if we do homework first.
+A: 아, 숙제... 그럼 숙제 갖고 갈게. / Ah, homework... Then I'll bring my homework.
+B: 같이 하면 빨리 끝나. / If we do it together, we'll finish fast.
+A: 좋아. 과자는 내가 사 갈게. / Okay. I'll bring the snacks.
+B: 최고! 네 시에 보자. / You're the best! See you at four.
+* 너희 집 / 너의 집을 친하게 이르는 말 / your place
+* 갖고 가다 / 가지고 가다를 줄인 말 / bring, take along
+* 최고! / 아주 좋다고 기뻐할 때 / you're the best!
+# 1,5
+
+@ n_l1_25 | L1 | 왜 그렇게 화났어 | 이유 없이 화난 듯한 친구에게 묻는 채팅 | Why are you so upset? | casual | A=친구1, B=친구2
+A: 너 오늘 왜 이렇게 말이 없어? 무슨 일 있어? / Why are you so quiet today? Is something wrong?
+B: 아니야. 그냥 속상한 일이 있었어. / No. Something just got me down.
+A: 뭔데? 말해 봐. / What is it? Tell me.
+B: 팀장님이 모든 일을 나한테만 시켜. / My team leader dumps all the work on me.
+A: 진짜? 이유가 뭐래? / Really? What's the reason?
+B: 내가 일을 빨리 한대. 그게 이유래. / Says I work fast. That's the reason.
+A: 와, 그건 칭찬이 아니라 벌이네. / Wow, that's not a compliment, that's a punishment.
+B: 그러니까! 오늘 저녁에 술이라도 한잔하자. / Right? Let's at least grab a drink tonight.
+* 속상하다 / 일이 잘 안 돼서 마음이 아프다 / be upset
+* 시키다 / 다른 사람에게 일을 하게 하다 / make someone do
+* 술이라도 / 다른 건 몰라도 술만큼은 / at least a drink
+# 2,4
+
+@ n_l1_26 | L1 | 우산 없이 | 비 오는 날 우산이 없는 친구를 데리러 가는 채팅 | Caught in the rain without an umbrella | casual | A=친구1, B=친구2
+A: 밖에 비 와? 나 우산 없이 나왔어. / Is it raining out? I left without an umbrella.
+B: 응, 엄청 와. 지금 어딘데? / Yeah, it's pouring. Where are you now?
+A: 지하철역. 집까지 걸어서 십 분이야. / At the subway station. It's ten minutes' walk home.
+B: 그럼 거기 있어. 내가 우산 갖고 갈게. / Then stay there. I'll bring you an umbrella.
+A: 진짜? 너 지금 쉬는 중 아니었어? / Really? Weren't you resting?
+B: 괜찮아. 너 비 맞으면 감기 걸리잖아. / It's fine. You'll catch a cold if you get rained on.
+A: 고마워. 너 같은 친구 없다. / Thanks. There's no friend like you.
+B: 알면 됐어. 다음에 커피 사. / As long as you know. Buy me coffee next time.
+* 없이 / 그것을 가지지 않고 / without
+* 비 맞다 / 비에 젖다 / get rained on
+* 알면 됐어 / 고마운 줄 알면 그걸로 됐다는 농담 / as long as you know
+# 1,7
+
+@ n_l1_27 | L1 | 시험 공부 | 시험 전날 밤 서로 깨우자는 채팅 | Late-night exam cramming | casual | A=친구1, B=친구2
+A: 내일 시험인데 하나도 모르겠어. / The exam's tomorrow and I don't know anything.
+B: 나도. 이러다 진짜 망하겠다. / Me neither. At this rate, we're doomed.
+A: 같이 밤새자고 했던 거 기억나? / Remember how we said we'd stay up all night together?
+B: 응. 근데 벌써 졸려 죽겠어. / Yeah. But I'm already dying of sleepiness.
+A: 그럼 한 시간만 자고 일어나. 내가 깨워 줄게. / Then sleep just one hour. I'll wake you up.
+B: 진짜 깨워야 돼. 안 일어나면 전화라도 해. / You really have to wake me. If I don't get up, at least call me.
+A: 알았어. 너도 나 졸면 소리 질러. / Got it. And you yell at me if I doze off.
+B: 하하, 우리 진짜 살아남자. / Haha, let's actually survive this.
+* 이러다 / 이렇게 계속하다가는 / at this rate
+* 밤새다 / 자지 않고 밤을 보내다 / stay up all night
+* 살아남다 / 힘든 일을 끝까지 버티다 / survive
+# 2,5
+
+@ n_l1_28 | L1 | 엄마의 반찬 | 자취하는 아들과 반찬을 보낸 엄마의 채팅 | Side dishes from Mom | casual | A=엄마, B=아들
+A: 반찬 보냈어. 내일 도착할 거야. / I sent you side dishes. They'll arrive tomorrow.
+B: 우와, 고마워! 뭐 보냈어? / Wow, thanks! What did you send?
+A: 김치하고 멸치볶음이랑 계란말이. / Kimchi, stir-fried anchovies and rolled omelet.
+B: 엄마 계란말이는 세상에서 제일 맛있어. / Your rolled omelet is the best in the world.
+A: 밥은 잘 챙겨 먹고 다니지? / You're eating properly, right?
+B: 응... 그냥 라면이나 먹고 있었어. / Um... I've just been eating ramen and stuff.
+A: 그럴 줄 알았어. 그래서 보낸 거야. / I knew it. That's why I sent them.
+B: 역시 엄마밖에 없어. 사랑해! / You're the only one who gets me. Love you!
+* 챙겨 먹다 / 거르지 않고 잘 먹다 / eat properly
+* 그럴 줄 알았어 / 미리 짐작했던 일일 때 / I knew it
+* 엄마밖에 없어 / 엄마만큼 나를 위하는 사람은 없다 / you're the best, Mom
+# 4,7
+
+@ n_l1_29 | L1 | 약속 지켜 | 늘 늦는 친구에게 약속을 지키라고 하는 채팅 | "Keep your promise this time" | casual | A=친구1, B=친구2
+A: 내일 열 시야. 이번엔 꼭 시간 지켜. / Tomorrow at ten. Be on time this time.
+B: 알았어. 나 그렇게 많이 늦었었어? / Got it. Was I really that late before?
+A: 지난번에 한 시간 늦었잖아. / You were an hour late last time.
+B: 아, 그건 버스가 안 와서 그런 거야. / Oh, that was because the bus didn't come.
+A: 그 전에는 늦잠 잤다며. / And the time before that, you said you overslept.
+B: 하하... 이번엔 진짜 일찍 갈게. / Haha... This time I'll really go early.
+A: 늦으면 점심은 네가 사는 거다. / If you're late, lunch is on you.
+B: 좋아. 그 대신 내가 먼저 오면 네가 사. / Deal. But if I'm there first, you pay.
+* 시간을 지키다 / 약속한 시간에 맞춰 오다 / be on time
+* 늦잠 자다 / 일어나야 할 때보다 늦게까지 자다 / oversleep
+* 그 대신 / 그것과 바꿔서 / in exchange
+# 1,7
+
+@ n_l1_30 | L1 | 신나는 주말 | 주말 놀이공원 계획을 세우는 채팅 | Weekend amusement park plans | casual | A=친구1, B=친구2
+A: 이번 주말에 놀이공원 갈래? / Want to go to the amusement park this weekend?
+B: 좋아! 생각만 해도 신난다. / Yes! I'm excited just thinking about it.
+A: 무서운 거 탈 수 있어? / Can you ride the scary ones?
+B: 당연하지. 너야말로 소리 지르지 마라. / Of course. You're the one who'd better not scream.
+A: 하하, 나 지난번에 울 뻔했던 거 비밀이다. / Haha, keep it secret that I almost cried last time.
+B: 이미 다 알고 있거든요? / I already know everything, okay?
+A: 아, 진짜! 아무튼 아침 아홉 시에 만나자. / Ugh, seriously! Anyway, let's meet at nine a.m.
+B: 응, 맛있는 것도 많이 먹자. / Okay, and let's eat lots of good stuff.
+* 신나다 / 아주 즐겁고 기분이 들뜨다 / be excited
+* 너야말로 / 바로 너라고 되받아칠 때 / you're the one
+* 울 뻔했다 / 거의 울 만큼 되었다 / almost cried
+# 2,7

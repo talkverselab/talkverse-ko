@@ -1,0 +1,84 @@
+{
+ "id": "n_l1_20",
+ "level": "L1",
+ "title": "정신없는 날",
+ "scene": "퇴근길에 하루를 털어놓는 채팅",
+ "goal": "A crazy day at work",
+ "register": "casual",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "오늘 하루 종일 정신이 하나도 없었어.",
+   "en": "I was totally swamped all day today."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "왜? 무슨 일 있었어?",
+   "en": "Why? What happened?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "아침부터 막 전화 오고, 점심도 못 먹었어.",
+   "en": "Calls nonstop from the morning, and I couldn't even eat lunch."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아유, 고생했다. 지금은 끝났어?",
+   "en": "Aw, you've had a long day. Are you done now?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "응, 방금 회사에서 나왔어.",
+   "en": "Yeah, I just left the office."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그럼 맛있는 거 먹어. 그래야 살지.",
+   "en": "Then eat something good. That's how you survive."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그래서 지금 떡볶이 먹으러 가.",
+   "en": "That's why I'm going for tteokbokki now."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "좋다! 나도 갈래. 어디야?",
+   "en": "Nice! I'm coming too. Where are you?"
+  }
+ ],
+ "key": [
+  {
+   "expr": "정신이 없다",
+   "ko": "너무 바빠서 아무 생각도 못 하다",
+   "en": "be swamped"
+  },
+  {
+   "expr": "고생했다",
+   "ko": "힘든 일을 한 친구에게 하는 말",
+   "en": "you've had a rough time"
+  },
+  {
+   "expr": "그래야 살지",
+   "ko": "그렇게 해야 버틸 수 있다는 농담",
+   "en": "that's how you survive"
+  }
+ ],
+ "dictation": [
+  1,
+  6
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "n_l1_32",
+ "level": "L1",
+ "title": "남의 일 같지 않아",
+ "scene": "친구의 회사 이야기에 공감하는 채팅",
+ "goal": "\"Sounds just like my office\"",
+ "register": "casual",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "우리 회사에 또 그만두는 사람 생겼어.",
+   "en": "Someone else is quitting at my company."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "또? 이번이 몇 번째야?",
+   "en": "Again? How many is that now?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "올해만 다섯 명. 다들 너무 힘들대.",
+   "en": "Five this year alone. Everyone says it's too hard."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "남의 일 같지 않다. 우리 팀도 그래.",
+   "en": "Sounds all too familiar. My team's the same."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "이런 회사 계속 다녀야 하나 싶어.",
+   "en": "I'm wondering if I should keep working at a place like this."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "급하게 정하지 말고 천천히 생각해.",
+   "en": "Don't decide in a hurry. Think it over slowly."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "응, 일단 주말에 푹 쉬고 생각할래.",
+   "en": "Yeah, I'll rest up this weekend first and think."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그래, 쉬는 게 제일 중요해.",
+   "en": "Right, resting is the most important thing."
+  }
+ ],
+ "key": [
+  {
+   "expr": "남의 일 같지 않다",
+   "ko": "내 일처럼 느껴지다",
+   "en": "it hits close to home"
+  },
+  {
+   "expr": "하나 싶어",
+   "ko": "그렇게 해야 할지 고민될 때",
+   "en": "I wonder if I should"
+  },
+  {
+   "expr": "푹 쉬다",
+   "ko": "아주 편하게 충분히 쉬다",
+   "en": "get a good rest"
+  }
+ ],
+ "dictation": [
+  4,
+  5
+ ]
+}

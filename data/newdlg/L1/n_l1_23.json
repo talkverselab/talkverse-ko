@@ -1,0 +1,84 @@
+{
+ "id": "n_l1_23",
+ "level": "L1",
+ "title": "경찰이 왔대",
+ "scene": "아파트 이웃끼리 밤에 있었던 일을 묻는 채팅",
+ "goal": "Police came last night?",
+ "register": "polite",
+ "speakers": {
+  "A": "이웃1",
+  "B": "이웃2"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "어젯밤에 우리 아파트에 경찰 왔었다는 거 들으셨어요?",
+   "en": "Did you hear the police came to our apartment last night?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네? 무슨 사건 있었어요?",
+   "en": "What? Did something happen?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "큰일은 아니고, 위층 개가 너무 짖어서 신고가 들어갔대요.",
+   "en": "Nothing big. Someone called because the upstairs dog barked too much."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아, 그 개요? 저도 밤마다 그 소리 들었어요.",
+   "en": "Oh, that dog? I hear it every night too."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "주인이 며칠 집에 없었던 거래요.",
+   "en": "Apparently the owner wasn't home for a few days."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아이고, 개가 무서웠겠네요.",
+   "en": "Oh no, the dog must have been scared."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그러니까요. 지금은 주인이 돌아왔대요.",
+   "en": "Exactly. They say the owner's back now."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "다행이네요. 그래도 오늘 밤은 조용하겠어요.",
+   "en": "That's a relief. At least tonight will be quiet."
+  }
+ ],
+ "key": [
+  {
+   "expr": "들으셨어요?",
+   "ko": "소식을 아는지 높여서 묻는 말",
+   "en": "did you hear?"
+  },
+  {
+   "expr": "그러니까요",
+   "ko": "상대 말에 크게 맞장구칠 때",
+   "en": "exactly, I know"
+  },
+  {
+   "expr": "다행이네요",
+   "ko": "걱정이 풀려 마음이 놓일 때",
+   "en": "that's a relief"
+  }
+ ],
+ "dictation": [
+  1,
+  7
+ ]
+}

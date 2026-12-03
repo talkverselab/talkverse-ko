@@ -1,0 +1,84 @@
+{
+ "id": "n_l1_37",
+ "level": "L1",
+ "title": "피자 시킬까",
+ "scene": "주말 밤 룸메이트끼리 배달 음식을 고르는 채팅",
+ "goal": "Ordering in on a Saturday night",
+ "register": "casual",
+ "speakers": {
+  "A": "룸메이트1",
+  "B": "룸메이트2"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "배고파. 피자 시킬까?",
+   "en": "I'm hungry. Should we order pizza?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "좋아. 근데 어제도 피자 먹지 않았어?",
+   "en": "Sure. But didn't we have pizza yesterday too?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그럼 치킨이든 족발이든 아무거나.",
+   "en": "Then fried chicken, pork feet, whatever."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "족발 먹자. 오랜만이잖아.",
+   "en": "Let's get pork feet. It's been a while."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "콜. 내가 시킬게. 반반 내자.",
+   "en": "Deal. I'll order. Let's split it."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "오케이. 음료수도 하나 추가해 줘.",
+   "en": "Okay. Add a drink too."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "시켰어. 사십 분 걸린대.",
+   "en": "Ordered. They say forty minutes."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "아, 그동안 배고파서 못 살겠다.",
+   "en": "Ugh, I won't survive that long."
+  }
+ ],
+ "key": [
+  {
+   "expr": "시키다",
+   "ko": "음식을 주문하다",
+   "en": "order (food)"
+  },
+  {
+   "expr": "아무거나",
+   "ko": "어떤 것이든 상관없이",
+   "en": "anything, whatever"
+  },
+  {
+   "expr": "콜",
+   "ko": "좋다, 그렇게 하자는 뜻의 젊은 말",
+   "en": "deal, I'm in"
+  }
+ ],
+ "dictation": [
+  3,
+  5
+ ]
+}

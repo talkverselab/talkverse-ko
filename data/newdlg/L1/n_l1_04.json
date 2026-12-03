@@ -1,0 +1,84 @@
+{
+ "id": "n_l1_04",
+ "level": "L1",
+ "title": "새 강아지",
+ "scene": "친구에게 새로 생긴 강아지를 자랑하는 채팅",
+ "goal": "Showing off a new puppy",
+ "register": "casual",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "나 강아지 생겼어! 사진 보낼게.",
+   "en": "I got a puppy! I'll send a photo."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "와, 진짜 예쁘다! 눈이 아주 크네.",
+   "en": "Wow, so pretty! Its eyes are really big."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그렇지? 근데 아직 이름을 못 정했어.",
+   "en": "Right? But I haven't picked a name yet."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "하얀색이니까 \"구름\" 어때?",
+   "en": "It's white, so how about \"Gureum\" (Cloud)?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "오, 좋다. 근데 우리 아빠는 \"콩이\"가 좋대.",
+   "en": "Ooh, nice. But my dad likes \"Kongi.\""
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "콩이도 귀엽네. 둘 다 불러 봐.",
+   "en": "Kongi's cute too. Try calling it both."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "하하, 그럼 다음 주에 꼭 보러 와.",
+   "en": "Haha, then you have to come see it next week."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "당연하지! 간식 사 갈게.",
+   "en": "Of course! I'll bring treats."
+  }
+ ],
+ "key": [
+  {
+   "expr": "생기다",
+   "ko": "없던 것이 새로 있게 되다",
+   "en": "get, come to have"
+  },
+  {
+   "expr": "그렇지?",
+   "ko": "상대 말에 「맞지?」 하고 기쁘게 받는 말",
+   "en": "right?"
+  },
+  {
+   "expr": "당연하지",
+   "ko": "물론이라는 뜻의 반말",
+   "en": "of course"
+  }
+ ],
+ "dictation": [
+  2,
+  7
+ ]
+}

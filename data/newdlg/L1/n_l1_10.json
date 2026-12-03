@@ -1,0 +1,84 @@
+{
+ "id": "n_l1_10",
+ "level": "L1",
+ "title": "사진 부탁",
+ "scene": "여행지에서 모르는 사람에게 사진을 부탁하는 대화",
+ "goal": "Asking a stranger for a photo",
+ "register": "polite",
+ "speakers": {
+  "A": "여행자",
+  "B": "지나가는 사람"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "저기요, 혹시 사진 한 장만 찍어 주실 수 있어요?",
+   "en": "Excuse me, could you take a photo for me?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 그럼요. 여기 누르면 돼요?",
+   "en": "Sure. Do I press here?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "네, 그 동그란 거요. 뒤에 바다도 나오게 해 주세요.",
+   "en": "Yes, the round one. Please get the sea in the back too."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "하나, 둘, 셋! 찍었어요. 한번 보세요.",
+   "en": "One, two, three! Done. Take a look."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "아, 제가 눈을 감았네요. 죄송한데 한 번만 더요.",
+   "en": "Oh, I closed my eyes. Sorry, just one more."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "괜찮아요. 이번엔 좀 더 가까이 서 보세요.",
+   "en": "No problem. Stand a little closer this time."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "와, 이번 건 진짜 예쁘게 나왔어요. 감사합니다!",
+   "en": "Wow, this one came out really nice. Thank you!"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "별말씀을요. 좋은 여행 하세요.",
+   "en": "Not at all. Have a great trip."
+  }
+ ],
+ "key": [
+  {
+   "expr": "저기요",
+   "ko": "모르는 사람을 부를 때",
+   "en": "excuse me"
+  },
+  {
+   "expr": "한 번만 더요",
+   "ko": "한 번 더 해 달라는 부탁",
+   "en": "just one more time"
+  },
+  {
+   "expr": "별말씀을요",
+   "ko": "고맙다는 말에 「아니에요」 하고 받는 말",
+   "en": "don't mention it"
+  }
+ ],
+ "dictation": [
+  1,
+  5
+ ]
+}

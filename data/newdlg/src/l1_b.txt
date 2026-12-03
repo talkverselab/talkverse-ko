@@ -1,0 +1,139 @@
+@ n_l1_11 | L1 | 학원 안 간 아들 | 엄마가 학원에 안 간 아들에게 보내는 채팅 | Mom finds out about skipped class | casual | A=엄마, B=아들
+A: 너 오늘 학원 안 갔어? 선생님한테 전화 왔어. / You didn't go to the academy today? Your teacher called.
+B: 아, 그게... 배가 너무 아파서 못 갔어. / Oh, that's... My stomach hurt too much, so I couldn't go.
+A: 그럼 엄마한테 먼저 말을 했어야지. / Then you should've told me first.
+B: 미안. 엄마가 걱정할까 봐 그랬어. / Sorry. I didn't want you to worry.
+A: 걱정은 말 안 해서 더 하는 거야. 지금은 괜찮아? / I worry more when you don't tell me. Are you okay now?
+B: 응, 이제 괜찮아. 집에 있어. / Yeah, I'm fine now. I'm at home.
+A: 그래, 오늘은 쉬어. 다음부터는 꼭 말해. / Okay, rest today. Next time, make sure you tell me.
+B: 응, 알았어. 미안해, 엄마. / Okay, got it. Sorry, Mom.
+* 했어야지 / 그때 했어야 했다고 아쉬워하는 말 / you should have
+* 걱정할까 봐 / 걱정할 것 같아서 / in case you'd worry
+* 다음부터는 / 이번 뒤로는 계속 / from next time on
+# 3,7
+
+@ n_l1_12 | L1 | 지갑을 잃어버렸어요 | 지갑을 잃어버린 학생과 경찰의 대화 | Reporting a lost wallet | polite | A=학생, B=경찰
+A: 저, 지갑을 잃어버렸는데요. / Um, I lost my wallet.
+B: 언제, 어디서 잃어버리셨는지 기억나세요? / Do you remember when and where you lost it?
+A: 그때 버스에서 내리고 나서 보니까 없었어요. / When I got off the bus and looked, it was gone.
+B: 몇 번 버스였어요? / Which bus number was it?
+A: 사실 번호는 잘 기억이 안 나요. / Actually, I don't really remember the number.
+B: 괜찮아요. 여기 이름과 전화번호를 적어 주세요. / That's okay. Write your name and phone number here.
+A: 네. 혹시 찾으면 바로 연락 주시는 거죠? / Okay. You'll call me right away if you find it, right?
+B: 네, 찾는 대로 연락드릴게요. / Yes, we'll contact you as soon as we find it.
+* 잃어버리다 / 가지고 있던 것이 없어지다 / lose
+* 기억나세요? / 생각나는지 높여서 묻는 말 / do you remember?
+* 찾는 대로 / 찾자마자 바로 / as soon as (we) find it
+# 2,8
+
+@ n_l1_13 | L1 | 교수님께 | 학생이 교수님께 보내는 짧은 메시지 | A message to the professor | polite | A=학생, B=교수
+A: 교수님, 안녕하십니까. 오늘 수업 들은 김하늘입니다. / Hello, Professor. This is Kim Haneul from today's class.
+B: 네, 하늘 학생. 무슨 일이에요? / Yes, Haneul. What is it?
+A: 과제 때문에 여쭤볼 게 있습니다. 내일 연구실에 계십니까? / I have a question about the assignment. Will you be in your office tomorrow?
+B: 오후 두 시부터 있어요. / I'll be there from two in the afternoon.
+A: 그럼 두 시 반쯤 찾아뵈어도 되겠습니까? / Then may I come by around two thirty?
+B: 좋아요. 필요한 자료 있으면 가지고 와요. / Sure. Bring any materials you need.
+A: 네, 감사합니다. 그때 뵙겠습니다. / Yes, thank you. I'll see you then.
+B: 그래요. 내일 봐요. / All right. See you tomorrow.
+* 여쭤보다 / 「물어보다」의 높임말 / ask (politely)
+* 계십니까? / 「있습니까?」의 높임말 / will you be there?
+* 찾아뵙다 / 윗사람을 만나러 가다 / pay a visit (politely)
+# 3,7
+
+@ n_l1_14 | L1 | 회장님 생신 | 비서 둘이 회장님 생신 준비를 맞추는 업무 채팅 | Planning the chairman's birthday | polite | A=비서1, B=비서2
+A: 다음 주 화요일이 회장님 생신이세요. / Next Tuesday is the chairman's birthday.
+B: 아, 맞다. 몇 명 정도 오세요? / Oh, right. About how many people are coming?
+A: 대표님까지 해서 열 명 정도요. / About ten, including the CEO.
+B: 그럼 케이크는 제가 준비할게요. / Then I'll take care of the cake.
+A: 좋아요. 꽃은 어떤 걸로 할까요? / Great. What kind of flowers should we get?
+B: 회장님께서 하얀 꽃을 좋아하세요. / The chairman likes white flowers.
+A: 그럼 그렇게 할게요. 시작은 몇 시가 좋을까요? / Okay, we'll do that. What time should we start?
+B: 점심 끝나고 두 시가 딱 좋을 것 같아요. / Two o'clock, right after lunch, sounds perfect.
+* 생신 / 「생일」의 높임말 / birthday (honorific)
+* 정도 / 대충 그만큼 / about, roughly
+* 딱 좋다 / 꼭 알맞다 / just right
+# 2,8
+
+@ n_l1_15 | L1 | 새 방 구하기 | 친구에게 이사할 방 이야기를 하는 채팅 | Hunting for a new room | casual | A=친구1, B=친구2
+A: 나 다음 달에 이사 가. / I'm moving next month.
+B: 갑자기? 왜? 지금 사는 곳 좋다며. / Suddenly? Why? You said you liked where you live now.
+A: 회사가 너무 멀어서. 매일 한 시간 반이야. / Work is too far. It's an hour and a half every day.
+B: 아이고, 그건 힘들지. 어떤 데로 가? / Oh man, that's rough. Where are you moving to?
+A: 회사 근처에 작은 방 하나 찾았어. / I found a small room near the office.
+B: 잘됐다. 방이 작아도 가까운 게 제일 중요해. / Good for you. Even if it's small, being close is what matters most.
+A: 그렇지? 이사하는 날 와서 좀 도와줄래? / Right? Can you come help on moving day?
+B: 짜장면 사 주면 갈게. / I'll come if you buy me jajangmyeon.
+* 좋다며 / 좋다고 하지 않았냐고 다시 묻는 말 / you said it was good
+* 잘됐다 / 일이 좋게 되어 기쁠 때 / good for you
+* 도와줄래? / 도와줄 수 있는지 친하게 묻는 말 / will you help me?
+# 3,7
+
+@ n_l1_16 | L1 | 주차장에서 | 차를 살짝 박은 운전자와 차 주인의 대화 | A small scrape in the parking lot | polite | A=운전자, B=차 주인
+A: 저, 이 차 주인이세요? 정말 죄송합니다. / Excuse me, is this your car? I'm really sorry.
+B: 네, 무슨 일이세요? / Yes, what happened?
+A: 제가 차를 빼다가 뒤를 살짝 쳤어요. / I lightly hit the back while pulling out.
+B: 아이고... 어디요? 한번 봐요. / Oh no... Where? Let me see.
+A: 여기요. 다친 사람은 없어요. / Right here. Nobody got hurt.
+B: 음, 생각보다 많이 안 다쳤네요. / Hmm, it's not as bad as I thought.
+A: 그래도 제 번호 드릴게요. 고치시고 연락 주세요. / Still, I'll give you my number. Get it fixed and call me.
+B: 네, 이렇게 말해 주셔서 고마워요. / Okay. Thanks for being honest about it.
+* 차를 빼다 / 주차한 차를 밖으로 움직이다 / pull the car out
+* 살짝 / 아주 조금, 약하게 / lightly
+* 생각보다 / 생각했던 것과 다르게 / than I expected
+# 3,7
+
+@ n_l1_17 | L1 | 어제 누구랑 있었어 | 여자 친구가 남자 친구에게 어제 일을 묻는 채팅 | "Who were you with yesterday?" | casual | A=여자 친구, B=남자 친구
+A: 자기야, 어제 밤에 누구랑 있었어? / Babe, who were you with last night?
+B: 어제? 민수랑 있었지. 왜? / Yesterday? I was with Minsu. Why?
+A: 지나가다 봤는데, 옆에 여자도 있던데? / I saw you walking by, and there was a woman next to you too?
+B: 아, 그거 민수 여자 친구야. 걔도 같이 밥 먹었어. / Oh, that's Minsu's girlfriend. She ate with us too.
+A: 진짜? 왜 말 안 했어? / Really? Why didn't you tell me?
+B: 별일 아니니까. 절대 다른 거 없어. / Because it was nothing. There's absolutely nothing else.
+A: 알았어. 그래도 다음엔 그냥 말해 줘. / Okay. Still, next time just tell me.
+B: 응, 약속할게. 마음 상했으면 미안해. / Okay, I promise. Sorry if it upset you.
+* 자기야 / 연인을 다정하게 부르는 말 / babe, honey
+* 있던데? / 보았던 것을 조금 따지듯 말할 때 / there was... wasn't there?
+* 마음 상하다 / 기분이 나빠지다 / get your feelings hurt
+# 4,8
+
+@ n_l1_18 | L1 | 다이어트 첫날 | 다이어트를 시작한 친구와 말리는 친구의 채팅 | Day one of the diet | casual | A=친구1, B=친구2
+A: 나 오늘부터 다이어트 시작이야. / I'm starting my diet today.
+B: 또? 지난달에도 그 소리 했잖아. / Again? You said that last month too.
+A: 이번엔 진짜야. 과자도 다 버렸어. / This time it's for real. I threw out all my snacks.
+B: 오, 마음먹었구나. 저녁은 뭐 먹어? / Ooh, you've made up your mind. What are you having for dinner?
+A: 샐러드. 근데 벌써 배고파 죽겠어. / Salad. But I'm already starving.
+B: 첫날이 제일 힘들대. 조금만 참아. / They say the first day is the hardest. Hang in there.
+A: 치킨 냄새 나면 끝이야. / If I smell fried chicken, it's over.
+B: 그럼 오늘은 밖에 나가지 마. / Then don't go out today.
+* 그 소리 / 전에 했던 똑같은 말 / that same line
+* 마음먹다 / 하기로 단단히 정하다 / make up your mind
+* 배고파 죽겠어 / 아주 많이 배고프다는 과장 / I'm starving
+# 4,6
+
+@ n_l1_19 | L1 | 소개해 줄게 | 친구가 다른 친구를 소개해 주겠다는 채팅 | Setting up a blind date | casual | A=친구1, B=친구2
+A: 너 요즘 만나는 사람 없지? / You're not seeing anyone these days, right?
+B: 없지. 왜? / Nope. Why?
+A: 내 회사 동료 중에 괜찮은 애 있어. 소개해 줄까? / There's a nice person at my work. Want me to introduce you?
+B: 어떤 사람인데? / What kind of person?
+A: 얘가 말도 재밌고 얼굴도 귀여워. 사진 보낼게. / She's funny and cute. I'll send a photo.
+B: 오, 마음에 든다. 근데 걔도 나 좋다고 할까? / Ooh, I like her. But will she like me too?
+A: 일단 만나 봐. 내가 날 잡을게. / Just meet her first. I'll set a date.
+B: 좋아. 고마워, 진짜! / Okay. Thanks, really!
+* 소개해 줄까? / 다른 사람을 만나게 해 줄지 묻는 말 / want me to introduce you?
+* 마음에 들다 / 좋게 느껴지다 / like, be pleased with
+* 날을 잡다 / 만날 날짜를 정하다 / set a date
+# 3,7
+
+@ n_l1_20 | L1 | 정신없는 날 | 퇴근길에 하루를 털어놓는 채팅 | A crazy day at work | casual | A=친구1, B=친구2
+A: 오늘 하루 종일 정신이 하나도 없었어. / I was totally swamped all day today.
+B: 왜? 무슨 일 있었어? / Why? What happened?
+A: 아침부터 막 전화 오고, 점심도 못 먹었어. / Calls nonstop from the morning, and I couldn't even eat lunch.
+B: 아유, 고생했다. 지금은 끝났어? / Aw, you've had a long day. Are you done now?
+A: 응, 방금 회사에서 나왔어. / Yeah, I just left the office.
+B: 그럼 맛있는 거 먹어. 그래야 살지. / Then eat something good. That's how you survive.
+A: 그래서 지금 떡볶이 먹으러 가. / That's why I'm going for tteokbokki now.
+B: 좋다! 나도 갈래. 어디야? / Nice! I'm coming too. Where are you?
+* 정신이 없다 / 너무 바빠서 아무 생각도 못 하다 / be swamped
+* 고생했다 / 힘든 일을 한 친구에게 하는 말 / you've had a rough time
+* 그래야 살지 / 그렇게 해야 버틸 수 있다는 농담 / that's how you survive
+# 1,6

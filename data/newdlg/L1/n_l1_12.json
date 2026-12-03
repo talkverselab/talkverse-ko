@@ -1,0 +1,84 @@
+{
+ "id": "n_l1_12",
+ "level": "L1",
+ "title": "지갑을 잃어버렸어요",
+ "scene": "지갑을 잃어버린 학생과 경찰의 대화",
+ "goal": "Reporting a lost wallet",
+ "register": "polite",
+ "speakers": {
+  "A": "학생",
+  "B": "경찰"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "저, 지갑을 잃어버렸는데요.",
+   "en": "Um, I lost my wallet."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "언제, 어디서 잃어버리셨는지 기억나세요?",
+   "en": "Do you remember when and where you lost it?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그때 버스에서 내리고 나서 보니까 없었어요.",
+   "en": "When I got off the bus and looked, it was gone."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "몇 번 버스였어요?",
+   "en": "Which bus number was it?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "사실 번호는 잘 기억이 안 나요.",
+   "en": "Actually, I don't really remember the number."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "괜찮아요. 여기 이름과 전화번호를 적어 주세요.",
+   "en": "That's okay. Write your name and phone number here."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "네. 혹시 찾으면 바로 연락 주시는 거죠?",
+   "en": "Okay. You'll call me right away if you find it, right?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "네, 찾는 대로 연락드릴게요.",
+   "en": "Yes, we'll contact you as soon as we find it."
+  }
+ ],
+ "key": [
+  {
+   "expr": "잃어버리다",
+   "ko": "가지고 있던 것이 없어지다",
+   "en": "lose"
+  },
+  {
+   "expr": "기억나세요?",
+   "ko": "생각나는지 높여서 묻는 말",
+   "en": "do you remember?"
+  },
+  {
+   "expr": "찾는 대로",
+   "ko": "찾자마자 바로",
+   "en": "as soon as (we) find it"
+  }
+ ],
+ "dictation": [
+  2,
+  8
+ ]
+}

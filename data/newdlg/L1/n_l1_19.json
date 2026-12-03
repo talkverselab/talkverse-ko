@@ -1,0 +1,84 @@
+{
+ "id": "n_l1_19",
+ "level": "L1",
+ "title": "소개해 줄게",
+ "scene": "친구가 다른 친구를 소개해 주겠다는 채팅",
+ "goal": "Setting up a blind date",
+ "register": "casual",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "너 요즘 만나는 사람 없지?",
+   "en": "You're not seeing anyone these days, right?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "없지. 왜?",
+   "en": "Nope. Why?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "내 회사 동료 중에 괜찮은 애 있어. 소개해 줄까?",
+   "en": "There's a nice person at my work. Want me to introduce you?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "어떤 사람인데?",
+   "en": "What kind of person?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "얘가 말도 재밌고 얼굴도 귀여워. 사진 보낼게.",
+   "en": "She's funny and cute. I'll send a photo."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "오, 마음에 든다. 근데 걔도 나 좋다고 할까?",
+   "en": "Ooh, I like her. But will she like me too?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "일단 만나 봐. 내가 날 잡을게.",
+   "en": "Just meet her first. I'll set a date."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "좋아. 고마워, 진짜!",
+   "en": "Okay. Thanks, really!"
+  }
+ ],
+ "key": [
+  {
+   "expr": "소개해 줄까?",
+   "ko": "다른 사람을 만나게 해 줄지 묻는 말",
+   "en": "want me to introduce you?"
+  },
+  {
+   "expr": "마음에 들다",
+   "ko": "좋게 느껴지다",
+   "en": "like, be pleased with"
+  },
+  {
+   "expr": "날을 잡다",
+   "ko": "만날 날짜를 정하다",
+   "en": "set a date"
+  }
+ ],
+ "dictation": [
+  3,
+  7
+ ]
+}

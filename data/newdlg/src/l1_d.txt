@@ -1,0 +1,139 @@
+@ n_l1_31 | L1 | 당신 어디야 | 늦게까지 안 들어오는 남편에게 아내가 보내는 채팅 | "Honey, where are you?" | casual | A=아내, B=남편
+A: 당신 어디야? 벌써 열한 시야. / Where are you? It's already eleven.
+B: 미안, 회식이 길어졌어. 지금 나가려고. / Sorry, the team dinner ran long. I'm about to leave.
+A: 술 많이 마셨어? / Did you drink a lot?
+B: 아니, 조금만. 진짜야. / No, just a little. Really.
+A: 목소리는 많이 마신 사람 같은데? / You sound like someone who drank a lot.
+B: 하하... 택시 타고 바로 갈게. / Haha... I'll take a taxi straight home.
+A: 도착하면 문자 줘. 먼저 잘게. / Text me when you get here. I'm going to bed first.
+B: 응, 미안해. 사랑해. / Okay, sorry. Love you.
+* 당신 / 부부 사이에 서로를 부르는 말 / honey, you (between spouses)
+* 길어지다 / 생각보다 시간이 더 걸리다 / run long
+* 먼저 잘게 / 상대를 기다리지 않고 먼저 자겠다 / I'll go to sleep first
+# 1,7
+
+@ n_l1_32 | L1 | 남의 일 같지 않아 | 친구의 회사 이야기에 공감하는 채팅 | "Sounds just like my office" | casual | A=친구1, B=친구2
+A: 우리 회사에 또 그만두는 사람 생겼어. / Someone else is quitting at my company.
+B: 또? 이번이 몇 번째야? / Again? How many is that now?
+A: 올해만 다섯 명. 다들 너무 힘들대. / Five this year alone. Everyone says it's too hard.
+B: 남의 일 같지 않다. 우리 팀도 그래. / Sounds all too familiar. My team's the same.
+A: 이런 회사 계속 다녀야 하나 싶어. / I'm wondering if I should keep working at a place like this.
+B: 급하게 정하지 말고 천천히 생각해. / Don't decide in a hurry. Think it over slowly.
+A: 응, 일단 주말에 푹 쉬고 생각할래. / Yeah, I'll rest up this weekend first and think.
+B: 그래, 쉬는 게 제일 중요해. / Right, resting is the most important thing.
+* 남의 일 같지 않다 / 내 일처럼 느껴지다 / it hits close to home
+* 하나 싶어 / 그렇게 해야 할지 고민될 때 / I wonder if I should
+* 푹 쉬다 / 아주 편하게 충분히 쉬다 / get a good rest
+# 4,5
+
+@ n_l1_33 | L1 | 할머니 댁 | 명절에 할머니 댁에 내려가는 길에 보내는 채팅 | On the way to Grandma's | casual | A=손녀, B=엄마
+A: 엄마, 할머니 댁 몇 시쯤 도착해? / Mom, what time do we get to Grandma's?
+B: 길이 막혀서 두 시간은 더 걸릴 것 같아. / Traffic's bad, so it'll take two more hours.
+A: 아, 배고픈데. 휴게소 들르면 안 돼? / Ah, I'm hungry. Can't we stop at a rest area?
+B: 다음 휴게소에서 쉬었다 가자. / Let's take a break at the next rest area.
+A: 좋아! 호두과자 사 줘. / Yay! Buy me walnut cakes.
+B: 할머니가 맛있는 거 많이 해 놓으셨대. 조금만 먹어. / Grandma made lots of good food. Just eat a little.
+A: 알았어. 할머니 음식이 세상에서 제일 맛있지. / Okay. Grandma's food is the best in the world.
+B: 할머니한테 그 말 꼭 해 드려. 좋아하실 거야. / Make sure to tell Grandma that. She'll love it.
+* 댁 / 「집」의 높임말 / home (honorific)
+* 길이 막히다 / 차가 많아서 잘 못 가다 / traffic is jammed
+* 쉬었다 가자 / 잠깐 쉬고 다시 가자 / let's take a break and go
+# 2,8
+
+@ n_l1_34 | L1 | 돌아가신 할아버지 | 할아버지 기일을 앞두고 형제가 나누는 채팅 | Remembering Grandpa | casual | A=형, B=동생
+A: 다음 주 토요일이 할아버지 돌아가신 날이야. / Next Saturday is the day Grandpa passed away.
+B: 벌써 삼 년이네. 시간 진짜 빠르다. / It's already been three years. Time flies.
+A: 그날 아침에 같이 산소에 가자. / Let's go to his grave together that morning.
+B: 좋아. 할아버지가 좋아하시던 술도 사 가자. / Okay. Let's bring the liquor Grandpa liked, too.
+A: 그래. 할아버지처럼 따뜻한 사람은 없었지. / Yeah. There was never anyone as warm as Grandpa.
+B: 나 어릴 때 늘 업어 주셨던 거 기억나. / I remember he always carried me on his back when I was little.
+A: 나도. 지금도 가끔 생각나. / Me too. I still think about it sometimes.
+B: 토요일에 보자, 형. / See you Saturday.
+* 돌아가시다 / 「죽다」의 높임말 / pass away
+* 시간 진짜 빠르다 / 시간이 금방 지나갔다는 말 / time flies
+* 처럼 / 무엇과 같이 / like, as
+# 1,5
+
+@ n_l1_35 | L1 | 비밀번호를 까먹었어 | 동생이 언니에게 와이파이 비밀번호를 묻는 채팅 | Forgot the Wi-Fi password | casual | A=동생, B=언니
+A: 언니, 집 와이파이 비밀번호 뭐였지? / What was the home Wi-Fi password again?
+B: 냉장고 옆에 써 붙여 놨잖아. / I stuck it on the wall next to the fridge.
+A: 그거 떨어졌나 봐. 안 보여. / It must have fallen off. I can't see it.
+B: 아휴, 내가 몇 번을 말해 줘야 돼? / Ugh, how many times do I have to tell you?
+A: 마지막이야. 진짜로. / Last time. For real.
+B: 우리 집 주소에 1234야. / It's our address plus 1234.
+A: 됐다! 언니 덕분에 살았어. / It works! You saved me.
+B: 이번엔 핸드폰에 적어 놔라. / This time, write it in your phone.
+* 써 붙이다 / 글을 써서 벽 같은 데 붙이다 / write and post up
+* 덕분에 / 누구 때문에 좋은 일이 생겼을 때 / thanks to
+* 살았어 / 큰 걱정이 풀렸다는 과장 / you saved me
+# 2,8
+
+@ n_l1_36 | L1 | 왜 전화 안 받았냐고 | 연락이 안 된 친구에게 따지는 채팅 | "Why didn't you answer?" | casual | A=친구1, B=친구2
+A: 야, 어제 왜 전화 안 받았어? / Hey, why didn't you answer yesterday?
+B: 미안. 폰이 꺼져 있었어. / Sorry. My phone was dead.
+A: 내가 몇 번 했는지 알아? 열 번이야. / Do you know how many times I called? Ten times.
+B: 진짜? 무슨 일 있었어? / Really? Did something happen?
+A: 너 줄 영화표 생겼었는데, 다른 친구 줬어. / I had a movie ticket for you, but I gave it to another friend.
+B: 아, 아깝다! 무슨 영화였는데? / Aw, what a waste! What movie was it?
+A: 네가 보고 싶다던 그 영화. / That movie you said you wanted to see.
+B: 아... 오늘부터 폰 충전 잘할게. / Ah... From today, I'll keep my phone charged.
+* 폰이 꺼지다 / 배터리가 없어서 핸드폰이 안 켜지다 / phone dies
+* 아깝다 / 좋은 것을 놓쳐서 아쉽다 / what a waste
+* 보고 싶다던 / 보고 싶다고 말했던 / that you said you wanted to see
+# 3,7
+
+@ n_l1_37 | L1 | 피자 시킬까 | 주말 밤 룸메이트끼리 배달 음식을 고르는 채팅 | Ordering in on a Saturday night | casual | A=룸메이트1, B=룸메이트2
+A: 배고파. 피자 시킬까? / I'm hungry. Should we order pizza?
+B: 좋아. 근데 어제도 피자 먹지 않았어? / Sure. But didn't we have pizza yesterday too?
+A: 그럼 치킨이든 족발이든 아무거나. / Then fried chicken, pork feet, whatever.
+B: 족발 먹자. 오랜만이잖아. / Let's get pork feet. It's been a while.
+A: 콜. 내가 시킬게. 반반 내자. / Deal. I'll order. Let's split it.
+B: 오케이. 음료수도 하나 추가해 줘. / Okay. Add a drink too.
+A: 시켰어. 사십 분 걸린대. / Ordered. They say forty minutes.
+B: 아, 그동안 배고파서 못 살겠다. / Ugh, I won't survive that long.
+* 시키다 / 음식을 주문하다 / order (food)
+* 아무거나 / 어떤 것이든 상관없이 / anything, whatever
+* 콜 / 좋다, 그렇게 하자는 뜻의 젊은 말 / deal, I'm in
+# 3,5
+
+@ n_l1_38 | L1 | 새 신발 | 새로 산 신발을 자랑하는 채팅 | New shoes | casual | A=친구1, B=친구2
+A: 나 신발 새로 샀어. 이거 봐. / I bought new shoes. Look at these.
+B: 와, 색깔 예쁘다. 얼마 줬어? / Wow, nice color. How much were they?
+A: 세일해서 반값에 샀어. / I got them half price on sale.
+B: 대박. 나도 사고 싶다. 어디서 샀어? / Awesome. I want some too. Where'd you get them?
+A: 학교 앞 신발 가게. 아직 몇 켤레 남았대. / The shoe store in front of school. They still have a few pairs.
+B: 내일 같이 가 줄래? / Will you go with me tomorrow?
+A: 그래. 대신 끝나고 떡볶이 사. / Sure. But you buy tteokbokki after.
+B: 좋아, 그 정도는 살게. / Deal, I can do that much.
+* 반값 / 원래 값의 절반 / half price
+* 켤레 / 신발이나 양말을 세는 말 / pair (of shoes)
+* 그 정도는 / 그만큼은 해 줄 수 있다 / that much (I can do)
+# 3,6
+
+@ n_l1_39 | L1 | 친구를 위해서 | 아픈 친구를 위해 죽을 사 가는 채팅 | Bringing porridge to a sick friend | casual | A=친구1, B=친구2
+A: 너 감기 걸렸다며? 괜찮아? / I heard you caught a cold. Are you okay?
+B: 아니... 목이 너무 아파. 말도 잘 못하겠어. / No... My throat really hurts. I can hardly talk.
+A: 밥은 먹었어? / Have you eaten?
+B: 아무것도 못 먹었어. 입맛이 없어. / I couldn't eat anything. No appetite.
+A: 내가 죽 사 갈게. 뭐 좋아해? / I'll bring you some porridge. What do you like?
+B: 너무 고마워. 전복죽이면 좋겠어. / Thank you so much. Abalone porridge would be great.
+A: 알았어. 문 앞에 두고 벨 누를게. / Okay. I'll leave it at the door and ring the bell.
+B: 너뿐이야, 진짜. / You're the only one, seriously.
+* 감기 걸리다 / 감기에 아프게 되다 / catch a cold
+* 입맛이 없다 / 먹고 싶은 마음이 없다 / have no appetite
+* 너뿐이야 / 나를 챙기는 사람은 너밖에 없다 / you're the only one
+# 2,7
+
+@ n_l1_40 | L1 | 속았다 | 거짓말 같은 할인에 당한 친구의 채팅 | Fell for a "too good to be true" deal | casual | A=친구1, B=친구2
+A: 아, 나 인터넷에서 당했어. / Ugh, I got scammed online.
+B: 뭐? 무슨 일인데? / What? What happened?
+A: 운동화를 90% 할인한다는 광고를 봤거든. / I saw an ad saying sneakers were 90% off.
+B: 설마 돈 보냈어? / Don't tell me you sent money.
+A: 응... 근데 연락이 안 돼. / Yeah... and now I can't reach them.
+B: 아이고. 그런 건 다 가짜야. 경찰에 신고해. / Oh no. Those are all fake. Report it to the police.
+A: 응, 지금 하려고. 속이 너무 상해. / Yeah, I'm about to. I'm so upset.
+B: 비싼 공부 했다고 생각해. / Think of it as an expensive lesson.
+* 당하다 / 나쁜 일을 겪다, 속다 / get scammed, fall victim
+* 설마 / 아니길 바라며 물을 때 / don't tell me
+* 속이 상하다 / 마음이 아프고 화가 나다 / be upset
+# 3,8

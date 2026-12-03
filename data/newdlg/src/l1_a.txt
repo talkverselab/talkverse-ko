@@ -1,0 +1,139 @@
+@ n_l1_01 | L1 | 아빠 연락 | 누나가 동생에게 아빠 소식을 묻는 채팅 | Asking if Dad called | casual | A=누나, B=남동생
+A: 혹시 아빠한테 연락 왔어? / Did Dad happen to get in touch with you?
+B: 아니, 왜? 무슨 일 있어? / No, why? Is something up?
+A: 아까부터 계속 전화를 안 받으셔. / He hasn't been picking up since earlier.
+B: 아, 오늘 회사에서 회의 있다고 하셨잖아. / Oh, he said he had a meeting at work today.
+A: 그래도 이렇게 오래 안 받으신 적은 없거든. / Still, he's never not answered for this long.
+B: 조금만 더 기다려 봐. 내가 엄마한테 물어볼게. / Wait a little longer. I'll ask Mom.
+A: 응, 알면 바로 말해 줘. / Okay, tell me right away if you find out.
+B: 걱정 마. 별일 없을 거야. / Don't worry. It's nothing, I'm sure.
+* 혹시 / 「어쩌면, 만약」처럼 조심스럽게 물을 때 / by any chance
+* 별일 없을 거야 / 큰일이 아닐 거라고 안심시키는 말 / it'll be fine, nothing's wrong
+* 바로 말해 줘 / 알게 되면 곧 알려 달라는 말 / tell me right away
+# 3,7
+
+@ n_l1_02 | L1 | 금요일 술 약속 | 후배가 선배에게 금요일 회식을 알리는 채팅 | Inviting a senior for drinks | polite | A=후배, B=선배
+A: 선배, 이번 주 금요일에 시간 있으세요? / Hey, are you free this Friday?
+B: 금요일? 왜, 무슨 일 있어? / Friday? Why, what's up?
+A: 팀 사람들이랑 술 한잔하려고요. / We're going for a drink with the team.
+B: 좋지. 몇 시에 어디서 만나? / Sounds good. What time and where?
+A: 일단 일곱 시쯤 회사 앞에서 보기로 했어요. / For now, we said around seven in front of the office.
+B: 알았어. 근데 나 조금 늦을 수도 있어. / Got it. But I might be a bit late.
+A: 괜찮아요. 저희가 먼저 가 있을게요. / That's fine. We'll go ahead first.
+B: 그래, 이따 연락할게. / Okay, I'll text you later.
+* 한잔하다 / 가볍게 술을 마시다 / have a drink
+* 일단 / 지금은 우선 / for now
+* 먼저 가 있을게요 / 상대보다 먼저 가서 기다리겠다는 말 / we'll go ahead first
+# 3,5
+
+@ n_l1_03 | L1 | 역 앞에서 | 친구 둘이 역 앞에서 서로를 찾는 채팅 | Finding each other at the station | casual | A=친구1, B=친구2
+A: 나 지금 역 앞인데, 너 어디야? / I'm in front of the station now. Where are you?
+B: 나도 역 앞이야. 출구 몇 번이야? / I'm in front of the station too. Which exit?
+A: 3번. 앞에 큰 빵집이 보여. / Exit 3. I can see a big bakery in front.
+B: 아, 나는 반대쪽인가 봐. 길을 잘못 찾았네. / Oh, I guess I'm on the other side. I went the wrong way.
+A: 그냥 거기 서 있어. 내가 그쪽으로 갈게. / Just stay there. I'll come your way.
+B: 고마워. 나 빨간 모자 썼어. / Thanks. I'm wearing a red hat.
+A: 아, 찾았다! 저기 손 흔드는 사람 너지? / Oh, found you! That's you waving over there, right?
+B: 응, 나야! 바로 앞에 있네. / Yep, it's me! You're right in front of me.
+* 길을 잘못 찾다 / 가야 할 길이 아닌 다른 길로 가다 / go the wrong way
+* 거기 서 있어 / 움직이지 말고 그 자리에 있으라는 말 / stay right there
+* 찾았다! / 찾던 것을 막 발견했을 때 / found it!
+# 2,5
+
+@ n_l1_04 | L1 | 새 강아지 | 친구에게 새로 생긴 강아지를 자랑하는 채팅 | Showing off a new puppy | casual | A=친구1, B=친구2
+A: 나 강아지 생겼어! 사진 보낼게. / I got a puppy! I'll send a photo.
+B: 와, 진짜 예쁘다! 눈이 아주 크네. / Wow, so pretty! Its eyes are really big.
+A: 그렇지? 근데 아직 이름을 못 정했어. / Right? But I haven't picked a name yet.
+B: 하얀색이니까 "구름" 어때? / It's white, so how about "Gureum" (Cloud)?
+A: 오, 좋다. 근데 우리 아빠는 "콩이"가 좋대. / Ooh, nice. But my dad likes "Kongi."
+B: 콩이도 귀엽네. 둘 다 불러 봐. / Kongi's cute too. Try calling it both.
+A: 하하, 그럼 다음 주에 꼭 보러 와. / Haha, then you have to come see it next week.
+B: 당연하지! 간식 사 갈게. / Of course! I'll bring treats.
+* 생기다 / 없던 것이 새로 있게 되다 / get, come to have
+* 그렇지? / 상대 말에 「맞지?」 하고 기쁘게 받는 말 / right?
+* 당연하지 / 물론이라는 뜻의 반말 / of course
+# 2,7
+
+@ n_l1_05 | L1 | 병원 다녀온 엄마 | 딸이 병원에 다녀온 엄마에게 보내는 채팅 | Checking on Mom after the hospital | casual | A=딸, B=엄마
+A: 엄마, 아침에 병원 다녀왔어? / Mom, did you go to the hospital this morning?
+B: 응, 방금 왔어. 의사 선생님이 괜찮대. / Yes, just got back. The doctor says I'm fine.
+A: 다행이다. 몸은 좀 어때? / What a relief. How are you feeling?
+B: 아직 좀 피곤해. 아까 일어나는데 머리가 아프더라. / Still a bit tired. My head hurt when I got up earlier.
+A: 아휴, 오늘은 아무것도 하지 말고 쉬어. / Oh dear, don't do anything today. Just rest.
+B: 그래도 저녁은 해야지. / I still have to make dinner, though.
+A: 제발 쉬어. 내가 퇴근하고 뭐 사 갈게. / Please rest. I'll pick something up after work.
+B: 알았어. 고마워, 우리 딸. / Okay. Thank you, sweetheart.
+* 다행이다 / 걱정했던 일이 괜찮아서 마음이 놓일 때 / what a relief
+* 몸은 좀 어때? / 아픈 사람에게 건강을 묻는 말 / how are you feeling?
+* 제발 / 정말 부탁한다는 뜻을 세게 말할 때 / please (I beg you)
+# 3,7
+
+@ n_l1_06 | L1 | 회의 자료 | 팀장이 내일 회의 자료를 확인하는 업무 채팅 | Checking meeting materials | polite | A=팀장, B=민수
+A: 민수 씨, 내일 회의 자료 준비됐어요? / Minsu, are the materials for tomorrow's meeting ready?
+B: 네, 거의 다 했습니다. 지금 보내 드릴까요? / Yes, almost done. Shall I send them now?
+A: 네, 보내 주세요. 제가 한번 확인할게요. / Yes, please send them. I'll take a look.
+B: 방금 보냈습니다, 팀장님. 혹시 문제 있으면 말씀해 주세요. / Just sent them. Let me know if there's any problem.
+A: 좋네요. 그런데 사장님도 오신대요. / Looks good. By the way, the CEO is coming too.
+B: 정말요? 그럼 조금 더 준비해야겠네요. / Really? Then I should prepare a bit more.
+A: 일단 지금 이대로 괜찮아요. 너무 걱정 마세요. / It's fine as it is for now. Don't worry too much.
+B: 네, 감사합니다. 내일 아침에 뵙겠습니다. / Okay, thank you. See you tomorrow morning.
+* 준비됐어요? / 할 준비가 끝났는지 묻는 말 / is it ready?
+* 말씀해 주세요 / 「말해 주세요」의 높임말 / please let me know
+* 뵙겠습니다 / 「보겠습니다」의 높임말, 윗사람에게 / I'll see you
+# 1,4
+
+@ n_l1_07 | L1 | 언니 결혼 | 친구에게 언니의 결혼 소식을 전하는 채팅 | Big news: sister's wedding | casual | A=친구1, B=친구2
+A: 야, 우리 언니 결혼한대! / Hey, my sister's getting married!
+B: 진짜? 언제? / Really? When?
+A: 내년 봄에. 나도 어제 들었어. / Next spring. I only heard yesterday.
+B: 와, 믿을 수가 없다. 남자 친구 있는 줄도 몰랐어. / Wow, I can't believe it. I didn't even know she had a boyfriend.
+A: 나도! 만난 지 일 년 됐대. / Me neither! They've been dating a year.
+B: 언니 얼마나 좋을까. 축하한다고 전해 줘. / She must be so happy. Tell her congrats from me.
+A: 응, 결혼식에 너도 꼭 와. / Sure. You have to come to the wedding too.
+B: 당연하지. 무슨 옷 입고 가지? / Of course. What should I wear?
+* 믿을 수가 없다 / 너무 놀라서 믿기 어렵다 / I can't believe it
+* 얼마나 좋을까 / 그 사람이 아주 기쁠 거라고 짐작하는 말 / how happy she must be
+* 전해 줘 / 내 말을 그 사람에게 말해 달라는 뜻 / pass it on
+# 4,6
+
+@ n_l1_08 | L1 | 택배 왔어요 | 택배 기사와 집에 없는 손님의 채팅 | A delivery while you're out | polite | A=택배 기사, B=지수
+A: 안녕하세요, 택배입니다. 지금 집에 계세요? / Hello, delivery here. Are you home now?
+B: 아니요, 지금 밖이에요. 문 앞에 놓아 주세요. / No, I'm out. Please leave it at the door.
+A: 네. 근데 김지수 님 맞으세요? / Sure. And you're Kim Jisu, correct?
+B: 네, 맞아요. 무거운 거예요? / Yes, that's me. Is it heavy?
+A: 좀 커요. 문 옆에 세워 둘게요. / It's a bit big. I'll stand it next to the door.
+B: 감사합니다, 아저씨. 사진 한 장만 찍어 주실 수 있어요? / Thank you. Could you take just one photo?
+A: 네, 방금 찍어서 보내 드렸습니다. / Sure, I just took one and sent it.
+B: 확인했어요. 고생하셨어요! / Got it. Thanks for your hard work!
+* 계세요? / 「있어요?」의 높임말 / are you (there)?
+* 문 앞에 놓아 주세요 / 집에 없을 때 물건을 문 앞에 두라는 말 / leave it at the door
+* 고생하셨어요 / 일해 준 사람에게 고마움을 전하는 인사 / thanks for your trouble
+# 2,8
+
+@ n_l1_09 | L1 | 오빠 라면 | 배고픈 동생이 오빠에게 라면을 부탁하는 채팅 | Begging big brother for ramen | casual | A=여동생, B=오빠
+A: 오빠, 집에 먹을 거 있어? 배고파. / Hey, is there anything to eat at home? I'm hungry.
+B: 라면밖에 없어. / There's only ramen.
+A: 그럼 라면 좀 만들어 줘. / Then make me some ramen.
+B: 네가 해. 나 지금 게임 중이야. / Make it yourself. I'm in the middle of a game.
+A: 오빠가 끓인 게 더 맛있단 말이야. / But it tastes better when you make it.
+B: 아휴, 알았어. 계란 넣어 줄까? / Ugh, fine. Want an egg in it?
+A: 응! 파도 넣어 줘. / Yes! Green onion too.
+B: 미치겠다. 진짜 이번만이야. / You're killing me. Just this once.
+* 밖에 없어 / 그것 하나만 있다는 뜻 / there's nothing but
+* 중이야 / 지금 그 일을 하고 있다 / I'm in the middle of
+* 이번만이야 / 다음에는 안 해 준다는 말 / just this once
+# 2,8
+
+@ n_l1_10 | L1 | 사진 부탁 | 여행지에서 모르는 사람에게 사진을 부탁하는 대화 | Asking a stranger for a photo | polite | A=여행자, B=지나가는 사람
+A: 저기요, 혹시 사진 한 장만 찍어 주실 수 있어요? / Excuse me, could you take a photo for me?
+B: 네, 그럼요. 여기 누르면 돼요? / Sure. Do I press here?
+A: 네, 그 동그란 거요. 뒤에 바다도 나오게 해 주세요. / Yes, the round one. Please get the sea in the back too.
+B: 하나, 둘, 셋! 찍었어요. 한번 보세요. / One, two, three! Done. Take a look.
+A: 아, 제가 눈을 감았네요. 죄송한데 한 번만 더요. / Oh, I closed my eyes. Sorry, just one more.
+B: 괜찮아요. 이번엔 좀 더 가까이 서 보세요. / No problem. Stand a little closer this time.
+A: 와, 이번 건 진짜 예쁘게 나왔어요. 감사합니다! / Wow, this one came out really nice. Thank you!
+B: 별말씀을요. 좋은 여행 하세요. / Not at all. Have a great trip.
+* 저기요 / 모르는 사람을 부를 때 / excuse me
+* 한 번만 더요 / 한 번 더 해 달라는 부탁 / just one more time
+* 별말씀을요 / 고맙다는 말에 「아니에요」 하고 받는 말 / don't mention it
+# 1,5

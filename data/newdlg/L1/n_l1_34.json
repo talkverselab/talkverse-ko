@@ -1,0 +1,84 @@
+{
+ "id": "n_l1_34",
+ "level": "L1",
+ "title": "돌아가신 할아버지",
+ "scene": "할아버지 기일을 앞두고 형제가 나누는 채팅",
+ "goal": "Remembering Grandpa",
+ "register": "casual",
+ "speakers": {
+  "A": "형",
+  "B": "동생"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "다음 주 토요일이 할아버지 돌아가신 날이야.",
+   "en": "Next Saturday is the day Grandpa passed away."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "벌써 삼 년이네. 시간 진짜 빠르다.",
+   "en": "It's already been three years. Time flies."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그날 아침에 같이 산소에 가자.",
+   "en": "Let's go to his grave together that morning."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "좋아. 할아버지가 좋아하시던 술도 사 가자.",
+   "en": "Okay. Let's bring the liquor Grandpa liked, too."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그래. 할아버지처럼 따뜻한 사람은 없었지.",
+   "en": "Yeah. There was never anyone as warm as Grandpa."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "나 어릴 때 늘 업어 주셨던 거 기억나.",
+   "en": "I remember he always carried me on his back when I was little."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "나도. 지금도 가끔 생각나.",
+   "en": "Me too. I still think about it sometimes."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "토요일에 보자, 형.",
+   "en": "See you Saturday."
+  }
+ ],
+ "key": [
+  {
+   "expr": "돌아가시다",
+   "ko": "「죽다」의 높임말",
+   "en": "pass away"
+  },
+  {
+   "expr": "시간 진짜 빠르다",
+   "ko": "시간이 금방 지나갔다는 말",
+   "en": "time flies"
+  },
+  {
+   "expr": "처럼",
+   "ko": "무엇과 같이",
+   "en": "like, as"
+  }
+ ],
+ "dictation": [
+  1,
+  5
+ ]
+}

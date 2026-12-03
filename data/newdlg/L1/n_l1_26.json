@@ -1,0 +1,84 @@
+{
+ "id": "n_l1_26",
+ "level": "L1",
+ "title": "우산 없이",
+ "scene": "비 오는 날 우산이 없는 친구를 데리러 가는 채팅",
+ "goal": "Caught in the rain without an umbrella",
+ "register": "casual",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "밖에 비 와? 나 우산 없이 나왔어.",
+   "en": "Is it raining out? I left without an umbrella."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "응, 엄청 와. 지금 어딘데?",
+   "en": "Yeah, it's pouring. Where are you now?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "지하철역. 집까지 걸어서 십 분이야.",
+   "en": "At the subway station. It's ten minutes' walk home."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그럼 거기 있어. 내가 우산 갖고 갈게.",
+   "en": "Then stay there. I'll bring you an umbrella."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "진짜? 너 지금 쉬는 중 아니었어?",
+   "en": "Really? Weren't you resting?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "괜찮아. 너 비 맞으면 감기 걸리잖아.",
+   "en": "It's fine. You'll catch a cold if you get rained on."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "고마워. 너 같은 친구 없다.",
+   "en": "Thanks. There's no friend like you."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "알면 됐어. 다음에 커피 사.",
+   "en": "As long as you know. Buy me coffee next time."
+  }
+ ],
+ "key": [
+  {
+   "expr": "없이",
+   "ko": "그것을 가지지 않고",
+   "en": "without"
+  },
+  {
+   "expr": "비 맞다",
+   "ko": "비에 젖다",
+   "en": "get rained on"
+  },
+  {
+   "expr": "알면 됐어",
+   "ko": "고마운 줄 알면 그걸로 됐다는 농담",
+   "en": "as long as you know"
+  }
+ ],
+ "dictation": [
+  1,
+  7
+ ]
+}

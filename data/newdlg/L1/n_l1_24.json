@@ -1,0 +1,84 @@
+{
+ "id": "n_l1_24",
+ "level": "L1",
+ "title": "너희 집 가도 돼?",
+ "scene": "친구 집에 놀러 가고 싶은 아이들의 채팅",
+ "goal": "Can I come over to your place?",
+ "register": "casual",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "오늘 학교 끝나고 너희 집 가도 돼?",
+   "en": "Can I come to your place after school today?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "잠깐만, 엄마한테 물어볼게.",
+   "en": "Hang on, I'll ask my mom."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "응. 게임 하고 싶어서 그래.",
+   "en": "Okay. I just want to play games."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "엄마가 숙제 먼저 하면 된대.",
+   "en": "Mom says it's fine if we do homework first."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "아, 숙제... 그럼 숙제 갖고 갈게.",
+   "en": "Ah, homework... Then I'll bring my homework."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "같이 하면 빨리 끝나.",
+   "en": "If we do it together, we'll finish fast."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "좋아. 과자는 내가 사 갈게.",
+   "en": "Okay. I'll bring the snacks."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "최고! 네 시에 보자.",
+   "en": "You're the best! See you at four."
+  }
+ ],
+ "key": [
+  {
+   "expr": "너희 집",
+   "ko": "너의 집을 친하게 이르는 말",
+   "en": "your place"
+  },
+  {
+   "expr": "갖고 가다",
+   "ko": "가지고 가다를 줄인 말",
+   "en": "bring, take along"
+  },
+  {
+   "expr": "최고!",
+   "ko": "아주 좋다고 기뻐할 때",
+   "en": "you're the best!"
+  }
+ ],
+ "dictation": [
+  1,
+  5
+ ]
+}

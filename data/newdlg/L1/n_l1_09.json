@@ -1,0 +1,84 @@
+{
+ "id": "n_l1_09",
+ "level": "L1",
+ "title": "오빠 라면",
+ "scene": "배고픈 동생이 오빠에게 라면을 부탁하는 채팅",
+ "goal": "Begging big brother for ramen",
+ "register": "casual",
+ "speakers": {
+  "A": "여동생",
+  "B": "오빠"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "오빠, 집에 먹을 거 있어? 배고파.",
+   "en": "Hey, is there anything to eat at home? I'm hungry."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "라면밖에 없어.",
+   "en": "There's only ramen."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그럼 라면 좀 만들어 줘.",
+   "en": "Then make me some ramen."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "네가 해. 나 지금 게임 중이야.",
+   "en": "Make it yourself. I'm in the middle of a game."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "오빠가 끓인 게 더 맛있단 말이야.",
+   "en": "But it tastes better when you make it."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아휴, 알았어. 계란 넣어 줄까?",
+   "en": "Ugh, fine. Want an egg in it?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "응! 파도 넣어 줘.",
+   "en": "Yes! Green onion too."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "미치겠다. 진짜 이번만이야.",
+   "en": "You're killing me. Just this once."
+  }
+ ],
+ "key": [
+  {
+   "expr": "밖에 없어",
+   "ko": "그것 하나만 있다는 뜻",
+   "en": "there's nothing but"
+  },
+  {
+   "expr": "중이야",
+   "ko": "지금 그 일을 하고 있다",
+   "en": "I'm in the middle of"
+  },
+  {
+   "expr": "이번만이야",
+   "ko": "다음에는 안 해 준다는 말",
+   "en": "just this once"
+  }
+ ],
+ "dictation": [
+  2,
+  8
+ ]
+}

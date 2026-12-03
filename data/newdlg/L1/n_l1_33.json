@@ -1,0 +1,84 @@
+{
+ "id": "n_l1_33",
+ "level": "L1",
+ "title": "할머니 댁",
+ "scene": "명절에 할머니 댁에 내려가는 길에 보내는 채팅",
+ "goal": "On the way to Grandma's",
+ "register": "casual",
+ "speakers": {
+  "A": "손녀",
+  "B": "엄마"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "엄마, 할머니 댁 몇 시쯤 도착해?",
+   "en": "Mom, what time do we get to Grandma's?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "길이 막혀서 두 시간은 더 걸릴 것 같아.",
+   "en": "Traffic's bad, so it'll take two more hours."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "아, 배고픈데. 휴게소 들르면 안 돼?",
+   "en": "Ah, I'm hungry. Can't we stop at a rest area?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "다음 휴게소에서 쉬었다 가자.",
+   "en": "Let's take a break at the next rest area."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "좋아! 호두과자 사 줘.",
+   "en": "Yay! Buy me walnut cakes."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "할머니가 맛있는 거 많이 해 놓으셨대. 조금만 먹어.",
+   "en": "Grandma made lots of good food. Just eat a little."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "알았어. 할머니 음식이 세상에서 제일 맛있지.",
+   "en": "Okay. Grandma's food is the best in the world."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "할머니한테 그 말 꼭 해 드려. 좋아하실 거야.",
+   "en": "Make sure to tell Grandma that. She'll love it."
+  }
+ ],
+ "key": [
+  {
+   "expr": "댁",
+   "ko": "「집」의 높임말",
+   "en": "home (honorific)"
+  },
+  {
+   "expr": "길이 막히다",
+   "ko": "차가 많아서 잘 못 가다",
+   "en": "traffic is jammed"
+  },
+  {
+   "expr": "쉬었다 가자",
+   "ko": "잠깐 쉬고 다시 가자",
+   "en": "let's take a break and go"
+  }
+ ],
+ "dictation": [
+  2,
+  8
+ ]
+}

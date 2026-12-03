@@ -1,0 +1,84 @@
+{
+ "id": "n_l1_14",
+ "level": "L1",
+ "title": "회장님 생신",
+ "scene": "비서 둘이 회장님 생신 준비를 맞추는 업무 채팅",
+ "goal": "Planning the chairman's birthday",
+ "register": "polite",
+ "speakers": {
+  "A": "비서1",
+  "B": "비서2"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "다음 주 화요일이 회장님 생신이세요.",
+   "en": "Next Tuesday is the chairman's birthday."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아, 맞다. 몇 명 정도 오세요?",
+   "en": "Oh, right. About how many people are coming?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "대표님까지 해서 열 명 정도요.",
+   "en": "About ten, including the CEO."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "그럼 케이크는 제가 준비할게요.",
+   "en": "Then I'll take care of the cake."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "좋아요. 꽃은 어떤 걸로 할까요?",
+   "en": "Great. What kind of flowers should we get?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "회장님께서 하얀 꽃을 좋아하세요.",
+   "en": "The chairman likes white flowers."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그럼 그렇게 할게요. 시작은 몇 시가 좋을까요?",
+   "en": "Okay, we'll do that. What time should we start?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "점심 끝나고 두 시가 딱 좋을 것 같아요.",
+   "en": "Two o'clock, right after lunch, sounds perfect."
+  }
+ ],
+ "key": [
+  {
+   "expr": "생신",
+   "ko": "「생일」의 높임말",
+   "en": "birthday (honorific)"
+  },
+  {
+   "expr": "정도",
+   "ko": "대충 그만큼",
+   "en": "about, roughly"
+  },
+  {
+   "expr": "딱 좋다",
+   "ko": "꼭 알맞다",
+   "en": "just right"
+  }
+ ],
+ "dictation": [
+  2,
+  8
+ ]
+}

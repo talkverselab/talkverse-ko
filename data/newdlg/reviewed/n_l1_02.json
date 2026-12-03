@@ -1,0 +1,109 @@
+{
+ "id": "n_l1_02",
+ "level": "L1",
+ "title": "금요일 술 약속",
+ "para_model": "gemma4:31b-it-qat",
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "선배, 이번 주 금요일에 시간 있으세요?",
+   "en": "Hey, are you free this Friday?",
+   "alt": [
+    "선배, 이번 주 금요일에 시간 되세요?",
+    "선배, 이번 주 금요일에 약속 있으세요?"
+   ],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "금요일? 왜, 무슨 일 있어?",
+   "en": "Friday? Why, what's up?",
+   "alt": [
+    "금요일? 왜, 무슨 일이야?",
+    "금요일에 왜? 무슨 일 있어?"
+   ],
+   "dropped": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "팀 사람들이랑 술 한잔하려고요.",
+   "en": "We're going for a drink with the team.",
+   "alt": [
+    "팀 분들이랑 술 마시려고 해요."
+   ],
+   "dropped": [
+    {
+     "alt": "팀 사람들이랑 같이 술 한잔해요.",
+     "why": "뜻 바뀜(하려고요→하자/해요)"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "좋지. 몇 시에 어디서 만나?",
+   "en": "Sounds good. What time and where?",
+   "alt": [
+    "좋아. 어디서 몇 시에 볼까?",
+    "좋네. 몇 시에 어디서 봐?"
+   ],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "일단 일곱 시쯤 회사 앞에서 보기로 했어요.",
+   "en": "For now, we said around seven in front of the office.",
+   "alt": [
+    "일단 일곱 시쯤 회사 앞에서 모이기로 했어요."
+   ],
+   "dropped": [
+    {
+     "alt": "우선 일곱 시쯤에 회사 앞에서 만나요.",
+     "why": "뜻 바뀜(정했다→만나요)"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "알았어. 근데 나 조금 늦을 수도 있어.",
+   "en": "Got it. But I might be a bit late.",
+   "alt": [
+    "알겠어. 그런데 나 약간 늦을지도 몰라.",
+    "그래. 근데 나 조금 늦을 것 같아."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "괜찮아요. 저희가 먼저 가 있을게요.",
+   "en": "That's fine. We'll go ahead first.",
+   "alt": [
+    "괜찮아요. 저희 먼저 가 있을게요."
+   ],
+   "dropped": [
+    {
+     "alt": "상관없어요. 저희가 먼저 가 있을게요.",
+     "why": "선배에게 「상관없어요」는 퉁명스러움"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그래, 이따 연락할게.",
+   "en": "Okay, I'll text you later.",
+   "alt": [
+    "알았어, 나중에 연락할게.",
+    "그래, 나중에 톡 할게."
+   ],
+   "dropped": []
+  }
+ ]
+}

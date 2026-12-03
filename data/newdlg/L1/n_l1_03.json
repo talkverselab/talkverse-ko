@@ -1,0 +1,84 @@
+{
+ "id": "n_l1_03",
+ "level": "L1",
+ "title": "역 앞에서",
+ "scene": "친구 둘이 역 앞에서 서로를 찾는 채팅",
+ "goal": "Finding each other at the station",
+ "register": "casual",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "나 지금 역 앞인데, 너 어디야?",
+   "en": "I'm in front of the station now. Where are you?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "나도 역 앞이야. 출구 몇 번이야?",
+   "en": "I'm in front of the station too. Which exit?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "3번. 앞에 큰 빵집이 보여.",
+   "en": "Exit 3. I can see a big bakery in front."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아, 나는 반대쪽인가 봐. 길을 잘못 찾았네.",
+   "en": "Oh, I guess I'm on the other side. I went the wrong way."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그냥 거기 서 있어. 내가 그쪽으로 갈게.",
+   "en": "Just stay there. I'll come your way."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "고마워. 나 빨간 모자 썼어.",
+   "en": "Thanks. I'm wearing a red hat."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "아, 찾았다! 저기 손 흔드는 사람 너지?",
+   "en": "Oh, found you! That's you waving over there, right?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "응, 나야! 바로 앞에 있네.",
+   "en": "Yep, it's me! You're right in front of me."
+  }
+ ],
+ "key": [
+  {
+   "expr": "길을 잘못 찾다",
+   "ko": "가야 할 길이 아닌 다른 길로 가다",
+   "en": "go the wrong way"
+  },
+  {
+   "expr": "거기 서 있어",
+   "ko": "움직이지 말고 그 자리에 있으라는 말",
+   "en": "stay right there"
+  },
+  {
+   "expr": "찾았다!",
+   "ko": "찾던 것을 막 발견했을 때",
+   "en": "found it!"
+  }
+ ],
+ "dictation": [
+  2,
+  5
+ ]
+}

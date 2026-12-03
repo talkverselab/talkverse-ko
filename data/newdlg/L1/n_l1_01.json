@@ -1,0 +1,84 @@
+{
+ "id": "n_l1_01",
+ "level": "L1",
+ "title": "아빠 연락",
+ "scene": "누나가 동생에게 아빠 소식을 묻는 채팅",
+ "goal": "Asking if Dad called",
+ "register": "casual",
+ "speakers": {
+  "A": "누나",
+  "B": "남동생"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "혹시 아빠한테 연락 왔어?",
+   "en": "Did Dad happen to get in touch with you?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아니, 왜? 무슨 일 있어?",
+   "en": "No, why? Is something up?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "아까부터 계속 전화를 안 받으셔.",
+   "en": "He hasn't been picking up since earlier."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아, 오늘 회사에서 회의 있다고 하셨잖아.",
+   "en": "Oh, he said he had a meeting at work today."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그래도 이렇게 오래 안 받으신 적은 없거든.",
+   "en": "Still, he's never not answered for this long."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "조금만 더 기다려 봐. 내가 엄마한테 물어볼게.",
+   "en": "Wait a little longer. I'll ask Mom."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "응, 알면 바로 말해 줘.",
+   "en": "Okay, tell me right away if you find out."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "걱정 마. 별일 없을 거야.",
+   "en": "Don't worry. It's nothing, I'm sure."
+  }
+ ],
+ "key": [
+  {
+   "expr": "혹시",
+   "ko": "「어쩌면, 만약」처럼 조심스럽게 물을 때",
+   "en": "by any chance"
+  },
+  {
+   "expr": "별일 없을 거야",
+   "ko": "큰일이 아닐 거라고 안심시키는 말",
+   "en": "it'll be fine, nothing's wrong"
+  },
+  {
+   "expr": "바로 말해 줘",
+   "ko": "알게 되면 곧 알려 달라는 말",
+   "en": "tell me right away"
+  }
+ ],
+ "dictation": [
+  3,
+  7
+ ]
+}

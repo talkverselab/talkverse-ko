@@ -1,0 +1,84 @@
+{
+ "id": "n_l1_02",
+ "level": "L1",
+ "title": "금요일 술 약속",
+ "scene": "후배가 선배에게 금요일 회식을 알리는 채팅",
+ "goal": "Inviting a senior for drinks",
+ "register": "polite",
+ "speakers": {
+  "A": "후배",
+  "B": "선배"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "선배, 이번 주 금요일에 시간 있으세요?",
+   "en": "Hey, are you free this Friday?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "금요일? 왜, 무슨 일 있어?",
+   "en": "Friday? Why, what's up?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "팀 사람들이랑 술 한잔하려고요.",
+   "en": "We're going for a drink with the team."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "좋지. 몇 시에 어디서 만나?",
+   "en": "Sounds good. What time and where?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "일단 일곱 시쯤 회사 앞에서 보기로 했어요.",
+   "en": "For now, we said around seven in front of the office."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "알았어. 근데 나 조금 늦을 수도 있어.",
+   "en": "Got it. But I might be a bit late."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "괜찮아요. 저희가 먼저 가 있을게요.",
+   "en": "That's fine. We'll go ahead first."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그래, 이따 연락할게.",
+   "en": "Okay, I'll text you later."
+  }
+ ],
+ "key": [
+  {
+   "expr": "한잔하다",
+   "ko": "가볍게 술을 마시다",
+   "en": "have a drink"
+  },
+  {
+   "expr": "일단",
+   "ko": "지금은 우선",
+   "en": "for now"
+  },
+  {
+   "expr": "먼저 가 있을게요",
+   "ko": "상대보다 먼저 가서 기다리겠다는 말",
+   "en": "we'll go ahead first"
+  }
+ ],
+ "dictation": [
+  3,
+  5
+ ]
+}

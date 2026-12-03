@@ -1,0 +1,84 @@
+{
+ "id": "n_l1_13",
+ "level": "L1",
+ "title": "교수님께",
+ "scene": "학생이 교수님께 보내는 짧은 메시지",
+ "goal": "A message to the professor",
+ "register": "polite",
+ "speakers": {
+  "A": "학생",
+  "B": "교수"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "교수님, 안녕하십니까. 오늘 수업 들은 김하늘입니다.",
+   "en": "Hello, Professor. This is Kim Haneul from today's class."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 하늘 학생. 무슨 일이에요?",
+   "en": "Yes, Haneul. What is it?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "과제 때문에 여쭤볼 게 있습니다. 내일 연구실에 계십니까?",
+   "en": "I have a question about the assignment. Will you be in your office tomorrow?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "오후 두 시부터 있어요.",
+   "en": "I'll be there from two in the afternoon."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그럼 두 시 반쯤 찾아뵈어도 되겠습니까?",
+   "en": "Then may I come by around two thirty?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "좋아요. 필요한 자료 있으면 가지고 와요.",
+   "en": "Sure. Bring any materials you need."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "네, 감사합니다. 그때 뵙겠습니다.",
+   "en": "Yes, thank you. I'll see you then."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그래요. 내일 봐요.",
+   "en": "All right. See you tomorrow."
+  }
+ ],
+ "key": [
+  {
+   "expr": "여쭤보다",
+   "ko": "「물어보다」의 높임말",
+   "en": "ask (politely)"
+  },
+  {
+   "expr": "계십니까?",
+   "ko": "「있습니까?」의 높임말",
+   "en": "will you be there?"
+  },
+  {
+   "expr": "찾아뵙다",
+   "ko": "윗사람을 만나러 가다",
+   "en": "pay a visit (politely)"
+  }
+ ],
+ "dictation": [
+  3,
+  7
+ ]
+}

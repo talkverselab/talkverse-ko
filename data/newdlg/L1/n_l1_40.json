@@ -1,0 +1,84 @@
+{
+ "id": "n_l1_40",
+ "level": "L1",
+ "title": "속았다",
+ "scene": "거짓말 같은 할인에 당한 친구의 채팅",
+ "goal": "Fell for a \"too good to be true\" deal",
+ "register": "casual",
+ "speakers": {
+  "A": "친구1",
+  "B": "친구2"
+ },
+ "by": "claude 2026-12-03",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "아, 나 인터넷에서 당했어.",
+   "en": "Ugh, I got scammed online."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "뭐? 무슨 일인데?",
+   "en": "What? What happened?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "운동화를 90% 할인한다는 광고를 봤거든.",
+   "en": "I saw an ad saying sneakers were 90% off."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "설마 돈 보냈어?",
+   "en": "Don't tell me you sent money."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "응... 근데 연락이 안 돼.",
+   "en": "Yeah... and now I can't reach them."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "아이고. 그런 건 다 가짜야. 경찰에 신고해.",
+   "en": "Oh no. Those are all fake. Report it to the police."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "응, 지금 하려고. 속이 너무 상해.",
+   "en": "Yeah, I'm about to. I'm so upset."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "비싼 공부 했다고 생각해.",
+   "en": "Think of it as an expensive lesson."
+  }
+ ],
+ "key": [
+  {
+   "expr": "당하다",
+   "ko": "나쁜 일을 겪다, 속다",
+   "en": "get scammed, fall victim"
+  },
+  {
+   "expr": "설마",
+   "ko": "아니길 바라며 물을 때",
+   "en": "don't tell me"
+  },
+  {
+   "expr": "속이 상하다",
+   "ko": "마음이 아프고 화가 나다",
+   "en": "be upset"
+  }
+ ],
+ "dictation": [
+  3,
+  8
+ ]
+}
