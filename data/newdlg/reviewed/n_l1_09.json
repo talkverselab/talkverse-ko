@@ -1,0 +1,138 @@
+{
+ "id": "n_l1_09",
+ "level": "L1",
+ "title": "오빠 라면",
+ "scene": "배고픈 동생이 오빠에게 라면을 부탁하는 채팅",
+ "register": "casual",
+ "speakers": {
+  "A": "여동생",
+  "B": "오빠"
+ },
+ "key": [
+  {
+   "expr": "밖에 없어",
+   "ko": "그것 하나만 있다는 뜻",
+   "en": "there's nothing but",
+   "in_text": false
+  },
+  {
+   "expr": "중이야",
+   "ko": "지금 그 일을 하고 있다",
+   "en": "I'm in the middle of",
+   "in_text": true
+  },
+  {
+   "expr": "이번만이야",
+   "ko": "다음에는 안 해 준다는 말",
+   "en": "just this once",
+   "in_text": true
+  }
+ ],
+ "dictation": [
+  2,
+  8
+ ],
+ "para_model": "gemma4:31b-it-qat",
+ "reviewed_by": "claude",
+ "lines": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "오빠, 집에 먹을 거 뭐야? 배고파.",
+   "from": "젬마 그대로",
+   "en": "Hey, is there anything to eat at home? I'm hungry.",
+   "draft": "오빠, 집에 먹을 거 있어? 배고파.",
+   "alt": [
+    "오빠, 집에 먹을 거 없어? 배고픈데."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "라면밖에 안 남았어.",
+   "from": "젬마 그대로",
+   "en": "There's only ramen.",
+   "draft": "라면밖에 없어.",
+   "alt": [],
+   "dropped": [
+    {
+     "alt": "라면밖에 없어.",
+     "why": "원문·다른 변형과 같음"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그럼 라면 좀 끓여 줘.",
+   "from": "젬마 그대로",
+   "en": "Then make me some ramen.",
+   "draft": "그럼 라면 좀 만들어 줘.",
+   "alt": [
+    "그럼 라면 하나만 해 줘."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "네가 끓여. 나 게임 중이야.",
+   "from": "젬마 그대로",
+   "en": "Make it yourself. I'm in the middle of a game.",
+   "draft": "네가 해. 나 지금 게임 중이야.",
+   "alt": [
+    "직접 해. 나 지금 게임 중이야."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "오빠가 해 줘야 더 맛있어.",
+   "from": "젬마 그대로",
+   "en": "But it tastes better when you make it.",
+   "draft": "오빠가 끓인 게 더 맛있단 말이야.",
+   "alt": [
+    "오빠가 만든 게 훨씬 맛있어."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "에휴, 알았어. 계란 넣을까?",
+   "from": "젬마 그대로",
+   "en": "Ugh, fine. Want an egg in it?",
+   "draft": "아휴, 알았어. 계란 넣어 줄까?",
+   "alt": [
+    "못 말려. 알았어. 계란 넣어 줘?"
+   ],
+   "dropped": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "응! 파도 같이 넣어 줘.",
+   "from": "젬마 그대로",
+   "en": "Yes! Green onion too.",
+   "draft": "응! 파도 넣어 줘.",
+   "alt": [
+    "어! 파도 넣어 줘."
+   ],
+   "dropped": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "미치겠네. 딱 이번만이야.",
+   "from": "젬마를 Claude 가 고침",
+   "en": "You're killing me. Just this once.",
+   "draft": "미치겠다. 진짜 이번만이야.",
+   "alt": [
+    "못 참겠네. 딱 이번만이야."
+   ],
+   "dropped": []
+  }
+ ]
+}
