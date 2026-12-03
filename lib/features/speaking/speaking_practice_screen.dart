@@ -16,7 +16,7 @@ import '../../services/tts_service.dart';
 
 /// 시험용 예시 10문장(2026-12-02 사용자 「예시 10문장으로 일단 만들어봐 내가 시험해보게」) — 짧은 말부터 긴 말까지.
 const _samples = [
-  SpeakLine(1, '처음 뵙겠습니다, 저는 미국에서 온 알렉스라고 합니다.', 'cheoeum boepgetseumnida, jeoneun migugeseo on alleksseurago hamnida.', 'Nice to meet you, I am Alex from the United States.'),
+  SpeakLine(1, '처음 뵙겠습니다, 저는 알렉스라고 합니다.', 'cheoeum boepgetseumnida, jeoneun alleksseurago hamnida.', 'Nice to meet you, my name is Alex.'),
   SpeakLine(2, '죄송하지만 이 근처에 지하철역이 어디 있는지 아세요?', 'joesonghajiman i geuncheoe jihacheollyeogi eodi inneunji aseyo?', 'Excuse me, do you know where the subway station is around here?'),
   SpeakLine(
     3,
@@ -433,6 +433,19 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
     _delay = Timer(const Duration(milliseconds: 900), _next);
   }
 
+  /// 건너뛰기 — 이 문장은 틀린 것으로 적고 바로 다음 문장으로(vi b9280d8).
+  Future<void> _skip() async {
+    if (_phase != _Phase.listening && _phase != _Phase.ready) return;
+    _timer?.cancel();
+    _delay?.cancel();
+    final heard = _heard;
+    setState(() => _phase = _Phase.judged); // 늦게 오는 인식 결과를 막는다
+    await SpeechService.instance.cancel();
+    _results.add(_Result(_lines[_i], false, heard));
+    if (_disposed) return;
+    _next();
+  }
+
   void _next() {
     if (_disposed) return;
     if (_i >= _lines.length - 1) {
@@ -560,6 +573,16 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
             _heard.isEmpty ? ' ' : '「$_heard」',
             textAlign: TextAlign.center,
             style: const TextStyle(fontSize: 14, color: DramaColors.muted),
+          ),
+          const SizedBox(height: 6),
+          Center(
+            child: Visibility(
+              visible: !judged,
+              maintainSize: true,
+              maintainAnimation: true,
+              maintainState: true,
+              child: OutlinedButton.icon(key: const ValueKey('speak-skip'), onPressed: _skip, icon: const Icon(Icons.skip_next, size: 18), label: Text(tr('건너뛰기'))),
+            ),
           ),
           const Spacer(),
         ],
