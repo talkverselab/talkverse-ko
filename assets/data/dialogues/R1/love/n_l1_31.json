@@ -86,9 +86,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "ko": "술 많이 마셨어?",
-   "rd": "sul mani masyeosseo?",
-   "en": "Did you drink a lot?",
+   "ko": "술 마셨어?",
+   "rd": "sul masyeosseo?",
+   "en": "Did you drink?",
    "note": "",
    "tags": [],
    "new": [],
@@ -97,11 +97,6 @@
      "술",
      "술",
      "sul"
-    ],
-    [
-     "많이",
-     "많이",
-     "mani"
     ],
     [
      "마셨",
@@ -113,9 +108,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "ko": "아니, 조금만. 진짜야.",
-   "rd": "ani, jogeumman. jinjjaya.",
-   "en": "No, just a little. Really.",
+   "ko": "아니, 난 콜라만 마셨어. 진짜야.",
+   "rd": "ani, nan kollaman masyeosseo. jinjjaya.",
+   "en": "No, I only had cola. Really.",
    "note": "",
    "tags": [],
    "new": [],
@@ -126,9 +121,19 @@
      "ani"
     ],
     [
-     "조금",
-     "조금",
-     "jogeum"
+     "난",
+     "나",
+     "na"
+    ],
+    [
+     "콜라",
+     "콜라",
+     "kolla"
+    ],
+    [
+     "마셨",
+     "마시다",
+     "masida"
     ],
     [
      "진짜",
@@ -140,9 +145,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "ko": "목소리는 많이 마신 사람 같은데?",
-   "rd": "moksorineun mani masin saram gateunde?",
-   "en": "You sound like someone who drank a lot.",
+   "ko": "목소리가 많이 피곤한 사람 같은데?",
+   "rd": "moksoriga mani pigonhan saram gateunde?",
+   "en": "You sound really tired.",
    "note": "",
    "tags": [],
    "new": [],
@@ -158,9 +163,9 @@
      "mani"
     ],
     [
-     "마신",
-     "마시다",
-     "masida"
+     "피곤한",
+     "피곤하다",
+     "pigonhada"
     ],
     [
      "사람",

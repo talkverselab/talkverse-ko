@@ -20,7 +20,7 @@ class BasicWords {
   static const l1End = 215, l2End = 521;
 
   /// 12세 이용가 — 거친 말·「죽다」류는 카드·예시에 넣지 않는다(베트남어앱 키보드 연습과 같은 원칙).
-  static const skip = {'새끼', '놈', '년', '죽다', '죽이다'};
+  static const skip = {'새끼', '놈', '년', '죽다', '죽이다', '아이씨', '이씨', '아씨', '취하다'}; // 12+ — 비속어 감탄사·「취하다(drunk)」도 뺀다(uk 공통 판정 10)
 
   static Future<List<BasicWord>>? _f;
   static Future<List<BasicWord>> load() => _f ??= rootBundle.loadString(assetPath('assets/seed/vocab.json')).then(parse);

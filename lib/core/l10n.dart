@@ -1,11 +1,9 @@
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter/services.dart' show rootBundle;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../services/script_sync.dart';
-import 'embed_env.dart';
 import 'l10n_dict.dart';
 
 /// 화면 언어(설명 언어) — 출시 43개국에서 쓰는 말 21개(uk 공지 c9ea6be2, vi d0b2495 와 같은 목록).
@@ -98,7 +96,7 @@ class AppLangPrefs {
     if (code == 'ko') return;
     if (code != 'en') {
       try {
-        final g = json.decode(utf8.decode((await rootBundle.load(assetPath('assets/data/i18n_content/$code.json'))).buffer.asUint8List())) as Map<String, dynamic>;
+        final g = json.decode(await ScriptSync.instance.load('i18n_content/$code.json')) as Map<String, dynamic>; // 서버 원고 — 끝난 언어부터 빌드 없이 올린다
         _gloss = (g['s'] as Map<String, dynamic>).cast<String, String>();
       } catch (_) {/* 뜻풀이 묶음이 없는 언어는 영어 */}
     }

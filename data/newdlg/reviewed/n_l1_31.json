@@ -58,9 +58,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "ko": "술 많이 마셨어?",
+   "ko": "술 마셨어?",
    "from": "밑글",
-   "en": "Did you drink a lot?",
+   "en": "Did you drink?",
    "draft": "술 많이 마셨어?",
    "alt": [],
    "dropped": []
@@ -68,9 +68,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "ko": "아니, 조금만. 진짜야.",
+   "ko": "아니, 난 콜라만 마셨어. 진짜야.",
    "from": "밑글",
-   "en": "No, just a little. Really.",
+   "en": "No, I only had cola. Really.",
    "draft": "아니, 조금만. 진짜야.",
    "alt": [],
    "dropped": []
@@ -78,9 +78,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "ko": "목소리는 많이 마신 사람 같은데?",
+   "ko": "목소리가 많이 피곤한 사람 같은데?",
    "from": "밑글",
-   "en": "You sound like someone who drank a lot.",
+   "en": "You sound really tired.",
    "draft": "목소리는 많이 마신 사람 같은데?",
    "alt": [],
    "dropped": []

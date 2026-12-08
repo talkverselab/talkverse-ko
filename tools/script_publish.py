@@ -32,7 +32,7 @@ def current():
     # 서버에서 바뀌는 원고 폴더(vi 체크리스트 1-3, 12-03): 회화 · 언어감각 · L0 문장 · 절벽 낱말 · 외래어 · 한자 · TOPIK 말하기(12-03).
     # 앱 쪽은 이 파일들을 ScriptSync.instance.load('<폴더>/<파일>') 로 읽는다 — 새 폴더를 넣으면 앱 코드도 그렇게 바꿀 것.
     paths = sorted(glob.glob(str(DATA / 'dialogues/R[0-4]/*/*.json')))
-    for d in ('grammar', 'sentences', 'freq', 'vocab', 'hanja', 'topik', 'i18n'):
+    for d in ('grammar', 'sentences', 'freq', 'vocab', 'hanja', 'topik', 'i18n', 'i18n_content'):
         paths += sorted(glob.glob(str(DATA / d / '*.json')))
     if (DATA / 'map_places.json').exists():
         paths.append(str(DATA / 'map_places.json'))  # L0 동네 지도 핀 자리
