@@ -147,7 +147,7 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
     }
     final epNo = DramaService.instance.epNumber(ep);
     final script = _Script(ep: ep, current: _i, keys: _keys, ko: _ko, rd: _rd, en: _en, onTap: (i) => _goto(i, speak: true));
-    Widget scene({required bool fit}) => _ScenePanel(ep: ep, epNo: epNo, index: _i, ko: _ko, rd: _rd, en: _en, fit: fit);
+    Widget scene({required bool fit, double? artMax}) => _ScenePanel(ep: ep, epNo: epNo, index: _i, ko: _ko, rd: _rd, en: _en, fit: fit, artMax: artMax);
     final controls = _Controls(
       playing: _playing, index: _i, total: ep.turns.length, rate: _rate, ko: _ko, rd: _rd, en: _en,
       onPlay: _playing ? _pause : _play,
@@ -170,15 +170,21 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
                       const SizedBox(width: 12),
                       Expanded(flex: 6, child: _card(scene(fit: false))),
                     ])
-                  : Column(children: [
+                  : LayoutBuilder(builder: (context, b) {
                       // 폰: 그림 3:2 고정, 자막은 자연 높이(길면 자막만 스크롤), 위 칸 최대 62% — 그림이 잘리지 않게(일본어앱 c558734)
-                      if (c.maxWidth < 600)
-                        ConstrainedBox(constraints: BoxConstraints(maxHeight: c.maxHeight * 0.62), child: _card(scene(fit: true)))
-                      else
-                        SizedBox(height: c.maxHeight * 0.58, child: _card(scene(fit: false))),
-                      const SizedBox(height: 10),
-                      Expanded(child: _card(script)),
-                    ]),
+                      // 화면이 낮은 폰(높이 667pt 급): 스크립트 칸이 180pt 는 남게 위 칸을 줄이고, 그 안에서 그림 높이에 상한을 둔다(uk 12-08 — 대사 뜻·메모가 안 보이던 것)
+                      final wide = c.maxHeight * 0.62, tight = b.maxHeight - 190;
+                      final short = tight < wide;
+                      final top = short ? tight.clamp(150.0, wide) : wide;
+                      return Column(children: [
+                        if (c.maxWidth < 600)
+                          ConstrainedBox(constraints: BoxConstraints(maxHeight: top), child: _card(scene(fit: true, artMax: short ? (top - 120).clamp(80.0, 400.0) : null)))
+                        else
+                          SizedBox(height: c.maxHeight * 0.58, child: _card(scene(fit: false))),
+                        const SizedBox(height: 10),
+                        Expanded(child: _card(script)),
+                      ]);
+                    }),
             ),
           ),
           controls,
@@ -291,7 +297,8 @@ class _ScenePanel extends StatelessWidget {
   final int epNo, index;
   final bool ko, rd, en;
   final bool fit; // true = 폰(그림 3:2 + 자막 자연 높이), false = 넓은 화면(그림이 칸을 채움)
-  const _ScenePanel({required this.ep, required this.epNo, required this.index, required this.ko, required this.rd, required this.en, required this.fit});
+  final double? artMax; // 낮은 폰에서 그림 높이 상한(그림은 잘리지 않고 좁아진다)
+  const _ScenePanel({required this.ep, required this.epNo, required this.index, required this.ko, required this.rd, required this.en, required this.fit, this.artMax});
 
   @override
   Widget build(BuildContext context) {
@@ -338,7 +345,12 @@ class _ScenePanel extends StatelessWidget {
           if (ep.cliche) ...[const SizedBox(width: 6), const Text('🎬', style: TextStyle(fontSize: 14))],
         ]),
       ),
-      if (fit) AspectRatio(aspectRatio: 1168 / 784, child: art) else Expanded(child: art),
+      if (fit && artMax != null)
+        ConstrainedBox(constraints: BoxConstraints(maxHeight: artMax!), child: Center(child: AspectRatio(aspectRatio: 1168 / 784, child: ClipRRect(borderRadius: BorderRadius.circular(10), child: art))))
+      else if (fit)
+        AspectRatio(aspectRatio: 1168 / 784, child: art)
+      else
+        Expanded(child: art),
       if (fit) Flexible(child: SingleChildScrollView(child: caption)) else caption,
     ]);
   }
