@@ -483,7 +483,7 @@ class _TodayReviewState extends State<_TodayReview> {
   ReviewFace? _resolve(String id) {
     final v = _words[id];
     if (v == null) return null;
-    return ReviewFace(prompt: v.glossEn!, target: v.word, reading: DramaService.instance.romanOf[v.word], asset: ContentSync.instance.wordArt(v.word));
+    return ReviewFace(prompt: gl(v.glossEn!), target: v.word, reading: DramaService.instance.romanOf[v.word], asset: ContentSync.instance.wordArt(v.word));
   }
 
   @override
