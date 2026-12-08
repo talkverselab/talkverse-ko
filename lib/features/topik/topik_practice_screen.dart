@@ -198,7 +198,7 @@ class _TopikPracticeScreenState extends State<TopikPracticeScreen> {
         title: Column(mainAxisSize: MainAxisSize.min, children: [
           Text(t['title'] as String, style: const TextStyle(color: DramaColors.ink, fontSize: 16, fontWeight: FontWeight.w800)),
           const SizedBox(height: 2),
-          Text(t['title_en'] as String? ?? '', style: const TextStyle(color: DramaColors.muted, fontSize: 10, letterSpacing: 0.5)),
+          Text(gl(t['title_en'] as String? ?? ''), style: const TextStyle(color: DramaColors.muted, fontSize: 10, letterSpacing: 0.5)),
         ]),
       ),
       body: !_loaded

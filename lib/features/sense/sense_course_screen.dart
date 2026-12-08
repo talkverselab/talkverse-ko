@@ -152,7 +152,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
     for (final lv in SenseCourse.visibleLevels(d)) {
       children.add(Padding(
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
-        child: Text('${senseLabel(lv['id'] as String)}  ${lv['title']}',
+        child: Text('${senseLabel(lv['id'] as String)}  ${gl(lv['title'] as String)}',
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: DramaColors.ink)),
       ));
       var n = 1;
@@ -170,7 +170,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
                   foregroundColor: DramaColors.jade, side: const BorderSide(color: DramaColors.jade), minimumSize: const Size.fromHeight(46), shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12))),
               onPressed: () => _open(idx),
               icon: const Icon(Icons.open_in_new, size: 18),
-              label: Text(tr(ls['title'] as String), style: const TextStyle(fontWeight: FontWeight.w800)),
+              label: Text(gl(ls['title'] as String), style: const TextStyle(fontWeight: FontWeight.w800)),
             ),
           ));
           i++;
@@ -197,7 +197,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
                         style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: DramaColors.jade)),
                   ),
                   Expanded(
-                    child: Text(ls['title'] as String,
+                    child: Text(gl(ls['title'] as String),
                         style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: DramaColors.ink)),
                   ),
                   if (!_levelOpen(lv))
@@ -286,7 +286,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: DramaColors.bg,
       appBar: AppBar(
-        title: Text('${senseLabel(lv['id'] as String)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
+        title: Text('${senseLabel(lv['id'] as String)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${gl(ls['title'] as String)}', overflow: TextOverflow.ellipsis),
         actions: const [RomanToggleAction()],
       ),
       body: ListView(

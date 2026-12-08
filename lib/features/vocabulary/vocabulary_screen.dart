@@ -215,7 +215,7 @@ class _Tile extends StatelessWidget {
             Expanded(
               child: Center(
                 child: art == null
-                    ? const Icon(Icons.volume_up_rounded, color: DramaColors.line, size: 28)
+                    ? FittedBox(fit: BoxFit.scaleDown, child: Text(w.word, style: const TextStyle(fontSize: 34, fontWeight: FontWeight.w900, color: DramaColors.jade))) // 그림 없는 낱말(기능어)은 글자를 크게
                     : ClipRRect(borderRadius: BorderRadius.circular(8), child: Image(image: artProvider(art), fit: BoxFit.cover, width: double.infinity, errorBuilder: (_, _, _) => const SizedBox.shrink())),
               ),
             ),

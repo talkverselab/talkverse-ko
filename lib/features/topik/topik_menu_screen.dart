@@ -47,7 +47,7 @@ class _TopikMenuScreenState extends State<TopikMenuScreen> {
         if (lv != level) {
           level = lv;
           final task = tasks[lv];
-          final String taskName = task == null ? '' : (AppLangPrefs.isKo ? task['ko'] : task['en']) as String;
+          final String taskName = task == null ? '' : (AppLangPrefs.isKo ? task['ko'] as String : gl(task['en'] as String));
           rows.add(Padding(
             padding: const EdgeInsets.fromLTRB(4, 16, 4, 8),
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -69,7 +69,7 @@ class _TopikMenuScreenState extends State<TopikMenuScreen> {
               key: ValueKey('topik-topic-${t['id']}'),
               shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
               title: Text(t['title'] as String, style: const TextStyle(color: DramaColors.ink, fontSize: 14.5, fontWeight: FontWeight.w800)),
-              subtitle: Text(t['title_en'] as String? ?? '', maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: DramaColors.muted, fontSize: 12.5)),
+              subtitle: Text(gl(t['title_en'] as String? ?? ''), maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: DramaColors.muted, fontSize: 12.5)),
               trailing: Icon(locked ? Icons.lock_outline : Icons.chevron_right, color: DramaColors.muted),
               onTap: () => _open(i, t),
             ),
