@@ -9,6 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 HAN = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]+')
 PH = re.compile(r'\{[^{}]*\}')
+MEMO = re.compile(r'^([-~가-힣][-~가-힣 ?!.…,/()]*?)\s*=\s')
 ROM = re.compile(r'(?<![A-Za-z])-(eul|reul|eseo|neun|eun|ga|i)\b')
 
 
@@ -22,6 +23,8 @@ def why(r, tr):
     if any(h not in org for h in HAN.findall(PH.sub('', tr))): return 'hangul'
     if sorted(map(ph_key, PH.findall(r['en']))) != sorted(map(ph_key, PH.findall(tr))): return 'placeholder'
     if ROM.search(tr) and not ROM.search(r['en']): return 'romanized'
+    m = MEMO.match(r['en'])  # 메모 「한국어 = 설명」 — 한국어 쪽이 그대로 남아야 한다(번호 밀림도 여기서 걸린다)
+    if m and not tr.replace(' ', '').startswith(m.group(1).replace(' ', '')): return 'memo'
     return ''
 
 
