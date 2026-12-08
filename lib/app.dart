@@ -17,15 +17,17 @@ class KUniverseApp extends StatelessWidget {
       valueListenable: AppLangPrefs.lang,
       builder: (context, lang, _) {
         ReviewText.en = lang != AppLang.ko;
-        // 처음 켤 때 화면 언어를 고르고(uk c9ea6be2) 그다음 원래 첫 화면으로
-        final Widget first = syncFirst ? const SyncScreen(next: MainShell()) : const MainShell();
+        // 첫 실행 차례 = 내려받기 → 화면 언어 → 홈(전 언어 통일, uk 12-08). 언어를 고르면 이 앱이 다시 그려지므로 내려받기는 한 번 지났으면 건너뛴다.
+        const Widget shell = MainShell();
+        final Widget afterSync = AppLangPrefs.chosen ? shell : const _FirstLang(next: shell);
+        final Widget first = (syncFirst && !SyncScreen.passed) ? SyncScreen(next: afterSync) : afterSync;
         return MaterialApp(
         key: ValueKey(lang),
         title: 'Korean-Universe',
         debugShowCheckedModeBanner: false,
         theme: buildLightTheme(),
         darkTheme: buildDarkTheme(),
-        home: AppLangPrefs.chosen ? first : _FirstLang(next: first),
+        home: first,
         // 아이폰 Dynamic Type·갤럭시 글자 크기 설정이 커도 타일이 깨지지 않게 1.2배까지만
         builder: (context, child) {
           final mq = MediaQuery.of(context);

@@ -13,6 +13,8 @@ import 'package:k_universe/features/sense/sense_course_screen.dart';
 import 'package:k_universe/features/topik/topik_menu_screen.dart';
 import 'package:k_universe/features/vocabulary/vocabulary_screen.dart';
 import 'package:k_universe/review/review_service.dart';
+import 'package:k_universe/screens/sync_screen.dart';
+import 'package:k_universe/screens/ui_lang_select_screen.dart';
 import 'package:k_universe/services/content_sync.dart';
 import 'package:k_universe/services/learner_prefs.dart';
 import 'package:k_universe/state/app_state.dart';
@@ -87,13 +89,17 @@ void main() {
     final old = DramaService.instance.byId('r1_love_a1') ?? DramaService.instance.list('R1').first;
     final fresh = DramaService.instance.byId('n_l1_01') ?? DramaService.instance.list('R1').firstWhere((e) => e.id.startsWith('n_'));
 
-    // ── 첫 실행: 화면 언어 고르기 → 내려받기 → 홈
+    // ── 첫 실행: 내려받기 → 화면 언어 고르기 → 홈
     AppLangPrefs.chosen = false;
+    SyncScreen.passed = false;
     var nav = await start('first', sync: true);
-    await shot(t, '30_first_lang', before: 1500);
+    await shot(t, '30_first_download', before: 0);
+    for (var i = 0; i < 60 && find.byType(UiLangSelectScreen).evaluate().isEmpty; i++) {
+      await wait(t, 1000);
+    }
+    await shot(t, '31_first_lang', before: 1000);
     await tapIf(find.byType(FilledButton), ms: 300);
-    await shot(t, '31_first_download', before: 0);
-    await shot(t, '32_first_home', before: 9000);
+    await shot(t, '32_first_home', before: 5000);
     AppLangPrefs.chosen = true;
 
     // ── 한국어: 대화 본문, 잠긴 편 → 이용권 시트, 프로필 → 이용권 시트, 고친 화면
