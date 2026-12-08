@@ -13,6 +13,8 @@ for p in sorted((ROOT / 'assets/data/topik').glob('*.json')):
     t = json.loads(p.read_text(encoding='utf-8'))
     rows += [{'en': x['en'], 'ko': x.get('ko', '')} for x in t.get('tasks', [])]
     rows += [{'en': x['title_en'], 'ko': x.get('title', '')} for x in t.get('topics', []) if x.get('title_en')]
+# 화면 문구와 영어가 같아 화면 번역이 대신 들어가던 낱말·한자 뜻(공통 수정 1번, 12-08) — 낱말 뜻으로 따로 옮긴다
+rows += [{'en': 'high', 'ko': '높다'}, {'en': 'All', 'ko': '다, 모두'}, {'en': 'Flat', 'ko': '납작하다'}]
 ch = ROOT / 'data/i18n/content_chunks'
 have = {v['en'] for p in sorted(ch.glob('*.json')) if p.stem != '14' for v in json.loads(p.read_text(encoding='utf-8')).values()}
 last = max(int(k) for k in json.loads((ch / '13.json').read_text(encoding='utf-8')))
