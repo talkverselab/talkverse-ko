@@ -103,11 +103,11 @@ class Purchase {
   static Future<void> loadProducts() async {
     loadState.value = 'loading';
     try {
-      if (!await InAppPurchase.instance.isAvailable().timeout(const Duration(seconds: 10))) {
+      if (!await InAppPurchase.instance.isAvailable().timeout(const Duration(seconds: 6))) {
         loadState.value = 'failed';
         return;
       }
-      final r = await InAppPurchase.instance.queryProductDetails({for (final x in plans) x.id}).timeout(const Duration(seconds: 10));
+      final r = await InAppPurchase.instance.queryProductDetails({for (final x in plans) x.id}).timeout(const Duration(seconds: 8));
       products.value = {for (final d in r.productDetails) d.id: d};
     } catch (_) {}
     loadState.value = products.value.isEmpty ? 'failed' : 'ok';
