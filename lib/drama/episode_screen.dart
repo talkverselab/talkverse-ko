@@ -339,7 +339,7 @@ class _ScenePanel extends StatelessWidget {
             child: Container(
               padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
               decoration: BoxDecoration(borderRadius: BorderRadius.circular(20), border: Border.all(color: DramaColors.line)),
-              child: Text('EP.$epNo · ${ep.title}', maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: DramaColors.ink)),
+              child: Text('EP.$epNo · ${ep.titleShown}', maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: DramaColors.ink)),
             ),
           ),
           if (ep.cliche) ...[const SizedBox(width: 6), const Text('🎬', style: TextStyle(fontSize: 14))],
@@ -427,7 +427,7 @@ class _Controls extends StatelessWidget {
         Wrap(crossAxisAlignment: WrapCrossAlignment.center, runSpacing: 4, children: [
           chip('한국어', ko, onKo),
           chip(tr('로마자'), rd, onRd),
-          chip('English', en, onEn),
+          chip(AppLangPrefs.isKo ? 'English' : AppLangPrefs.lang.value.label, en, onEn), // 뜻 줄은 화면 언어로 나온다 — 단추 이름도 그 언어 이름
           // 「누적 단어 포함」 — 켜면 앞 구간 낱말에도 노란 줄(베트남어앱 b00eb08, 자주 쓰는 문장을 건너뛴 사람용)
           ValueListenableBuilder<bool>(
             valueListenable: EpisodeWords.showCum,
