@@ -16,6 +16,8 @@ for line in p.stdout:
     if 'SHOT:' in line:
         name = line.split('SHOT:', 1)[1].strip()
         path = os.path.join(out, name + '.png')
-        subprocess.run(['xcrun', 'simctl', 'io', udid, 'screenshot', '--type=png', path], check=False)
+        r = subprocess.run(['xcrun', 'simctl', 'io', udid, 'screenshot', '--type=png', path], check=False)
+        if r.returncode != 0 or not os.path.exists(path):  # 화면이 둘인 기기(iPhone Duo)는 화면을 골라 줘야 한다
+            subprocess.run(['xcrun', 'simctl', 'io', udid, 'screenshot', '--display=1', '--type=png', path], check=False)
         print(f'>>> saved {path}', flush=True)
 sys.exit(p.wait())
