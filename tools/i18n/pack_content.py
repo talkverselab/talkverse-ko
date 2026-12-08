@@ -19,6 +19,7 @@ def ph_key(x):
 
 def why(r, tr):
     if not isinstance(tr, str) or not tr.strip(): return 'empty'
+    if r['en'] == r.get('ko'): return 'hangul' if HAN.search(tr) else ''  # 편 제목(15번 묶음): 한국어 제목을 옮긴 것 — 한글이 남으면 안 된다
     org = r['en'] + ' ' + r.get('ko', '')
     if any(h not in org for h in HAN.findall(PH.sub('', tr))): return 'hangul'
     if sorted(map(ph_key, PH.findall(r['en']))) != sorted(map(ph_key, PH.findall(tr))): return 'placeholder'
@@ -42,10 +43,11 @@ def main():
             f = d / f'{n}.json'
             tr = json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}
             for k, r in rows.items():
+                if d.name == 'en' and r['en'] != r.get('ko'): continue  # 영어 묶음은 편 제목만(나머지는 원문이 영어)
                 w = why(r, tr.get(k))
                 if w: bad.append((n, k, w))
                 else: s[r['en']] = tr[k]
-        print(f'{d.name}: {total - len(bad)}/{total} · 걸림 {len(bad)}')
+        print(f'{d.name}: {len(s)}/{total} · 걸림 {len(bad)}')
         ui = ROOT / f'assets/data/i18n/{d.name}.json'  # 화면 문구와 같은 영어라 원본에서 뺀 것은 화면 번역으로
         if ui.exists():
             u = json.loads(ui.read_text(encoding='utf-8'))['s']

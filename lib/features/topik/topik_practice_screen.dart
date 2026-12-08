@@ -231,7 +231,7 @@ class _TopikPracticeScreenState extends State<TopikPracticeScreen> {
             onPressed: () => TtsService.instance.speak(q['ko'] as String),
           ),
         ]),
-        Text(q['en'] as String, style: const TextStyle(color: DramaColors.body, fontSize: 13.5, height: 1.4)),
+        Text(gl(q['en'] as String), style: const TextStyle(color: DramaColors.body, fontSize: 13.5, height: 1.4)),
         for (final c in charts) TopikChart(chart: c),
         if (images.isNotEmpty) _pictures(images, info) else if (info.isNotEmpty) ...[
           const SizedBox(height: 10),
@@ -245,7 +245,7 @@ class _TopikPracticeScreenState extends State<TopikPracticeScreen> {
                   padding: const EdgeInsets.only(bottom: 6),
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     Text(l['ko'] as String, style: const TextStyle(color: DramaColors.ink, fontSize: 13.5, fontWeight: FontWeight.w600, height: 1.4)),
-                    Text(l['en'] as String, style: const TextStyle(color: DramaColors.muted, fontSize: 12, height: 1.35)),
+                    Text(gl(l['en'] as String), style: const TextStyle(color: DramaColors.muted, fontSize: 12, height: 1.35)),
                   ]),
                 ),
             ]),
@@ -313,11 +313,11 @@ class _TopikPracticeScreenState extends State<TopikPracticeScreen> {
         padding: const EdgeInsets.fromLTRB(4, 0, 4, 10),
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Text(s['ask'] as String, style: const TextStyle(color: DramaColors.ink, fontSize: 16, fontWeight: FontWeight.w800)),
-          Text(s['ask_en'] as String? ?? '', style: const TextStyle(color: DramaColors.muted, fontSize: 12.5)),
+          Text(gl(s['ask_en'] as String? ?? ''), style: const TextStyle(color: DramaColors.muted, fontSize: 12.5)),
         ]),
       ),
       for (final o in opts)
-        _choice('topik-opt-${s['id']}-${o['ko']}', o['ko'] as String, o['en'] as String, () => _answer(s['id'] as String, o['ko'] as String),
+        _choice('topik-opt-${s['id']}-${o['ko']}', o['ko'] as String, gl(o['en'] as String), () => _answer(s['id'] as String, o['ko'] as String),
             selected: _ans[s['id']] == o['ko']),
       if (i > 0) TextButton(onPressed: () => setState(() => _step = i - 1), child: Text(tr('앞 질문으로'))),
     ];

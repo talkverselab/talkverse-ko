@@ -117,7 +117,7 @@ class _DialogueLevelScreenState extends State<DialogueLevelScreen> {
             ]),
             Padding(
               padding: const EdgeInsets.fromLTRB(8, 6, 8, 0),
-              child: Text(ep.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: DramaColors.ink)),
+              child: Text(ep.titleShown, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: DramaColors.ink)),
             ),
           ]),
         ),

@@ -163,7 +163,7 @@ class _EpisodeCard extends StatelessWidget {
             ]),
             Padding(
               padding: const EdgeInsets.fromLTRB(10, 8, 10, 0),
-              child: Text(ep.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: DramaColors.ink)),
+              child: Text(ep.titleShown, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: DramaColors.ink)),
             ),
           ]),
         ),

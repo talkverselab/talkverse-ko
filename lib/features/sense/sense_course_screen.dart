@@ -328,7 +328,7 @@ class _Point extends StatelessWidget {
         Container(
           padding: const EdgeInsets.all(10),
           decoration: BoxDecoration(color: DramaColors.jadeSoft, borderRadius: BorderRadius.circular(8)),
-          child: Text('💡 ${point['tip']}', style: const TextStyle(fontSize: 13, color: DramaColors.ink, height: 1.45)),
+          child: Text('💡 ${gl('${point['tip']}')}', style: const TextStyle(fontSize: 13, color: DramaColors.ink, height: 1.45)),
         ),
         const SizedBox(height: 6),
         for (final s in sentences)
@@ -340,7 +340,7 @@ class _Point extends StatelessWidget {
                   Text(s['ko'] as String,
                       style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: DramaColors.ink, height: 1.35)),
                   if (s['rd'] != null) _Roman(s['rd'] as String),
-                  Text(s['en'] as String,
+                  Text(gl(s['en'] as String),
                       style: const TextStyle(fontSize: 13, color: DramaColors.jade, fontWeight: FontWeight.w600)),
                 ]),
               ),
@@ -399,7 +399,7 @@ class _Memorize extends StatelessWidget {
       Container(
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(color: DramaColors.jadeSoft, borderRadius: BorderRadius.circular(10)),
-        child: Text('💡 ${lesson['note'] ?? ''}', style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: DramaColors.ink, height: 1.45)),
+        child: Text('💡 ${gl('${lesson['note'] ?? ''}')}', style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: DramaColors.ink, height: 1.45)),
       ),
       const SizedBox(height: 6),
       for (var i = 0; i < sentences.length; i++)
@@ -416,7 +416,7 @@ class _Memorize extends StatelessWidget {
                 Text.rich(TextSpan(style: jaStyle, children: markedSpans(sentences[i]['ko'] as String, jaStyle))),
                 if (sentences[i]['rd'] != null) _Roman(sentences[i]['rd'] as String),
                 const SizedBox(height: 4),
-                Text.rich(TextSpan(style: koStyle, children: markedSpans(sentences[i]['en'] as String, koStyle))),
+                Text.rich(TextSpan(style: koStyle, children: markedSpans(gl(sentences[i]['en'] as String), koStyle))),
               ]),
             ),
             IconButton(

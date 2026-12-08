@@ -400,7 +400,7 @@ class _TodayCut extends StatelessWidget {
                         ),
                         const SizedBox(height: 2),
                         Text(
-                          '${e.emoji} ${e.title}',
+                          '${e.emoji} ${e.titleShown}',
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w900, color: DramaColors.ink),

@@ -1,0 +1,1502 @@
+{
+"9561": {
+"en": "Talk about yourself briefly and clearly · polite -yo style",
+"ko": "질문에 답하기"
+},
+"9562": {
+"en": "Polite speech that fits the listener · requests and suggestions",
+"ko": "상황 역할극"
+},
+"9563": {
+"en": "Follow the picture order · past tense · linking words",
+"ko": "그림 보고 이야기하기"
+},
+"9564": {
+"en": "Pick a side and give two reasons",
+"ko": "의견 말하기"
+},
+"9565": {
+"en": "Numbers, change, cause, outlook · formal -mnida style",
+"ko": "자료 설명하기"
+},
+"9566": {
+"en": "Pros, problems, your view, solutions · formal -mnida style",
+"ko": "사회 문제 토론"
+},
+"9567": {
+"en": "Please introduce yourself.",
+"ko": "자기소개를 해 보세요."
+},
+"9568": {
+"en": "Pick your name"
+},
+"9569": {
+"en": "Alex",
+"ko": "알렉스"
+},
+"9570": {
+"en": "Stella",
+"ko": "스텔라"
+},
+"9571": {
+"en": "Where are you from?"
+},
+"9572": {
+"en": "the US",
+"ko": "미국"
+},
+"9573": {
+"en": "the UK",
+"ko": "영국"
+},
+"9574": {
+"en": "Canada",
+"ko": "캐나다"
+},
+"9575": {
+"en": "Australia",
+"ko": "호주"
+},
+"9576": {
+"en": "Why did you come to Korea?"
+},
+"9577": {
+"en": "to learn Korean",
+"ko": "한국어를 배우러"
+},
+"9578": {
+"en": "to travel",
+"ko": "여행하러"
+},
+"9579": {
+"en": "to study at a university",
+"ko": "대학교에서 공부하러"
+},
+"9580": {
+"en": "to visit a friend",
+"ko": "친구를 만나러"
+},
+"9581": {
+"en": "What is your hobby?"
+},
+"9582": {
+"en": "watching movies",
+"ko": "영화 보기"
+},
+"9583": {
+"en": "taking photos",
+"ko": "사진 찍기"
+},
+"9584": {
+"en": "cooking",
+"ko": "요리"
+},
+"9585": {
+"en": "hiking",
+"ko": "등산"
+},
+"9586": {
+"en": "How long have you been in Korea?"
+},
+"9587": {
+"en": "a month",
+"ko": "한 달"
+},
+"9588": {
+"en": "three months",
+"ko": "석 달"
+},
+"9589": {
+"en": "half a year",
+"ko": "반년"
+},
+"9590": {
+"en": "a year",
+"ko": "일 년"
+},
+"9591": {
+"en": "Hello. I'm {name}.",
+"ko": "안녕하세요. 저는 {name}[이에요/예요]."
+},
+"9592": {
+"en": "I'm from {country}.",
+"ko": "{country}에서 왔어요."
+},
+"9593": {
+"en": "I came to Korea {purpose}.",
+"ko": "저는 {purpose} 한국에 왔어요."
+},
+"9594": {
+"en": "My hobby is {hobby}.",
+"ko": "제 취미는 {hobby}[이에요/예요]."
+},
+"9595": {
+"en": "Hello. My name is {name}, and I'm from {country}.",
+"ko": "안녕하세요. 제 이름은 {name}[이고/고], {country}에서 왔어요."
+},
+"9596": {
+"en": "I've been in Korea for about {stay}.",
+"ko": "한국에 온 지 {stay}쯤 됐어요."
+},
+"9597": {
+"en": "I came {purpose}, and life in Korea is much more fun than I expected.",
+"ko": "{purpose} 왔는데, 생각보다 한국 생활이 훨씬 재미있어요."
+},
+"9598": {
+"en": "When I have time, I usually like {hobby}.",
+"ko": "시간이 있을 때는 주로 {hobby:ing} 것을 좋아해요."
+},
+"9599": {
+"en": "I want to study Korean harder so I can talk freely with Korean friends.",
+"ko": "앞으로 한국어를 더 열심히 공부해서 한국 친구들과 자유롭게 이야기하고 싶어요."
+},
+"9600": {
+"en": "I look forward to getting to know you.",
+"ko": "잘 부탁드려요."
+},
+"9601": {
+"en": "What do you usually do on weekends?",
+"ko": "주말에 보통 뭐 해요?"
+},
+"9602": {
+"en": "What time do you get up?"
+},
+"9603": {
+"en": "9 a.m.",
+"ko": "아홉 시"
+},
+"9604": {
+"en": "10 a.m.",
+"ko": "열 시"
+},
+"9605": {
+"en": "11 a.m.",
+"ko": "열한 시"
+},
+"9606": {
+"en": "What do you do in the morning?"
+},
+"9607": {
+"en": "take a walk in the park",
+"ko": "공원 산책"
+},
+"9608": {
+"en": "study Korean at a café",
+"ko": "카페에서 공부"
+},
+"9609": {
+"en": "meet a friend for a chat",
+"ko": "친구 만나기"
+},
+"9610": {
+"en": "relax at home watching dramas",
+"ko": "집에서 쉬기"
+},
+"9611": {
+"en": "What do you do in the afternoon?"
+},
+"9612": {
+"en": "work out at the gym",
+"ko": "운동"
+},
+"9613": {
+"en": "go look around a market",
+"ko": "시장 구경"
+},
+"9614": {
+"en": "clean and do the laundry",
+"ko": "청소와 빨래"
+},
+"9615": {
+"en": "ride a bike along the river",
+"ko": "자전거 타기"
+},
+"9616": {
+"en": "How does that make you feel?"
+},
+"9617": {
+"en": "my stress goes away",
+"ko": "스트레스가 풀려서"
+},
+"9618": {
+"en": "I feel refreshed",
+"ko": "기분이 상쾌해져서"
+},
+"9619": {
+"en": "I get my energy back",
+"ko": "힘이 다시 생겨서"
+},
+"9620": {
+"en": "On weekends I usually get up around {wake}.",
+"ko": "저는 주말에 보통 {wake}쯤 일어나요."
+},
+"9621": {
+"en": "In the morning I {act}.",
+"ko": "오전에는 {act:yo}."
+},
+"9622": {
+"en": "In the afternoon I {act2}.",
+"ko": "오후에는 {act2:yo}."
+},
+"9623": {
+"en": "So I really like weekends.",
+"ko": "그래서 주말이 정말 좋아요."
+},
+"9624": {
+"en": "I'm busy on weekdays, so on weekends I get up a little late, around {wake}.",
+"ko": "평일에는 바빠서 주말에는 조금 늦게 {wake}쯤 일어나요."
+},
+"9625": {
+"en": "In the morning I usually {act}, and then have lunch.",
+"ko": "오전에는 보통 {act:go} 점심을 먹어요."
+},
+"9626": {
+"en": "In the evening I tend to rest early while planning the next week.",
+"ko": "저녁에는 다음 주 계획을 세우면서 일찍 쉬는 편이에요."
+},
+"9627": {
+"en": "When I spend it this way, {feel}, so I can start the next week full of energy.",
+"ko": "이렇게 보내면 {feel} 다음 주를 힘차게 시작할 수 있어요."
+},
+"9628": {
+"en": "What's your favorite Korean food, and why?",
+"ko": "좋아하는 한국 음식이 뭐예요? 왜 좋아해요?"
+},
+"9629": {
+"en": "Which food do you like?"
+},
+"9630": {
+"en": "bibimbap",
+"ko": "비빔밥"
+},
+"9631": {
+"en": "tteokbokki",
+"ko": "떡볶이"
+},
+"9632": {
+"en": "ginseng chicken soup",
+"ko": "삼계탕"
+},
+"9633": {
+"en": "Why do you like it?"
+},
+"9634": {
+"en": "it's nicely spicy",
+"ko": "매콤해서"
+},
+"9635": {
+"en": "it's healthy",
+"ko": "건강에 좋아서"
+},
+"9636": {
+"en": "it has lots of vegetables",
+"ko": "채소가 많이 들어가서"
+},
+"9637": {
+"en": "it's cheap and filling",
+"ko": "값이 싸고 배가 불러서"
+},
+"9638": {
+"en": "it warms me up",
+"ko": "먹으면 몸이 따뜻해져서"
+},
+"9639": {
+"en": "Where did you first try it?"
+},
+"9640": {
+"en": "at a friend's home",
+"ko": "친구 집에서"
+},
+"9641": {
+"en": "at the school cafeteria",
+"ko": "학교 식당에서"
+},
+"9642": {
+"en": "at a market",
+"ko": "시장에서"
+},
+"9643": {
+"en": "My favorite Korean food is {food}.",
+"ko": "제가 제일 좋아하는 한국 음식은 {food}[이에요/예요]."
+},
+"9644": {
+"en": "I like it because {reason}.",
+"ko": "{reason} 좋아해요."
+},
+"9645": {
+"en": "I first tried it {first}.",
+"ko": "{first} 처음 먹어 봤어요."
+},
+"9646": {
+"en": "I eat it about once a week.",
+"ko": "일주일에 한 번쯤 먹어요."
+},
+"9647": {
+"en": "I like all Korean food, but I like {food} the most.",
+"ko": "한국 음식은 다 좋아하지만, 그중에서도 {food}[을/를] 제일 좋아해요."
+},
+"9648": {
+"en": "That's because {reason}.",
+"ko": "왜냐하면 {reason:reason} 때문이에요."
+},
+"9649": {
+"en": "I first tried it {first}, and I couldn't forget the taste.",
+"ko": "{first} 처음 먹어 봤는데, 그 맛을 잊을 수가 없었어요."
+},
+"9650": {
+"en": "These days I sometimes try making it myself at home.",
+"ko": "요즘은 집에서 직접 만들어 보기도 해요."
+},
+"9651": {
+"en": "When my friends from home visit Korea, I really want to take them to eat it.",
+"ko": "고향 친구들이 한국에 오면 꼭 같이 먹으러 가고 싶어요."
+},
+"9652": {
+"en": "Call your friend and change your plans.",
+"ko": "친구에게 전화해서 약속을 바꾸세요."
+},
+"9653": {
+"en": "Situation: You planned to see a movie with your friend Minsu on Saturday, but now you can't go that day.",
+"ko": "상황: 토요일에 친구 민수 씨와 영화를 보기로 했어요. 그런데 그날 갈 수 없게 됐어요."
+},
+"9654": {
+"en": "Why can't you go?"
+},
+"9655": {
+"en": "something suddenly came up",
+"ko": "갑자기 일이 생겨서"
+},
+"9656": {
+"en": "I caught a cold",
+"ko": "감기에 걸려서"
+},
+"9657": {
+"en": "my family is visiting Korea",
+"ko": "가족이 한국에 와서"
+},
+"9658": {
+"en": "I have to study for an exam",
+"ko": "시험 공부를 해야 해서"
+},
+"9659": {
+"en": "When shall we meet instead?"
+},
+"9660": {
+"en": "on Sunday",
+"ko": "일요일"
+},
+"9661": {
+"en": "next Friday",
+"ko": "다음 주 금요일"
+},
+"9662": {
+"en": "next Saturday",
+"ko": "다음 주 토요일"
+},
+"9663": {
+"en": "What time?"
+},
+"9664": {
+"en": "2 p.m.",
+"ko": "오후 두 시"
+},
+"9665": {
+"en": "6 p.m.",
+"ko": "저녁 여섯 시"
+},
+"9666": {
+"en": "7:30 p.m.",
+"ko": "저녁 일곱 시 반"
+},
+"9667": {
+"en": "Hello, Minsu? It's {name}.",
+"ko": "여보세요, 민수 씨? 저 {name}[이에요/예요]."
+},
+"9668": {
+"en": "I'm sorry. I don't think I can see the movie on Saturday because {reason}.",
+"ko": "미안해요. {reason} 토요일에 영화를 못 볼 것 같아요."
+},
+"9669": {
+"en": "Can we meet {newday} instead?",
+"ko": "대신 {newday}에 만날 수 있어요?"
+},
+"9670": {
+"en": "How about {time}?",
+"ko": "{time}[은/는] 어때요?"
+},
+"9671": {
+"en": "I'm really sorry. I'll buy the popcorn that day.",
+"ko": "정말 미안해요. 그날 팝콘은 제가 살게요."
+},
+"9672": {
+"en": "Hello, Minsu? It's {name}. Is now a good time to talk?",
+"ko": "여보세요, 민수 씨? 저 {name}[이에요/예요]. 지금 통화 괜찮아요?"
+},
+"9673": {
+"en": "I'm calling about our movie plan on Saturday.",
+"ko": "다름이 아니라 토요일 영화 약속 때문에 전화했어요."
+},
+"9674": {
+"en": "I'm really sorry, but I don't think I can go that day because {reason}.",
+"ko": "정말 미안한데, {reason} 그날은 못 갈 것 같아요."
+},
+"9675": {
+"en": "Are you free {newday}, by any chance?",
+"ko": "혹시 {newday}에는 시간 괜찮아요?"
+},
+"9676": {
+"en": "If that works, let's meet in front of the cinema at {time}.",
+"ko": "괜찮으면 {time}에 영화관 앞에서 만나요."
+},
+"9677": {
+"en": "Sorry for the sudden change. To make up for it, I'll treat you to something nice after the movie.",
+"ko": "갑자기 바꿔서 미안해요. 대신 영화 보고 나서 제가 맛있는 거 살게요."
+},
+"9678": {
+"en": "Ask the store clerk to exchange something you bought.",
+"ko": "가게 직원에게 산 물건을 바꿔 달라고 하세요."
+},
+"9679": {
+"en": "Situation: You bought something at this store yesterday, but at home you found a problem.",
+"ko": "상황: 어제 이 가게에서 물건을 샀는데 집에 와서 보니 문제가 있어요."
+},
+"9680": {
+"en": "What did you buy?"
+},
+"9681": {
+"en": "t-shirt",
+"ko": "티셔츠"
+},
+"9682": {
+"en": "pair of sneakers",
+"ko": "운동화"
+},
+"9683": {
+"en": "What's the problem?"
+},
+"9684": {
+"en": "it's a little too small",
+"ko": "사이즈가 좀 작아서"
+},
+"9685": {
+"en": "it's a little too big",
+"ko": "사이즈가 좀 커서"
+},
+"9686": {
+"en": "there's a stain here",
+"ko": "여기에 얼룩이 있어서"
+},
+"9687": {
+"en": "the color is different from the photo",
+"ko": "색깔이 사진하고 달라서"
+},
+"9688": {
+"en": "What would you like instead?"
+},
+"9689": {
+"en": "one a size bigger",
+"ko": "한 사이즈 큰 걸로"
+},
+"9690": {
+"en": "one a size smaller",
+"ko": "한 사이즈 작은 걸로"
+},
+"9691": {
+"en": "a new one in the same size",
+"ko": "같은 사이즈 새 걸로"
+},
+"9692": {
+"en": "one in the color shown in the photo",
+"ko": "사진과 같은 색깔로"
+},
+"9693": {
+"en": "one in a different style",
+"ko": "다른 디자인으로"
+},
+"9694": {
+"en": "Excuse me, I bought this {item} here yesterday.",
+"ko": "저기요, 어제 여기서 이 {item}[을/를] 샀어요."
+},
+"9695": {
+"en": "But {problem}, so I'd like to exchange it.",
+"ko": "그런데 {problem} 바꾸고 싶어요."
+},
+"9696": {
+"en": "Could I get {want} instead?",
+"ko": "{want} 바꿔 주세요."
+},
+"9697": {
+"en": "Here's the receipt.",
+"ko": "영수증 여기 있어요."
+},
+"9698": {
+"en": "Hello. I bought this {item} here yesterday.",
+"ko": "안녕하세요. 어제 여기서 이 {item}[을/를] 샀는데요."
+},
+"9699": {
+"en": "When I checked it at home, {problem}, so I came to exchange it.",
+"ko": "집에 가서 확인해 보니까 {problem} 교환하러 왔어요."
+},
+"9700": {
+"en": "Would it be possible to get {want} instead?",
+"ko": "혹시 {want} 바꿀 수 있을까요?"
+},
+"9701": {
+"en": "The price tag is still on, and I've brought the receipt too.",
+"ko": "가격표도 그대로 있고, 영수증도 가지고 왔어요."
+},
+"9702": {
+"en": "If an exchange is difficult, a refund is fine too.",
+"ko": "만약 교환이 어려우면 환불도 괜찮아요."
+},
+"9703": {
+"en": "Thank you for helping me when you are busy.",
+"ko": "바쁘신데 도와주셔서 감사합니다."
+},
+"9704": {
+"en": "Tell the doctor what is wrong.",
+"ko": "의사에게 어디가 아픈지 말하세요."
+},
+"9705": {
+"en": "Situation: You got sick while traveling and came to a local clinic.",
+"ko": "상황: 여행 중에 몸이 안 좋아서 동네 병원에 왔어요."
+},
+"9706": {
+"en": "What are your symptoms?"
+},
+"9707": {
+"en": "I've had a headache and a fever",
+"ko": "두통·열"
+},
+"9708": {
+"en": "I've had a cough and a sore throat",
+"ko": "기침·목"
+},
+"9709": {
+"en": "I've had a stomachache and indigestion",
+"ko": "배탈"
+},
+"9710": {
+"en": "I've had a runny nose and been sneezing a lot",
+"ko": "콧물·재채기"
+},
+"9711": {
+"en": "Since when?"
+},
+"9712": {
+"en": "since yesterday",
+"ko": "어제부터"
+},
+"9713": {
+"en": "for two days",
+"ko": "이틀 전부터"
+},
+"9714": {
+"en": "since this morning",
+"ko": "오늘 아침부터"
+},
+"9715": {
+"en": "What do you think caused it?"
+},
+"9716": {
+"en": "I haven't been sleeping well lately",
+"ko": "요즘 잠을 잘 못 자서"
+},
+"9717": {
+"en": "I got caught in the rain",
+"ko": "비를 맞아서"
+},
+"9718": {
+"en": "I slept with the air conditioner on high",
+"ko": "에어컨을 세게 틀고 자서"
+},
+"9719": {
+"en": "I ate a lot of street food",
+"ko": "길거리 음식을 많이 먹어서"
+},
+"9720": {
+"en": "I drank too many cold drinks",
+"ko": "찬 음료를 너무 많이 마셔서"
+},
+"9721": {
+"en": "Hello, doctor.",
+"ko": "안녕하세요, 선생님."
+},
+"9722": {
+"en": "{symptom} {since}.",
+"ko": "{since} {symptom:yo}."
+},
+"9723": {
+"en": "I think it's because {cause}.",
+"ko": "아마 {cause} 그런 것 같아요."
+},
+"9724": {
+"en": "Do I need to take medicine?",
+"ko": "약을 먹어야 해요?"
+},
+"9725": {
+"en": "Hello, doctor. I'm a foreigner visiting Korea.",
+"ko": "안녕하세요, 선생님. 저는 한국에 여행하러 온 외국인이에요."
+},
+"9726": {
+"en": "{symptom} {since}, and it's really hard.",
+"ko": "{since} {symptom:so} 너무 힘들어요."
+},
+"9727": {
+"en": "I think it's probably because {cause}.",
+"ko": "아마 {cause} 그런 것 같아요."
+},
+"9728": {
+"en": "Will I get better soon if I take medicine?",
+"ko": "약을 먹으면 금방 나을까요?"
+},
+"9729": {
+"en": "Also, I have to take a flight next week. Will that be okay?",
+"ko": "그리고 다음 주에 비행기를 타야 하는데 괜찮을까요?"
+},
+"9730": {
+"en": "Please let me know if there are any foods I should avoid.",
+"ko": "조심해야 할 음식이 있으면 알려 주세요."
+},
+"9731": {
+"en": "Look at the pictures and tell the story.",
+"ko": "그림을 보고 이야기를 해 보세요."
+},
+"9732": {
+"en": "Picture 1: Riding along, listening to music on the phone.",
+"ko": "그림 1: 버스·지하철·택시를 타고 휴대폰으로 음악을 들어요."
+},
+"9733": {
+"en": "Picture 2: Getting off in a hurry. The phone is left on the seat.",
+"ko": "그림 2: 급하게 내려요. 휴대폰은 자리에 그대로 있어요."
+},
+"9734": {
+"en": "Picture 3: At home, opening the bag in shock.",
+"ko": "그림 3: 집에서 가방을 열어 보고 깜짝 놀라요."
+},
+"9735": {
+"en": "Picture 4: Getting the phone back and smiling.",
+"ko": "그림 4: 휴대폰을 다시 찾고 웃어요."
+},
+"9736": {
+"en": "What did they ride?"
+},
+"9737": {
+"en": "Where were they going?"
+},
+"9738": {
+"en": "to the library",
+"ko": "도서관에"
+},
+"9739": {
+"en": "to a friend's place",
+"ko": "친구 집에"
+},
+"9740": {
+"en": "downtown",
+"ko": "시내에"
+},
+"9741": {
+"en": "How did they get it back?"
+},
+"9742": {
+"en": "called the lost-and-found center",
+"ko": "분실물 센터에 전화해서"
+},
+"9743": {
+"en": "called the taxi company",
+"ko": "택시 회사에 전화해서"
+},
+"9744": {
+"en": "called the phone from a friend's phone",
+"ko": "친구 휴대폰으로 전화를 걸어서"
+},
+"9745": {
+"en": "went to the police station",
+"ko": "경찰서에 가서"
+},
+"9746": {
+"en": "How did they feel?"
+},
+"9747": {
+"en": "was really happy",
+"ko": "정말 기뻤어요"
+},
+"9748": {
+"en": "felt so relieved",
+"ko": "마음이 놓였어요"
+},
+"9749": {
+"en": "almost cried",
+"ko": "눈물이 날 뻔했어요"
+},
+"9750": {
+"en": "{name} took the {veh} {place}.",
+"ko": "{name} 씨는 {veh}[을/를] 타고 {place} 갔어요."
+},
+"9751": {
+"en": "But when getting off, {name} left the phone on the seat.",
+"ko": "그런데 내릴 때 휴대폰을 자리에 두고 내렸어요."
+},
+"9752": {
+"en": "Back home, {name} noticed the phone was gone and was shocked.",
+"ko": "집에 와서 휴대폰이 없는 것을 알고 깜짝 놀랐어요."
+},
+"9753": {
+"en": "So {name} {found} and got it back.",
+"ko": "그래서 {found} 휴대폰을 찾았어요."
+},
+"9754": {
+"en": "Having found the phone, {name} {feel}.",
+"ko": "휴대폰을 찾아서 {name} 씨는 {feel}."
+},
+"9755": {
+"en": "One day, {name} was taking the {veh} {place}.",
+"ko": "어느 날 {name} 씨는 {veh}[을/를] 타고 {place} 가고 있었어요."
+},
+"9756": {
+"en": "On the way, {name} was listening to music on the phone and dozed off.",
+"ko": "가는 동안 휴대폰으로 음악을 듣다가 잠깐 잠이 들었어요."
+},
+"9757": {
+"en": "Waking up, {name} saw it was already the stop. Getting off in such a hurry, {name} ended up leaving the phone on the seat.",
+"ko": "잠에서 깨 보니 벌써 내릴 곳이었어요. 너무 급하게 내리는 바람에 휴대폰을 자리에 두고 내리고 말았어요."
+},
+"9758": {
+"en": "Arriving home and opening the bag, {name} found the phone was gone.",
+"ko": "집에 도착해서 가방을 열어 보니 휴대폰이 없었어요."
+},
+"9759": {
+"en": "Luckily, {name} {found} and was able to get the phone back.",
+"ko": "다행히 {found} 휴대폰을 다시 찾을 수 있었어요."
+},
+"9760": {
+"en": "When getting the phone back, {name} {feel}. Since then, {name} always checks the seat before getting off.",
+"ko": "휴대폰을 받았을 때 {name} 씨는 {feel}. 그 뒤로는 내리기 전에 꼭 자리를 확인해요."
+},
+"9761": {
+"en": "Picture 1: A sunny day. Spreading a mat in the park with friends.",
+"ko": "그림 1: 맑은 날, 친구들과 공원에 돗자리를 펴요."
+},
+"9762": {
+"en": "Picture 2: The sky turns dark and rain pours down.",
+"ko": "그림 2: 하늘이 어두워지고 비가 쏟아져요."
+},
+"9763": {
+"en": "Picture 3: Everyone runs to get out of the rain.",
+"ko": "그림 3: 다 같이 뛰어서 비를 피해요."
+},
+"9764": {
+"en": "Picture 4: In wet clothes, everyone is laughing together.",
+"ko": "그림 4: 젖은 옷을 입고 다 같이 웃어요."
+},
+"9765": {
+"en": "Who did they go with?"
+},
+"9766": {
+"en": "with classmates",
+"ko": "반 친구들과"
+},
+"9767": {
+"en": "with a roommate",
+"ko": "룸메이트와"
+},
+"9768": {
+"en": "with coworkers",
+"ko": "회사 동료들과"
+},
+"9769": {
+"en": "Where did they go?"
+},
+"9770": {
+"en": "the riverside park",
+"ko": "한강 공원"
+},
+"9771": {
+"en": "Seoul Forest",
+"ko": "서울숲"
+},
+"9772": {
+"en": "the neighborhood park",
+"ko": "동네 공원"
+},
+"9773": {
+"en": "Where did they shelter?"
+},
+"9774": {
+"en": "into a nearby convenience store",
+"ko": "근처 편의점으로"
+},
+"9775": {
+"en": "into a small café",
+"ko": "작은 카페로"
+},
+"9776": {
+"en": "into the subway station",
+"ko": "지하철역 안으로"
+},
+"9777": {
+"en": "What did they do there?"
+},
+"9778": {
+"en": "ate ramyeon and chatted",
+"ko": "라면을 먹으면서 이야기했어요"
+},
+"9779": {
+"en": "warmed up with hot drinks",
+"ko": "따뜻한 음료를 마시면서 몸을 녹였어요"
+},
+"9780": {
+"en": "waited until the rain stopped",
+"ko": "비가 그칠 때까지 기다렸어요"
+},
+"9781": {
+"en": "looked at how soaked everyone was and laughed for a long time",
+"ko": "서로 젖은 모습을 보고 한참 웃었어요"
+},
+"9782": {
+"en": "On the weekend, {name} went on a picnic to {place} {friend}.",
+"ko": "주말에 {name} 씨는 {friend} {place}[으로/로] 소풍을 갔어요."
+},
+"9783": {
+"en": "But suddenly the sky got dark and it started to rain.",
+"ko": "그런데 갑자기 하늘이 어두워지고 비가 왔어요."
+},
+"9784": {
+"en": "Nobody had an umbrella, so they ran {shelter}.",
+"ko": "우산이 없어서 {shelter} 뛰어 들어갔어요."
+},
+"9785": {
+"en": "There they {after}.",
+"ko": "거기에서 {after}."
+},
+"9786": {
+"en": "The picnic didn't really happen, but it was a fun day.",
+"ko": "소풍은 제대로 못 했지만 즐거운 하루였어요."
+},
+"9787": {
+"en": "On a sunny weekend, {name} went on a picnic to {place} {friend}.",
+"ko": "날씨가 좋은 주말, {name} 씨는 {friend} {place}[으로/로] 소풍을 갔어요."
+},
+"9788": {
+"en": "Just as they spread a mat and were about to take out their lunch, the sky suddenly turned dark.",
+"ko": "돗자리를 펴고 도시락을 꺼내려고 할 때 갑자기 하늘이 어두워졌어요."
+},
+"9789": {
+"en": "Soon the rain began pouring down, and nobody had brought an umbrella.",
+"ko": "곧 비가 쏟아지기 시작했고, 우산을 가져온 사람은 아무도 없었어요."
+},
+"9790": {
+"en": "So everyone grabbed their things and ran {shelter}.",
+"ko": "그래서 모두 짐을 챙겨서 {shelter} 뛰어 들어갔어요."
+},
+"9791": {
+"en": "Their clothes were soaked, but there they {after}.",
+"ko": "옷은 다 젖었지만 거기에서 {after}."
+},
+"9792": {
+"en": "It didn't go as planned, but it turned out to be an even more memorable day.",
+"ko": "계획대로 되지는 않았지만 오히려 더 기억에 남는 하루가 됐어요."
+},
+"9793": {
+"en": "Which do you think is better, online classes or classroom classes? Give your reasons.",
+"ko": "온라인 수업과 교실 수업 중에서 어느 쪽이 더 좋다고 생각해요? 이유를 말해 보세요."
+},
+"9794": {
+"en": "Which do you prefer?"
+},
+"9795": {
+"en": "online classes",
+"ko": "온라인 수업"
+},
+"9796": {
+"en": "classroom classes",
+"ko": "교실 수업"
+},
+"9797": {
+"en": "Your first reason?"
+},
+"9798": {
+"en": "I can choose the time and place freely",
+"ko": "시간과 장소를 자유롭게 정할 수 있어서"
+},
+"9799": {
+"en": "I can replay the parts I don't understand",
+"ko": "모르는 부분을 다시 볼 수 있어서"
+},
+"9800": {
+"en": "it saves travel time",
+"ko": "오가는 시간이 줄어서"
+},
+"9801": {
+"en": "I can ask the teacher questions right away",
+"ko": "선생님께 바로 질문할 수 있어서"
+},
+"9802": {
+"en": "I can practice with classmates",
+"ko": "친구들과 같이 연습할 수 있어서"
+},
+"9803": {
+"en": "I can concentrate better",
+"ko": "집중이 더 잘 돼서"
+},
+"9804": {
+"en": "Your second reason?"
+},
+"9805": {
+"en": "it costs less",
+"ko": "비용이 적게 들어서"
+},
+"9806": {
+"en": "I can study at my own pace",
+"ko": "제 속도에 맞춰 공부할 수 있어서"
+},
+"9807": {
+"en": "I get more speaking practice",
+"ko": "말하기 연습을 많이 할 수 있어서"
+},
+"9808": {
+"en": "I can keep a regular daily routine",
+"ko": "규칙적으로 생활할 수 있어서"
+},
+"9809": {
+"en": "I think {side} are better.",
+"ko": "저는 {side}[이/가] 더 좋다고 생각해요."
+},
+"9810": {
+"en": "They are good because {r1}.",
+"ko": "{r1} 좋아요."
+},
+"9811": {
+"en": "Also, they are good because {r2}.",
+"ko": "그리고 {r2} 좋아요."
+},
+"9812": {
+"en": "So I prefer {side}.",
+"ko": "그래서 저는 {side}[을/를] 더 좋아해요."
+},
+"9813": {
+"en": "Opinions may differ, but I think {side} are better.",
+"ko": "사람마다 생각이 다르겠지만, 저는 {side}[이/가] 더 낫다고 생각해요."
+},
+"9814": {
+"en": "First, because {r1}.",
+"ko": "첫째, {r1:reason} 때문이에요."
+},
+"9815": {
+"en": "Second, because {r2}.",
+"ko": "둘째, {r2:reason} 때문이에요."
+},
+"9816": {
+"en": "Of course there are downsides, but for me the advantages are bigger.",
+"ko": "물론 단점도 있지만 저한테는 장점이 더 크다고 생각해요."
+},
+"9817": {
+"en": "Especially for foreign students learning Korean like me, {side} will be more helpful.",
+"ko": "특히 저처럼 한국어를 배우는 외국인 학생에게는 {side}[이/가] 더 도움이 될 거예요."
+},
+"9818": {
+"en": "Would you rather live in the city or the countryside? Give your reasons.",
+"ko": "도시와 시골 중에서 어디에서 살고 싶어요? 이유를 말해 보세요."
+},
+"9819": {
+"en": "Where would you like to live?"
+},
+"9820": {
+"en": "the city",
+"ko": "도시"
+},
+"9821": {
+"en": "I'd like to keep living in the city as I do now"
+},
+"9822": {
+"en": "the countryside",
+"ko": "시골"
+},
+"9823": {
+"en": "I'd like to try living in the countryside"
+},
+"9824": {
+"en": "transportation is convenient",
+"ko": "교통이 편리해서"
+},
+"9825": {
+"en": "there are more jobs",
+"ko": "일자리가 많아서"
+},
+"9826": {
+"en": "it's easy to see shows and exhibitions",
+"ko": "공연이나 전시를 보기 쉬워서"
+},
+"9827": {
+"en": "the air is clean",
+"ko": "공기가 맑아서"
+},
+"9828": {
+"en": "it's quiet and relaxed",
+"ko": "조용하고 여유로워서"
+},
+"9829": {
+"en": "you can enjoy nature up close",
+"ko": "자연을 가까이에서 느낄 수 있어서"
+},
+"9830": {
+"en": "hospitals and shops are close by",
+"ko": "병원이나 가게가 가까워서"
+},
+"9831": {
+"en": "you can meet all kinds of people",
+"ko": "다양한 사람을 만날 수 있어서"
+},
+"9832": {
+"en": "living costs are lower",
+"ko": "생활비가 덜 들어서"
+},
+"9833": {
+"en": "you can be close with your neighbors",
+"ko": "이웃과 가깝게 지낼 수 있어서"
+},
+"9834": {
+"en": "I want to live in {side}.",
+"ko": "저는 {side}에서 살고 싶어요."
+},
+"9835": {
+"en": "It's good because {r1}.",
+"ko": "{r1} 좋아요."
+},
+"9836": {
+"en": "Also, it's good because {r2}.",
+"ko": "또 {r2} 좋아요."
+},
+"9837": {
+"en": "So {side} suits me better.",
+"ko": "그래서 저한테는 {side}[이/가] 더 잘 맞아요."
+},
+"9838": {
+"en": "The city and the countryside each have their merits, but I think living in {side} is better.",
+"ko": "도시와 시골은 각각 장점이 있지만, 저는 {side}에서 사는 것이 더 좋다고 생각해요."
+},
+"9839": {
+"en": "The biggest reason is that {r1}.",
+"ko": "가장 큰 이유는 {r1:reason} 때문이에요."
+},
+"9840": {
+"en": "Also, because {r2}, I think life would be more satisfying.",
+"ko": "그리고 {r2:reason} 때문에 생활이 더 만족스러울 것 같아요."
+},
+"9841": {
+"en": "If I end up staying in Korea longer, {side:plan}.",
+"ko": "한국에서 더 오래 지내게 된다면 {side:plan}."
+},
+"9842": {
+"en": "Explain the data below. Then talk about the reason for the change and what may happen next.",
+"ko": "다음 자료를 보고 설명하십시오. 그리고 변화의 이유와 앞으로의 모습을 이야기하십시오."
+},
+"9843": {
+"en": "Students' free-time activities (500 people)"
+},
+"9844": {
+"en": "Watching videos"
+},
+"9845": {
+"en": "Exercise"
+},
+"9846": {
+"en": "Meeting friends"
+},
+"9847": {
+"en": "Games"
+},
+"9848": {
+"en": "Other"
+},
+"9849": {
+"en": "Made-up practice data"
+},
+"9850": {
+"en": "Students who exercise"
+},
+"9851": {
+"en": "10 years ago"
+},
+"9852": {
+"en": "This year"
+},
+"9853": {
+"en": "Why did exercise go up?"
+},
+"9854": {
+"en": "interest in health has grown",
+"ko": "건강에 대한 관심이 높아졌기"
+},
+"9855": {
+"en": "there are more fitness facilities near home",
+"ko": "집 근처에 운동 시설이 많아졌기"
+},
+"9856": {
+"en": "more people follow along with workout videos",
+"ko": "운동 영상을 보고 따라 하는 사람이 늘었기"
+},
+"9857": {
+"en": "What will happen next?"
+},
+"9858": {
+"en": "the number of students who exercise will keep rising",
+"ko": "운동하는 학생이 계속 늘어날"
+},
+"9859": {
+"en": "more people will exercise while watching videos",
+"ko": "영상을 보면서 운동하는 사람이 더 많아질"
+},
+"9860": {
+"en": "What about you?"
+},
+"9861": {
+"en": "I also tend to exercise often these days",
+"ko": "저도 요즘 운동을 자주 하는 편입니다"
+},
+"9862": {
+"en": "I still spend more time watching videos",
+"ko": "저는 아직 동영상을 보는 시간이 더 많습니다"
+},
+"9863": {
+"en": "500 university students were asked what they do in their free time.",
+"ko": "대학생 500명에게 여가 시간에 무엇을 하는지 물어보았습니다."
+},
+"9864": {
+"en": "Watching videos was the most common at 38%, followed by exercise at 22%.",
+"ko": "동영상 보기가 38%로 가장 많았고, 운동이 22%로 그 뒤를 이었습니다."
+},
+"9865": {
+"en": "Exercise rose from 12% ten years ago to 22%.",
+"ko": "운동은 10년 전 12%에서 22%로 늘었습니다."
+},
+"9866": {
+"en": "This is because {cause}.",
+"ko": "이것은 {cause} 때문입니다."
+},
+"9867": {
+"en": "This data shows the results of a survey on the free-time activities of 500 university students.",
+"ko": "이 자료는 대학생 500명을 대상으로 여가 활동을 조사한 결과입니다."
+},
+"9868": {
+"en": "Watching videos came out highest at 38%, followed by exercise at 22% and meeting friends at 20%.",
+"ko": "조사 결과 동영상 보기가 38%로 가장 높게 나타났고, 그다음은 운동 22%, 친구 만나기 20% 순이었습니다."
+},
+"9869": {
+"en": "In particular, exercise rose sharply from 12% ten years ago to 22%.",
+"ko": "특히 운동은 10년 전 12%에서 22%로 크게 증가했습니다."
+},
+"9870": {
+"en": "This change seems to be because {cause}.",
+"ko": "이러한 변화는 {cause} 때문인 것으로 보입니다."
+},
+"9871": {
+"en": "It is expected that {predict}.",
+"ko": "앞으로도 {predict} 것으로 예상됩니다."
+},
+"9872": {
+"en": "Personally, {mine}.",
+"ko": "개인적으로 {mine}."
+},
+"9873": {
+"en": "Explain the change in visitors, its cause, and what needs to be done next.",
+"ko": "다음 자료를 보고 관광객의 변화와 원인, 앞으로 필요한 일을 설명하십시오."
+},
+"9874": {
+"en": "Foreign visitors to Korea"
+},
+"9875": {
+"en": "4 yrs ago"
+},
+"9876": {
+"en": "3 yrs ago"
+},
+"9877": {
+"en": "2 yrs ago"
+},
+"9878": {
+"en": "Last year"
+},
+"9879": {
+"en": "×10,000 people"
+},
+"9880": {
+"en": "Purpose of visit"
+},
+"9881": {
+"en": "Shopping"
+},
+"9882": {
+"en": "Food"
+},
+"9883": {
+"en": "Drama & concert spots"
+},
+"9884": {
+"en": "Nature"
+},
+"9885": {
+"en": "Why did the number grow?"
+},
+"9886": {
+"en": "Korean dramas and songs became popular worldwide",
+"ko": "한국 드라마와 노래가 세계적으로 인기를 얻었기"
+},
+"9887": {
+"en": "there are more flights and entry procedures got easier",
+"ko": "항공편이 늘고 입국 절차가 쉬워졌기"
+},
+"9888": {
+"en": "more videos introduce Korean food",
+"ko": "한국 음식을 소개하는 영상이 많아졌기"
+},
+"9889": {
+"en": "What is needed next?"
+},
+"9890": {
+"en": "we should add more foreign-language signs and guides",
+"ko": "외국어 안내를 늘려야"
+},
+"9891": {
+"en": "we should promote places outside the big cities more",
+"ko": "지방 관광지도 더 알려야"
+},
+"9892": {
+"en": "we should make it easy for foreigners to use transit cards too",
+"ko": "외국인도 교통 카드를 쉽게 쓸 수 있게 해야"
+},
+"9893": {
+"en": "The number of foreign visitors to Korea has risen sharply.",
+"ko": "한국을 찾는 외국인 관광객이 크게 늘었습니다."
+},
+"9894": {
+"en": "It was 3 million four years ago, but it reached 9 million this year.",
+"ko": "4년 전에는 300만 명이었지만 올해는 900만 명이 되었습니다."
+},
+"9895": {
+"en": "Shopping was the top purpose at 35%.",
+"ko": "방문 목적은 쇼핑이 35%로 가장 많았습니다."
+},
+"9896": {
+"en": "Visitors increased because {cause}.",
+"ko": "관광객이 늘어난 것은 {cause} 때문입니다."
+},
+"9897": {
+"en": "This data shows the number of foreign visitors to Korea and their purposes.",
+"ko": "이 자료는 한국을 찾은 외국인 관광객 수와 방문 목적을 보여 줍니다."
+},
+"9898": {
+"en": "The number of visitors tripled, from 3 million four years ago to 9 million this year.",
+"ko": "관광객 수는 4년 전 300만 명에서 올해 900만 명으로 세 배가 되었습니다."
+},
+"9899": {
+"en": "Looking at the purposes, shopping was highest at 35%, followed by food at 30% and drama and concert spots at 20%.",
+"ko": "방문 목적을 보면 쇼핑이 35%로 가장 높았고, 음식이 30%, 드라마·공연 장소가 20%로 뒤를 이었습니다."
+},
+"9900": {
+"en": "This increase can be explained by the fact that {cause}.",
+"ko": "이렇게 관광객이 증가한 것은 {cause} 때문이라고 할 수 있습니다."
+},
+"9901": {
+"en": "So that more visitors can enjoy Korea, {need}.",
+"ko": "앞으로 더 많은 관광객이 한국을 즐길 수 있도록 {need} 할 것입니다."
+},
+"9902": {
+"en": "Working from home is increasing. Talk about its advantages and problems, and give your opinion.",
+"ko": "재택근무가 늘어나고 있습니다. 재택근무의 장점과 문제점을 말하고 자신의 의견을 이야기하십시오."
+},
+"9903": {
+"en": "An advantage?"
+},
+"9904": {
+"en": "commuting time is reduced",
+"ko": "출퇴근 시간이 줄어든다는"
+},
+"9905": {
+"en": "it's easier to balance work and life",
+"ko": "일과 생활의 균형을 맞추기 쉽다는"
+},
+"9906": {
+"en": "office costs can be cut",
+"ko": "사무실 비용을 줄일 수 있다는"
+},
+"9907": {
+"en": "A problem?"
+},
+"9908": {
+"en": "it's hard to communicate with coworkers",
+"ko": "동료와 소통하기 어렵다는"
+},
+"9909": {
+"en": "the line between work and rest gets blurry",
+"ko": "일과 휴식의 경계가 흐려진다는"
+},
+"9910": {
+"en": "people may feel lonely working alone",
+"ko": "혼자 일해서 외로움을 느낄 수 있다는"
+},
+"9911": {
+"en": "Your opinion?"
+},
+"9912": {
+"en": "working from home should be expanded",
+"ko": "재택근무를 더 늘려야"
+},
+"9913": {
+"en": "office work and working from home should be combined",
+"ko": "사무실 근무와 재택근무를 함께 해야"
+},
+"9914": {
+"en": "working from home should be used only when needed",
+"ko": "재택근무를 필요할 때만 해야"
+},
+"9915": {
+"en": "How can we reduce the problems?"
+},
+"9916": {
+"en": "hold regular video meetings",
+"ko": "정기적으로 화상 회의를 하는"
+},
+"9917": {
+"en": "set clear working hours",
+"ko": "근무 시간을 분명하게 정하는"
+},
+"9918": {
+"en": "set aside a separate workspace at home",
+"ko": "집 안에 일하는 공간을 따로 만드는"
+},
+"9919": {
+"en": "meet at the office once or twice a week",
+"ko": "일주일에 한두 번은 사무실에서 만나는"
+},
+"9920": {
+"en": "These days more people work from home.",
+"ko": "요즘 집에서 일하는 사람이 많아졌습니다."
+},
+"9921": {
+"en": "The good point of working from home is that {pro}.",
+"ko": "재택근무의 좋은 점은 {pro} 것입니다."
+},
+"9922": {
+"en": "But there is also the problem that {con}.",
+"ko": "하지만 {con} 문제도 있습니다."
+},
+"9923": {
+"en": "I think {stance}.",
+"ko": "저는 {stance} 한다고 생각합니다."
+},
+"9924": {
+"en": "With recent advances in technology, more and more companies are letting people work from home.",
+"ko": "최근 기술이 발달하면서 재택근무를 하는 회사가 점점 늘어나고 있습니다."
+},
+"9925": {
+"en": "The biggest advantage of working from home is that {pro}.",
+"ko": "재택근무의 가장 큰 장점은 {pro} 점입니다."
+},
+"9926": {
+"en": "On the other hand, there is the drawback that {con}.",
+"ko": "반면에 {con} 단점도 있습니다."
+},
+"9927": {
+"en": "Considering these points, I think {stance}.",
+"ko": "이러한 점을 생각해 볼 때 저는 {stance} 한다고 생각합니다."
+},
+"9928": {
+"en": "And to reduce this problem, it would be good to {solution}.",
+"ko": "그리고 이런 문제를 줄이려면 {solution} 것이 좋겠습니다."
+},
+"9929": {
+"en": "This way, it will benefit both companies and employees.",
+"ko": "이렇게 하면 회사와 직원 모두에게 도움이 될 것입니다."
+},
+"9930": {
+"en": "The use of disposable products is growing. Give your opinion on the problems and how to solve them.",
+"ko": "일회용품 사용이 늘고 있습니다. 문제점과 해결 방법에 대해 자신의 의견을 이야기하십시오."
+},
+"9931": {
+"en": "What problem does it cause?"
+},
+"9932": {
+"en": "the sea and land get polluted",
+"ko": "바다와 땅이 오염된다는"
+},
+"9933": {
+"en": "waste disposal costs rise",
+"ko": "쓰레기 처리 비용이 늘어난다는"
+},
+"9934": {
+"en": "animals are harmed",
+"ko": "동물들이 피해를 입는다는"
+},
+"9935": {
+"en": "What should individuals do?"
+},
+"9936": {
+"en": "carrying a reusable cup",
+"ko": "텀블러를 가지고 다니는"
+},
+"9937": {
+"en": "using a reusable shopping bag",
+"ko": "장바구니를 사용하는"
+},
+"9938": {
+"en": "refusing disposable cutlery with delivery food",
+"ko": "배달 음식을 시킬 때 일회용 수저를 받지 않는"
+},
+"9939": {
+"en": "And the government and companies?"
+},
+"9940": {
+"en": "the cup deposit system should be expanded",
+"ko": "일회용 컵 보증금 제도를 넓혀야"
+},
+"9941": {
+"en": "packaging that is easy to recycle should be used",
+"ko": "재활용하기 쉬운 포장재를 써야"
+},
+"9942": {
+"en": "stores selling eco-friendly products should be supported",
+"ko": "친환경 제품을 파는 가게를 지원해야"
+},
+"9943": {
+"en": "These days we use far too many disposable products.",
+"ko": "요즘 일회용품을 너무 많이 사용하고 있습니다."
+},
+"9944": {
+"en": "Using many disposables causes the problem that {problem}.",
+"ko": "일회용품을 많이 쓰면 {problem} 문제가 생깁니다."
+},
+"9945": {
+"en": "So individuals should make a habit of {personal}.",
+"ko": "그래서 개인은 {personal} 습관을 가져야 합니다."
+},
+"9946": {
+"en": "Also, as a society, {gov}.",
+"ko": "그리고 사회적으로는 {gov} 합니다."
+},
+"9947": {
+"en": "Many people use disposable cups and plastic bags because they are convenient.",
+"ko": "편리하다는 이유로 일회용 컵과 비닐봉지를 쓰는 사람이 많습니다."
+},
+"9948": {
+"en": "However, if their use keeps growing, it causes the serious problem that {problem}.",
+"ko": "그러나 일회용품 사용이 계속 늘어나면 {problem} 심각한 문제가 생깁니다."
+},
+"9949": {
+"en": "To solve this, individuals should first make a habit of {personal}.",
+"ko": "이 문제를 해결하려면 먼저 개인이 {personal} 습관을 가져야 합니다."
+},
+"9950": {
+"en": "Even a small habit can make a big difference when many people do it together.",
+"ko": "작은 습관이라도 많은 사람이 함께하면 큰 변화를 만들 수 있습니다."
+},
+"9951": {
+"en": "In addition, at the level of government and business, {gov}.",
+"ko": "또한 정부와 기업 차원에서 {gov} 합니다."
+},
+"9952": {
+"en": "If individuals and society work together, we will be able to protect a clean environment.",
+"ko": "개인과 사회가 함께 노력한다면 깨끗한 환경을 지킬 수 있을 것입니다."
+}
+}

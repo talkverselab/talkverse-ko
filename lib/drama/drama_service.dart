@@ -95,6 +95,9 @@ class DramaEpisode {
 
   /// 이용권 없이 열리는 편(편 파일의 `free`, tools/set_free.py) — L1 절반·L2~L4 다섯 편씩. 서버 원고로 바꿀 수 있다(vi 12d7987).
   final bool free;
+  /// 화면 언어로 옮긴 편 제목(번역이 없으면 한국어 제목 그대로).
+  String get titleShown => gl(title);
+
   const DramaEpisode({required this.id, required this.region, required this.island, required this.kind, required this.title, required this.emoji, required this.scene, required this.register, required this.speakers, required this.twist, required this.kdrama, this.expressions = const [], required this.turns, this.free = false});
   factory DramaEpisode.fromJson(Map<String, dynamic> j) => DramaEpisode(
         id: j['id'] as String,

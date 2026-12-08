@@ -54,7 +54,7 @@ class _TopikMenuScreenState extends State<TopikMenuScreen> {
               Text(trf('{0}단계 · {1}', [lv, taskName]),
                   style: const TextStyle(color: DramaColors.ink, fontSize: 14, fontWeight: FontWeight.w800)),
               if (task != null)
-                Text(AppLangPrefs.isKo ? task['tip'] as String : (task['tip_en'] as String? ?? task['tip'] as String),
+                Text(AppLangPrefs.isKo ? task['tip'] as String : gl(task['tip_en'] as String? ?? task['tip'] as String),
                     style: const TextStyle(color: DramaColors.muted, fontSize: 12)),
             ]),
           ));

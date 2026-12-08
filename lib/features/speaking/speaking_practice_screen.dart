@@ -217,7 +217,7 @@ class _SpeakingPracticeScreenState extends State<SpeakingPracticeScreen> {
                     margin: const EdgeInsets.only(bottom: 8),
                     child: ListTile(
                       leading: Text(e.ep.emoji, style: const TextStyle(fontSize: 26)),
-                      title: Text(e.ep.title, style: const TextStyle(fontWeight: FontWeight.w700)),
+                      title: Text(e.ep.titleShown, style: const TextStyle(fontWeight: FontWeight.w700)),
                       subtitle: Text(
                         '${trf('{0} · {1}문장', [dialogueLevelLabel(e.ep.region), e.ep.turns.length])}\n'
                         '${[for (final st in _stageSeconds.keys) '${_stageSeconds[st]}${tr('초')} ${SpeakMedals.stageIcon(e.rates[st]!)}${e.rates[st]! >= 0 ? ' ${e.rates[st]}%' : ''}'].join('  ')}',

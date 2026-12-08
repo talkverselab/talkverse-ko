@@ -135,7 +135,7 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
 
   @override
   Widget build(BuildContext context) {
-    if (_locked) return EpisodeLock(title: '${ep.emoji} ${ep.title}');
+    if (_locked) return EpisodeLock(title: '${ep.emoji} ${ep.titleShown}');
     if (_stage < 2) {
       return Scaffold(
         backgroundColor: DramaColors.bg,
@@ -210,7 +210,7 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
   PreferredSizeWidget _appBar() => AppBar(
         backgroundColor: DramaColors.ink,
         foregroundColor: Colors.white,
-        title: Text('${ep.emoji}  ${ep.title}', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 17)),
+        title: Text('${ep.emoji}  ${ep.titleShown}', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 17)),
         actions: [const RomanToggleAction(), IconButton(tooltip: tr('그림 카드'), icon: const Icon(Icons.style_outlined), onPressed: _cards)],
       );
 
@@ -473,7 +473,7 @@ class _NextEpisode extends StatelessWidget {
           child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
             Padding(
               padding: const EdgeInsets.fromLTRB(20, 18, 20, 4),
-              child: Text(trf('{0} — 끝', [ep.title]), style: const TextStyle(fontSize: 13, color: DramaColors.muted, fontWeight: FontWeight.w700)),
+              child: Text(trf('{0} — 끝', [ep.titleShown]), style: const TextStyle(fontSize: 13, color: DramaColors.muted, fontWeight: FontWeight.w700)),
             ),
             if (next != null) ...[
               Padding(
@@ -486,7 +486,7 @@ class _NextEpisode extends StatelessWidget {
               ),
               Padding(
                 padding: const EdgeInsets.fromLTRB(20, 12, 20, 4),
-                child: Text('${next!.emoji}  ${next!.title}', style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: DramaColors.ink)),
+                child: Text('${next!.emoji}  ${next!.titleShown}', style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: DramaColors.ink)),
               ),
             ],
             // 회화를 끝내면 「문장 말하기」로 바로 — 이 편이 목록 맨 위(사용자 12-02).

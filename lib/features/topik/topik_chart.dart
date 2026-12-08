@@ -1,6 +1,7 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import '../../core/l10n.dart';
 
 import '../../drama/drama_theme.dart';
 
@@ -28,7 +29,7 @@ class TopikChart extends StatelessWidget {
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         Text(chart['title'] as String, style: const TextStyle(color: DramaColors.ink, fontSize: 14, fontWeight: FontWeight.w800)),
         if (chart['title_en'] != null)
-          Text(chart['title_en'] as String, style: const TextStyle(color: DramaColors.muted, fontSize: 11.5)),
+          Text(gl(chart['title_en'] as String), style: const TextStyle(color: DramaColors.muted, fontSize: 11.5)),
         const SizedBox(height: 10),
         if (line) _line(labels, values, unit) else ..._bars(labels, values, unit),
         const SizedBox(height: 6),

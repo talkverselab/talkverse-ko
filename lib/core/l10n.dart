@@ -94,7 +94,8 @@ class AppLangPrefs {
     _bundle = const {};
     _gloss = const {};
     if (code == 'ko') return;
-    if (code != 'en') {
+    {
+      // 영어도 받는다 — 회화 편 제목은 한국어가 원문이라 영어 화면용 번역이 이 묶음에 들어 있다(12-08)
       try {
         final g = json.decode(await ScriptSync.instance.load('i18n_content/$code.json')) as Map<String, dynamic>; // 서버 원고 — 끝난 언어부터 빌드 없이 올린다
         _gloss = (g['s'] as Map<String, dynamic>).cast<String, String>();

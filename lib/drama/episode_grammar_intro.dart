@@ -17,7 +17,7 @@ class GrammarPoint {
   const GrammarPoint(this.id, this.title, this.ko, this.en, this.re, [this.eps = 1 << 20]);
 
   /// 화면 언어가 한국어면 한국어 설명, 아니면 영어(회화 메모와 같이 영어가 기본 콘텐츠).
-  String get explain => AppLangPrefs.isKo ? ko : en;
+  String get explain => AppLangPrefs.isKo ? ko : gl(en);
 }
 
 /// 그 편에서 뽑은 문법 사항 하나 + 처음 나온 대사와 그 자리의 말.

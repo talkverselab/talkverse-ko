@@ -25,7 +25,7 @@ class PictureCardScreen extends StatefulWidget {
 
   factory PictureCardScreen.episode(DramaEpisode e) => PictureCardScreen(
         cards: [for (final t in e.turns) if (t.ko.trim().isNotEmpty) (e, t)],
-        title: '${e.emoji} ${e.title}',
+        title: '${e.emoji} ${e.titleShown}',
         episodeId: e.id,
       );
 
