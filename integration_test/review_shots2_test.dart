@@ -69,6 +69,7 @@ void main() {
     // 시트 위·아래: 시트 안의 스크롤을 끝까지 내려 한 장 더
     Future<void> sheet(String name) async {
       await shot(t, '${name}_top', before: 3500);
+      await shot(t, '${name}_failed', before: 20000); // 시뮬레이터에는 스토어가 없다 — 연결 실패 화면(다시 시도·닫기)
       final sc = find.descendant(of: find.byType(BottomSheet), matching: find.byType(Scrollable));
       if (sc.evaluate().isNotEmpty) {
         await t.drag(sc.first, const Offset(0, -1400), warnIfMissed: false);
@@ -81,6 +82,8 @@ void main() {
       nav.push(MaterialPageRoute(builder: (_) => EpisodeScreen(ep: ep)));
       await wait(t, 5000);
       await tapIf(find.byKey(const ValueKey('word-intro-skip')), ms: 2500);
+      await shot(t, '${name}_grammar', before: 1500);
+      await tapIf(find.byKey(const ValueKey('grammar-next')), ms: 2500);
       await shot(t, name, before: 6000);
       nav.pop();
       await wait(t, 800);
@@ -94,7 +97,9 @@ void main() {
     SyncScreen.passed = false;
     var nav = await start('first', sync: true);
     await shot(t, '30_first_download', before: 0);
-    for (var i = 0; i < 60 && find.byType(UiLangSelectScreen).evaluate().isEmpty; i++) {
+    // 그림 내려받기는 몇 분 걸린다 — 「나중에」(앱 먼저 열기)로 넘어간다
+    await tapIf(find.textContaining(tr('나중에 — 앱 먼저 열기(뒤에서 계속 받음)')), ms: 1500);
+    for (var i = 0; i < 20 && find.byType(UiLangSelectScreen).evaluate().isEmpty; i++) {
       await wait(t, 1000);
     }
     await shot(t, '31_first_lang', before: 1000);
