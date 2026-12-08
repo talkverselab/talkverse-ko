@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 HAN = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]+')
 PH = re.compile(r'\{[^{}]*\}')
-ROM = re.compile(r'-(eul|reul|eseo|neun|eun|ga|i|reul)\b')
+ROM = re.compile(r'(?<![A-Za-z])-(eul|reul|eseo|neun|eun|ga|i)\b')
 
 
 def ph_key(x):
