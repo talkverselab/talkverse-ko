@@ -130,6 +130,16 @@ void main() {
     await shot(t, '39_dialogue_list_en', before: 3500);
     nav.pop();
     await wait(t, 800);
+    // 공통 수정 확인 컷(1번): 영어 화면에서 「나」와 요일 낱말
+    nav.push(MaterialPageRoute(builder: (_) => const VocabularyScreen()));
+    await wait(t, 3000);
+    await tapIf(find.textContaining(tr('회화 단어 포함 (+{0})').split('(').first.trim()), ms: 1200);
+    await t.enterText(find.byType(TextField).first, '나');
+    await shot(t, '46_word_na_en', before: 1500);
+    await t.enterText(find.byType(TextField).first, '요일');
+    await shot(t, '47_word_weekday_en', before: 1500);
+    nav.pop();
+    await wait(t, 800);
     await body(nav, old, '40_dialogue_body_en');
     nav.push(MaterialPageRoute(builder: (_) => EpisodeScreen(ep: fresh)));
     await wait(t, 3000);
