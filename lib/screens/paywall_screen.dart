@@ -18,6 +18,7 @@ class PaywallScreen extends StatefulWidget {
 
   static Future<void> show(BuildContext context) {
     Purchase.status.value = null;
+    if (Purchase.loadState.value != 'ok') Purchase.loadProducts(); // 창을 열 때마다 다시 받아 본다 — 「연결하는 중」에 머물지 않게
     return showModalBottomSheet(context: context, isScrollControlled: true, showDragHandle: true, backgroundColor: Colors.white, constraints: const BoxConstraints(maxWidth: 640), builder: (_) => const PaywallScreen());
   }
 

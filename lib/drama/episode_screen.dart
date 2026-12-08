@@ -230,7 +230,14 @@ class _Script extends StatelessWidget {
   const _Script({required this.ep, required this.current, required this.keys, required this.ko, required this.rd, required this.en, required this.onTap});
 
   @override
-  Widget build(BuildContext context) => Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+  Widget build(BuildContext context) => LayoutBuilder(builder: (context, box) {
+        // 화면이 낮은 폰에서 아래 조절 칸이 두 줄이 되면 이 칸이 몇 픽셀만 남는다 — 넘침 줄무늬 대신 제목을 접거나 칸을 비운다(12-08 화면 캡처에서 확인)
+        if (box.maxHeight < 48) return const SizedBox.shrink();
+        return _body(context, box.maxHeight >= 120);
+      });
+
+  Widget _body(BuildContext context, bool header) => Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        if (header)
         Padding(
           padding: const EdgeInsets.fromLTRB(16, 14, 16, 6),
           child: Text(tr('대화 스크립트'), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: DramaColors.ink)),
