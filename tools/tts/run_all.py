@@ -14,6 +14,8 @@ def sh(*a, check=True, **k):
     return subprocess.run(a, check=check, capture_output=True, text=True, **k)
 
 
+ENGINE = os.environ.get('TTS_ENGINE', 'moss')   # vox = 문장도 2060 VoxCPM2(참고 음성 복제) — 12-09 uk 「회화 음성 2060 차례」, 3090 안 씀
+JOBS = 'vox_jobs.json' if ENGINE == 'vox' else 'moss_jobs.json'
 UNTIL = os.environ.get('RUN_UNTIL')  # 'HH:MM' — 이 시각 뒤에는 새 PC 작업을 넣지 않고 끝낸다(다른 언어와 3090 을 나눠 쓸 때, 2026-11-22)
 
 
@@ -32,8 +34,10 @@ def pc_run():
         log('마감', UNTIL, '— 새 PC 작업 안 넣고 멈춤(같은 명령으로 이어받기)'); sys.exit(0)
     while 'Ready' not in sh('ssh', PC, "(Get-ScheduledTask -TaskName 'TTS job 2060').State", check=False).stdout:
         time.sleep(30)                     # 앞선 작업(참고 음성 등)이 끝날 때까지
-    sh('scp', '-q', f'{work}/job/moss_jobs.json', f'{PC}:D:/tts_test/job/')
-    sh('ssh', PC, "Remove-Item D:\\tts_test\\job\\vox_jobs.json -ErrorAction SilentlyContinue; Start-ScheduledTask -TaskName 'TTS job 2060'")
+    other = 'moss_jobs.json' if ENGINE == 'vox' else 'vox_jobs.json'
+    sh('ssh', PC, f"Remove-Item D:\\tts_test\\job\\{other} -ErrorAction SilentlyContinue")   # 남은 다른 엔진 작업 파일이 같이 돌지 않게
+    sh('scp', '-q', f'{work}/job/{JOBS}', f'{PC}:D:/tts_test/job/{JOBS}')
+    sh('ssh', PC, "Start-ScheduledTask -TaskName 'TTS job 2060'")
     time.sleep(20)
     while True:
         r = sh('ssh', PC, "(Get-ScheduledTask -TaskName 'TTS job 2060').State", check=False).stdout
@@ -55,7 +59,10 @@ ids = [e for e in L.planned() if e not in done and e.startswith(only)]
 log('남은 편', len(ids))
 for i in range(0, len(ids), N):
     eps = ids[i:i + N]
-    sh(sys.executable, f'{HERE}/make_jobs.py', f'{work}/job', *eps); pc_run()
+    sh(sys.executable, f'{HERE}/make_jobs.py', f'{work}/job', *eps)
+    if ENGINE == 'vox':   # 같은 작업 목록(out·text·reference)을 VoxCPM2 가 읽는다 — language 칸은 무시됨
+        os.replace(f'{work}/job/moss_jobs.json', f'{work}/job/vox_jobs.json')
+    pc_run()
     for ep in eps:
         fetch(ep)
     for rnd in range(int(os.environ.get('TTS_TRIES', '2')) + 1):   # 재생성 2차까지(uk 12-03) + 마지막 한 번은 받아 온 판 고르기만, 그 뒤 미달은 가장 나은 판
@@ -77,7 +84,7 @@ for i in range(0, len(ids), N):
         tot = len(jobs)
         if tot == 0:
             break
-        json.dump(jobs, open(f'{work}/job/moss_jobs.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+        json.dump(jobs, open(f'{work}/job/{JOBS}', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
         pc_run()
         for ep in eps:
             fetch(f'retake/{ep}')
