@@ -53,6 +53,29 @@ def words(t):
     return [x for x in re.split(r'[\s,.!?…~]+', re.sub(r'\([^)]*\)', '', t)) if re.search(r'[가-힣]', x)]
 
 
+_TENS = ['', '열', '스물', '서른', '마흔', '쉰', '예순', '일흔', '여든', '아흔']
+_ONES = ['', '한', '두', '세', '네', '다섯', '여섯', '일곱', '여덟', '아홉']
+
+
+def _sino(n):
+    from plan_from_dialogue import sino
+    return sino(n)
+
+
+def _native(n):
+    if not 0 < n < 100:
+        return _sino(n)
+    return ('스무' if n == 20 else _TENS[n // 10]) + _ONES[n % 10] if n != 20 else '스무'
+
+
+def heard_forms(t):
+    """받아쓰기는 숫자를 「18」로 적는데 원문(읽기)은 「열여덟」·「십팔」 — 두 꼴로 바꿔 보고 원문과 가까운 쪽을 쓴다(uk 12-09 14:05)."""
+    if not re.search(r'\d', t):
+        return [t]
+    num = lambda f: re.sub(r'\d+', lambda m: f(int(m.group(0))), t.replace(',', '') if re.search(r'\d,\d', t) else t)
+    return [num(_sino), num(_native)]
+
+
 def score(f, text):
     w = norm(text); d = dur(f)
     pk, nf, clip = stats(f)
@@ -65,7 +88,8 @@ def score(f, text):
     if len(w) <= 2:                        # 한두 글자는 받아쓰기를 믿을 수 없다 — 길이만 본다
         return (1.0 if d <= 2.0 else 0.0), d
     r = mlx_whisper.transcribe(f, path_or_hf_repo=M, language='ko', condition_on_previous_text=False)
-    g = norm(r['text'])
+    heard = max(heard_forms(r['text']), key=lambda h: difflib.SequenceMatcher(None, w, norm(h)).ratio())
+    g = norm(heard)
     sim = difflib.SequenceMatcher(None, w, g).ratio()
     if sim < 1.0:                          # §5: 받아쓰기 1.0 인 조각은 잡음·속도 수치만으로 다시 만들지 않는다
         sp = speech_dur(f); ratio = (len(w) / sp) / REF_SPEED[0] if sp > 0 else 1.0   # 말 속도 = 참고 음성 중앙값 대비
@@ -73,7 +97,7 @@ def score(f, text):
             return 0.0, d
         if nf is not None and nf > NOISE_MAX:
             return 0.0, d
-    ww, gw = words(text), words(r['text'])
+    ww, gw = words(text), words(heard)
     if ww and gw:                          # 첫 낱말·끝 낱말이 빠지면 점수와 무관하게 불합격
         n0, n1 = norm(ww[0]), norm(ww[-1])
         if difflib.SequenceMatcher(None, n0, norm(gw[0])).ratio() < 0.6 or difflib.SequenceMatcher(None, n1, norm(gw[-1])).ratio() < 0.6:
