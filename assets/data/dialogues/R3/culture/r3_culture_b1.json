@@ -255,9 +255,9 @@
   {
    "num": 10,
    "speaker": "A",
-   "ko": "{country}요 한국어 배운 지 2년 됐어요",
-   "rd": "{country}yo hangugeo baeun ji 2nyeon dwaesseoyo",
-   "en": "{country}, I've been learning Korean for two years",
+   "ko": "미국이요. 한국어 배운 지 2년 됐어요",
+   "rd": "migugiyo. hangugeo baeun ji 2nyeon dwaesseoyo",
+   "en": "The US. I've been learning Korean for two years",
    "note": "-ㄴ 지 2년 = it's been two years since",
    "tags": [],
    "new": [],

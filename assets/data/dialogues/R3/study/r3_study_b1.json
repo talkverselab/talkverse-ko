@@ -165,9 +165,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "ko": "안녕하십니까 교수님 ○○ 수업 수강 중인 {name}입니다",
-   "rd": "annyeonghasimnikka gyosunim ○○ sueop sugang jungin {name}imnida",
-   "en": "Dear Professor, this is {name} enrolled in your ○○ class",
+   "ko": "안녕하십니까 교수님, 한국어 회화 수업 수강 중인 {name}입니다",
+   "rd": "annyeonghasimnikka gyosunim, hangugeo hoehwa sueop sugang jungin {name}imnida",
+   "en": "Dear Professor, this is {name}, enrolled in your Korean conversation class",
    "note": "수강 중 = currently taking (a course)",
    "tags": [],
    "new": [],
