@@ -35,7 +35,7 @@ def pc_run():
     while 'Ready' not in sh('ssh', PC, "(Get-ScheduledTask -TaskName 'TTS job 2060').State", check=False).stdout:
         time.sleep(30)                     # 앞선 작업(참고 음성 등)이 끝날 때까지
     other = 'moss_jobs.json' if ENGINE == 'vox' else 'vox_jobs.json'
-    sh('ssh', PC, f"Remove-Item D:\\tts_test\\job\\{other} -ErrorAction SilentlyContinue")   # 남은 다른 엔진 작업 파일이 같이 돌지 않게
+    sh('ssh', PC, f"Remove-Item D:\\tts_test\\job\\{other} -ErrorAction SilentlyContinue", check=False)   # 남은 다른 엔진 작업 파일이 같이 돌지 않게
     sh('scp', '-q', f'{work}/job/{JOBS}', f'{PC}:D:/tts_test/job/{JOBS}')
     sh('ssh', PC, "Start-ScheduledTask -TaskName 'TTS job 2060'")
     time.sleep(20)
