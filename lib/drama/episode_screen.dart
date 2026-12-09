@@ -278,8 +278,8 @@ class _Script extends StatelessWidget {
                       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                         Text(ep.speakerName(t.speaker), style: const TextStyle(fontSize: 11, color: DramaColors.muted, fontWeight: FontWeight.w700)),
                         if (ko) LemmaText(text: DramaEpisode.fill(t.ko), turn: t, region: ep.region, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: DramaColors.ink, height: 1.35)),
-                        if (rd) Text(DramaEpisode.fill(t.rd), style: const TextStyle(fontSize: 12.5, color: DramaColors.jade, height: 1.3)),
-                        if (en) Text(DramaEpisode.fill(t.en), style: const TextStyle(fontSize: 13, color: DramaColors.body, height: 1.3)),
+                        if (rd) Text(DramaEpisode.fillLatin(t.rd), style: const TextStyle(fontSize: 12.5, color: DramaColors.jade, height: 1.3)),
+                        if (en) Text(DramaEpisode.fillLatin(t.en), style: const TextStyle(fontSize: 13, color: DramaColors.body, height: 1.3)),
                       ]),
                     ),
                   ]),
@@ -319,8 +319,8 @@ class _ScenePanel extends StatelessWidget {
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             if (ko) LemmaText(text: DramaEpisode.fill(t.ko), turn: t, region: ep.region, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: DramaColors.ink)),
-            if (rd) Text(DramaEpisode.fill(t.rd), style: const TextStyle(fontSize: 13, color: DramaColors.jade)),
-            if (en) Text(DramaEpisode.fill(t.en), style: const TextStyle(fontSize: 14, color: DramaColors.body)),
+            if (rd) Text(DramaEpisode.fillLatin(t.rd), style: const TextStyle(fontSize: 13, color: DramaColors.jade)),
+            if (en) Text(DramaEpisode.fillLatin(t.en), style: const TextStyle(fontSize: 14, color: DramaColors.body)),
             if (t.note.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 4), child: Text(t.note, style: const TextStyle(fontSize: 12, color: DramaColors.muted))),
             if (t.lemmas.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 8), child: LemmaChips(turn: t, compact: true)),
           ]),

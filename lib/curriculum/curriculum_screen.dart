@@ -529,7 +529,7 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                       Text(DramaEpisode.fill(t.ko), style: const TextStyle(fontSize: 16, color: DramaColors.ink, height: 1.4)),
-                      if (_showKo && t.en.isNotEmpty) Text(DramaEpisode.fill(t.en), style: const TextStyle(fontSize: 12.5, color: DramaColors.muted)),
+                      if (_showKo && t.en.isNotEmpty) Text(DramaEpisode.fillLatin(t.en), style: const TextStyle(fontSize: 12.5, color: DramaColors.muted)),
                     ]),
                   ),
                   Icon(on ? Icons.volume_up : Icons.replay, size: 18, color: on ? DramaColors.jade : DramaColors.line),

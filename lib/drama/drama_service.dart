@@ -151,6 +151,13 @@ class DramaEpisode {
   /// 화면에 보일 문장 — 변수 채우기.
   static String fill(String s) => s.replaceAll('{name}', learnerName()).replaceAll(RegExp(r'\{[a-z_]+\}'), '…');
 
+  /// 뜻 줄·로마자 줄용 — 이름을 정하지 않았으면 한글 「알렉스」가 아니라 Alex·Stella(uk 공지 12-09 05:50 「배우는 말 줄만 그 글자로」).
+  static String fillLatin(String s) {
+    String name = learnerName();
+    if (name == defaultLearnerName) name = LearnerPrefs.isFemale ? 'Stella' : 'Alex';
+    return s.replaceAll('{name}', name).replaceAll(RegExp(r'\{[a-z_]+\}'), '…');
+  }
+
   /// 편 순서: survival(s) → 짧은(a) → 긴(b) → 채팅(c), 번호 순.
   String get orderKey {
     final m = RegExp(r'_([abcs])(\d+)$').firstMatch(id);

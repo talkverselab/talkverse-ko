@@ -43,7 +43,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
   String _terms(Plan p) => p.lifetime
       ? tr('한 번 결제 · 자동 갱신 없음')
       : trf('{0}마다 자동 갱신 · 언제든 해지', [
-          p.months == 12 ? tr('1년') : trf('{0}개월', [p.months]),
+          p.months == 12 ? tr('1년') : p.months == 1 ? tr('1개월') : p.months == 3 ? tr('3개월') : trf('{0}개월', [p.months]), // 영어 「1 months」 막음(uk 12-08 23:50)
         ]);
 
   @override

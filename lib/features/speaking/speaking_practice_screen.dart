@@ -351,7 +351,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
             if (t.ko.trim().isNotEmpty)
               () {
                 final v = e.view(t);
-                return SpeakLine(t.num, DramaEpisode.fill(v.ko), v.rd, t.en);
+                return SpeakLine(t.num, DramaEpisode.fill(v.ko), DramaEpisode.fillLatin(v.rd), DramaEpisode.fillLatin(t.en));
               }(),
         ];
     if (!mounted) return;

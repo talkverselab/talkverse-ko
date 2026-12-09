@@ -150,7 +150,7 @@ class _EpisodeGrammarIntroState extends State<EpisodeGrammarIntro> {
                       Expanded(
                         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                           _marked(DramaEpisode.fill(h.turn.ko), h.match),
-                          if (h.turn.en.isNotEmpty) Text(DramaEpisode.fill(h.turn.en), style: const TextStyle(fontSize: 12.5, color: DramaColors.muted)),
+                          if (h.turn.en.isNotEmpty) Text(DramaEpisode.fillLatin(h.turn.en), style: const TextStyle(fontSize: 12.5, color: DramaColors.muted)),
                         ]),
                       ),
                     ]),
