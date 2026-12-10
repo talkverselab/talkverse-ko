@@ -145,5 +145,14 @@ String trf(String template, List<Object?> args) {
   for (var i = 0; i < args.length; i++) {
     s = s.replaceAll('{$i}', '${args[i]}');
   }
+  if (AppLangPrefs.lang.value.code == 'en' && s.contains('1 ')) s = _enSingular(s);
   return s;
 }
+
+/// 영어 화면 「1 episodes」→「1 episode」(숫자 1 바로 뒤 복수 낱말만, 11·1/1 등은 그대로).
+final _enOne = RegExp(r'(?<![\d/.,])1 (episodes|lessons|days|sessions|words|items|families|characters|stems|stages|points|sentences|times|minutes)\b');
+String _enSingular(String s) => s.replaceAllMapped(_enOne, (m) {
+      final w = m[1]!;
+      final one = w == 'families' ? 'family' : w.substring(0, w.length - 1);
+      return '1 $one';
+    });

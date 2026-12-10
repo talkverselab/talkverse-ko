@@ -191,9 +191,12 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
               child: Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
                 child: Row(children: [
-                  SizedBox(
-                    width: 44,
+                  // 영어 「Lesson 1」「Reference」가 글자 중간에서 꺾이지 않게 — 한 줄, 최소 44
+                  Container(
+                    constraints: const BoxConstraints(minWidth: 44),
+                    padding: const EdgeInsets.only(right: 10),
                     child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]),
+                        maxLines: 1, softWrap: false,
                         style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: DramaColors.jade)),
                   ),
                   Expanded(
@@ -322,7 +325,7 @@ class _Point extends StatelessWidget {
       ),
       padding: const EdgeInsets.all(14),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        Text(point['head'] as String,
+        Text(gl(point['head'] as String),
             style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: DramaColors.jade)),
         const SizedBox(height: 8),
         Container(
@@ -383,6 +386,13 @@ List<InlineSpan> markedSpans(String s, TextStyle base) {
   return out;
 }
 
+/// 말하는 사람 — 한국어 화면은 원문, 다른 화면은 로마자 이름·번역(「Me」).
+String _who(String w) {
+  if (AppLangPrefs.isKo) return w;
+  const names = {'유진': 'Yujin', '민준': 'Minjun', '지호 선배': 'Jiho'};
+  return names[w] ?? gl(w);
+}
+
 class _Memorize extends StatelessWidget {
   final Map<String, dynamic> lesson;
   const _Memorize({required this.lesson});
@@ -412,7 +422,7 @@ class _Memorize extends StatelessWidget {
             const SizedBox(width: 10),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                if (sentences[i]['who'] != null) Text(sentences[i]['who'] as String, style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: DramaColors.muted)),
+                if (sentences[i]['who'] != null) Text(_who(sentences[i]['who'] as String), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: DramaColors.muted)),
                 Text.rich(TextSpan(style: jaStyle, children: markedSpans(sentences[i]['ko'] as String, jaStyle))),
                 if (sentences[i]['rd'] != null) _Roman(sentences[i]['rd'] as String),
                 const SizedBox(height: 4),
