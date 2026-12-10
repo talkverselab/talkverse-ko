@@ -361,9 +361,9 @@
 "dialogues/R3/work/r3_work_b1.json": "2eeb2c2c6bd3",
 "dialogues/R3/work/r3_work_b2.json": "7142fb78bafd",
 "freq/conv_words_ko.json": "85cc33874a68",
-"grammar/grammar_pieces_ko.json": "b2661cdf543f",
+"grammar/grammar_pieces_ko.json": "868cf2103bdb",
 "grammar/points_ko.json": "0c7721e5d80c",
-"grammar/sense_course.json": "7fff2ea2bb5d",
+"grammar/sense_course.json": "faec3a6225f7",
 "hanja/families_ko.json": "492708a7c684",
 "i18n/de.json": "e1c5bc6e188a",
 "i18n/en.json": "ad5cdf6d01dc",
@@ -413,5 +413,5 @@
 "topik/practice_ko.json": "beb2c828687f",
 "vocab/loanwords.json": "2745d4052618"
 },
-"rev": 19
+"rev": 20
 }
