@@ -27,7 +27,7 @@ class ScenarioListScreen extends StatelessWidget {
             }
             final scenarios = scenarioSnap.data!;
             if (scenarios.isEmpty) {
-              return const Center(child: Text('No scenarios yet.'));
+              return Center(child: Text(tr('(없음)')));
             }
 
             return StreamBuilder<List<UserProgressRow>>(
@@ -179,13 +179,13 @@ class _ScenarioCard extends StatelessWidget {
                   mainAxisSize: MainAxisSize.min,
                   children: [
                     Text(
-                      scenario.titleEn,
+                      gl(scenario.titleEn),
                       style: theme.textTheme.titleLarge?.copyWith(
                           fontSize: 18, fontWeight: FontWeight.w800),
                     ),
                     const SizedBox(height: 2),
                     Text(
-                      scenario.settingEn,
+                      gl(scenario.settingEn),
                       style: theme.textTheme.bodyMedium?.copyWith(
                           color: KColors.inkSoft, fontSize: 14, height: 1.35),
                       maxLines: 2,

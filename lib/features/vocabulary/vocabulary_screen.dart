@@ -67,7 +67,7 @@ class _VocabularyScreenState extends State<VocabularyScreen> {
     await DramaService.instance.ensureLoaded();
     final rows = await (db.select(db.vocab)..orderBy([(t) => OrderingTerm.asc(t.rank)])).get();
     final roman = DramaService.instance.romanOf;
-    final cliff = [for (final v in rows) if (v.rank <= maxRank && !BasicWords.skip.contains(v.word)) _Word(v.rank, v.word, roman[v.word] ?? '', v.glossEn ?? '', regionOf(v.rank))];
+    final cliff = [for (final v in rows) if (v.rank <= maxRank && !BasicWords.skip.contains(v.word)) _Word(v.rank, v.word, roman[v.word] ?? '', gl(v.glossEn ?? ''), regionOf(v.rank))];
     if (mounted) setState(() => _cliff = cliff);
     // 회화 단어 목록은 따로 — 늦게 와도 절벽 단어 화면은 먼저 뜬다
     try {

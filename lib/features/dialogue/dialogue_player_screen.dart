@@ -1,5 +1,6 @@
 import 'package:drift/drift.dart' show OrderingTerm, Value;
 import 'package:flutter/material.dart';
+import 'package:k_universe/core/l10n.dart';
 import 'package:provider/provider.dart';
 import 'package:k_universe/db/database.dart';
 import 'package:k_universe/features/dialogue/widgets/turn_card.dart';
@@ -88,7 +89,7 @@ class _DialoguePlayerScreenState extends State<DialoguePlayerScreen> {
           future: (db.select(db.scenarios)
                 ..where((t) => t.id.equals(widget.scenarioId)))
               .getSingle(),
-          builder: (context, snap) => Text(snap.data?.titleEn ?? '...'),
+          builder: (context, snap) => Text(gl(snap.data?.titleEn ?? '...')),
         ),
       ),
       body: SafeArea(
@@ -102,7 +103,7 @@ class _DialoguePlayerScreenState extends State<DialoguePlayerScreen> {
               return const Center(child: CircularProgressIndicator());
             }
             final turns = snap.data!;
-            if (turns.isEmpty) return const Center(child: Text('No turns.'));
+            if (turns.isEmpty) return Center(child: Text(tr('(없음)')));
 
             final visible = turns.take(_revealed).toList();
             final isComplete = _revealed >= turns.length;

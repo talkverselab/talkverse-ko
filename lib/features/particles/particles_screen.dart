@@ -1,5 +1,6 @@
 import 'package:drift/drift.dart' show OrderingTerm;
 import 'package:flutter/material.dart';
+import 'package:k_universe/core/l10n.dart';
 import 'package:provider/provider.dart';
 import 'package:k_universe/db/database.dart';
 import 'package:k_universe/ui/colors.dart';
@@ -18,7 +19,7 @@ class ParticlesScreen extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Particles & Endings'),
+        title: Text(tr('조사·어미')),
       ),
       body: SafeArea(
         child: FutureBuilder<List<Particle>>(
@@ -43,11 +44,11 @@ class ParticlesScreen extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text('Top 19 functional morphemes',
+                        Text(tr('조사·어미'),
                             style: theme.textTheme.titleMedium),
                         const SizedBox(height: 2),
                         Text(
-                          'These 19 particles and endings cover about 63 % of everyday Korean speech.',
+                          tr('한국어 말의 63%를 만드는 19개'),
                           style: theme.textTheme.bodyMedium?.copyWith(
                               color: theme.colorScheme.onSurfaceVariant),
                         ),
@@ -124,11 +125,11 @@ class _ParticleCard extends StatelessWidget {
               ],
             ),
             const SizedBox(height: KSpace.sm),
-            Text(entry.glossEn, style: theme.textTheme.bodyLarge),
+            Text(gl(entry.glossEn), style: theme.textTheme.bodyLarge),
             if (entry.notesEn != null) ...[
               const SizedBox(height: KSpace.sm),
               Text(
-                entry.notesEn!,
+                gl(entry.notesEn!),
                 style: theme.textTheme.bodyMedium?.copyWith(
                     color: theme.colorScheme.onSurfaceVariant,
                     fontStyle: FontStyle.italic),

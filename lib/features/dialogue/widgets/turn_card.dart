@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:k_universe/core/l10n.dart';
 import 'package:k_universe/db/database.dart';
 import 'package:k_universe/features/dialogue/widgets/annotated_text.dart';
 import 'package:k_universe/services/tts_service.dart';
@@ -74,7 +75,7 @@ class _TurnCardState extends State<TurnCard> {
                   borderRadius: BorderRadius.circular(8),
                 ),
                 child: _glossRevealed
-                    ? Text(widget.turn.enGloss,
+                    ? Text(gl(widget.turn.enGloss),
                         style: theme.textTheme.bodyLarge)
                     : Row(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -114,7 +115,7 @@ class _TurnCardState extends State<TurnCard> {
                       Expanded(
                         child: _noteRevealed
                             ? Text(
-                                widget.turn.learnerNoteEn!,
+                                gl(widget.turn.learnerNoteEn!),
                                 style: theme.textTheme.bodyMedium?.copyWith(
                                     color: theme.colorScheme.tertiary,
                                     fontStyle: FontStyle.italic),

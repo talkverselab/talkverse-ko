@@ -1,5 +1,6 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
+import 'package:k_universe/core/l10n.dart';
 import 'package:k_universe/db/database.dart';
 import 'package:k_universe/ui/colors.dart';
 import 'package:k_universe/ui/spacing.dart';
@@ -128,7 +129,7 @@ class AnnotatedTurnText extends StatelessWidget {
               ],
             ),
             const SizedBox(height: KSpace.lg),
-            Text(ann.glossEn, style: theme.textTheme.bodyLarge),
+            Text(gl(ann.glossEn), style: theme.textTheme.bodyLarge),
           ],
         ),
       ),
