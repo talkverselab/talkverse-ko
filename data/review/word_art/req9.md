@@ -1,0 +1,3 @@
+Same style as the two attached reference images: clay-doll figures, pastel background, square 1:1, 1024x1024. No text, no letters, no numbers, no flags anywhere in the picture. People look Korean. Generate exactly 2 separate square images, one per item, in this order:
+1. Exactly one driver inside a car stuck in a jammed road full of cars, thumping the chest with a fist and sighing in frustration. Exactly one person visible.
+2. A winter day: exactly one person wrapped in a blanket, holding a steaming cup of tea with both hands, cozy and warm. Modern Korean home, not Japanese style. Exactly one person.
