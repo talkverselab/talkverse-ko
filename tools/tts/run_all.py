@@ -4,7 +4,9 @@
 PC 쪽은 작업 스케줄러 'TTS job 2060'(run_job.sh)이 돈다 — 참고 음성 2060, 문장 3090. 중간에 멈춰도 있는 파일은 건너뛰고 이어서 한다."""
 import glob, json, os, subprocess, sys, time
 import ttslib as L
-PC = 'Administrator@100.127.143.37'; HERE = os.path.dirname(os.path.abspath(__file__))
+PC = 'Administrator@100.127.143.37'
+TASK = os.environ.get('TTS_TASK', 'TTS job 2060'); PJ = os.environ.get('TTS_PCDIR', 'D:/tts_test/job')   # 3090 전용으로 돌릴 때: TTS_TASK='TTS ko 3090' TTS_PCDIR=D:/tts_test/job_ko3090 (작업 파일 이름은 moss_jobs.json)
+HERE = os.path.dirname(os.path.abspath(__file__))
 work = sys.argv[1]; N = int(sys.argv[2]) if len(sys.argv) > 2 else 12
 os.makedirs(f'{work}/job', exist_ok=True); os.makedirs(f'{work}/wav', exist_ok=True)
 log = lambda *a: print(time.strftime('%H:%M:%S'), *a, flush=True)
@@ -32,15 +34,16 @@ def pc_run():
     """작업 스케줄러를 돌리고 JOB_END 까지 기다린다."""
     if past_deadline():
         log('마감', UNTIL, '— 새 PC 작업 안 넣고 멈춤(같은 명령으로 이어받기)'); sys.exit(0)
-    while 'Ready' not in sh('ssh', PC, "(Get-ScheduledTask -TaskName 'TTS job 2060').State", check=False).stdout:
+    while 'Ready' not in sh('ssh', PC, "(Get-ScheduledTask -TaskName '" + TASK + "').State", check=False).stdout:
         time.sleep(30)                     # 앞선 작업(참고 음성 등)이 끝날 때까지
     other = 'moss_jobs.json' if ENGINE == 'vox' else 'vox_jobs.json'
-    sh('ssh', PC, f"Remove-Item D:\\tts_test\\job\\{other} -ErrorAction SilentlyContinue", check=False)   # 남은 다른 엔진 작업 파일이 같이 돌지 않게
-    sh('scp', '-q', f'{work}/job/{JOBS}', f'{PC}:D:/tts_test/job/{JOBS}')
-    sh('ssh', PC, "Start-ScheduledTask -TaskName 'TTS job 2060'")
+    if TASK == 'TTS job 2060':
+        sh('ssh', PC, f"Remove-Item D:\\tts_test\\job\\{other} -ErrorAction SilentlyContinue", check=False)   # 남은 다른 엔진 작업 파일이 같이 돌지 않게
+    sh('scp', '-q', f'{work}/job/{JOBS}', f'{PC}:{PJ}/{JOBS}')
+    sh('ssh', PC, f"Start-ScheduledTask -TaskName '{TASK}'")
     time.sleep(20)
     while True:
-        r = sh('ssh', PC, "(Get-ScheduledTask -TaskName 'TTS job 2060').State", check=False).stdout
+        r = sh('ssh', PC, "(Get-ScheduledTask -TaskName '" + TASK + "').State", check=False).stdout
         if 'Ready' in r:
             return
         time.sleep(30)
@@ -48,7 +51,7 @@ def pc_run():
 
 def fetch(path):
     os.makedirs(os.path.dirname(f'{work}/wav/{path}'), exist_ok=True)
-    sh('scp', '-q', '-r', f'{PC}:D:/tts_test/job/out/ko/{path}', os.path.dirname(f'{work}/wav/{path}') + '/', check=False)
+    sh('scp', '-q', '-r', f'{PC}:{PJ}/out/ko/{path}', os.path.dirname(f'{work}/wav/{path}') + '/', check=False)
 
 
 # 회화 파일에 emotion/segs 가 있는데 계획이 없는 편은 자동 계획(plan_from_dialogue.py)
