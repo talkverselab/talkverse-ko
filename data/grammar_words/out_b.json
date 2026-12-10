@@ -1,0 +1,1185 @@
+[
+ {
+  "ranks": [
+   4
+  ],
+  "cat": "prefinal",
+  "head": "-었-/-았-",
+  "en": "past tense",
+  "tip": "Put it between the verb stem and the ending. 았 after ㅏ/ㅗ vowels, 었 after other vowels; 했 for 하다.",
+  "ko": "어제 민준 씨를 만났어요.",
+  "en_ex": "I met Minjun yesterday."
+ },
+ {
+  "ranks": [
+   37
+  ],
+  "cat": "prefinal",
+  "head": "-겠-",
+  "en": "will; guess; polite resolve",
+  "tip": "Shows a plan, a guess about now, or a polite promise. 알겠습니다 means \"Understood.\"",
+  "ko": "내일은 비가 오겠어요.",
+  "en_ex": "It will probably rain tomorrow."
+ },
+ {
+  "ranks": [
+   26,
+   185
+  ],
+  "cat": "prefinal",
+  "head": "-시-/-으시-",
+  "en": "honorific (respect for the subject)",
+  "tip": "Use 으시 after a consonant, 시 after a vowel. It raises the person you are talking about, not the listener.",
+  "ko": "선생님이 책을 읽으세요.",
+  "en_ex": "The teacher is reading a book."
+ },
+ {
+  "ranks": [
+   326
+  ],
+  "cat": "prefinal",
+  "head": "-었었-",
+  "en": "far past; no longer true",
+  "tip": "Double past: the situation was true back then but is over now.",
+  "ko": "저는 어릴 때 제주도에 살았었어요.",
+  "en_ex": "I used to live on Jeju Island when I was little."
+ },
+ {
+  "ranks": [
+   1
+  ],
+  "cat": "final",
+  "head": "-어/-아",
+  "en": "casual (banmal) ending",
+  "tip": "Drop 요 from -어요 to talk to close friends or younger people. Use 아 after ㅏ/ㅗ vowels.",
+  "ko": "지호야, 지금 뭐 해? 밥 먹어.",
+  "en_ex": "Jiho, what are you doing? I'm eating."
+ },
+ {
+  "ranks": [
+   11
+  ],
+  "cat": "final",
+  "head": "-이야/-야",
+  "en": "it's ~ (casual copula)",
+  "tip": "Casual form of 이에요/예요. 이야 after a consonant, 야 after a vowel. Also used to call a name: 지호야.",
+  "ko": "이거 내 가방이야.",
+  "en_ex": "This is my bag."
+ },
+ {
+  "ranks": [
+   15
+  ],
+  "cat": "final",
+  "head": "-지",
+  "en": "right?; of course",
+  "tip": "Soft casual ending that seeks agreement or states something obvious. Add 요 for polite speech.",
+  "ko": "오늘 날씨 좋지?",
+  "en_ex": "The weather is nice today, right?"
+ },
+ {
+  "ranks": [
+   67,
+   561
+  ],
+  "cat": "final",
+  "head": "-죠/-지요",
+  "en": "right?; you know",
+  "tip": "Polite -지. 죠 is the spoken short form. Rising tone asks for agreement, falling tone states.",
+  "ko": "민준 씨도 같이 가죠?",
+  "en_ex": "Minjun is coming along too, right?"
+ },
+ {
+  "ranks": [
+   18
+  ],
+  "cat": "final",
+  "head": "-어요/-아요",
+  "en": "polite everyday ending",
+  "tip": "The most useful ending: polite but friendly. Use 아요 after ㅏ/ㅗ vowels, 어요 otherwise, 해요 for 하다.",
+  "ko": "저는 커피를 마셔요.",
+  "en_ex": "I drink coffee."
+ },
+ {
+  "ranks": [
+   19,
+   114,
+   604
+  ],
+  "cat": "final",
+  "head": "-다/-ㄴ다/-는다",
+  "en": "plain declarative (writing, diaries)",
+  "tip": "Used in books, news, and diaries, or to oneself. Verbs: -ㄴ다/-는다; past: -았다/-었다.",
+  "ko": "나는 매일 아침 운동한다.",
+  "en_ex": "I exercise every morning."
+ },
+ {
+  "ranks": [
+   45
+  ],
+  "cat": "final",
+  "head": "-요",
+  "en": "polite marker added to endings",
+  "tip": "Adding 요 to a casual ending makes it polite: 먹어 -> 먹어요, 좋지 -> 좋죠.",
+  "ko": "벌써 가요? 조금 더 있어요.",
+  "en_ex": "You're leaving already? Stay a bit longer."
+ },
+ {
+  "ranks": [
+   43,
+   49,
+   1852
+  ],
+  "cat": "final",
+  "head": "-ㅂ니다/-습니다",
+  "en": "formal polite statement",
+  "tip": "Use -ㅂ니다 after a vowel, -습니다 after a consonant. Formal speech: news, work, presentations.",
+  "ko": "저는 유진입니다. 만나서 반갑습니다.",
+  "en_ex": "I am Yujin. Nice to meet you."
+ },
+ {
+  "ranks": [
+   127,
+   198
+  ],
+  "cat": "final",
+  "head": "-ㅂ니까/-습니까",
+  "en": "formal polite question",
+  "tip": "Question partner of -ㅂ니다/-습니다. -ㅂ니까 after a vowel, -습니까 after a consonant.",
+  "ko": "지금 어디에 가십니까?",
+  "en_ex": "Where are you going now?"
+ },
+ {
+  "ranks": [
+   66,
+   415,
+   369
+  ],
+  "cat": "final",
+  "head": "-세요/-으세요",
+  "en": "polite request or honorific statement",
+  "tip": "Honorific -(으)시- plus 요. 으세요 after a consonant, 세요 after a vowel. Also used as a gentle command.",
+  "ko": "여기 앉으세요.",
+  "en_ex": "Please sit here."
+ },
+ {
+  "ranks": [
+   82
+  ],
+  "cat": "final",
+  "head": "-니",
+  "en": "casual question",
+  "tip": "Friendly question for friends and children, no 요. Not used with elders.",
+  "ko": "오늘 뭐 먹었니?",
+  "en_ex": "What did you eat today?"
+ },
+ {
+  "ranks": [
+   89,
+   610
+  ],
+  "cat": "final",
+  "head": "-냐/-느냐",
+  "en": "casual question (blunt)",
+  "tip": "Blunt question to close friends or younger people. 느냐 is a bit more formal or written.",
+  "ko": "너 지금 어디 가냐?",
+  "en_ex": "Where are you going now?"
+ },
+ {
+  "ranks": [
+   100,
+   151,
+   1851,
+   715
+  ],
+  "cat": "final",
+  "head": "-라/-어라/-으라/-거라",
+  "en": "command (plain, casual)",
+  "tip": "Plain command to friends or in writing and signs. -어라 for most verbs, -거라 is old-fashioned.",
+  "ko": "빨리 일어나라!",
+  "en_ex": "Get up quickly!"
+ },
+ {
+  "ranks": [
+   98,
+   210
+  ],
+  "cat": "final",
+  "head": "-잖아(요)",
+  "en": "you know; as you know",
+  "tip": "Reminds the listener of something they already know, sometimes with mild complaint.",
+  "ko": "아까 말했잖아요. 내일 쉰다고요.",
+  "en_ex": "I told you earlier. I'm off tomorrow."
+ },
+ {
+  "ranks": [
+   124,
+   142
+  ],
+  "cat": "final",
+  "head": "-예요/-이에요",
+  "en": "it is ~ (polite copula)",
+  "tip": "이에요 after a consonant, 예요 after a vowel. Used for \"A is B\".",
+  "ko": "저는 학생이에요. 제 이름은 지호예요.",
+  "en_ex": "I am a student. My name is Jiho."
+ },
+ {
+  "ranks": [
+   136,
+   792,
+   1840,
+   962
+  ],
+  "cat": "final",
+  "head": "-ㄴ가(요)/-은가(요)/-는가",
+  "en": "soft question; I wonder",
+  "tip": "A softer, thinking-aloud question. Add 요 for polite speech.",
+  "ko": "이 길이 맞는가요?",
+  "en_ex": "Is this the right way?"
+ },
+ {
+  "ranks": [
+   1841
+  ],
+  "cat": "final",
+  "head": "-던가",
+  "en": "did ~?; I wonder if",
+  "tip": "Asks about a past thing you vaguely remember.",
+  "ko": "어제 그 영화가 재미있던가?",
+  "en_ex": "Was that movie fun yesterday?"
+ },
+ {
+  "ranks": [
+   159,
+   294,
+   344,
+   638
+  ],
+  "cat": "final",
+  "head": "-ㄹ까(요)/-을까(요)",
+  "en": "shall we?; I wonder if",
+  "tip": "Suggests an action or wonders. -ㄹ까요 after a vowel, -을까요 after a consonant.",
+  "ko": "우리 같이 점심 먹을까요?",
+  "en_ex": "Shall we eat lunch together?"
+ },
+ {
+  "ranks": [
+   166,
+   200,
+   1112,
+   1228,
+   1486
+  ],
+  "cat": "final",
+  "head": "-ㄹ게(요)/-을게(요)",
+  "en": "I will (promise)",
+  "tip": "Promise or decision about your own action, often responding to someone. Not for the listener's actions.",
+  "ko": "내가 먼저 갈게요.",
+  "en_ex": "I'll go first."
+ },
+ {
+  "ranks": [
+   169
+  ],
+  "cat": "final",
+  "head": "-네요",
+  "en": "oh, I see; how ~!",
+  "tip": "Shows you just noticed something. Polite when 요 is added.",
+  "ko": "한국어를 정말 잘하시네요!",
+  "en_ex": "Wow, you speak Korean really well!"
+ },
+ {
+  "ranks": [
+   199,
+   505
+  ],
+  "cat": "final",
+  "head": "-어야지(요)",
+  "en": "I should; must ~",
+  "tip": "Says you must do something, often to yourself. 해야지 = \"I've got to do it.\"",
+  "ko": "오늘은 일찍 자야지.",
+  "en_ex": "I should go to bed early tonight."
+ },
+ {
+  "ranks": [
+   234,
+   285
+  ],
+  "cat": "final",
+  "head": "-거든(요)",
+  "en": "you see; the reason is",
+  "tip": "Adds a reason or background the listener may not know.",
+  "ko": "못 가요. 일이 많거든요.",
+  "en_ex": "I can't go. I have a lot of work, you see."
+ },
+ {
+  "ranks": [
+   250,
+   964
+  ],
+  "cat": "final",
+  "head": "-구나/-는구나",
+  "en": "oh, I see (realization)",
+  "tip": "Shows you just realized something. -는구나 after verbs, -구나 after adjectives.",
+  "ko": "아, 비가 오는구나!",
+  "en_ex": "Oh, it's raining!"
+ },
+ {
+  "ranks": [
+   597,
+   1116
+  ],
+  "cat": "final",
+  "head": "-군(요)",
+  "en": "oh, I see",
+  "tip": "Shorter form of -구나/-는구나, used when noticing something new.",
+  "ko": "정말 맛있군요.",
+  "en_ex": "It's really delicious."
+ },
+ {
+  "ranks": [
+   404,
+   874,
+   1373
+  ],
+  "cat": "final",
+  "head": "-ㄹ래(요)/-을래(요)",
+  "en": "do you want to?; I'd like to",
+  "tip": "Asks what the listener wants or states your own wish. Casual and friendly.",
+  "ko": "나는 커피 마실래. 너는?",
+  "en_ex": "I'll have coffee. You?"
+ },
+ {
+  "ranks": [
+   454,
+   747,
+   963,
+   1306,
+   1844
+  ],
+  "cat": "final",
+  "head": "-대(요)/-래(요)/-ㄴ대(요)",
+  "en": "I heard that ~",
+  "tip": "Spoken short form of reported speech (-다고 해요). Passes on what someone else said.",
+  "ko": "민준 씨가 내일 온대요.",
+  "en_ex": "I heard Minjun is coming tomorrow."
+ },
+ {
+  "ranks": [
+   465
+  ],
+  "cat": "final",
+  "head": "-ㅂ시다",
+  "en": "let's (formal)",
+  "tip": "Formal suggestion: \"Let's ~.\" Common in work and meetings.",
+  "ko": "그럼 회의를 시작합시다.",
+  "en_ex": "Then let's begin the meeting."
+ },
+ {
+  "ranks": [
+   325
+  ],
+  "cat": "final",
+  "head": "-ㅂ시오",
+  "en": "please (very formal)",
+  "tip": "Very formal polite command seen in signs and shops. Sounds stiff in daily talk.",
+  "ko": "이쪽으로 오십시오.",
+  "en_ex": "Please come this way."
+ },
+ {
+  "ranks": [
+   468,
+   492,
+   932
+  ],
+  "cat": "final",
+  "head": "-더라/-더라고(요)",
+  "en": "I saw that ~ (recalling)",
+  "tip": "Tells what you personally saw or felt before. Not for your own actions.",
+  "ko": "그 식당 음식이 맛있더라고요.",
+  "en_ex": "The food at that restaurant was good, I found."
+ },
+ {
+  "ranks": [
+   496
+  ],
+  "cat": "final",
+  "head": "-나요",
+  "en": "polite soft question",
+  "tip": "Gentle question, softer than -어요? Often used for \"is it ~?\" or asking a guess.",
+  "ko": "지금 시간 있나요?",
+  "en_ex": "Do you have time now?"
+ },
+ {
+  "ranks": [
+   592,
+   925,
+   1024
+  ],
+  "cat": "final",
+  "head": "-는데요/-ㄴ데요/-은데요",
+  "en": "but...; you see",
+  "tip": "Sets context and leaves the sentence open, often for politeness or mild contrast.",
+  "ko": "지금 안 계신데요. 나중에 전화하세요.",
+  "en_ex": "He's not in right now. Please call later."
+ },
+ {
+  "ranks": [
+   649,
+   1663,
+   701,
+   1086
+  ],
+  "cat": "final",
+  "head": "-다니까(요)/-라니까/-ㄴ다니까",
+  "en": "I'm telling you",
+  "tip": "Repeats what you said with impatience or insistence.",
+  "ko": "정말 맛있다니까요. 한번 먹어 봐요.",
+  "en_ex": "I'm telling you, it's really good. Try it."
+ },
+ {
+  "ranks": [
+   794,
+   1219,
+   1339,
+   1690,
+   1379
+  ],
+  "cat": "final",
+  "head": "-다며/-다면서(요)",
+  "en": "I heard that ~, is it true?",
+  "tip": "Checks something you heard. Like \"They say ~, right?\"",
+  "ko": "유진 씨 이사한다면서요?",
+  "en_ex": "I heard you're moving, Yujin?"
+ },
+ {
+  "ranks": [
+   906,
+   908,
+   1790
+  ],
+  "cat": "final",
+  "head": "-다니/-라니(요)",
+  "en": "what? ~!? (surprise)",
+  "tip": "Shows surprise at news. Often ends in 요 to be polite.",
+  "ko": "벌써 시험이 끝났다니!",
+  "en_ex": "The exam is already over?!"
+ },
+ {
+  "ranks": [
+   1041,
+   1172
+  ],
+  "cat": "final",
+  "head": "-다고요/-라고요",
+  "en": "I said ~; you said ~?",
+  "tip": "Repeats a statement to insist or to check if you heard right.",
+  "ko": "저는 안 간다고요.",
+  "en_ex": "I said I'm not going."
+ },
+ {
+  "ranks": [
+   1204
+  ],
+  "cat": "final",
+  "head": "-ㅂ니다/-답니다 (explaining)",
+  "en": "you see (soft telling)",
+  "tip": "Tells something with a proud or explanatory tone, often to children or in stories.",
+  "ko": "이 길은 아주 유명하답니다.",
+  "en_ex": "This road is quite famous, you know."
+ },
+ {
+  "ranks": [
+   1404
+  ],
+  "cat": "final",
+  "head": "-구요",
+  "en": "and ...; also",
+  "tip": "Spoken form of -고요, adds more information.",
+  "ko": "값도 싸구요, 맛도 좋아요.",
+  "en_ex": "It's cheap, and it tastes good too."
+ },
+ {
+  "ranks": [
+   1451
+  ],
+  "cat": "final",
+  "head": "-ㄹ걸",
+  "en": "I guess; I wish I had",
+  "tip": "Guess about something or a regret like \"should have ~\".",
+  "ko": "그냥 집에 있을걸.",
+  "en_ex": "I should have just stayed home."
+ },
+ {
+  "ranks": [
+   1784
+  ],
+  "cat": "final",
+  "head": "-ㄹ라",
+  "en": "careful, might ~",
+  "tip": "Warning: something bad might happen. Mostly seen in the pattern -ㄹ라.",
+  "ko": "넘어질라, 조심해!",
+  "en_ex": "You might fall, be careful!"
+ },
+ {
+  "ranks": [
+   8
+  ],
+  "cat": "connective",
+  "head": "-고",
+  "en": "and; and then",
+  "tip": "Connects two actions in order or two descriptions. Attach to the stem directly.",
+  "ko": "밥을 먹고 학교에 가요.",
+  "en_ex": "I eat and then go to school."
+ },
+ {
+  "ranks": [
+   29,
+   1454
+  ],
+  "cat": "connective",
+  "head": "-어서/-아서",
+  "en": "because; and then",
+  "tip": "Gives a reason or a sequence. 아서 after ㅏ/ㅗ vowels. The second part can't be a command or suggestion.",
+  "ko": "피곤해서 일찍 잤어요.",
+  "en_ex": "I was tired, so I went to bed early."
+ },
+ {
+  "ranks": [
+   24
+  ],
+  "cat": "connective",
+  "head": "-게",
+  "en": "so that; (adverb maker)",
+  "tip": "Turns adjectives into adverbs and also means \"so that\" or \"to become\".",
+  "ko": "음악을 크게 틀지 마세요.",
+  "en_ex": "Don't play the music loudly."
+ },
+ {
+  "ranks": [
+   39,
+   106
+  ],
+  "cat": "connective",
+  "head": "-면/-으면",
+  "en": "if; when",
+  "tip": "으면 after a consonant, 면 after a vowel. Condition: \"if ~ then ~.\"",
+  "ko": "비가 오면 집에 있을 거예요.",
+  "en_ex": "If it rains, I'll stay home."
+ },
+ {
+  "ranks": [
+   51,
+   62,
+   209
+  ],
+  "cat": "connective",
+  "head": "-는데/-ㄴ데/-은데",
+  "en": "but; and (background)",
+  "tip": "Gives background before a main point, or contrast. -는데 after verbs, -ㄴ데/-은데 after adjectives.",
+  "ko": "한국어를 배우는데 정말 재미있어요.",
+  "en_ex": "I'm learning Korean, and it's really fun."
+ },
+ {
+  "ranks": [
+   68
+  ],
+  "cat": "connective",
+  "head": "-어야/-아야",
+  "en": "only if; must",
+  "tip": "-어야 + 하다/되다 means \"have to\". Alone it means \"only if ~\".",
+  "ko": "열심히 해야 합격해요.",
+  "en_ex": "Only if you work hard will you pass."
+ },
+ {
+  "ranks": [
+   72,
+   84,
+   147,
+   940
+  ],
+  "cat": "connective",
+  "head": "-라고/-다고/-ㄴ다고/-는다고",
+  "en": "quoting (that ~)",
+  "tip": "Marks what someone said. -라고 after nouns, -다고 after adjectives and past, -ㄴ다고/-는다고 after verbs.",
+  "ko": "유진 씨가 내일 바쁘다고 했어요.",
+  "en_ex": "Yujin said she is busy tomorrow."
+ },
+ {
+  "ranks": [
+   90,
+   193,
+   546
+  ],
+  "cat": "connective",
+  "head": "-니까/-으니까/-으니",
+  "en": "because; since",
+  "tip": "Reason before a command or suggestion. 으니까 after consonants.",
+  "ko": "추우니까 따뜻한 차를 마셔요.",
+  "en_ex": "It's cold, so let's drink warm tea."
+ },
+ {
+  "ranks": [
+   96
+  ],
+  "cat": "connective",
+  "head": "-어도/-아도",
+  "en": "even if; may",
+  "tip": "Also used as -어도 되다 (permission). \"Even if ~\".",
+  "ko": "여기서 사진을 찍어도 돼요?",
+  "en_ex": "May I take pictures here?"
+ },
+ {
+  "ranks": [
+   176,
+   822,
+   850
+  ],
+  "cat": "connective",
+  "head": "-려고/-으려고/-려",
+  "en": "in order to; intending to",
+  "tip": "Shows an intention to do something. 으려고 after a consonant.",
+  "ko": "한국어를 배우려고 서울에 왔어요.",
+  "en_ex": "I came to Seoul to learn Korean."
+ },
+ {
+  "ranks": [
+   195
+  ],
+  "cat": "connective",
+  "head": "-지만",
+  "en": "but; although",
+  "tip": "Contrast. Attach to the stem directly, for all tenses.",
+  "ko": "김치는 맵지만 맛있어요.",
+  "en_ex": "Kimchi is spicy but delicious."
+ },
+ {
+  "ranks": [
+   212,
+   848
+  ],
+  "cat": "connective",
+  "head": "-면서/-으면서",
+  "en": "while ~ing",
+  "tip": "Two actions at the same time by the same person.",
+  "ko": "음악을 들으면서 공부해요.",
+  "en_ex": "I study while listening to music."
+ },
+ {
+  "ranks": [
+   179,
+   213,
+   420,
+   985,
+   1515
+  ],
+  "cat": "connective",
+  "head": "-ㄴ지/-는지/-ㄹ지",
+  "en": "whether; I wonder",
+  "tip": "Embeds a question inside a sentence. Often used with 모르다 and 알다.",
+  "ko": "민준 씨가 언제 오는지 알아요?",
+  "en_ex": "Do you know when Minjun is coming?"
+ },
+ {
+  "ranks": [
+   243
+  ],
+  "cat": "connective",
+  "head": "-다가",
+  "en": "while ~ing, then (switch)",
+  "tip": "An action is interrupted by another. 가다가 = on the way.",
+  "ko": "학교에 가다가 친구를 만났어요.",
+  "en_ex": "I met a friend on my way to school."
+ },
+ {
+  "ranks": [
+   252,
+   774
+  ],
+  "cat": "connective",
+  "head": "-러/-으러",
+  "en": "in order to (go/come)",
+  "tip": "Used before 가다/오다. 으러 after a consonant.",
+  "ko": "저녁을 먹으러 식당에 가요.",
+  "en_ex": "I'm going to a restaurant to eat dinner."
+ },
+ {
+  "ranks": [
+   259,
+   755,
+   885
+  ],
+  "cat": "connective",
+  "head": "-든/-든지/-든가",
+  "en": "whether or ...; either",
+  "tip": "Gives options: choose any. 뭐든지 = anything.",
+  "ko": "커피든 차든 괜찮아요.",
+  "en_ex": "Coffee or tea, either is fine."
+ },
+ {
+  "ranks": [
+   763
+  ],
+  "cat": "connective",
+  "head": "-거나",
+  "en": "or",
+  "tip": "Connects two choices of actions.",
+  "ko": "주말에는 영화를 보거나 책을 읽어요.",
+  "en_ex": "On weekends I watch a movie or read a book."
+ },
+ {
+  "ranks": [
+   278
+  ],
+  "cat": "connective",
+  "head": "-냐고",
+  "en": "asking whether (quoted question)",
+  "tip": "Quoted question: \"asked if ~\". Often also used to ask again impatiently.",
+  "ko": "유진 씨가 지금 뭐 하냐고 물었어요.",
+  "en_ex": "Yujin asked what I'm doing now."
+ },
+ {
+  "ranks": [
+   382
+  ],
+  "cat": "connective",
+  "head": "-자고",
+  "en": "let's (quoted suggestion)",
+  "tip": "Quotes a suggestion: \"proposed that we ~\". Also used as a casual \"Let's ~.\"",
+  "ko": "지호가 같이 가자고 했어요.",
+  "en_ex": "Jiho suggested that we go together."
+ },
+ {
+  "ranks": [
+   390,
+   421,
+   737
+  ],
+  "cat": "connective",
+  "head": "-다면/-라면/-ㄴ다면",
+  "en": "if (it is true that)",
+  "tip": "\"If it is the case that ~\". More hypothetical than -면. 라면 after nouns.",
+  "ko": "내가 새라면 하늘을 날고 싶어요.",
+  "en_ex": "If I were a bird, I'd want to fly in the sky."
+ },
+ {
+  "ranks": [
+   734
+  ],
+  "cat": "connective",
+  "head": "-려면/-으려면",
+  "en": "if you want to",
+  "tip": "Conditions for an intended goal.",
+  "ko": "서울에 가려면 기차를 타세요.",
+  "en_ex": "If you want to go to Seoul, take the train."
+ },
+ {
+  "ranks": [
+   398
+  ],
+  "cat": "connective",
+  "head": "-던데",
+  "en": "I remember that ~, and...",
+  "tip": "Recalls a past observation as background.",
+  "ko": "어제 가 봤는데 사람이 많던데요.",
+  "en_ex": "I went yesterday, and there were a lot of people."
+ },
+ {
+  "ranks": [
+   425
+  ],
+  "cat": "connective",
+  "head": "-더니",
+  "en": "after seeing ~, (then)",
+  "tip": "Links something you observed with its result.",
+  "ko": "아침에 흐리더니 비가 오네요.",
+  "en_ex": "It was cloudy this morning, and now it's raining."
+ },
+ {
+  "ranks": [
+   550,
+   1658
+  ],
+  "cat": "connective",
+  "head": "-며/-으며",
+  "en": "and; while (written)",
+  "tip": "Written form of -고 or -면서. 으며 after a consonant.",
+  "ko": "그는 웃으며 말했다.",
+  "en_ex": "He spoke smiling."
+ },
+ {
+  "ranks": [
+   577
+  ],
+  "cat": "connective",
+  "head": "-도록",
+  "en": "so that; until",
+  "tip": "Shows purpose or limit. 잊지 않도록 = \"so you don't forget\".",
+  "ko": "잊지 않도록 메모했어요.",
+  "en_ex": "I took a note so I wouldn't forget."
+ },
+ {
+  "ranks": [
+   672
+  ],
+  "cat": "connective",
+  "head": "-(으)라고",
+  "en": "telling someone to ~ (quote)",
+  "tip": "Quotes a command. 으라고 after a consonant.",
+  "ko": "유진 씨가 앉으라고 했어요.",
+  "en_ex": "Yujin told me to sit."
+ },
+ {
+  "ranks": [
+   683
+  ],
+  "cat": "connective",
+  "head": "-어다(가)",
+  "en": "bring/take ~ and ...",
+  "tip": "An action done and carried to another place. 사다 주세요 = buy and give me.",
+  "ko": "빵을 사다 주세요.",
+  "en_ex": "Please buy bread and bring it to me."
+ },
+ {
+  "ranks": [
+   698
+  ],
+  "cat": "connective",
+  "head": "-라서/-이라서",
+  "en": "because it is ~",
+  "tip": "Reason for a noun. 이라서 after a consonant, 라서 after a vowel.",
+  "ko": "주말이라서 사람이 많아요.",
+  "en_ex": "Because it's the weekend, there are many people."
+ },
+ {
+  "ranks": [
+   799
+  ],
+  "cat": "connective",
+  "head": "-길래",
+  "en": "since; as I saw ~",
+  "tip": "Gives the reason for a reaction, often asking \"why?\".",
+  "ko": "비가 오길래 우산을 샀어요.",
+  "en_ex": "I bought an umbrella because it was raining."
+ },
+ {
+  "ranks": [
+   1057,
+   1821
+  ],
+  "cat": "connective",
+  "head": "-느라(고)",
+  "en": "busy doing, so ~",
+  "tip": "Explains that doing one thing caused a problem for another.",
+  "ko": "숙제하느라 못 잤어요.",
+  "en_ex": "I couldn't sleep because I was busy with homework."
+ },
+ {
+  "ranks": [
+   1243
+  ],
+  "cat": "connective",
+  "head": "-더라도",
+  "en": "even if; no matter",
+  "tip": "Strong \"even if\" for hypotheticals.",
+  "ko": "힘들더라도 포기하지 마세요.",
+  "en_ex": "Even if it's hard, don't give up."
+ },
+ {
+  "ranks": [
+   1322
+  ],
+  "cat": "connective",
+  "head": "-듯이",
+  "en": "just as; as if",
+  "tip": "Compares two things being alike.",
+  "ko": "비가 오듯이 땀이 났어요.",
+  "en_ex": "I sweated as if it were raining."
+ },
+ {
+  "ranks": [
+   1371
+  ],
+  "cat": "connective",
+  "head": "-ㄹ수록/-을수록",
+  "en": "the more ~, the more",
+  "tip": "Gradual increase together with another.",
+  "ko": "보면 볼수록 예뻐요.",
+  "en_ex": "The more I look, the prettier it is."
+ },
+ {
+  "ranks": [
+   1433
+  ],
+  "cat": "connective",
+  "head": "-자마자",
+  "en": "as soon as",
+  "tip": "Two actions happen right in a row.",
+  "ko": "집에 도착하자마자 잤어요.",
+  "en_ex": "I slept as soon as I got home."
+ },
+ {
+  "ranks": [
+   1567
+  ],
+  "cat": "connective",
+  "head": "-고서",
+  "en": "after ~ing",
+  "tip": "Sequence like -고, a bit more formal. Often 먹고서.",
+  "ko": "밥을 먹고서 산책했어요.",
+  "en_ex": "I took a walk after eating."
+ },
+ {
+  "ranks": [
+   1861
+  ],
+  "cat": "connective",
+  "head": "-다시피",
+  "en": "as you know; almost ~",
+  "tip": "Used in 보다시피 and 알다시피.",
+  "ko": "보시다시피 지금 바빠요.",
+  "en_ex": "As you can see, I'm busy now."
+ },
+ {
+  "ranks": [
+   1928
+  ],
+  "cat": "connective",
+  "head": "-고자",
+  "en": "in order to (formal)",
+  "tip": "Formal purpose \"in order to\".",
+  "ko": "한국어를 배우고자 합니다.",
+  "en_ex": "I wish to learn Korean."
+ },
+ {
+  "ranks": [
+   1982
+  ],
+  "cat": "connective",
+  "head": "-으나/-나",
+  "en": "but (written)",
+  "tip": "Written form of -지만, mostly books.",
+  "ko": "노력했으나 실패했다.",
+  "en_ex": "I tried but failed."
+ },
+ {
+  "ranks": [
+   1998
+  ],
+  "cat": "connective",
+  "head": "-기에",
+  "en": "since; because (reason)",
+  "tip": "Gives a reason to act: \"given that\". Also in -기에 좋다.",
+  "ko": "날씨가 좋기에 산책했어요.",
+  "en_ex": "The weather was good, so I took a walk."
+ },
+ {
+  "ranks": [
+   16
+  ],
+  "cat": "adnominal",
+  "head": "-은/-ㄴ",
+  "en": "(past verb / present adjective) modifier",
+  "tip": "Turns a verb or adjective into a modifier: 먹은 밥 = rice I ate, 예쁜 꽃 = pretty flower.",
+  "ko": "어제 본 영화가 재미있었어요.",
+  "en_ex": "The movie I watched yesterday was fun."
+ },
+ {
+  "ranks": [
+   65
+  ],
+  "cat": "adnominal",
+  "head": "-기",
+  "en": "turns verb into noun",
+  "tip": "Makes a verb a noun: 읽기 = reading. Also 기 전에 = before.",
+  "ko": "저는 책 읽기를 좋아해요.",
+  "en_ex": "I like reading books."
+ },
+ {
+  "ranks": [
+   107
+  ],
+  "cat": "adnominal",
+  "head": "-던",
+  "en": "used to; that I was ~ing",
+  "tip": "Modifier for an unfinished or habitual past.",
+  "ko": "제가 자주 가던 식당이에요.",
+  "en_ex": "It's a restaurant I used to go to often."
+ },
+ {
+  "ranks": [
+   177,
+   216,
+   392,
+   364,
+   1364
+  ],
+  "cat": "adnominal",
+  "head": "-다는/-라는/-ㄴ다는/-단",
+  "en": "that (quote) modifier",
+  "tip": "Modifies a noun with quoted content: \"the news that ~\".",
+  "ko": "내일 눈이 온다는 소식을 들었어요.",
+  "en_ex": "I heard the news that it will snow tomorrow."
+ },
+ {
+  "ranks": [
+   1020
+  ],
+  "cat": "adnominal",
+  "head": "-자는",
+  "en": "suggesting ~ (modifier)",
+  "tip": "Modifier with a suggestion: \"the idea of doing ~\".",
+  "ko": "같이 먹자는 말이 고마웠어요.",
+  "en_ex": "I was grateful for the invitation to eat together."
+ },
+ {
+  "ranks": [
+   1055
+  ],
+  "cat": "adnominal",
+  "head": "-려는",
+  "en": "trying to ~ (modifier)",
+  "tip": "Intention modifier: \"the one who intends to ~\".",
+  "ko": "한국어를 배우려는 사람이 많아요.",
+  "en_ex": "Many people want to learn Korean."
+ },
+ {
+  "ranks": [
+   1341
+  ],
+  "cat": "connective",
+  "head": "-다는데",
+  "en": "I heard ~, but...",
+  "tip": "Passes on what you heard as background.",
+  "ko": "날씨가 춥다는데 외투를 입으세요.",
+  "en_ex": "I heard it's cold, so wear a coat."
+ },
+ {
+  "ranks": [
+   189
+  ],
+  "cat": "particle",
+  "head": "(이)라도",
+  "en": "even; at least",
+  "tip": "Means \"even if it's just ~\", used for a so-so option.",
+  "ko": "커피라도 한잔 마실래요?",
+  "en_ex": "Want to have at least a coffee?"
+ },
+ {
+  "ranks": [
+   894
+  ],
+  "cat": "other",
+  "head": "-겄-",
+  "en": "dialect form of -겠-",
+  "tip": "Southern dialect (Jeolla, Gyeongsang) for -겠-. No need to learn at first.",
+  "ko": "",
+  "en_ex": ""
+ },
+ {
+  "ranks": [
+   1199
+  ],
+  "cat": "other",
+  "head": "-는디",
+  "en": "dialect form of -는데",
+  "tip": "Southern dialect version of -는데 (\"but, and\").",
+  "ko": "",
+  "en_ex": ""
+ },
+ {
+  "ranks": [
+   740,
+   1394
+  ],
+  "cat": "other",
+  "head": "-구먼/-구만",
+  "en": "dialect/old form of -구나",
+  "tip": "Archaic or older-speaker way to express a realization.",
+  "ko": "",
+  "en_ex": ""
+ },
+ {
+  "ranks": [
+   1408,
+   1583,
+   1745,
+   1560
+  ],
+  "cat": "other",
+  "head": "-옵-/-옵니다/-사옵니다",
+  "en": "archaic humble polite",
+  "tip": "Old-fashioned humble style from historical dramas and letters.",
+  "ko": "",
+  "en_ex": ""
+ },
+ {
+  "ranks": [
+   1855
+  ],
+  "cat": "other",
+  "head": "-ㅂ소서",
+  "en": "archaic polite imperative",
+  "tip": "Old-fashioned \"please do ~\" seen in prayers and period dramas.",
+  "ko": "",
+  "en_ex": ""
+ },
+ {
+  "ranks": [
+   149,
+   302,
+   1517
+  ],
+  "cat": "other",
+  "head": "-오/-소/-쇼",
+  "en": "old-style 하오체 ending",
+  "tip": "Rare, older speakers' ending, still heard in dramas or from elders.",
+  "ko": "",
+  "en_ex": ""
+ },
+ {
+  "ranks": [
+   452,
+   488
+  ],
+  "cat": "other",
+  "head": "-우/-유",
+  "en": "dialect polite ending",
+  "tip": "Chungcheong dialect polite ending, like -어요.",
+  "ko": "",
+  "en_ex": ""
+ },
+ {
+  "ranks": [
+   456
+  ],
+  "cat": "other",
+  "head": "-구",
+  "en": "casual speech form of -고",
+  "tip": "Spoken shortening of -고, as in 그리구 = 그리고.",
+  "ko": "",
+  "en_ex": ""
+ },
+ {
+  "ranks": [
+   563
+  ],
+  "cat": "other",
+  "head": "-디",
+  "en": "dialect form of -더라/-던가",
+  "tip": "Dialect or old form used for recalling something. Not for beginners.",
+  "ko": "",
+  "en_ex": ""
+ },
+ {
+  "ranks": [
+   1971
+  ],
+  "cat": "other",
+  "head": "-꼬",
+  "en": "dialect form of -고",
+  "tip": "Dialect ending for -고; sounds like a variation of -ㄹ까.",
+  "ko": "",
+  "en_ex": ""
+ }
+]

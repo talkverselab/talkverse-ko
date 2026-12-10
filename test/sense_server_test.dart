@@ -26,10 +26,10 @@ void main() {
     if (dir.existsSync()) dir.deleteSync(recursive: true);
   });
 
-  test('서버 것이 없으면 앱에 묶은 10스텝', () async {
+  test('서버 것이 없으면 앱에 묶은 10스텝 + G 문법 조각', () async {
     SenseCourse.syncForTest = ScriptSync.forTest(dir: dir, fetch: (_) async => null, baseline: {'rev': 1, 'files': {}});
     final d = await SenseCourse.load();
-    expect(SenseCourse.visibleLevels(d).length, 10);
+    expect(SenseCourse.visibleLevels(d).length, 11);
   });
 
   test('서버 rev 가 크면 서버 스텝 목록 그대로 — 빠진 스텝(L5~L10)·빈 스텝은 안 보이고 새 스텝(L16)은 보임', () async {

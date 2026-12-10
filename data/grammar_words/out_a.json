@@ -1,0 +1,947 @@
+[
+ {
+  "ranks": [
+   5,
+   7
+  ],
+  "cat": "particle",
+  "head": "이/가",
+  "en": "subject marker",
+  "tip": "After a consonant use 이, after a vowel use 가. It often marks new information or the answer to who/what.",
+  "ko": "누가 왔어요? 민준 씨가 왔어요.",
+  "en_ex": "Who came? Minjun did."
+ },
+ {
+  "ranks": [
+   6
+  ],
+  "cat": "particle",
+  "head": "은/는",
+  "en": "topic marker · contrast",
+  "tip": "After a consonant use 은, after a vowel use 는. It sets the topic or contrasts two things.",
+  "ko": "저는 커피를 마셔요. 유진 씨는 차를 마셔요.",
+  "en_ex": "I drink coffee. Yujin drinks tea."
+ },
+ {
+  "ranks": [
+   12,
+   32
+  ],
+  "cat": "particle",
+  "head": "을/를",
+  "en": "object marker",
+  "tip": "After a consonant use 을, after a vowel use 를. It marks what the action is done to.",
+  "ko": "지호 씨가 책을 읽어요.",
+  "en_ex": "Jiho is reading a book."
+ },
+ {
+  "ranks": [
+   13
+  ],
+  "cat": "particle",
+  "head": "에",
+  "en": "at · to · in (time, place, goal)",
+  "tip": "Used for time, a destination, or where something exists. Not for where an action happens (that is 에서).",
+  "ko": "내일 학교에 가요.",
+  "en_ex": "I'm going to school tomorrow."
+ },
+ {
+  "ranks": [
+   17
+  ],
+  "cat": "particle",
+  "head": "도",
+  "en": "also · even",
+  "tip": "Replaces 이/가, 은/는, 을/를 to mean 'also'. Attaches after other particles too.",
+  "ko": "저도 같이 가고 싶어요.",
+  "en_ex": "I want to go along too."
+ },
+ {
+  "ranks": [
+   21
+  ],
+  "cat": "particle",
+  "head": "아/야",
+  "en": "calling someone (vocative)",
+  "tip": "Use 아 after a consonant, 야 after a vowel, with a friend's name. Casual; not for elders.",
+  "ko": "유진아, 밥 먹었어?",
+  "en_ex": "Yujin, did you eat?"
+ },
+ {
+  "ranks": [
+   25
+  ],
+  "cat": "particle",
+  "head": "의",
+  "en": "of · 's (possessive)",
+  "tip": "Links two nouns. In speech it is often dropped, and it is pronounced 에 when it means 'of'.",
+  "ko": "이것은 민준 씨의 가방이에요.",
+  "en_ex": "This is Minjun's bag."
+ },
+ {
+  "ranks": [
+   38
+  ],
+  "cat": "affix",
+  "head": "-들",
+  "en": "plural marker",
+  "tip": "Added to nouns to show more than one. Often left out when the number is clear from context.",
+  "ko": "친구들이 집에 왔어요.",
+  "en_ex": "My friends came to my house."
+ },
+ {
+  "ranks": [
+   50
+  ],
+  "cat": "particle",
+  "head": "만",
+  "en": "only · just",
+  "tip": "Attaches to a noun to mean 'only'. It can replace 이/가 and 을/를 or sit after other particles.",
+  "ko": "저는 물만 마셔요.",
+  "en_ex": "I drink only water."
+ },
+ {
+  "ranks": [
+   55,
+   59,
+   1268
+  ],
+  "cat": "particle",
+  "head": "으로/로",
+  "en": "by · toward · as (means, direction)",
+  "tip": "After a consonant use 으로, after a vowel or ㄹ use 로. Shows direction, tool, or means.",
+  "ko": "지하철로 회사에 가요.",
+  "en_ex": "I go to the office by subway."
+ },
+ {
+  "ranks": [
+   64
+  ],
+  "cat": "particle",
+  "head": "에서",
+  "en": "at · from (place of action)",
+  "tip": "Marks where an action happens, or the starting point 'from'. Compare 에, which marks existence or a goal.",
+  "ko": "저는 도서관에서 공부해요.",
+  "en_ex": "I study at the library."
+ },
+ {
+  "ranks": [
+   70,
+   221
+  ],
+  "cat": "particle",
+  "head": "에게/한테",
+  "en": "to (a person)",
+  "tip": "한테 is more casual and common in speech; 에게 is a little more formal. Use for people or animals.",
+  "ko": "유진 씨에게 선물을 줬어요.",
+  "en_ex": "I gave a gift to Yujin."
+ },
+ {
+  "ranks": [
+   436
+  ],
+  "cat": "particle",
+  "head": "께",
+  "en": "to (honorific)",
+  "tip": "The polite form of 에게/한테 for someone you respect. Pairs with verbs like 드리다.",
+  "ko": "할머니께 전화를 드렸어요.",
+  "en_ex": "I called my grandmother."
+ },
+ {
+  "ranks": [
+   307
+  ],
+  "cat": "particle",
+  "head": "께서",
+  "en": "subject marker (honorific)",
+  "tip": "The polite form of 이/가 for a respected person. The verb usually takes -(으)시-.",
+  "ko": "선생님께서 오셨어요.",
+  "en_ex": "The teacher has come."
+ },
+ {
+  "ranks": [
+   92
+  ],
+  "cat": "particle",
+  "head": "까지",
+  "en": "until · up to",
+  "tip": "Marks the end point of time or place. Often paired with 부터 ('from ... to').",
+  "ko": "저는 열 시까지 일해요.",
+  "en_ex": "I work until ten o'clock."
+ },
+ {
+  "ranks": [
+   115,
+   233,
+   289
+  ],
+  "cat": "particle",
+  "head": "이랑/랑/하고",
+  "en": "and · with",
+  "tip": "이랑 after a consonant, 랑 after a vowel; 하고 works after anything. All are casual ways to say 'and' or 'with'.",
+  "ko": "지호랑 영화를 봤어요.",
+  "en_ex": "I watched a movie with Jiho."
+ },
+ {
+  "ranks": [
+   146
+  ],
+  "cat": "particle",
+  "head": "부터",
+  "en": "from · starting at",
+  "tip": "Marks the starting point in time or order. Often paired with 까지.",
+  "ko": "내일부터 운동할 거예요.",
+  "en_ex": "I'll exercise starting tomorrow."
+ },
+ {
+  "ranks": [
+   153
+  ],
+  "cat": "particle",
+  "head": "같이",
+  "en": "like · as · together",
+  "tip": "After a noun it means 'like'. As an adverb, 같이 means 'together'.",
+  "ko": "우리 같이 점심 먹어요.",
+  "en_ex": "Let's have lunch together."
+ },
+ {
+  "ranks": [
+   156,
+   190
+  ],
+  "cat": "particle",
+  "head": "와/과",
+  "en": "and · with",
+  "tip": "과 after a consonant, 와 after a vowel. More formal or written than 랑/하고.",
+  "ko": "저는 빵과 우유를 샀어요.",
+  "en_ex": "I bought bread and milk."
+ },
+ {
+  "ranks": [
+   236
+  ],
+  "cat": "particle",
+  "head": "처럼",
+  "en": "like · as",
+  "tip": "Attaches to a noun to say something is similar. Can end a comparison like 'X처럼 Y'.",
+  "ko": "유진 씨는 가수처럼 노래해요.",
+  "en_ex": "Yujin sings like a singer."
+ },
+ {
+  "ranks": [
+   244
+  ],
+  "cat": "affix",
+  "head": "-시키다",
+  "en": "to make (someone) do · causative",
+  "tip": "Added to a noun to make a causative verb. Compare -하다, which just means 'to do'.",
+  "ko": "친구를 민준 씨에게 소개시켰어요.",
+  "en_ex": "I introduced my friend to Minjun."
+ },
+ {
+  "ranks": [
+   260
+  ],
+  "cat": "particle",
+  "head": "이나/나",
+  "en": "or · as many as",
+  "tip": "After a consonant use 이나, after a vowel use 나. Offers a choice, or shows a surprisingly large amount.",
+  "ko": "커피나 차를 마실래요?",
+  "en_ex": "Would you like coffee or tea?"
+ },
+ {
+  "ranks": [
+   275
+  ],
+  "cat": "root",
+  "head": "죄송하다",
+  "en": "to be sorry (polite)",
+  "tip": "A more formal word than 미안하다. Used for apologies to people above you.",
+  "ko": "늦어서 정말 죄송해요.",
+  "en_ex": "I'm really sorry I'm late."
+ },
+ {
+  "ranks": [
+   363
+  ],
+  "cat": "affix",
+  "head": "-성",
+  "en": "nature · -ness · -ity",
+  "tip": "Attaches to Sino-Korean nouns to make an abstract noun, like 'quality of'.",
+  "ko": "이 일은 중요성이 커요.",
+  "en_ex": "This job has great importance."
+ },
+ {
+  "ranks": [
+   411
+  ],
+  "cat": "affix",
+  "head": "-당하다",
+  "en": "to suffer · to be (passive)",
+  "tip": "Added to a noun to say the subject has something done to them, usually something unpleasant.",
+  "ko": "지호 씨가 사기를 당했어요.",
+  "en_ex": "Jiho was scammed."
+ },
+ {
+  "ranks": [
+   418
+  ],
+  "cat": "particle",
+  "head": "밖에",
+  "en": "nothing but · only (with negative)",
+  "tip": "Always goes with a negative verb. It means 'only' with a feeling that it is not enough.",
+  "ko": "돈이 천 원밖에 없어요.",
+  "en_ex": "I have only a thousand won."
+ },
+ {
+  "ranks": [
+   458
+  ],
+  "cat": "affix",
+  "head": "최-",
+  "en": "most · -est",
+  "tip": "Put before a Sino-Korean word to mean 'the most'. Often used with adjectives or nouns.",
+  "ko": "이 영화는 최고예요. 최신 영화예요.",
+  "en_ex": "This movie is the best. It's a brand-new film."
+ },
+ {
+  "ranks": [
+   461
+  ],
+  "cat": "affix",
+  "head": "준-",
+  "en": "semi- · quasi-",
+  "tip": "Prefix for something close to but not quite the real thing, like 준결승 (semifinal).",
+  "ko": "우리 팀이 준결승에 올라갔어요.",
+  "en_ex": "Our team advanced to the semifinals."
+ },
+ {
+  "ranks": [
+   489
+  ],
+  "cat": "affix",
+  "head": "제-",
+  "en": "ordinal prefix · No.",
+  "tip": "Placed before a number to make an ordinal, like 제1과 'Lesson 1'. Used in formal writing.",
+  "ko": "오늘은 제일 과를 공부해요.",
+  "en_ex": "Today we study Lesson 1."
+ },
+ {
+  "ranks": [
+   494
+  ],
+  "cat": "affix",
+  "head": "-스럽다",
+  "en": "to feel like · -ful, -ly",
+  "tip": "Added to a noun to make an adjective meaning 'having that quality'.",
+  "ko": "그 아이는 정말 사랑스러워요.",
+  "en_ex": "That child is really lovable."
+ },
+ {
+  "ranks": [
+   515
+  ],
+  "cat": "particle",
+  "head": "(이)요",
+  "en": "polite softener",
+  "tip": "Added to a word or phrase to make it polite and complete, without a verb. 이요 after a consonant, 요 after a vowel.",
+  "ko": "커피요? 저는 차요.",
+  "en_ex": "Coffee? I'll have tea."
+ },
+ {
+  "ranks": [
+   534
+  ],
+  "cat": "final",
+  "head": "-이야",
+  "en": "it is ... (casual)",
+  "tip": "After a consonant use 이야, after a vowel 야. Casual form of '-이에요', for friends only.",
+  "ko": "이건 내 가방이야.",
+  "en_ex": "This is my bag."
+ },
+ {
+  "ranks": [
+   545
+  ],
+  "cat": "affix",
+  "head": "-인",
+  "en": "person · -er",
+  "tip": "Attaches to a noun for a person of a kind, like 한국인 'Korean person'. Also a pronoun-like suffix.",
+  "ko": "저는 한국인이에요.",
+  "en_ex": "I'm a Korean person."
+ },
+ {
+  "ranks": [
+   557
+  ],
+  "cat": "affix",
+  "head": "-권",
+  "en": "volume · counter for books · zone",
+  "tip": "As a counter, it counts books. As a suffix after nouns, it means a zone or rights.",
+  "ko": "책 두 권을 샀어요.",
+  "en_ex": "I bought two books."
+ },
+ {
+  "ranks": [
+   573
+  ],
+  "cat": "affix",
+  "head": "-씩",
+  "en": "each · at a time",
+  "tip": "Attaches to a number or amount to mean 'each' or 'per'.",
+  "ko": "하루에 두 번씩 운동해요.",
+  "en_ex": "I exercise twice a day."
+ },
+ {
+  "ranks": [
+   587
+  ],
+  "cat": "affix",
+  "head": "무-",
+  "en": "without · no-",
+  "tip": "Prefix meaning 'without', like 무료 (free) or 무관심 (indifference).",
+  "ko": "이 박물관은 무료예요.",
+  "en_ex": "This museum is free."
+ },
+ {
+  "ranks": [
+   599
+  ],
+  "cat": "affix",
+  "head": "-생",
+  "en": "student · born in",
+  "tip": "After a school type it means 'student'; after a year, 'born in'.",
+  "ko": "유진 씨는 대학생이에요.",
+  "en_ex": "Yujin is a college student."
+ },
+ {
+  "ranks": [
+   631
+  ],
+  "cat": "affix",
+  "head": "-째",
+  "en": "-th · whole · in a row",
+  "tip": "Attaches to a number to show order, or to a noun to show 'as is'.",
+  "ko": "이번이 두 번째예요.",
+  "en_ex": "This is the second time."
+ },
+ {
+  "ranks": [
+   658
+  ],
+  "cat": "particle",
+  "head": "마다",
+  "en": "every · each",
+  "tip": "Attaches to a noun to mean 'each' or 'every'. 날마다 'every day'.",
+  "ko": "민준 씨는 아침마다 달려요.",
+  "en_ex": "Minjun runs every morning."
+ },
+ {
+  "ranks": [
+   681
+  ],
+  "cat": "affix",
+  "head": "-용",
+  "en": "for use · -use",
+  "tip": "Attaches to a noun to say what something is for, like 어린이용 'for children'.",
+  "ko": "이건 어린이용 우산이에요.",
+  "en_ex": "This is an umbrella for children."
+ },
+ {
+  "ranks": [
+   699
+  ],
+  "cat": "root",
+  "head": "궁금하다",
+  "en": "to be curious",
+  "tip": "Used for wondering or being curious about something. Often with -(으)ㄴ지 'whether'.",
+  "ko": "결과가 정말 궁금해요.",
+  "en_ex": "I'm really curious about the result."
+ },
+ {
+  "ranks": [
+   719
+  ],
+  "cat": "affix",
+  "head": "재-",
+  "en": "re- · again",
+  "tip": "Prefix meaning 'again', like 재시작 (restart) or 재방송 (rerun).",
+  "ko": "그 드라마를 재방송해요.",
+  "en_ex": "They are rerunning that drama."
+ },
+ {
+  "ranks": [
+   748
+  ],
+  "cat": "affix",
+  "head": "부-",
+  "en": "un- · vice- · department",
+  "tip": "A Sino-Korean prefix with several meanings, such as 'not' (부족 shortage) or 'vice-'.",
+  "ko": "저는 시간이 부족해요.",
+  "en_ex": "I don't have enough time."
+ },
+ {
+  "ranks": [
+   753
+  ],
+  "cat": "affix",
+  "head": "-질",
+  "en": "doing (a repeated action)",
+  "tip": "Attaches to a noun for a repeated action or trade, like 칼질 'knife work'. Sometimes negative.",
+  "ko": "엄마가 칼질을 잘하세요.",
+  "en_ex": "My mother is good at cutting with a knife."
+ },
+ {
+  "ranks": [
+   759
+  ],
+  "cat": "affix",
+  "head": "-쯤",
+  "en": "about · around",
+  "tip": "Attaches to a time or amount to mean 'approximately'.",
+  "ko": "저는 세 시쯤 도착해요.",
+  "en_ex": "I'll arrive around three."
+ },
+ {
+  "ranks": [
+   761
+  ],
+  "cat": "root",
+  "head": "확실하다",
+  "en": "to be certain",
+  "tip": "Used when you are sure or something is clear. Its adverb form is 확실히.",
+  "ko": "이 소식은 확실해요.",
+  "en_ex": "This news is certain."
+ },
+ {
+  "ranks": [
+   779
+  ],
+  "cat": "affix",
+  "head": "첫-",
+  "en": "first",
+  "tip": "Prefix for the first of something, like 첫사랑 (first love) or 첫눈 (first snow).",
+  "ko": "오늘 첫눈이 왔어요.",
+  "en_ex": "The first snow came today."
+ },
+ {
+  "ranks": [
+   878
+  ],
+  "cat": "affix",
+  "head": "-끼리",
+  "en": "among (a group)",
+  "tip": "Attaches to a plural or group noun to mean 'among ourselves'.",
+  "ko": "친구끼리 여행을 가요.",
+  "en_ex": "Friends go on a trip together."
+ },
+ {
+  "ranks": [
+   942
+  ],
+  "cat": "root",
+  "head": "당연하다",
+  "en": "to be natural · obvious",
+  "tip": "Used for something that goes without saying. 당연히 'of course'.",
+  "ko": "당연한 일이에요.",
+  "en_ex": "That's only natural."
+ },
+ {
+  "ranks": [
+   977
+  ],
+  "cat": "affix",
+  "head": "-롭다",
+  "en": "to be full of · -ful",
+  "tip": "Added to a noun to make an adjective. Similar to -스럽다, and a bit more literary.",
+  "ko": "이 그림은 정말 자유로워요.",
+  "en_ex": "This painting feels really free."
+ },
+ {
+  "ranks": [
+   993
+  ],
+  "cat": "affix",
+  "head": "-치",
+  "en": "value · amount",
+  "tip": "Attaches to a verb or noun to mean 'value', like 최대치 'maximum value'.",
+  "ko": "오늘 목표치를 달성했어요.",
+  "en_ex": "I reached today's target."
+ },
+ {
+  "ranks": [
+   1073
+  ],
+  "cat": "root",
+  "head": "불쌍하다",
+  "en": "to be pitiful",
+  "tip": "Used when you feel sorry for someone. The form 불쌍해요 is polite.",
+  "ko": "길 잃은 강아지가 불쌍해요.",
+  "en_ex": "The lost puppy is pitiful."
+ },
+ {
+  "ranks": [
+   1077
+  ],
+  "cat": "other",
+  "head": "허다",
+  "en": "dialect or stray form of 하다",
+  "tip": "A dialect spelling of 하다, or a piece of 허다하다 'to be common'. Not taught here.",
+  "ko": "",
+  "en_ex": ""
+ },
+ {
+  "ranks": [
+   1099
+  ],
+  "cat": "root",
+  "head": "억울하다",
+  "en": "to feel wronged",
+  "tip": "Used when you are blamed for something unfairly. A very common feeling word.",
+  "ko": "저는 정말 억울해요.",
+  "en_ex": "I really feel wronged."
+ },
+ {
+  "ranks": [
+   1123,
+   1756
+  ],
+  "cat": "particle",
+  "head": "(으)로서",
+  "en": "as (a role)",
+  "tip": "Use 으로서 after a consonant and 로서 after a vowel. Marks status, role or position.",
+  "ko": "저는 학생으로서 열심히 할게요.",
+  "en_ex": "As a student, I'll work hard."
+ },
+ {
+  "ranks": [
+   1128
+  ],
+  "cat": "affix",
+  "head": "헛-",
+  "en": "in vain · false",
+  "tip": "Prefix for something done without result, like 헛수고 (wasted effort).",
+  "ko": "오늘 한 일은 헛수고였어요.",
+  "en_ex": "Today's work was wasted effort."
+ },
+ {
+  "ranks": [
+   1210
+  ],
+  "cat": "affix",
+  "head": "-심",
+  "en": "heart · mind",
+  "tip": "Attaches to a noun for a mental quality, like 호기심 (curiosity) or 자신감.",
+  "ko": "아이들은 호기심이 많아요.",
+  "en_ex": "Children have a lot of curiosity."
+ },
+ {
+  "ranks": [
+   1217
+  ],
+  "cat": "root",
+  "head": "대단하다",
+  "en": "to be great · amazing",
+  "tip": "Used to praise someone, or to describe something as impressive or severe.",
+  "ko": "유진 씨는 정말 대단해요.",
+  "en_ex": "Yujin is really amazing."
+ },
+ {
+  "ranks": [
+   1234
+  ],
+  "cat": "affix",
+  "head": "-꾼",
+  "en": "one who does (a habit/job)",
+  "tip": "Attaches to a noun to mean a person who often does that, like 일꾼 'worker'. Sometimes mild or teasing.",
+  "ko": "아버지는 일꾼처럼 일하세요.",
+  "en_ex": "My father works like a laborer."
+ },
+ {
+  "ranks": [
+   1248
+  ],
+  "cat": "root",
+  "head": "멀쩡하다",
+  "en": "to be fine · intact",
+  "tip": "Used when someone or something looks sound and undamaged.",
+  "ko": "넘어졌는데 멀쩡해요.",
+  "en_ex": "I fell, but I'm fine."
+ },
+ {
+  "ranks": [
+   1390
+  ],
+  "cat": "affix",
+  "head": "-답다",
+  "en": "to be true to · -like",
+  "tip": "Added to a noun to say it fits its ideal, like 학생답다 'student-like'.",
+  "ko": "지호 씨는 선생님답게 설명해요.",
+  "en_ex": "Jiho explains like a true teacher."
+ },
+ {
+  "ranks": [
+   1406
+  ],
+  "cat": "root",
+  "head": "솔직하다",
+  "en": "to be honest · frank",
+  "tip": "Used for people who speak openly. 솔직히 means 'honestly'.",
+  "ko": "솔직하게 말해 주세요.",
+  "en_ex": "Please tell me honestly."
+ },
+ {
+  "ranks": [
+   1410
+  ],
+  "cat": "root",
+  "head": "답답하다",
+  "en": "to feel stuffy · frustrated",
+  "tip": "Used for a stuffy room or for feeling frustrated or stuck.",
+  "ko": "방이 너무 답답해요.",
+  "en_ex": "The room feels too stuffy."
+ },
+ {
+  "ranks": [
+   1468
+  ],
+  "cat": "affix",
+  "head": "-짜리",
+  "en": "worth · -priced · sized",
+  "tip": "Attaches to an amount to say what something is worth or how big it is.",
+  "ko": "만 원짜리 우산을 샀어요.",
+  "en_ex": "I bought a 10,000-won umbrella."
+ },
+ {
+  "ranks": [
+   1471
+  ],
+  "cat": "root",
+  "head": "따뜻하다",
+  "en": "to be warm",
+  "tip": "Describes pleasant warmth, in weather, food, or people.",
+  "ko": "오늘은 날씨가 따뜻해요.",
+  "en_ex": "The weather is warm today."
+ },
+ {
+  "ranks": [
+   1532
+  ],
+  "cat": "root",
+  "head": "시원하다",
+  "en": "to be cool · refreshing",
+  "tip": "Used for cool air or a drink, or a feeling of relief.",
+  "ko": "찬물을 마시니까 시원해요.",
+  "en_ex": "A cold drink feels refreshing."
+ },
+ {
+  "ranks": [
+   1551,
+   1883
+  ],
+  "cat": "particle",
+  "head": "에다/에다가",
+  "en": "on top of · in addition to",
+  "tip": "Marks where you put or add something. 에다가 is the fuller form; 에다 is the short one.",
+  "ko": "책상에다가 책을 놓았어요.",
+  "en_ex": "I put the book on the desk."
+ },
+ {
+  "ranks": [
+   1646
+  ],
+  "cat": "root",
+  "head": "수상하다",
+  "en": "to be suspicious",
+  "tip": "Used for things or people that seem strange or not trustworthy.",
+  "ko": "저 사람이 좀 수상해요.",
+  "en_ex": "That person seems a bit suspicious."
+ },
+ {
+  "ranks": [
+   1665
+  ],
+  "cat": "root",
+  "head": "소중하다",
+  "en": "to be precious",
+  "tip": "Used for people or things you value highly.",
+  "ko": "가족은 정말 소중해요.",
+  "en_ex": "Family is really precious."
+ },
+ {
+  "ranks": [
+   1698
+  ],
+  "cat": "root",
+  "head": "자세하다",
+  "en": "to be detailed",
+  "tip": "Describes thorough explanations. 자세히 means 'in detail'.",
+  "ko": "자세하게 설명해 주세요.",
+  "en_ex": "Please explain in detail."
+ },
+ {
+  "ranks": [
+   1700
+  ],
+  "cat": "affix",
+  "head": "친-",
+  "en": "close · pro-",
+  "tip": "Prefix meaning 'close' or 'friendly to', like 친구 'friend'.",
+  "ko": "유진 씨는 제 친한 친구예요.",
+  "en_ex": "Yujin is my close friend."
+ },
+ {
+  "ranks": [
+   1702
+  ],
+  "cat": "affix",
+  "head": "-율",
+  "en": "rate · ratio",
+  "tip": "Attaches to a noun for a percentage rate, like 성공률 'success rate'.",
+  "ko": "이 방법은 성공률이 높아요.",
+  "en_ex": "This method has a high success rate."
+ },
+ {
+  "ranks": [
+   1715
+  ],
+  "cat": "affix",
+  "head": "-쟁이",
+  "en": "person with a trait",
+  "tip": "Attaches to a noun for a person known for it, often playful or teasing.",
+  "ko": "민준 씨는 겁쟁이예요.",
+  "en_ex": "Minjun is a scaredy-cat."
+ },
+ {
+  "ranks": [
+   1721
+  ],
+  "cat": "affix",
+  "head": "-거리다",
+  "en": "to keep doing (repeating)",
+  "tip": "Added to sound or movement words to show a repeated action.",
+  "ko": "별이 반짝거려요.",
+  "en_ex": "The stars are twinkling."
+ },
+ {
+  "ranks": [
+   1728
+  ],
+  "cat": "root",
+  "head": "조용하다",
+  "en": "to be quiet",
+  "tip": "Describes a quiet place or person. 조용히 means 'quietly'.",
+  "ko": "도서관은 항상 조용해요.",
+  "en_ex": "The library is always quiet."
+ },
+ {
+  "ranks": [
+   1746
+  ],
+  "cat": "root",
+  "head": "비슷하다",
+  "en": "to be similar",
+  "tip": "Used with 와/과 or 이랑 to compare. 비슷한 'similar' as a modifier.",
+  "ko": "우리 취미가 비슷해요.",
+  "en_ex": "Our hobbies are similar."
+ },
+ {
+  "ranks": [
+   1796
+  ],
+  "cat": "root",
+  "head": "훌륭하다",
+  "en": "to be excellent",
+  "tip": "Used to praise people, work, or results.",
+  "ko": "이 그림은 정말 훌륭해요.",
+  "en_ex": "This painting is really excellent."
+ },
+ {
+  "ranks": [
+   1800
+  ],
+  "cat": "root",
+  "head": "똑똑하다",
+  "en": "to be smart",
+  "tip": "Used for smart or sharp people.",
+  "ko": "유진 씨는 정말 똑똑해요.",
+  "en_ex": "Yujin is really smart."
+ },
+ {
+  "ranks": [
+   1856
+  ],
+  "cat": "root",
+  "head": "복잡하다",
+  "en": "to be complicated · crowded",
+  "tip": "Used for confusing things or crowded places.",
+  "ko": "지하철이 너무 복잡해요.",
+  "en_ex": "The subway is too crowded."
+ },
+ {
+  "ranks": [
+   1866
+  ],
+  "cat": "root",
+  "head": "신기하다",
+  "en": "to be amazing · curious",
+  "tip": "Used for things that feel new and wonderfully strange.",
+  "ko": "이 기계는 정말 신기해요.",
+  "en_ex": "This machine is really fascinating."
+ },
+ {
+  "ranks": [
+   1922
+  ],
+  "cat": "root",
+  "head": "평범하다",
+  "en": "to be ordinary",
+  "tip": "Describes normal, nothing-special people or days.",
+  "ko": "저는 평범한 회사원이에요.",
+  "en_ex": "I'm an ordinary office worker."
+ },
+ {
+  "ranks": [
+   1926
+  ],
+  "cat": "particle",
+  "head": "조차",
+  "en": "even",
+  "tip": "Attaches to a noun to say 'even' in a negative or surprising sense. Usually with a negative verb.",
+  "ko": "지호 씨는 이름조차 몰라요.",
+  "en_ex": "Jiho doesn't even know the name."
+ },
+ {
+  "ranks": [
+   1936
+  ],
+  "cat": "root",
+  "head": "깔끔하다",
+  "en": "to be neat · clean",
+  "tip": "Used for tidy places or for a clean, simple style.",
+  "ko": "방이 정말 깔끔해요.",
+  "en_ex": "The room is really tidy."
+ },
+ {
+  "ranks": [
+   1942
+  ],
+  "cat": "affix",
+  "head": "-환",
+  "en": "disease · change",
+  "tip": "As a suffix it can mean 'disease' (심장환) or 'change/conversion' (전환).",
+  "ko": "저는 기분 전환이 필요해요.",
+  "en_ex": "I need a change of mood."
+ },
+ {
+  "ranks": [
+   1974
+  ],
+  "cat": "root",
+  "head": "끔찍하다",
+  "en": "to be terrible · awful",
+  "tip": "Used for shocking or horrible events and feelings.",
+  "ko": "그 소식은 정말 끔찍해요.",
+  "en_ex": "That news is really terrible."
+ }
+]

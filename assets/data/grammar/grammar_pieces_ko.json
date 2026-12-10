@@ -1,0 +1,124 @@
+{
+ "roots": {
+  "죄송": {
+   "word": "죄송하다",
+   "rd": "joesonghada",
+   "en": "to be sorry (polite)"
+  },
+  "궁금": {
+   "word": "궁금하다",
+   "rd": "gunggeumhada",
+   "en": "to be curious"
+  },
+  "확실": {
+   "word": "확실하다",
+   "rd": "hwaksilhada",
+   "en": "to be certain"
+  },
+  "당연": {
+   "word": "당연하다",
+   "rd": "dangyeonhada",
+   "en": "to be natural · obvious"
+  },
+  "불쌍": {
+   "word": "불쌍하다",
+   "rd": "bulssanghada",
+   "en": "to be pitiful"
+  },
+  "억울": {
+   "word": "억울하다",
+   "rd": "eogulhada",
+   "en": "to feel wronged"
+  },
+  "대단": {
+   "word": "대단하다",
+   "rd": "daedanhada",
+   "en": "to be great · amazing"
+  },
+  "멀쩡": {
+   "word": "멀쩡하다",
+   "rd": "meoljjeonghada",
+   "en": "to be fine · intact"
+  },
+  "솔직": {
+   "word": "솔직하다",
+   "rd": "soljikada",
+   "en": "to be honest · frank"
+  },
+  "답답": {
+   "word": "답답하다",
+   "rd": "dapdapada",
+   "en": "to feel stuffy · frustrated"
+  },
+  "따뜻": {
+   "word": "따뜻하다",
+   "rd": "ttatteuthada",
+   "en": "to be warm"
+  },
+  "시원": {
+   "word": "시원하다",
+   "rd": "siwonhada",
+   "en": "to be cool · refreshing"
+  },
+  "수상": {
+   "word": "수상하다",
+   "rd": "susanghada",
+   "en": "to be suspicious"
+  },
+  "소중": {
+   "word": "소중하다",
+   "rd": "sojunghada",
+   "en": "to be precious"
+  },
+  "자세": {
+   "word": "자세하다",
+   "rd": "jasehada",
+   "en": "to be detailed"
+  },
+  "조용": {
+   "word": "조용하다",
+   "rd": "joyonghada",
+   "en": "to be quiet"
+  },
+  "비슷": {
+   "word": "비슷하다",
+   "rd": "biseuthada",
+   "en": "to be similar"
+  },
+  "훌륭": {
+   "word": "훌륭하다",
+   "rd": "hullyunghada",
+   "en": "to be excellent"
+  },
+  "똑똑": {
+   "word": "똑똑하다",
+   "rd": "ttokttokada",
+   "en": "to be smart"
+  },
+  "복잡": {
+   "word": "복잡하다",
+   "rd": "bokjapada",
+   "en": "to be complicated · crowded"
+  },
+  "신기": {
+   "word": "신기하다",
+   "rd": "singihada",
+   "en": "to be amazing · curious"
+  },
+  "평범": {
+   "word": "평범하다",
+   "rd": "pyeongbeomhada",
+   "en": "to be ordinary"
+  },
+  "깔끔": {
+   "word": "깔끔하다",
+   "rd": "kkalkkeumhada",
+   "en": "to be neat · clean"
+  },
+  "끔찍": {
+   "word": "끔찍하다",
+   "rd": "kkeumjjikada",
+   "en": "to be terrible · awful"
+  }
+ }
+}

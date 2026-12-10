@@ -1,5 +1,5 @@
 {
- "build": 70,
+ "build": 71,
  "pages": [
   {
    "page": "ep/r0_culture_a1",
@@ -1900,6 +1900,41 @@
    "page": "sense/L10-ref",
    "tier": "pro",
    "title": "Changing perspective (보이다 · -게 되다 · -아/어 버리다 …) — Changing perspective at a glance"
+  },
+  {
+   "page": "sense/G-particle",
+   "tier": "pro",
+   "title": "Grammar pieces from the word list — Particles"
+  },
+  {
+   "page": "sense/G-final",
+   "tier": "pro",
+   "title": "Grammar pieces from the word list — Sentence endings"
+  },
+  {
+   "page": "sense/G-connective",
+   "tier": "pro",
+   "title": "Grammar pieces from the word list — Linking endings"
+  },
+  {
+   "page": "sense/G-prefinal",
+   "tier": "pro",
+   "title": "Grammar pieces from the word list — Tense & honorific pieces"
+  },
+  {
+   "page": "sense/G-adnominal",
+   "tier": "pro",
+   "title": "Grammar pieces from the word list — Noun-making & describing forms"
+  },
+  {
+   "page": "sense/G-affix",
+   "tier": "pro",
+   "title": "Grammar pieces from the word list — Prefixes & suffixes"
+  },
+  {
+   "page": "sense/G-other",
+   "tier": "pro",
+   "title": "Grammar pieces from the word list — Dialect & old forms"
   },
   {
    "page": "scn/cafe-ordering-01",

@@ -1,0 +1,477 @@
+[
+{
+"rank": 5,
+"word": "이",
+"tag": "(particle)"
+},
+{
+"rank": 6,
+"word": "는",
+"tag": "(particle)"
+},
+{
+"rank": 7,
+"word": "가",
+"tag": "(particle)"
+},
+{
+"rank": 12,
+"word": "을",
+"tag": "(particle)"
+},
+{
+"rank": 13,
+"word": "에",
+"tag": "(particle)"
+},
+{
+"rank": 17,
+"word": "도",
+"tag": "(particle)"
+},
+{
+"rank": 21,
+"word": "아",
+"tag": "(particle)"
+},
+{
+"rank": 25,
+"word": "의",
+"tag": "(particle)"
+},
+{
+"rank": 32,
+"word": "를",
+"tag": "(particle)"
+},
+{
+"rank": 38,
+"word": "들",
+"tag": "(suffix)"
+},
+{
+"rank": 50,
+"word": "만",
+"tag": "(particle)"
+},
+{
+"rank": 55,
+"word": "로",
+"tag": "(particle)"
+},
+{
+"rank": 59,
+"word": "으로",
+"tag": "(particle)"
+},
+{
+"rank": 64,
+"word": "에서",
+"tag": "(particle)"
+},
+{
+"rank": 70,
+"word": "한테",
+"tag": "(particle)"
+},
+{
+"rank": 92,
+"word": "까지",
+"tag": "(particle)"
+},
+{
+"rank": 115,
+"word": "랑",
+"tag": "(particle)"
+},
+{
+"rank": 146,
+"word": "부터",
+"tag": "(particle)"
+},
+{
+"rank": 153,
+"word": "같이",
+"tag": "(particle)"
+},
+{
+"rank": 156,
+"word": "와",
+"tag": "(particle)"
+},
+{
+"rank": 190,
+"word": "과",
+"tag": "(particle)"
+},
+{
+"rank": 221,
+"word": "에게",
+"tag": "(particle)"
+},
+{
+"rank": 233,
+"word": "이랑",
+"tag": "(particle)"
+},
+{
+"rank": 236,
+"word": "처럼",
+"tag": "(particle)"
+},
+{
+"rank": 244,
+"word": "시키다",
+"tag": "(suffix)"
+},
+{
+"rank": 260,
+"word": "이나",
+"tag": "(particle)"
+},
+{
+"rank": 275,
+"word": "죄송",
+"tag": "(suffix)"
+},
+{
+"rank": 289,
+"word": "하고",
+"tag": "(particle)"
+},
+{
+"rank": 307,
+"word": "께서",
+"tag": "(particle)"
+},
+{
+"rank": 363,
+"word": "성",
+"tag": "(suffix)"
+},
+{
+"rank": 411,
+"word": "당하다",
+"tag": "(suffix)"
+},
+{
+"rank": 418,
+"word": "밖에",
+"tag": "(particle)"
+},
+{
+"rank": 436,
+"word": "께",
+"tag": "(particle)"
+},
+{
+"rank": 458,
+"word": "최",
+"tag": "(suffix)"
+},
+{
+"rank": 461,
+"word": "준",
+"tag": "(suffix)"
+},
+{
+"rank": 489,
+"word": "제",
+"tag": "(suffix)"
+},
+{
+"rank": 494,
+"word": "스럽다",
+"tag": "(suffix)"
+},
+{
+"rank": 515,
+"word": "이요",
+"tag": "(particle)"
+},
+{
+"rank": 534,
+"word": "이야",
+"tag": "(particle)"
+},
+{
+"rank": 545,
+"word": "인",
+"tag": "(suffix)"
+},
+{
+"rank": 557,
+"word": "권",
+"tag": "(suffix)"
+},
+{
+"rank": 573,
+"word": "씩",
+"tag": "(suffix)"
+},
+{
+"rank": 587,
+"word": "무",
+"tag": "(suffix)"
+},
+{
+"rank": 599,
+"word": "생",
+"tag": "(suffix)"
+},
+{
+"rank": 631,
+"word": "째",
+"tag": "(suffix)"
+},
+{
+"rank": 658,
+"word": "마다",
+"tag": "(particle)"
+},
+{
+"rank": 681,
+"word": "용",
+"tag": "(suffix)"
+},
+{
+"rank": 699,
+"word": "궁금",
+"tag": "(suffix)"
+},
+{
+"rank": 719,
+"word": "재",
+"tag": "(suffix)"
+},
+{
+"rank": 748,
+"word": "부",
+"tag": "(suffix)"
+},
+{
+"rank": 753,
+"word": "질",
+"tag": "(suffix)"
+},
+{
+"rank": 759,
+"word": "쯤",
+"tag": "(suffix)"
+},
+{
+"rank": 761,
+"word": "확실",
+"tag": "(suffix)"
+},
+{
+"rank": 779,
+"word": "첫",
+"tag": "(suffix)"
+},
+{
+"rank": 878,
+"word": "끼리",
+"tag": "(suffix)"
+},
+{
+"rank": 942,
+"word": "당연",
+"tag": "(suffix)"
+},
+{
+"rank": 977,
+"word": "롭다",
+"tag": "(suffix)"
+},
+{
+"rank": 993,
+"word": "치",
+"tag": "(suffix)"
+},
+{
+"rank": 1073,
+"word": "불쌍",
+"tag": "(suffix)"
+},
+{
+"rank": 1077,
+"word": "허다",
+"tag": "(suffix)"
+},
+{
+"rank": 1099,
+"word": "억울",
+"tag": "(suffix)"
+},
+{
+"rank": 1123,
+"word": "로서",
+"tag": "(particle)"
+},
+{
+"rank": 1128,
+"word": "헛",
+"tag": "(suffix)"
+},
+{
+"rank": 1210,
+"word": "심",
+"tag": "(suffix)"
+},
+{
+"rank": 1217,
+"word": "대단",
+"tag": "(suffix)"
+},
+{
+"rank": 1234,
+"word": "꾼",
+"tag": "(suffix)"
+},
+{
+"rank": 1248,
+"word": "멀쩡",
+"tag": "(suffix)"
+},
+{
+"rank": 1268,
+"word": "ᆯ로",
+"tag": "(particle)"
+},
+{
+"rank": 1390,
+"word": "답다",
+"tag": "(suffix)"
+},
+{
+"rank": 1406,
+"word": "솔직",
+"tag": "(suffix)"
+},
+{
+"rank": 1410,
+"word": "답답",
+"tag": "(suffix)"
+},
+{
+"rank": 1468,
+"word": "짜리",
+"tag": "(suffix)"
+},
+{
+"rank": 1471,
+"word": "따뜻",
+"tag": "(suffix)"
+},
+{
+"rank": 1532,
+"word": "시원",
+"tag": "(suffix)"
+},
+{
+"rank": 1551,
+"word": "에다",
+"tag": "(particle)"
+},
+{
+"rank": 1646,
+"word": "수상",
+"tag": "(suffix)"
+},
+{
+"rank": 1665,
+"word": "소중",
+"tag": "(suffix)"
+},
+{
+"rank": 1698,
+"word": "자세",
+"tag": "(suffix)"
+},
+{
+"rank": 1700,
+"word": "친",
+"tag": "(suffix)"
+},
+{
+"rank": 1702,
+"word": "율",
+"tag": "(suffix)"
+},
+{
+"rank": 1715,
+"word": "쟁이",
+"tag": "(suffix)"
+},
+{
+"rank": 1721,
+"word": "거리다",
+"tag": "(suffix)"
+},
+{
+"rank": 1728,
+"word": "조용",
+"tag": "(suffix)"
+},
+{
+"rank": 1746,
+"word": "비슷",
+"tag": "(suffix)"
+},
+{
+"rank": 1756,
+"word": "으로서",
+"tag": "(particle)"
+},
+{
+"rank": 1796,
+"word": "훌륭",
+"tag": "(suffix)"
+},
+{
+"rank": 1800,
+"word": "똑똑",
+"tag": "(suffix)"
+},
+{
+"rank": 1856,
+"word": "복잡",
+"tag": "(suffix)"
+},
+{
+"rank": 1866,
+"word": "신기",
+"tag": "(suffix)"
+},
+{
+"rank": 1883,
+"word": "에다가",
+"tag": "(particle)"
+},
+{
+"rank": 1922,
+"word": "평범",
+"tag": "(suffix)"
+},
+{
+"rank": 1926,
+"word": "조차",
+"tag": "(particle)"
+},
+{
+"rank": 1936,
+"word": "깔끔",
+"tag": "(suffix)"
+},
+{
+"rank": 1942,
+"word": "환",
+"tag": "(suffix)"
+},
+{
+"rank": 1974,
+"word": "끔찍",
+"tag": "(suffix)"
+}
+]

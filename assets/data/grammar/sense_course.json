@@ -1876,6 +1876,1766 @@
      ]
     }
    ]
+  },
+  {
+   "id": "G",
+   "title": "Grammar pieces from the word list",
+   "lessons": [
+    {
+     "id": "G-particle",
+     "kind": "ref",
+     "title": "Particles",
+     "points": [
+      {
+       "head": "이/가  subject marker",
+       "tip": "After a consonant use 이, after a vowel use 가. It often marks new information or the answer to who/what.",
+       "sentences": [
+        {
+         "ko": "누가 왔어요? 민준 씨가 왔어요.",
+         "rd": "nuga wasseoyo? minjun ssiga wasseoyo.",
+         "en": "Who came? Minjun did."
+        }
+       ]
+      },
+      {
+       "head": "은/는  topic marker · contrast",
+       "tip": "After a consonant use 은, after a vowel use 는. It sets the topic or contrasts two things.",
+       "sentences": [
+        {
+         "ko": "저는 커피를 마셔요. 유진 씨는 차를 마셔요.",
+         "rd": "jeoneun keopireul masyeoyo. yujin ssineun chareul masyeoyo.",
+         "en": "I drink coffee. Yujin drinks tea."
+        }
+       ]
+      },
+      {
+       "head": "을/를  object marker",
+       "tip": "After a consonant use 을, after a vowel use 를. It marks what the action is done to.",
+       "sentences": [
+        {
+         "ko": "지호 씨가 책을 읽어요.",
+         "rd": "jiho ssiga chaegeul ilgeoyo.",
+         "en": "Jiho is reading a book."
+        }
+       ]
+      },
+      {
+       "head": "에  at · to · in (time, place, goal)",
+       "tip": "Used for time, a destination, or where something exists. Not for where an action happens (that is 에서).",
+       "sentences": [
+        {
+         "ko": "내일 학교에 가요.",
+         "rd": "naeil hakgyoe gayo.",
+         "en": "I'm going to school tomorrow."
+        }
+       ]
+      },
+      {
+       "head": "도  also · even",
+       "tip": "Replaces 이/가, 은/는, 을/를 to mean 'also'. Attaches after other particles too.",
+       "sentences": [
+        {
+         "ko": "저도 같이 가고 싶어요.",
+         "rd": "jeodo gachi gago sipeoyo.",
+         "en": "I want to go along too."
+        }
+       ]
+      },
+      {
+       "head": "아/야  calling someone (vocative)",
+       "tip": "Use 아 after a consonant, 야 after a vowel, with a friend's name. Casual; not for elders.",
+       "sentences": [
+        {
+         "ko": "유진아, 밥 먹었어?",
+         "rd": "yujina, bap meogeosseo?",
+         "en": "Yujin, did you eat?"
+        }
+       ]
+      },
+      {
+       "head": "의  of · 's (possessive)",
+       "tip": "Links two nouns. In speech it is often dropped, and it is pronounced 에 when it means 'of'.",
+       "sentences": [
+        {
+         "ko": "이것은 민준 씨의 가방이에요.",
+         "rd": "igeoseun minjun ssiui gabangieyo.",
+         "en": "This is Minjun's bag."
+        }
+       ]
+      },
+      {
+       "head": "만  only · just",
+       "tip": "Attaches to a noun to mean 'only'. It can replace 이/가 and 을/를 or sit after other particles.",
+       "sentences": [
+        {
+         "ko": "저는 물만 마셔요.",
+         "rd": "jeoneun mulman masyeoyo.",
+         "en": "I drink only water."
+        }
+       ]
+      },
+      {
+       "head": "으로/로  by · toward · as (means, direction)",
+       "tip": "After a consonant use 으로, after a vowel or ㄹ use 로. Shows direction, tool, or means.",
+       "sentences": [
+        {
+         "ko": "지하철로 회사에 가요.",
+         "rd": "jihacheollo hoesae gayo.",
+         "en": "I go to the office by subway."
+        }
+       ]
+      },
+      {
+       "head": "에서  at · from (place of action)",
+       "tip": "Marks where an action happens, or the starting point 'from'. Compare 에, which marks existence or a goal.",
+       "sentences": [
+        {
+         "ko": "저는 도서관에서 공부해요.",
+         "rd": "jeoneun doseogwaneseo gongbuhaeyo.",
+         "en": "I study at the library."
+        }
+       ]
+      },
+      {
+       "head": "에게/한테  to (a person)",
+       "tip": "한테 is more casual and common in speech; 에게 is a little more formal. Use for people or animals.",
+       "sentences": [
+        {
+         "ko": "유진 씨에게 선물을 줬어요.",
+         "rd": "yujin ssiege seonmureul jwosseoyo.",
+         "en": "I gave a gift to Yujin."
+        }
+       ]
+      },
+      {
+       "head": "까지  until · up to",
+       "tip": "Marks the end point of time or place. Often paired with 부터 ('from ... to').",
+       "sentences": [
+        {
+         "ko": "저는 열 시까지 일해요.",
+         "rd": "jeoneun yeol sikkaji ilhaeyo.",
+         "en": "I work until ten o'clock."
+        }
+       ]
+      },
+      {
+       "head": "이랑/랑/하고  and · with",
+       "tip": "이랑 after a consonant, 랑 after a vowel; 하고 works after anything. All are casual ways to say 'and' or 'with'.",
+       "sentences": [
+        {
+         "ko": "지호랑 영화를 봤어요.",
+         "rd": "jihorang yeonghwareul bwasseoyo.",
+         "en": "I watched a movie with Jiho."
+        }
+       ]
+      },
+      {
+       "head": "부터  from · starting at",
+       "tip": "Marks the starting point in time or order. Often paired with 까지.",
+       "sentences": [
+        {
+         "ko": "내일부터 운동할 거예요.",
+         "rd": "naeilbuteo undonghal geoyeyo.",
+         "en": "I'll exercise starting tomorrow."
+        }
+       ]
+      },
+      {
+       "head": "같이  like · as · together",
+       "tip": "After a noun it means 'like'. As an adverb, 같이 means 'together'.",
+       "sentences": [
+        {
+         "ko": "우리 같이 점심 먹어요.",
+         "rd": "uri gachi jeomsim meogeoyo.",
+         "en": "Let's have lunch together."
+        }
+       ]
+      },
+      {
+       "head": "와/과  and · with",
+       "tip": "과 after a consonant, 와 after a vowel. More formal or written than 랑/하고.",
+       "sentences": [
+        {
+         "ko": "저는 빵과 우유를 샀어요.",
+         "rd": "jeoneun ppanggwa uyureul sasseoyo.",
+         "en": "I bought bread and milk."
+        }
+       ]
+      },
+      {
+       "head": "(이)라도  even; at least",
+       "tip": "Means \"even if it's just ~\", used for a so-so option.",
+       "sentences": [
+        {
+         "ko": "커피라도 한잔 마실래요?",
+         "rd": "keopirado hanjan masillaeyo?",
+         "en": "Want to have at least a coffee?"
+        }
+       ]
+      },
+      {
+       "head": "처럼  like · as",
+       "tip": "Attaches to a noun to say something is similar. Can end a comparison like 'X처럼 Y'.",
+       "sentences": [
+        {
+         "ko": "유진 씨는 가수처럼 노래해요.",
+         "rd": "yujin ssineun gasucheoreom noraehaeyo.",
+         "en": "Yujin sings like a singer."
+        }
+       ]
+      },
+      {
+       "head": "이나/나  or · as many as",
+       "tip": "After a consonant use 이나, after a vowel use 나. Offers a choice, or shows a surprisingly large amount.",
+       "sentences": [
+        {
+         "ko": "커피나 차를 마실래요?",
+         "rd": "keopina chareul masillaeyo?",
+         "en": "Would you like coffee or tea?"
+        }
+       ]
+      },
+      {
+       "head": "께서  subject marker (honorific)",
+       "tip": "The polite form of 이/가 for a respected person. The verb usually takes -(으)시-.",
+       "sentences": [
+        {
+         "ko": "선생님께서 오셨어요.",
+         "rd": "seonsaengnimkkeseo osyeosseoyo.",
+         "en": "The teacher has come."
+        }
+       ]
+      },
+      {
+       "head": "밖에  nothing but · only (with negative)",
+       "tip": "Always goes with a negative verb. It means 'only' with a feeling that it is not enough.",
+       "sentences": [
+        {
+         "ko": "돈이 천 원밖에 없어요.",
+         "rd": "doni cheon wonbakke eopseoyo.",
+         "en": "I have only a thousand won."
+        }
+       ]
+      },
+      {
+       "head": "께  to (honorific)",
+       "tip": "The polite form of 에게/한테 for someone you respect. Pairs with verbs like 드리다.",
+       "sentences": [
+        {
+         "ko": "할머니께 전화를 드렸어요.",
+         "rd": "halmeonikke jeonhwareul deuryeosseoyo.",
+         "en": "I called my grandmother."
+        }
+       ]
+      },
+      {
+       "head": "(이)요  polite softener",
+       "tip": "Added to a word or phrase to make it polite and complete, without a verb. 이요 after a consonant, 요 after a vowel.",
+       "sentences": [
+        {
+         "ko": "커피요? 저는 차요.",
+         "rd": "keopiyo? jeoneun chayo.",
+         "en": "Coffee? I'll have tea."
+        }
+       ]
+      },
+      {
+       "head": "마다  every · each",
+       "tip": "Attaches to a noun to mean 'each' or 'every'. 날마다 'every day'.",
+       "sentences": [
+        {
+         "ko": "민준 씨는 아침마다 달려요.",
+         "rd": "minjun ssineun achimmada dallyeoyo.",
+         "en": "Minjun runs every morning."
+        }
+       ]
+      },
+      {
+       "head": "(으)로서  as (a role)",
+       "tip": "Use 으로서 after a consonant and 로서 after a vowel. Marks status, role or position.",
+       "sentences": [
+        {
+         "ko": "저는 학생으로서 열심히 할게요.",
+         "rd": "jeoneun haksaengeuroseo yeolsimhi halgeyo.",
+         "en": "As a student, I'll work hard."
+        }
+       ]
+      },
+      {
+       "head": "에다/에다가  on top of · in addition to",
+       "tip": "Marks where you put or add something. 에다가 is the fuller form; 에다 is the short one.",
+       "sentences": [
+        {
+         "ko": "책상에다가 책을 놓았어요.",
+         "rd": "chaeksangedaga chaegeul noasseoyo.",
+         "en": "I put the book on the desk."
+        }
+       ]
+      },
+      {
+       "head": "조차  even",
+       "tip": "Attaches to a noun to say 'even' in a negative or surprising sense. Usually with a negative verb.",
+       "sentences": [
+        {
+         "ko": "지호 씨는 이름조차 몰라요.",
+         "rd": "jiho ssineun ireumjocha mollayo.",
+         "en": "Jiho doesn't even know the name."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "G-final",
+     "kind": "ref",
+     "title": "Sentence endings",
+     "points": [
+      {
+       "head": "-어/-아  casual (banmal) ending",
+       "tip": "Drop 요 from -어요 to talk to close friends or younger people. Use 아 after ㅏ/ㅗ vowels.",
+       "sentences": [
+        {
+         "ko": "지호야, 지금 뭐 해? 밥 먹어.",
+         "rd": "jihoya, jigeum mwo hae? bap meogeo.",
+         "en": "Jiho, what are you doing? I'm eating."
+        }
+       ]
+      },
+      {
+       "head": "-이야/-야  it's ~ (casual copula)",
+       "tip": "Casual form of 이에요/예요. 이야 after a consonant, 야 after a vowel. Also used to call a name: 지호야.",
+       "sentences": [
+        {
+         "ko": "이거 내 가방이야.",
+         "rd": "igeo nae gabangiya.",
+         "en": "This is my bag."
+        }
+       ]
+      },
+      {
+       "head": "-지  right?; of course",
+       "tip": "Soft casual ending that seeks agreement or states something obvious. Add 요 for polite speech.",
+       "sentences": [
+        {
+         "ko": "오늘 날씨 좋지?",
+         "rd": "oneul nalssi jochi?",
+         "en": "The weather is nice today, right?"
+        }
+       ]
+      },
+      {
+       "head": "-어요/-아요  polite everyday ending",
+       "tip": "The most useful ending: polite but friendly. Use 아요 after ㅏ/ㅗ vowels, 어요 otherwise, 해요 for 하다.",
+       "sentences": [
+        {
+         "ko": "저는 커피를 마셔요.",
+         "rd": "jeoneun keopireul masyeoyo.",
+         "en": "I drink coffee."
+        }
+       ]
+      },
+      {
+       "head": "-다/-ㄴ다/-는다  plain declarative (writing, diaries)",
+       "tip": "Used in books, news, and diaries, or to oneself. Verbs: -ㄴ다/-는다; past: -았다/-었다.",
+       "sentences": [
+        {
+         "ko": "나는 매일 아침 운동한다.",
+         "rd": "naneun maeil achim undonghanda.",
+         "en": "I exercise every morning."
+        }
+       ]
+      },
+      {
+       "head": "-ㅂ니다/-습니다  formal polite statement",
+       "tip": "Use -ㅂ니다 after a vowel, -습니다 after a consonant. Formal speech: news, work, presentations.",
+       "sentences": [
+        {
+         "ko": "저는 유진입니다. 만나서 반갑습니다.",
+         "rd": "jeoneun yujinimnida. mannaseo bangapseumnida.",
+         "en": "I am Yujin. Nice to meet you."
+        }
+       ]
+      },
+      {
+       "head": "-요  polite marker added to endings",
+       "tip": "Adding 요 to a casual ending makes it polite: 먹어 -> 먹어요, 좋지 -> 좋죠.",
+       "sentences": [
+        {
+         "ko": "벌써 가요? 조금 더 있어요.",
+         "rd": "beolsseo gayo? jogeum deo isseoyo.",
+         "en": "You're leaving already? Stay a bit longer."
+        }
+       ]
+      },
+      {
+       "head": "-세요/-으세요  polite request or honorific statement",
+       "tip": "Honorific -(으)시- plus 요. 으세요 after a consonant, 세요 after a vowel. Also used as a gentle command.",
+       "sentences": [
+        {
+         "ko": "여기 앉으세요.",
+         "rd": "yeogi anjeuseyo.",
+         "en": "Please sit here."
+        }
+       ]
+      },
+      {
+       "head": "-죠/-지요  right?; you know",
+       "tip": "Polite -지. 죠 is the spoken short form. Rising tone asks for agreement, falling tone states.",
+       "sentences": [
+        {
+         "ko": "민준 씨도 같이 가죠?",
+         "rd": "minjun ssido gachi gajyo?",
+         "en": "Minjun is coming along too, right?"
+        }
+       ]
+      },
+      {
+       "head": "-니  casual question",
+       "tip": "Friendly question for friends and children, no 요. Not used with elders.",
+       "sentences": [
+        {
+         "ko": "오늘 뭐 먹었니?",
+         "rd": "oneul mwo meogeonni?",
+         "en": "What did you eat today?"
+        }
+       ]
+      },
+      {
+       "head": "-냐/-느냐  casual question (blunt)",
+       "tip": "Blunt question to close friends or younger people. 느냐 is a bit more formal or written.",
+       "sentences": [
+        {
+         "ko": "너 지금 어디 가냐?",
+         "rd": "neo jigeum eodi ganya?",
+         "en": "Where are you going now?"
+        }
+       ]
+      },
+      {
+       "head": "-잖아(요)  you know; as you know",
+       "tip": "Reminds the listener of something they already know, sometimes with mild complaint.",
+       "sentences": [
+        {
+         "ko": "아까 말했잖아요. 내일 쉰다고요.",
+         "rd": "akka malhaetjanayo. naeil swindagoyo.",
+         "en": "I told you earlier. I'm off tomorrow."
+        }
+       ]
+      },
+      {
+       "head": "-라/-어라/-으라/-거라  command (plain, casual)",
+       "tip": "Plain command to friends or in writing and signs. -어라 for most verbs, -거라 is old-fashioned.",
+       "sentences": [
+        {
+         "ko": "빨리 일어나라!",
+         "rd": "ppalli ireonara!",
+         "en": "Get up quickly!"
+        }
+       ]
+      },
+      {
+       "head": "-예요/-이에요  it is ~ (polite copula)",
+       "tip": "이에요 after a consonant, 예요 after a vowel. Used for \"A is B\".",
+       "sentences": [
+        {
+         "ko": "저는 학생이에요. 제 이름은 지호예요.",
+         "rd": "jeoneun haksaengieyo. je ireumeun jihoyeyo.",
+         "en": "I am a student. My name is Jiho."
+        }
+       ]
+      },
+      {
+       "head": "-ㅂ니까/-습니까  formal polite question",
+       "tip": "Question partner of -ㅂ니다/-습니다. -ㅂ니까 after a vowel, -습니까 after a consonant.",
+       "sentences": [
+        {
+         "ko": "지금 어디에 가십니까?",
+         "rd": "jigeum eodie gasimnikka?",
+         "en": "Where are you going now?"
+        }
+       ]
+      },
+      {
+       "head": "-ㄴ가(요)/-은가(요)/-는가  soft question; I wonder",
+       "tip": "A softer, thinking-aloud question. Add 요 for polite speech.",
+       "sentences": [
+        {
+         "ko": "이 길이 맞는가요?",
+         "rd": "i giri manneungayo?",
+         "en": "Is this the right way?"
+        }
+       ]
+      },
+      {
+       "head": "-ㄹ까(요)/-을까(요)  shall we?; I wonder if",
+       "tip": "Suggests an action or wonders. -ㄹ까요 after a vowel, -을까요 after a consonant.",
+       "sentences": [
+        {
+         "ko": "우리 같이 점심 먹을까요?",
+         "rd": "uri gachi jeomsim meogeulkkayo?",
+         "en": "Shall we eat lunch together?"
+        }
+       ]
+      },
+      {
+       "head": "-ㄹ게(요)/-을게(요)  I will (promise)",
+       "tip": "Promise or decision about your own action, often responding to someone. Not for the listener's actions.",
+       "sentences": [
+        {
+         "ko": "내가 먼저 갈게요.",
+         "rd": "naega meonjeo galgeyo.",
+         "en": "I'll go first."
+        }
+       ]
+      },
+      {
+       "head": "-네요  oh, I see; how ~!",
+       "tip": "Shows you just noticed something. Polite when 요 is added.",
+       "sentences": [
+        {
+         "ko": "한국어를 정말 잘하시네요!",
+         "rd": "hangugeoreul jeongmal jalhasineyo!",
+         "en": "Wow, you speak Korean really well!"
+        }
+       ]
+      },
+      {
+       "head": "-어야지(요)  I should; must ~",
+       "tip": "Says you must do something, often to yourself. 해야지 = \"I've got to do it.\"",
+       "sentences": [
+        {
+         "ko": "오늘은 일찍 자야지.",
+         "rd": "oneureun iljjik jayaji.",
+         "en": "I should go to bed early tonight."
+        }
+       ]
+      },
+      {
+       "head": "-거든(요)  you see; the reason is",
+       "tip": "Adds a reason or background the listener may not know.",
+       "sentences": [
+        {
+         "ko": "못 가요. 일이 많거든요.",
+         "rd": "mot gayo. iri mankeodeunyo.",
+         "en": "I can't go. I have a lot of work, you see."
+        }
+       ]
+      },
+      {
+       "head": "-구나/-는구나  oh, I see (realization)",
+       "tip": "Shows you just realized something. -는구나 after verbs, -구나 after adjectives.",
+       "sentences": [
+        {
+         "ko": "아, 비가 오는구나!",
+         "rd": "a, biga oneunguna!",
+         "en": "Oh, it's raining!"
+        }
+       ]
+      },
+      {
+       "head": "-ㅂ시오  please (very formal)",
+       "tip": "Very formal polite command seen in signs and shops. Sounds stiff in daily talk.",
+       "sentences": [
+        {
+         "ko": "이쪽으로 오십시오.",
+         "rd": "ijjogeuro osipsio.",
+         "en": "Please come this way."
+        }
+       ]
+      },
+      {
+       "head": "-ㄹ래(요)/-을래(요)  do you want to?; I'd like to",
+       "tip": "Asks what the listener wants or states your own wish. Casual and friendly.",
+       "sentences": [
+        {
+         "ko": "나는 커피 마실래. 너는?",
+         "rd": "naneun keopi masillae. neoneun?",
+         "en": "I'll have coffee. You?"
+        }
+       ]
+      },
+      {
+       "head": "-대(요)/-래(요)/-ㄴ대(요)  I heard that ~",
+       "tip": "Spoken short form of reported speech (-다고 해요). Passes on what someone else said.",
+       "sentences": [
+        {
+         "ko": "민준 씨가 내일 온대요.",
+         "rd": "minjun ssiga naeil ondaeyo.",
+         "en": "I heard Minjun is coming tomorrow."
+        }
+       ]
+      },
+      {
+       "head": "-ㅂ시다  let's (formal)",
+       "tip": "Formal suggestion: \"Let's ~.\" Common in work and meetings.",
+       "sentences": [
+        {
+         "ko": "그럼 회의를 시작합시다.",
+         "rd": "geureom hoeuireul sijakapsida.",
+         "en": "Then let's begin the meeting."
+        }
+       ]
+      },
+      {
+       "head": "-더라/-더라고(요)  I saw that ~ (recalling)",
+       "tip": "Tells what you personally saw or felt before. Not for your own actions.",
+       "sentences": [
+        {
+         "ko": "그 식당 음식이 맛있더라고요.",
+         "rd": "geu sikdang eumsigi masitdeoragoyo.",
+         "en": "The food at that restaurant was good, I found."
+        }
+       ]
+      },
+      {
+       "head": "-나요  polite soft question",
+       "tip": "Gentle question, softer than -어요? Often used for \"is it ~?\" or asking a guess.",
+       "sentences": [
+        {
+         "ko": "지금 시간 있나요?",
+         "rd": "jigeum sigan innayo?",
+         "en": "Do you have time now?"
+        }
+       ]
+      },
+      {
+       "head": "-이야  it is ... (casual)",
+       "tip": "After a consonant use 이야, after a vowel 야. Casual form of '-이에요', for friends only.",
+       "sentences": [
+        {
+         "ko": "이건 내 가방이야.",
+         "rd": "igeon nae gabangiya.",
+         "en": "This is my bag."
+        }
+       ]
+      },
+      {
+       "head": "-는데요/-ㄴ데요/-은데요  but...; you see",
+       "tip": "Sets context and leaves the sentence open, often for politeness or mild contrast.",
+       "sentences": [
+        {
+         "ko": "지금 안 계신데요. 나중에 전화하세요.",
+         "rd": "jigeum an gyesindeyo. najunge jeonhwahaseyo.",
+         "en": "He's not in right now. Please call later."
+        }
+       ]
+      },
+      {
+       "head": "-군(요)  oh, I see",
+       "tip": "Shorter form of -구나/-는구나, used when noticing something new.",
+       "sentences": [
+        {
+         "ko": "정말 맛있군요.",
+         "rd": "jeongmal masitgunyo.",
+         "en": "It's really delicious."
+        }
+       ]
+      },
+      {
+       "head": "-다니까(요)/-라니까/-ㄴ다니까  I'm telling you",
+       "tip": "Repeats what you said with impatience or insistence.",
+       "sentences": [
+        {
+         "ko": "정말 맛있다니까요. 한번 먹어 봐요.",
+         "rd": "jeongmal masitdanikkayo. hanbeon meogeo bwayo.",
+         "en": "I'm telling you, it's really good. Try it."
+        }
+       ]
+      },
+      {
+       "head": "-다며/-다면서(요)  I heard that ~, is it true?",
+       "tip": "Checks something you heard. Like \"They say ~, right?\"",
+       "sentences": [
+        {
+         "ko": "유진 씨 이사한다면서요?",
+         "rd": "yujin ssi isahandamyeonseoyo?",
+         "en": "I heard you're moving, Yujin?"
+        }
+       ]
+      },
+      {
+       "head": "-다니/-라니(요)  what? ~!? (surprise)",
+       "tip": "Shows surprise at news. Often ends in 요 to be polite.",
+       "sentences": [
+        {
+         "ko": "벌써 시험이 끝났다니!",
+         "rd": "beolsseo siheomi kkeunnatdani!",
+         "en": "The exam is already over?!"
+        }
+       ]
+      },
+      {
+       "head": "-다고요/-라고요  I said ~; you said ~?",
+       "tip": "Repeats a statement to insist or to check if you heard right.",
+       "sentences": [
+        {
+         "ko": "저는 안 간다고요.",
+         "rd": "jeoneun an gandagoyo.",
+         "en": "I said I'm not going."
+        }
+       ]
+      },
+      {
+       "head": "-ㅂ니다/-답니다 (explaining)  you see (soft telling)",
+       "tip": "Tells something with a proud or explanatory tone, often to children or in stories.",
+       "sentences": [
+        {
+         "ko": "이 길은 아주 유명하답니다.",
+         "rd": "i gireun aju yumyeonghadamnida.",
+         "en": "This road is quite famous, you know."
+        }
+       ]
+      },
+      {
+       "head": "-구요  and ...; also",
+       "tip": "Spoken form of -고요, adds more information.",
+       "sentences": [
+        {
+         "ko": "값도 싸구요, 맛도 좋아요.",
+         "rd": "gapdo ssaguyo, matdo joayo.",
+         "en": "It's cheap, and it tastes good too."
+        }
+       ]
+      },
+      {
+       "head": "-ㄹ걸  I guess; I wish I had",
+       "tip": "Guess about something or a regret like \"should have ~\".",
+       "sentences": [
+        {
+         "ko": "그냥 집에 있을걸.",
+         "rd": "geunyang jibe isseulgeol.",
+         "en": "I should have just stayed home."
+        }
+       ]
+      },
+      {
+       "head": "-ㄹ라  careful, might ~",
+       "tip": "Warning: something bad might happen. Mostly seen in the pattern -ㄹ라.",
+       "sentences": [
+        {
+         "ko": "넘어질라, 조심해!",
+         "rd": "neomeojilla, josimhae!",
+         "en": "You might fall, be careful!"
+        }
+       ]
+      },
+      {
+       "head": "-던가  did ~?; I wonder if",
+       "tip": "Asks about a past thing you vaguely remember.",
+       "sentences": [
+        {
+         "ko": "어제 그 영화가 재미있던가?",
+         "rd": "eoje geu yeonghwaga jaemiitdeonga?",
+         "en": "Was that movie fun yesterday?"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "G-connective",
+     "kind": "ref",
+     "title": "Linking endings",
+     "points": [
+      {
+       "head": "-고  and; and then",
+       "tip": "Connects two actions in order or two descriptions. Attach to the stem directly.",
+       "sentences": [
+        {
+         "ko": "밥을 먹고 학교에 가요.",
+         "rd": "babeul meokgo hakgyoe gayo.",
+         "en": "I eat and then go to school."
+        }
+       ]
+      },
+      {
+       "head": "-게  so that; (adverb maker)",
+       "tip": "Turns adjectives into adverbs and also means \"so that\" or \"to become\".",
+       "sentences": [
+        {
+         "ko": "음악을 크게 틀지 마세요.",
+         "rd": "eumageul keuge teulji maseyo.",
+         "en": "Don't play the music loudly."
+        }
+       ]
+      },
+      {
+       "head": "-어서/-아서  because; and then",
+       "tip": "Gives a reason or a sequence. 아서 after ㅏ/ㅗ vowels. The second part can't be a command or suggestion.",
+       "sentences": [
+        {
+         "ko": "피곤해서 일찍 잤어요.",
+         "rd": "pigonhaeseo iljjik jasseoyo.",
+         "en": "I was tired, so I went to bed early."
+        }
+       ]
+      },
+      {
+       "head": "-면/-으면  if; when",
+       "tip": "으면 after a consonant, 면 after a vowel. Condition: \"if ~ then ~.\"",
+       "sentences": [
+        {
+         "ko": "비가 오면 집에 있을 거예요.",
+         "rd": "biga omyeon jibe isseul geoyeyo.",
+         "en": "If it rains, I'll stay home."
+        }
+       ]
+      },
+      {
+       "head": "-는데/-ㄴ데/-은데  but; and (background)",
+       "tip": "Gives background before a main point, or contrast. -는데 after verbs, -ㄴ데/-은데 after adjectives.",
+       "sentences": [
+        {
+         "ko": "한국어를 배우는데 정말 재미있어요.",
+         "rd": "hangugeoreul baeuneunde jeongmal jaemiisseoyo.",
+         "en": "I'm learning Korean, and it's really fun."
+        }
+       ]
+      },
+      {
+       "head": "-어야/-아야  only if; must",
+       "tip": "-어야 + 하다/되다 means \"have to\". Alone it means \"only if ~\".",
+       "sentences": [
+        {
+         "ko": "열심히 해야 합격해요.",
+         "rd": "yeolsimhi haeya hapgyeokaeyo.",
+         "en": "Only if you work hard will you pass."
+        }
+       ]
+      },
+      {
+       "head": "-라고/-다고/-ㄴ다고/-는다고  quoting (that ~)",
+       "tip": "Marks what someone said. -라고 after nouns, -다고 after adjectives and past, -ㄴ다고/-는다고 after verbs.",
+       "sentences": [
+        {
+         "ko": "유진 씨가 내일 바쁘다고 했어요.",
+         "rd": "yujin ssiga naeil bappeudago haesseoyo.",
+         "en": "Yujin said she is busy tomorrow."
+        }
+       ]
+      },
+      {
+       "head": "-니까/-으니까/-으니  because; since",
+       "tip": "Reason before a command or suggestion. 으니까 after consonants.",
+       "sentences": [
+        {
+         "ko": "추우니까 따뜻한 차를 마셔요.",
+         "rd": "chuunikka ttatteuthan chareul masyeoyo.",
+         "en": "It's cold, so let's drink warm tea."
+        }
+       ]
+      },
+      {
+       "head": "-어도/-아도  even if; may",
+       "tip": "Also used as -어도 되다 (permission). \"Even if ~\".",
+       "sentences": [
+        {
+         "ko": "여기서 사진을 찍어도 돼요?",
+         "rd": "yeogiseo sajineul jjigeodo dwaeyo?",
+         "en": "May I take pictures here?"
+        }
+       ]
+      },
+      {
+       "head": "-려고/-으려고/-려  in order to; intending to",
+       "tip": "Shows an intention to do something. 으려고 after a consonant.",
+       "sentences": [
+        {
+         "ko": "한국어를 배우려고 서울에 왔어요.",
+         "rd": "hangugeoreul baeuryeogo seoure wasseoyo.",
+         "en": "I came to Seoul to learn Korean."
+        }
+       ]
+      },
+      {
+       "head": "-ㄴ지/-는지/-ㄹ지  whether; I wonder",
+       "tip": "Embeds a question inside a sentence. Often used with 모르다 and 알다.",
+       "sentences": [
+        {
+         "ko": "민준 씨가 언제 오는지 알아요?",
+         "rd": "minjun ssiga eonje oneunji arayo?",
+         "en": "Do you know when Minjun is coming?"
+        }
+       ]
+      },
+      {
+       "head": "-지만  but; although",
+       "tip": "Contrast. Attach to the stem directly, for all tenses.",
+       "sentences": [
+        {
+         "ko": "김치는 맵지만 맛있어요.",
+         "rd": "gimchineun maepjiman masisseoyo.",
+         "en": "Kimchi is spicy but delicious."
+        }
+       ]
+      },
+      {
+       "head": "-면서/-으면서  while ~ing",
+       "tip": "Two actions at the same time by the same person.",
+       "sentences": [
+        {
+         "ko": "음악을 들으면서 공부해요.",
+         "rd": "eumageul deureumyeonseo gongbuhaeyo.",
+         "en": "I study while listening to music."
+        }
+       ]
+      },
+      {
+       "head": "-다가  while ~ing, then (switch)",
+       "tip": "An action is interrupted by another. 가다가 = on the way.",
+       "sentences": [
+        {
+         "ko": "학교에 가다가 친구를 만났어요.",
+         "rd": "hakgyoe gadaga chingureul mannasseoyo.",
+         "en": "I met a friend on my way to school."
+        }
+       ]
+      },
+      {
+       "head": "-러/-으러  in order to (go/come)",
+       "tip": "Used before 가다/오다. 으러 after a consonant.",
+       "sentences": [
+        {
+         "ko": "저녁을 먹으러 식당에 가요.",
+         "rd": "jeonyeogeul meogeureo sikdange gayo.",
+         "en": "I'm going to a restaurant to eat dinner."
+        }
+       ]
+      },
+      {
+       "head": "-든/-든지/-든가  whether or ...; either",
+       "tip": "Gives options: choose any. 뭐든지 = anything.",
+       "sentences": [
+        {
+         "ko": "커피든 차든 괜찮아요.",
+         "rd": "keopideun chadeun gwaenchanayo.",
+         "en": "Coffee or tea, either is fine."
+        }
+       ]
+      },
+      {
+       "head": "-냐고  asking whether (quoted question)",
+       "tip": "Quoted question: \"asked if ~\". Often also used to ask again impatiently.",
+       "sentences": [
+        {
+         "ko": "유진 씨가 지금 뭐 하냐고 물었어요.",
+         "rd": "yujin ssiga jigeum mwo hanyago mureosseoyo.",
+         "en": "Yujin asked what I'm doing now."
+        }
+       ]
+      },
+      {
+       "head": "-자고  let's (quoted suggestion)",
+       "tip": "Quotes a suggestion: \"proposed that we ~\". Also used as a casual \"Let's ~.\"",
+       "sentences": [
+        {
+         "ko": "지호가 같이 가자고 했어요.",
+         "rd": "jihoga gachi gajago haesseoyo.",
+         "en": "Jiho suggested that we go together."
+        }
+       ]
+      },
+      {
+       "head": "-다면/-라면/-ㄴ다면  if (it is true that)",
+       "tip": "\"If it is the case that ~\". More hypothetical than -면. 라면 after nouns.",
+       "sentences": [
+        {
+         "ko": "내가 새라면 하늘을 날고 싶어요.",
+         "rd": "naega saeramyeon haneureul nalgo sipeoyo.",
+         "en": "If I were a bird, I'd want to fly in the sky."
+        }
+       ]
+      },
+      {
+       "head": "-던데  I remember that ~, and...",
+       "tip": "Recalls a past observation as background.",
+       "sentences": [
+        {
+         "ko": "어제 가 봤는데 사람이 많던데요.",
+         "rd": "eoje ga bwanneunde sarami manteondeyo.",
+         "en": "I went yesterday, and there were a lot of people."
+        }
+       ]
+      },
+      {
+       "head": "-더니  after seeing ~, (then)",
+       "tip": "Links something you observed with its result.",
+       "sentences": [
+        {
+         "ko": "아침에 흐리더니 비가 오네요.",
+         "rd": "achime heurideoni biga oneyo.",
+         "en": "It was cloudy this morning, and now it's raining."
+        }
+       ]
+      },
+      {
+       "head": "-며/-으며  and; while (written)",
+       "tip": "Written form of -고 or -면서. 으며 after a consonant.",
+       "sentences": [
+        {
+         "ko": "그는 웃으며 말했다.",
+         "rd": "geuneun useumyeo malhaetda.",
+         "en": "He spoke smiling."
+        }
+       ]
+      },
+      {
+       "head": "-도록  so that; until",
+       "tip": "Shows purpose or limit. 잊지 않도록 = \"so you don't forget\".",
+       "sentences": [
+        {
+         "ko": "잊지 않도록 메모했어요.",
+         "rd": "itji antorok memohaesseoyo.",
+         "en": "I took a note so I wouldn't forget."
+        }
+       ]
+      },
+      {
+       "head": "-(으)라고  telling someone to ~ (quote)",
+       "tip": "Quotes a command. 으라고 after a consonant.",
+       "sentences": [
+        {
+         "ko": "유진 씨가 앉으라고 했어요.",
+         "rd": "yujin ssiga anjeurago haesseoyo.",
+         "en": "Yujin told me to sit."
+        }
+       ]
+      },
+      {
+       "head": "-어다(가)  bring/take ~ and ...",
+       "tip": "An action done and carried to another place. 사다 주세요 = buy and give me.",
+       "sentences": [
+        {
+         "ko": "빵을 사다 주세요.",
+         "rd": "ppangeul sada juseyo.",
+         "en": "Please buy bread and bring it to me."
+        }
+       ]
+      },
+      {
+       "head": "-라서/-이라서  because it is ~",
+       "tip": "Reason for a noun. 이라서 after a consonant, 라서 after a vowel.",
+       "sentences": [
+        {
+         "ko": "주말이라서 사람이 많아요.",
+         "rd": "jumariraseo sarami manayo.",
+         "en": "Because it's the weekend, there are many people."
+        }
+       ]
+      },
+      {
+       "head": "-려면/-으려면  if you want to",
+       "tip": "Conditions for an intended goal.",
+       "sentences": [
+        {
+         "ko": "서울에 가려면 기차를 타세요.",
+         "rd": "seoure garyeomyeon gichareul taseyo.",
+         "en": "If you want to go to Seoul, take the train."
+        }
+       ]
+      },
+      {
+       "head": "-거나  or",
+       "tip": "Connects two choices of actions.",
+       "sentences": [
+        {
+         "ko": "주말에는 영화를 보거나 책을 읽어요.",
+         "rd": "jumareneun yeonghwareul bogeona chaegeul ilgeoyo.",
+         "en": "On weekends I watch a movie or read a book."
+        }
+       ]
+      },
+      {
+       "head": "-길래  since; as I saw ~",
+       "tip": "Gives the reason for a reaction, often asking \"why?\".",
+       "sentences": [
+        {
+         "ko": "비가 오길래 우산을 샀어요.",
+         "rd": "biga ogillae usaneul sasseoyo.",
+         "en": "I bought an umbrella because it was raining."
+        }
+       ]
+      },
+      {
+       "head": "-느라(고)  busy doing, so ~",
+       "tip": "Explains that doing one thing caused a problem for another.",
+       "sentences": [
+        {
+         "ko": "숙제하느라 못 잤어요.",
+         "rd": "sukjehaneura mot jasseoyo.",
+         "en": "I couldn't sleep because I was busy with homework."
+        }
+       ]
+      },
+      {
+       "head": "-더라도  even if; no matter",
+       "tip": "Strong \"even if\" for hypotheticals.",
+       "sentences": [
+        {
+         "ko": "힘들더라도 포기하지 마세요.",
+         "rd": "himdeuldeorado pogihaji maseyo.",
+         "en": "Even if it's hard, don't give up."
+        }
+       ]
+      },
+      {
+       "head": "-듯이  just as; as if",
+       "tip": "Compares two things being alike.",
+       "sentences": [
+        {
+         "ko": "비가 오듯이 땀이 났어요.",
+         "rd": "biga odeusi ttami nasseoyo.",
+         "en": "I sweated as if it were raining."
+        }
+       ]
+      },
+      {
+       "head": "-다는데  I heard ~, but...",
+       "tip": "Passes on what you heard as background.",
+       "sentences": [
+        {
+         "ko": "날씨가 춥다는데 외투를 입으세요.",
+         "rd": "nalssiga chupdaneunde oetureul ibeuseyo.",
+         "en": "I heard it's cold, so wear a coat."
+        }
+       ]
+      },
+      {
+       "head": "-ㄹ수록/-을수록  the more ~, the more",
+       "tip": "Gradual increase together with another.",
+       "sentences": [
+        {
+         "ko": "보면 볼수록 예뻐요.",
+         "rd": "bomyeon bolsurok yeppeoyo.",
+         "en": "The more I look, the prettier it is."
+        }
+       ]
+      },
+      {
+       "head": "-자마자  as soon as",
+       "tip": "Two actions happen right in a row.",
+       "sentences": [
+        {
+         "ko": "집에 도착하자마자 잤어요.",
+         "rd": "jibe dochakajamaja jasseoyo.",
+         "en": "I slept as soon as I got home."
+        }
+       ]
+      },
+      {
+       "head": "-고서  after ~ing",
+       "tip": "Sequence like -고, a bit more formal. Often 먹고서.",
+       "sentences": [
+        {
+         "ko": "밥을 먹고서 산책했어요.",
+         "rd": "babeul meokgoseo sanchaekaesseoyo.",
+         "en": "I took a walk after eating."
+        }
+       ]
+      },
+      {
+       "head": "-다시피  as you know; almost ~",
+       "tip": "Used in 보다시피 and 알다시피.",
+       "sentences": [
+        {
+         "ko": "보시다시피 지금 바빠요.",
+         "rd": "bosidasipi jigeum bappayo.",
+         "en": "As you can see, I'm busy now."
+        }
+       ]
+      },
+      {
+       "head": "-고자  in order to (formal)",
+       "tip": "Formal purpose \"in order to\".",
+       "sentences": [
+        {
+         "ko": "한국어를 배우고자 합니다.",
+         "rd": "hangugeoreul baeugoja hamnida.",
+         "en": "I wish to learn Korean."
+        }
+       ]
+      },
+      {
+       "head": "-으나/-나  but (written)",
+       "tip": "Written form of -지만, mostly books.",
+       "sentences": [
+        {
+         "ko": "노력했으나 실패했다.",
+         "rd": "noryeokaesseuna silpaehaetda.",
+         "en": "I tried but failed."
+        }
+       ]
+      },
+      {
+       "head": "-기에  since; because (reason)",
+       "tip": "Gives a reason to act: \"given that\". Also in -기에 좋다.",
+       "sentences": [
+        {
+         "ko": "날씨가 좋기에 산책했어요.",
+         "rd": "nalssiga jokie sanchaekaesseoyo.",
+         "en": "The weather was good, so I took a walk."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "G-prefinal",
+     "kind": "ref",
+     "title": "Tense & honorific pieces",
+     "points": [
+      {
+       "head": "-었-/-았-  past tense",
+       "tip": "Put it between the verb stem and the ending. 았 after ㅏ/ㅗ vowels, 었 after other vowels; 했 for 하다.",
+       "sentences": [
+        {
+         "ko": "어제 민준 씨를 만났어요.",
+         "rd": "eoje minjun ssireul mannasseoyo.",
+         "en": "I met Minjun yesterday."
+        }
+       ]
+      },
+      {
+       "head": "-시-/-으시-  honorific (respect for the subject)",
+       "tip": "Use 으시 after a consonant, 시 after a vowel. It raises the person you are talking about, not the listener.",
+       "sentences": [
+        {
+         "ko": "선생님이 책을 읽으세요.",
+         "rd": "seonsaengnimi chaegeul ilgeuseyo.",
+         "en": "The teacher is reading a book."
+        }
+       ]
+      },
+      {
+       "head": "-겠-  will; guess; polite resolve",
+       "tip": "Shows a plan, a guess about now, or a polite promise. 알겠습니다 means \"Understood.\"",
+       "sentences": [
+        {
+         "ko": "내일은 비가 오겠어요.",
+         "rd": "naeireun biga ogesseoyo.",
+         "en": "It will probably rain tomorrow."
+        }
+       ]
+      },
+      {
+       "head": "-었었-  far past; no longer true",
+       "tip": "Double past: the situation was true back then but is over now.",
+       "sentences": [
+        {
+         "ko": "저는 어릴 때 제주도에 살았었어요.",
+         "rd": "jeoneun eoril ttae jejudoe sarasseosseoyo.",
+         "en": "I used to live on Jeju Island when I was little."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "G-adnominal",
+     "kind": "ref",
+     "title": "Noun-making & describing forms",
+     "points": [
+      {
+       "head": "-은/-ㄴ  (past verb / present adjective) modifier",
+       "tip": "Turns a verb or adjective into a modifier: 먹은 밥 = rice I ate, 예쁜 꽃 = pretty flower.",
+       "sentences": [
+        {
+         "ko": "어제 본 영화가 재미있었어요.",
+         "rd": "eoje bon yeonghwaga jaemiisseosseoyo.",
+         "en": "The movie I watched yesterday was fun."
+        }
+       ]
+      },
+      {
+       "head": "-기  turns verb into noun",
+       "tip": "Makes a verb a noun: 읽기 = reading. Also 기 전에 = before.",
+       "sentences": [
+        {
+         "ko": "저는 책 읽기를 좋아해요.",
+         "rd": "jeoneun chaek ikgireul joahaeyo.",
+         "en": "I like reading books."
+        }
+       ]
+      },
+      {
+       "head": "-던  used to; that I was ~ing",
+       "tip": "Modifier for an unfinished or habitual past.",
+       "sentences": [
+        {
+         "ko": "제가 자주 가던 식당이에요.",
+         "rd": "jega jaju gadeon sikdangieyo.",
+         "en": "It's a restaurant I used to go to often."
+        }
+       ]
+      },
+      {
+       "head": "-다는/-라는/-ㄴ다는/-단  that (quote) modifier",
+       "tip": "Modifies a noun with quoted content: \"the news that ~\".",
+       "sentences": [
+        {
+         "ko": "내일 눈이 온다는 소식을 들었어요.",
+         "rd": "naeil nuni ondaneun sosigeul deureosseoyo.",
+         "en": "I heard the news that it will snow tomorrow."
+        }
+       ]
+      },
+      {
+       "head": "-자는  suggesting ~ (modifier)",
+       "tip": "Modifier with a suggestion: \"the idea of doing ~\".",
+       "sentences": [
+        {
+         "ko": "같이 먹자는 말이 고마웠어요.",
+         "rd": "gachi meokjaneun mari gomawosseoyo.",
+         "en": "I was grateful for the invitation to eat together."
+        }
+       ]
+      },
+      {
+       "head": "-려는  trying to ~ (modifier)",
+       "tip": "Intention modifier: \"the one who intends to ~\".",
+       "sentences": [
+        {
+         "ko": "한국어를 배우려는 사람이 많아요.",
+         "rd": "hangugeoreul baeuryeoneun sarami manayo.",
+         "en": "Many people want to learn Korean."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "G-affix",
+     "kind": "ref",
+     "title": "Prefixes & suffixes",
+     "points": [
+      {
+       "head": "-들  plural marker",
+       "tip": "Added to nouns to show more than one. Often left out when the number is clear from context.",
+       "sentences": [
+        {
+         "ko": "친구들이 집에 왔어요.",
+         "rd": "chingudeuri jibe wasseoyo.",
+         "en": "My friends came to my house."
+        }
+       ]
+      },
+      {
+       "head": "-시키다  to make (someone) do · causative",
+       "tip": "Added to a noun to make a causative verb. Compare -하다, which just means 'to do'.",
+       "sentences": [
+        {
+         "ko": "친구를 민준 씨에게 소개시켰어요.",
+         "rd": "chingureul minjun ssiege sogaesikyeosseoyo.",
+         "en": "I introduced my friend to Minjun."
+        }
+       ]
+      },
+      {
+       "head": "-성  nature · -ness · -ity",
+       "tip": "Attaches to Sino-Korean nouns to make an abstract noun, like 'quality of'.",
+       "sentences": [
+        {
+         "ko": "이 일은 중요성이 커요.",
+         "rd": "i ireun jungyoseongi keoyo.",
+         "en": "This job has great importance."
+        }
+       ]
+      },
+      {
+       "head": "-당하다  to suffer · to be (passive)",
+       "tip": "Added to a noun to say the subject has something done to them, usually something unpleasant.",
+       "sentences": [
+        {
+         "ko": "지호 씨가 사기를 당했어요.",
+         "rd": "jiho ssiga sagireul danghaesseoyo.",
+         "en": "Jiho was scammed."
+        }
+       ]
+      },
+      {
+       "head": "최-  most · -est",
+       "tip": "Put before a Sino-Korean word to mean 'the most'. Often used with adjectives or nouns.",
+       "sentences": [
+        {
+         "ko": "이 영화는 최고예요. 최신 영화예요.",
+         "rd": "i yeonghwaneun choegoyeyo. choesin yeonghwayeyo.",
+         "en": "This movie is the best. It's a brand-new film."
+        }
+       ]
+      },
+      {
+       "head": "준-  semi- · quasi-",
+       "tip": "Prefix for something close to but not quite the real thing, like 준결승 (semifinal).",
+       "sentences": [
+        {
+         "ko": "우리 팀이 준결승에 올라갔어요.",
+         "rd": "uri timi jungyeolseunge ollagasseoyo.",
+         "en": "Our team advanced to the semifinals."
+        }
+       ]
+      },
+      {
+       "head": "제-  ordinal prefix · No.",
+       "tip": "Placed before a number to make an ordinal, like 제1과 'Lesson 1'. Used in formal writing.",
+       "sentences": [
+        {
+         "ko": "오늘은 제일 과를 공부해요.",
+         "rd": "oneureun jeil gwareul gongbuhaeyo.",
+         "en": "Today we study Lesson 1."
+        }
+       ]
+      },
+      {
+       "head": "-스럽다  to feel like · -ful, -ly",
+       "tip": "Added to a noun to make an adjective meaning 'having that quality'.",
+       "sentences": [
+        {
+         "ko": "그 아이는 정말 사랑스러워요.",
+         "rd": "geu aineun jeongmal sarangseureowoyo.",
+         "en": "That child is really lovable."
+        }
+       ]
+      },
+      {
+       "head": "-인  person · -er",
+       "tip": "Attaches to a noun for a person of a kind, like 한국인 'Korean person'. Also a pronoun-like suffix.",
+       "sentences": [
+        {
+         "ko": "저는 한국인이에요.",
+         "rd": "jeoneun hanguginieyo.",
+         "en": "I'm a Korean person."
+        }
+       ]
+      },
+      {
+       "head": "-권  volume · counter for books · zone",
+       "tip": "As a counter, it counts books. As a suffix after nouns, it means a zone or rights.",
+       "sentences": [
+        {
+         "ko": "책 두 권을 샀어요.",
+         "rd": "chaek du gwoneul sasseoyo.",
+         "en": "I bought two books."
+        }
+       ]
+      },
+      {
+       "head": "-씩  each · at a time",
+       "tip": "Attaches to a number or amount to mean 'each' or 'per'.",
+       "sentences": [
+        {
+         "ko": "하루에 두 번씩 운동해요.",
+         "rd": "harue du beonssik undonghaeyo.",
+         "en": "I exercise twice a day."
+        }
+       ]
+      },
+      {
+       "head": "무-  without · no-",
+       "tip": "Prefix meaning 'without', like 무료 (free) or 무관심 (indifference).",
+       "sentences": [
+        {
+         "ko": "이 박물관은 무료예요.",
+         "rd": "i bangmulgwaneun muryoyeyo.",
+         "en": "This museum is free."
+        }
+       ]
+      },
+      {
+       "head": "-생  student · born in",
+       "tip": "After a school type it means 'student'; after a year, 'born in'.",
+       "sentences": [
+        {
+         "ko": "유진 씨는 대학생이에요.",
+         "rd": "yujin ssineun daehaksaengieyo.",
+         "en": "Yujin is a college student."
+        }
+       ]
+      },
+      {
+       "head": "-째  -th · whole · in a row",
+       "tip": "Attaches to a number to show order, or to a noun to show 'as is'.",
+       "sentences": [
+        {
+         "ko": "이번이 두 번째예요.",
+         "rd": "ibeoni du beonjjaeyeyo.",
+         "en": "This is the second time."
+        }
+       ]
+      },
+      {
+       "head": "-용  for use · -use",
+       "tip": "Attaches to a noun to say what something is for, like 어린이용 'for children'.",
+       "sentences": [
+        {
+         "ko": "이건 어린이용 우산이에요.",
+         "rd": "igeon eoriniyong usanieyo.",
+         "en": "This is an umbrella for children."
+        }
+       ]
+      },
+      {
+       "head": "재-  re- · again",
+       "tip": "Prefix meaning 'again', like 재시작 (restart) or 재방송 (rerun).",
+       "sentences": [
+        {
+         "ko": "그 드라마를 재방송해요.",
+         "rd": "geu deuramareul jaebangsonghaeyo.",
+         "en": "They are rerunning that drama."
+        }
+       ]
+      },
+      {
+       "head": "부-  un- · vice- · department",
+       "tip": "A Sino-Korean prefix with several meanings, such as 'not' (부족 shortage) or 'vice-'.",
+       "sentences": [
+        {
+         "ko": "저는 시간이 부족해요.",
+         "rd": "jeoneun sigani bujokaeyo.",
+         "en": "I don't have enough time."
+        }
+       ]
+      },
+      {
+       "head": "-질  doing (a repeated action)",
+       "tip": "Attaches to a noun for a repeated action or trade, like 칼질 'knife work'. Sometimes negative.",
+       "sentences": [
+        {
+         "ko": "엄마가 칼질을 잘하세요.",
+         "rd": "eommaga kaljireul jalhaseyo.",
+         "en": "My mother is good at cutting with a knife."
+        }
+       ]
+      },
+      {
+       "head": "-쯤  about · around",
+       "tip": "Attaches to a time or amount to mean 'approximately'.",
+       "sentences": [
+        {
+         "ko": "저는 세 시쯤 도착해요.",
+         "rd": "jeoneun se sijjeum dochakaeyo.",
+         "en": "I'll arrive around three."
+        }
+       ]
+      },
+      {
+       "head": "첫-  first",
+       "tip": "Prefix for the first of something, like 첫사랑 (first love) or 첫눈 (first snow).",
+       "sentences": [
+        {
+         "ko": "오늘 첫눈이 왔어요.",
+         "rd": "oneul cheonnuni wasseoyo.",
+         "en": "The first snow came today."
+        }
+       ]
+      },
+      {
+       "head": "-끼리  among (a group)",
+       "tip": "Attaches to a plural or group noun to mean 'among ourselves'.",
+       "sentences": [
+        {
+         "ko": "친구끼리 여행을 가요.",
+         "rd": "chingukkiri yeohaengeul gayo.",
+         "en": "Friends go on a trip together."
+        }
+       ]
+      },
+      {
+       "head": "-롭다  to be full of · -ful",
+       "tip": "Added to a noun to make an adjective. Similar to -스럽다, and a bit more literary.",
+       "sentences": [
+        {
+         "ko": "이 그림은 정말 자유로워요.",
+         "rd": "i geurimeun jeongmal jayurowoyo.",
+         "en": "This painting feels really free."
+        }
+       ]
+      },
+      {
+       "head": "-치  value · amount",
+       "tip": "Attaches to a verb or noun to mean 'value', like 최대치 'maximum value'.",
+       "sentences": [
+        {
+         "ko": "오늘 목표치를 달성했어요.",
+         "rd": "oneul mokpyochireul dalseonghaesseoyo.",
+         "en": "I reached today's target."
+        }
+       ]
+      },
+      {
+       "head": "헛-  in vain · false",
+       "tip": "Prefix for something done without result, like 헛수고 (wasted effort).",
+       "sentences": [
+        {
+         "ko": "오늘 한 일은 헛수고였어요.",
+         "rd": "oneul han ireun heotsugoyeosseoyo.",
+         "en": "Today's work was wasted effort."
+        }
+       ]
+      },
+      {
+       "head": "-심  heart · mind",
+       "tip": "Attaches to a noun for a mental quality, like 호기심 (curiosity) or 자신감.",
+       "sentences": [
+        {
+         "ko": "아이들은 호기심이 많아요.",
+         "rd": "aideureun hogisimi manayo.",
+         "en": "Children have a lot of curiosity."
+        }
+       ]
+      },
+      {
+       "head": "-꾼  one who does (a habit/job)",
+       "tip": "Attaches to a noun to mean a person who often does that, like 일꾼 'worker'. Sometimes mild or teasing.",
+       "sentences": [
+        {
+         "ko": "아버지는 일꾼처럼 일하세요.",
+         "rd": "abeojineun ilkkuncheoreom ilhaseyo.",
+         "en": "My father works like a laborer."
+        }
+       ]
+      },
+      {
+       "head": "-답다  to be true to · -like",
+       "tip": "Added to a noun to say it fits its ideal, like 학생답다 'student-like'.",
+       "sentences": [
+        {
+         "ko": "지호 씨는 선생님답게 설명해요.",
+         "rd": "jiho ssineun seonsaengnimdapge seolmyeonghaeyo.",
+         "en": "Jiho explains like a true teacher."
+        }
+       ]
+      },
+      {
+       "head": "-짜리  worth · -priced · sized",
+       "tip": "Attaches to an amount to say what something is worth or how big it is.",
+       "sentences": [
+        {
+         "ko": "만 원짜리 우산을 샀어요.",
+         "rd": "man wonjjari usaneul sasseoyo.",
+         "en": "I bought a 10,000-won umbrella."
+        }
+       ]
+      },
+      {
+       "head": "친-  close · pro-",
+       "tip": "Prefix meaning 'close' or 'friendly to', like 친구 'friend'.",
+       "sentences": [
+        {
+         "ko": "유진 씨는 제 친한 친구예요.",
+         "rd": "yujin ssineun je chinhan chinguyeyo.",
+         "en": "Yujin is my close friend."
+        }
+       ]
+      },
+      {
+       "head": "-율  rate · ratio",
+       "tip": "Attaches to a noun for a percentage rate, like 성공률 'success rate'.",
+       "sentences": [
+        {
+         "ko": "이 방법은 성공률이 높아요.",
+         "rd": "i bangbeobeun seonggongnyuri nopayo.",
+         "en": "This method has a high success rate."
+        }
+       ]
+      },
+      {
+       "head": "-쟁이  person with a trait",
+       "tip": "Attaches to a noun for a person known for it, often playful or teasing.",
+       "sentences": [
+        {
+         "ko": "민준 씨는 겁쟁이예요.",
+         "rd": "minjun ssineun geopjaengiyeyo.",
+         "en": "Minjun is a scaredy-cat."
+        }
+       ]
+      },
+      {
+       "head": "-거리다  to keep doing (repeating)",
+       "tip": "Added to sound or movement words to show a repeated action.",
+       "sentences": [
+        {
+         "ko": "별이 반짝거려요.",
+         "rd": "byeori banjjakgeoryeoyo.",
+         "en": "The stars are twinkling."
+        }
+       ]
+      },
+      {
+       "head": "-환  disease · change",
+       "tip": "As a suffix it can mean 'disease' (심장환) or 'change/conversion' (전환).",
+       "sentences": [
+        {
+         "ko": "저는 기분 전환이 필요해요.",
+         "rd": "jeoneun gibun jeonhwani piryohaeyo.",
+         "en": "I need a change of mood."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "G-other",
+     "kind": "ref",
+     "title": "Dialect & old forms",
+     "points": [
+      {
+       "head": "-오/-소/-쇼  old-style 하오체 ending",
+       "tip": "Rare, older speakers' ending, still heard in dramas or from elders.",
+       "sentences": []
+      },
+      {
+       "head": "-우/-유  dialect polite ending",
+       "tip": "Chungcheong dialect polite ending, like -어요.",
+       "sentences": []
+      },
+      {
+       "head": "-구  casual speech form of -고",
+       "tip": "Spoken shortening of -고, as in 그리구 = 그리고.",
+       "sentences": []
+      },
+      {
+       "head": "-디  dialect form of -더라/-던가",
+       "tip": "Dialect or old form used for recalling something. Not for beginners.",
+       "sentences": []
+      },
+      {
+       "head": "-구먼/-구만  dialect/old form of -구나",
+       "tip": "Archaic or older-speaker way to express a realization.",
+       "sentences": []
+      },
+      {
+       "head": "-겄-  dialect form of -겠-",
+       "tip": "Southern dialect (Jeolla, Gyeongsang) for -겠-. No need to learn at first.",
+       "sentences": []
+      },
+      {
+       "head": "허다  dialect or stray form of 하다",
+       "tip": "A dialect spelling of 하다, or a piece of 허다하다 'to be common'. Not taught here.",
+       "sentences": []
+      },
+      {
+       "head": "-는디  dialect form of -는데",
+       "tip": "Southern dialect version of -는데 (\"but, and\").",
+       "sentences": []
+      },
+      {
+       "head": "-옵-/-옵니다/-사옵니다  archaic humble polite",
+       "tip": "Old-fashioned humble style from historical dramas and letters.",
+       "sentences": []
+      },
+      {
+       "head": "-ㅂ소서  archaic polite imperative",
+       "tip": "Old-fashioned \"please do ~\" seen in prayers and period dramas.",
+       "sentences": []
+      },
+      {
+       "head": "-꼬  dialect form of -고",
+       "tip": "Dialect ending for -고; sounds like a variation of -ㄹ까.",
+       "sentences": []
+      }
+     ]
+    }
+   ]
   }
  ]
 }

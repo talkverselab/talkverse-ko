@@ -67,7 +67,16 @@ class _VocabularyScreenState extends State<VocabularyScreen> {
     await DramaService.instance.ensureLoaded();
     final rows = await (db.select(db.vocab)..orderBy([(t) => OrderingTerm.asc(t.rank)])).get();
     final roman = DramaService.instance.romanOf;
-    final cliff = [for (final v in rows) if (v.rank <= maxRank && !BasicWords.skip.contains(v.word)) _Word(v.rank, v.word, roman[v.word] ?? '', gl(v.glossEn ?? ''), regionOf(v.rank))];
+    // 문법 조각(조사·어미·접사)은 그림을 그릴 수 없어 언어감각 「G 문법 조각」으로 옮김(사용자 12-10). 하다 뿌리(죄송→죄송하다)만 낱말로 남긴다.
+    final roots = await _grammarRoots();
+    final cliff = [
+      for (final v in rows)
+        if (v.rank <= maxRank && !BasicWords.skip.contains(v.word))
+          if (v.pos != 'grammar' || v.word == '하다')
+            _Word(v.rank, v.word, roman[v.word] ?? '', gl(v.glossEn ?? ''), regionOf(v.rank))
+          else if (roots[v.word] case final r?)
+            _Word(v.rank, '${r['word']}', '${r['rd'] ?? ''}', '${r['en'] ?? ''}', regionOf(v.rank)),
+    ];
     if (mounted) setState(() => _cliff = cliff);
     // 회화 단어 목록은 따로 — 늦게 와도 절벽 단어 화면은 먼저 뜬다
     try {
@@ -75,6 +84,16 @@ class _VocabularyScreenState extends State<VocabularyScreen> {
       final conv = [for (final w in (j['words'] as List? ?? const [])) _Word(0, '${w['word']}', '${w['rd'] ?? ''}', '${w['en'] ?? ''}', '회화')];
       if (mounted) setState(() => _conv = conv);
     } catch (_) {}
+  }
+
+  /// `grammar/grammar_pieces_ko.json` 의 roots — {뿌리: {word, rd, en}}. 없으면 빈 표(문법 조각은 모두 빠짐).
+  static Future<Map<String, dynamic>> _grammarRoots() async {
+    try {
+      final j = json.decode(await ScriptSync.instance.load('grammar/grammar_pieces_ko.json')) as Map<String, dynamic>;
+      return (j['roots'] as Map?)?.cast<String, dynamic>() ?? const {};
+    } catch (_) {
+      return const {};
+    }
   }
 
   List<_Word> get _shown {

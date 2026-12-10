@@ -1,0 +1,917 @@
+[
+{
+"rank": 1,
+"word": "어",
+"tag": "(ending)"
+},
+{
+"rank": 4,
+"word": "었",
+"tag": "(ending)"
+},
+{
+"rank": 8,
+"word": "고",
+"tag": "(ending)"
+},
+{
+"rank": 11,
+"word": "야",
+"tag": "(ending)"
+},
+{
+"rank": 15,
+"word": "지",
+"tag": "(ending)"
+},
+{
+"rank": 16,
+"word": "은",
+"tag": "(ending)"
+},
+{
+"rank": 18,
+"word": "어요",
+"tag": "(ending)"
+},
+{
+"rank": 19,
+"word": "다",
+"tag": "(ending)"
+},
+{
+"rank": 24,
+"word": "게",
+"tag": "(ending)"
+},
+{
+"rank": 26,
+"word": "시",
+"tag": "(ending)"
+},
+{
+"rank": 29,
+"word": "어서",
+"tag": "(ending)"
+},
+{
+"rank": 37,
+"word": "겠",
+"tag": "(ending)"
+},
+{
+"rank": 39,
+"word": "면",
+"tag": "(ending)"
+},
+{
+"rank": 43,
+"word": "ᆸ니다",
+"tag": "(ending)"
+},
+{
+"rank": 45,
+"word": "요",
+"tag": "(ending)"
+},
+{
+"rank": 49,
+"word": "습니다",
+"tag": "(ending)"
+},
+{
+"rank": 51,
+"word": "는데",
+"tag": "(ending)"
+},
+{
+"rank": 62,
+"word": "ᆫ데",
+"tag": "(ending)"
+},
+{
+"rank": 65,
+"word": "기",
+"tag": "(ending)"
+},
+{
+"rank": 66,
+"word": "세요",
+"tag": "(ending)"
+},
+{
+"rank": 67,
+"word": "죠",
+"tag": "(ending)"
+},
+{
+"rank": 68,
+"word": "어야",
+"tag": "(ending)"
+},
+{
+"rank": 72,
+"word": "라고",
+"tag": "(ending)"
+},
+{
+"rank": 82,
+"word": "니",
+"tag": "(ending)"
+},
+{
+"rank": 84,
+"word": "다고",
+"tag": "(ending)"
+},
+{
+"rank": 89,
+"word": "냐",
+"tag": "(ending)"
+},
+{
+"rank": 90,
+"word": "니까",
+"tag": "(ending)"
+},
+{
+"rank": 96,
+"word": "어도",
+"tag": "(ending)"
+},
+{
+"rank": 98,
+"word": "잖아",
+"tag": "(ending)"
+},
+{
+"rank": 100,
+"word": "라",
+"tag": "(ending)"
+},
+{
+"rank": 106,
+"word": "으면",
+"tag": "(ending)"
+},
+{
+"rank": 107,
+"word": "던",
+"tag": "(ending)"
+},
+{
+"rank": 114,
+"word": "ᆫ다",
+"tag": "(ending)"
+},
+{
+"rank": 124,
+"word": "예요",
+"tag": "(ending)"
+},
+{
+"rank": 127,
+"word": "ᆸ니까",
+"tag": "(ending)"
+},
+{
+"rank": 136,
+"word": "ᆫ가",
+"tag": "(ending)"
+},
+{
+"rank": 142,
+"word": "에요",
+"tag": "(ending)"
+},
+{
+"rank": 147,
+"word": "ᆫ다고",
+"tag": "(ending)"
+},
+{
+"rank": 149,
+"word": "오",
+"tag": "(ending)"
+},
+{
+"rank": 151,
+"word": "어라",
+"tag": "(ending)"
+},
+{
+"rank": 159,
+"word": "ᆯ까",
+"tag": "(ending)"
+},
+{
+"rank": 166,
+"word": "ᆯ게",
+"tag": "(ending)"
+},
+{
+"rank": 169,
+"word": "네요",
+"tag": "(ending)"
+},
+{
+"rank": 176,
+"word": "려고",
+"tag": "(ending)"
+},
+{
+"rank": 177,
+"word": "다는",
+"tag": "(ending)"
+},
+{
+"rank": 179,
+"word": "ᆫ지",
+"tag": "(ending)"
+},
+{
+"rank": 185,
+"word": "으시",
+"tag": "(ending)"
+},
+{
+"rank": 189,
+"word": "라도",
+"tag": "(ending)"
+},
+{
+"rank": 193,
+"word": "으니까",
+"tag": "(ending)"
+},
+{
+"rank": 195,
+"word": "지만",
+"tag": "(ending)"
+},
+{
+"rank": 198,
+"word": "습니까",
+"tag": "(ending)"
+},
+{
+"rank": 199,
+"word": "어야지",
+"tag": "(ending)"
+},
+{
+"rank": 200,
+"word": "ᆯ게요",
+"tag": "(ending)"
+},
+{
+"rank": 209,
+"word": "은데",
+"tag": "(ending)"
+},
+{
+"rank": 210,
+"word": "잖아요",
+"tag": "(ending)"
+},
+{
+"rank": 212,
+"word": "면서",
+"tag": "(ending)"
+},
+{
+"rank": 213,
+"word": "는지",
+"tag": "(ending)"
+},
+{
+"rank": 216,
+"word": "라는",
+"tag": "(ending)"
+},
+{
+"rank": 234,
+"word": "거든",
+"tag": "(ending)"
+},
+{
+"rank": 243,
+"word": "다가",
+"tag": "(ending)"
+},
+{
+"rank": 250,
+"word": "구나",
+"tag": "(ending)"
+},
+{
+"rank": 252,
+"word": "러",
+"tag": "(ending)"
+},
+{
+"rank": 259,
+"word": "든",
+"tag": "(ending)"
+},
+{
+"rank": 278,
+"word": "냐고",
+"tag": "(ending)"
+},
+{
+"rank": 285,
+"word": "거든요",
+"tag": "(ending)"
+},
+{
+"rank": 294,
+"word": "ᆯ까요",
+"tag": "(ending)"
+},
+{
+"rank": 302,
+"word": "소",
+"tag": "(ending)"
+},
+{
+"rank": 325,
+"word": "ᆸ시오",
+"tag": "(ending)"
+},
+{
+"rank": 326,
+"word": "었었",
+"tag": "(ending)"
+},
+{
+"rank": 344,
+"word": "을까",
+"tag": "(ending)"
+},
+{
+"rank": 364,
+"word": "단",
+"tag": "(ending)"
+},
+{
+"rank": 369,
+"word": "세",
+"tag": "(ending)"
+},
+{
+"rank": 382,
+"word": "자고",
+"tag": "(ending)"
+},
+{
+"rank": 390,
+"word": "라면",
+"tag": "(ending)"
+},
+{
+"rank": 392,
+"word": "ᆫ다는",
+"tag": "(ending)"
+},
+{
+"rank": 398,
+"word": "던데",
+"tag": "(ending)"
+},
+{
+"rank": 404,
+"word": "ᆯ래",
+"tag": "(ending)"
+},
+{
+"rank": 415,
+"word": "으세요",
+"tag": "(ending)"
+},
+{
+"rank": 420,
+"word": "ᆯ지",
+"tag": "(ending)"
+},
+{
+"rank": 421,
+"word": "다면",
+"tag": "(ending)"
+},
+{
+"rank": 425,
+"word": "더니",
+"tag": "(ending)"
+},
+{
+"rank": 452,
+"word": "우",
+"tag": "(ending)"
+},
+{
+"rank": 454,
+"word": "래",
+"tag": "(ending)"
+},
+{
+"rank": 456,
+"word": "구",
+"tag": "(ending)"
+},
+{
+"rank": 465,
+"word": "ᆸ시다",
+"tag": "(ending)"
+},
+{
+"rank": 468,
+"word": "더라",
+"tag": "(ending)"
+},
+{
+"rank": 488,
+"word": "유",
+"tag": "(ending)"
+},
+{
+"rank": 492,
+"word": "더라고",
+"tag": "(ending)"
+},
+{
+"rank": 496,
+"word": "나요",
+"tag": "(ending)"
+},
+{
+"rank": 505,
+"word": "어야죠",
+"tag": "(ending)"
+},
+{
+"rank": 546,
+"word": "으니",
+"tag": "(ending)"
+},
+{
+"rank": 550,
+"word": "며",
+"tag": "(ending)"
+},
+{
+"rank": 561,
+"word": "지요",
+"tag": "(ending)"
+},
+{
+"rank": 563,
+"word": "디",
+"tag": "(ending)"
+},
+{
+"rank": 577,
+"word": "도록",
+"tag": "(ending)"
+},
+{
+"rank": 592,
+"word": "ᆫ데요",
+"tag": "(ending)"
+},
+{
+"rank": 597,
+"word": "군",
+"tag": "(ending)"
+},
+{
+"rank": 604,
+"word": "는다",
+"tag": "(ending)"
+},
+{
+"rank": 610,
+"word": "느냐",
+"tag": "(ending)"
+},
+{
+"rank": 638,
+"word": "을까요",
+"tag": "(ending)"
+},
+{
+"rank": 649,
+"word": "다니까",
+"tag": "(ending)"
+},
+{
+"rank": 672,
+"word": "으라고",
+"tag": "(ending)"
+},
+{
+"rank": 683,
+"word": "어다",
+"tag": "(ending)"
+},
+{
+"rank": 698,
+"word": "라서",
+"tag": "(ending)"
+},
+{
+"rank": 701,
+"word": "라니까",
+"tag": "(ending)"
+},
+{
+"rank": 715,
+"word": "거라",
+"tag": "(ending)"
+},
+{
+"rank": 734,
+"word": "려면",
+"tag": "(ending)"
+},
+{
+"rank": 737,
+"word": "ᆫ다면",
+"tag": "(ending)"
+},
+{
+"rank": 740,
+"word": "구먼",
+"tag": "(ending)"
+},
+{
+"rank": 747,
+"word": "ᆫ대",
+"tag": "(ending)"
+},
+{
+"rank": 755,
+"word": "든지",
+"tag": "(ending)"
+},
+{
+"rank": 763,
+"word": "거나",
+"tag": "(ending)"
+},
+{
+"rank": 774,
+"word": "으러",
+"tag": "(ending)"
+},
+{
+"rank": 792,
+"word": "ᆫ가요",
+"tag": "(ending)"
+},
+{
+"rank": 794,
+"word": "다며",
+"tag": "(ending)"
+},
+{
+"rank": 799,
+"word": "길래",
+"tag": "(ending)"
+},
+{
+"rank": 822,
+"word": "으려고",
+"tag": "(ending)"
+},
+{
+"rank": 848,
+"word": "으면서",
+"tag": "(ending)"
+},
+{
+"rank": 850,
+"word": "려",
+"tag": "(ending)"
+},
+{
+"rank": 874,
+"word": "ᆯ래요",
+"tag": "(ending)"
+},
+{
+"rank": 885,
+"word": "든가",
+"tag": "(ending)"
+},
+{
+"rank": 894,
+"word": "겄",
+"tag": "(ending)"
+},
+{
+"rank": 906,
+"word": "라니",
+"tag": "(ending)"
+},
+{
+"rank": 908,
+"word": "다니",
+"tag": "(ending)"
+},
+{
+"rank": 925,
+"word": "는데요",
+"tag": "(ending)"
+},
+{
+"rank": 932,
+"word": "더라고요",
+"tag": "(ending)"
+},
+{
+"rank": 940,
+"word": "는다고",
+"tag": "(ending)"
+},
+{
+"rank": 962,
+"word": "는가",
+"tag": "(ending)"
+},
+{
+"rank": 963,
+"word": "대요",
+"tag": "(ending)"
+},
+{
+"rank": 964,
+"word": "는구나",
+"tag": "(ending)"
+},
+{
+"rank": 985,
+"word": "을지",
+"tag": "(ending)"
+},
+{
+"rank": 1020,
+"word": "자는",
+"tag": "(ending)"
+},
+{
+"rank": 1024,
+"word": "은데요",
+"tag": "(ending)"
+},
+{
+"rank": 1041,
+"word": "라고요",
+"tag": "(ending)"
+},
+{
+"rank": 1055,
+"word": "려는",
+"tag": "(ending)"
+},
+{
+"rank": 1057,
+"word": "느라",
+"tag": "(ending)"
+},
+{
+"rank": 1086,
+"word": "ᆫ다니까",
+"tag": "(ending)"
+},
+{
+"rank": 1112,
+"word": "을게",
+"tag": "(ending)"
+},
+{
+"rank": 1116,
+"word": "군요",
+"tag": "(ending)"
+},
+{
+"rank": 1172,
+"word": "다고요",
+"tag": "(ending)"
+},
+{
+"rank": 1199,
+"word": "는디",
+"tag": "(ending)"
+},
+{
+"rank": 1204,
+"word": "답니다",
+"tag": "(ending)"
+},
+{
+"rank": 1219,
+"word": "라며",
+"tag": "(ending)"
+},
+{
+"rank": 1228,
+"word": "을게요",
+"tag": "(ending)"
+},
+{
+"rank": 1243,
+"word": "더라도",
+"tag": "(ending)"
+},
+{
+"rank": 1306,
+"word": "래요",
+"tag": "(ending)"
+},
+{
+"rank": 1322,
+"word": "듯이",
+"tag": "(ending)"
+},
+{
+"rank": 1339,
+"word": "다면서",
+"tag": "(ending)"
+},
+{
+"rank": 1341,
+"word": "다는데",
+"tag": "(ending)"
+},
+{
+"rank": 1364,
+"word": "ᆫ단",
+"tag": "(ending)"
+},
+{
+"rank": 1371,
+"word": "ᆯ수록",
+"tag": "(ending)"
+},
+{
+"rank": 1373,
+"word": "을래",
+"tag": "(ending)"
+},
+{
+"rank": 1379,
+"word": "ᆫ다며",
+"tag": "(ending)"
+},
+{
+"rank": 1394,
+"word": "구만",
+"tag": "(ending)"
+},
+{
+"rank": 1404,
+"word": "구요",
+"tag": "(ending)"
+},
+{
+"rank": 1408,
+"word": "옵",
+"tag": "(ending)"
+},
+{
+"rank": 1433,
+"word": "자마자",
+"tag": "(ending)"
+},
+{
+"rank": 1451,
+"word": "ᆯ걸",
+"tag": "(ending)"
+},
+{
+"rank": 1454,
+"word": "어서요",
+"tag": "(ending)"
+},
+{
+"rank": 1486,
+"word": "게요",
+"tag": "(ending)"
+},
+{
+"rank": 1515,
+"word": "은지",
+"tag": "(ending)"
+},
+{
+"rank": 1517,
+"word": "쇼",
+"tag": "(ending)"
+},
+{
+"rank": 1560,
+"word": "사오",
+"tag": "(ending)"
+},
+{
+"rank": 1567,
+"word": "고서",
+"tag": "(ending)"
+},
+{
+"rank": 1583,
+"word": "옵니다",
+"tag": "(ending)"
+},
+{
+"rank": 1658,
+"word": "으며",
+"tag": "(ending)"
+},
+{
+"rank": 1663,
+"word": "다니까요",
+"tag": "(ending)"
+},
+{
+"rank": 1690,
+"word": "다면서요",
+"tag": "(ending)"
+},
+{
+"rank": 1745,
+"word": "사옵니다",
+"tag": "(ending)"
+},
+{
+"rank": 1784,
+"word": "ᆯ라",
+"tag": "(ending)"
+},
+{
+"rank": 1790,
+"word": "라니요",
+"tag": "(ending)"
+},
+{
+"rank": 1821,
+"word": "느라고",
+"tag": "(ending)"
+},
+{
+"rank": 1840,
+"word": "은가",
+"tag": "(ending)"
+},
+{
+"rank": 1841,
+"word": "던가",
+"tag": "(ending)"
+},
+{
+"rank": 1844,
+"word": "ᆫ대요",
+"tag": "(ending)"
+},
+{
+"rank": 1851,
+"word": "으라",
+"tag": "(ending)"
+},
+{
+"rank": 1852,
+"word": "니다",
+"tag": "(ending)"
+},
+{
+"rank": 1855,
+"word": "ᆸ소서",
+"tag": "(ending)"
+},
+{
+"rank": 1861,
+"word": "다시피",
+"tag": "(ending)"
+},
+{
+"rank": 1928,
+"word": "고자",
+"tag": "(ending)"
+},
+{
+"rank": 1971,
+"word": "꼬",
+"tag": "(ending)"
+},
+{
+"rank": 1982,
+"word": "으나",
+"tag": "(ending)"
+},
+{
+"rank": 1998,
+"word": "기에",
+"tag": "(ending)"
+}
+]
