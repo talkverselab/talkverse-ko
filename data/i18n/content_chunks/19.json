@@ -1,0 +1,1392 @@
+{
+"9955": {
+"en": "the all-purpose 'do' verb stem",
+"ko": "하",
+"hint": "particle/ending meaning"
+},
+"9956": {
+"en": "The most common verb root in Korean. 공부하다 (study-do = 'to study'), 운동하다 (exercise-do = 'to exercise'). Attach 하 to many noun concepts to form a verb.",
+"ko": "",
+"hint": "note about 하"
+},
+"9957": {
+"en": "casual ending after a dark vowel (ㅓ/ㅜ/ㅡ/ㅣ)",
+"ko": "어",
+"hint": "particle/ending meaning"
+},
+"9958": {
+"en": "Banmal (casual) ending. Pairs with 아 for vowel harmony. Used among close friends and to people younger than you.",
+"ko": "",
+"hint": "note about 어"
+},
+"9959": {
+"en": "casual ending after a bright vowel (ㅏ/ㅗ)",
+"ko": "아",
+"hint": "particle/ending meaning"
+},
+"9960": {
+"en": "Banmal counterpart of 어. 가 + 아 → 가, 좋 + 아 → 좋아.",
+"ko": "",
+"hint": "note about 아"
+},
+"9961": {
+"en": "topic marker — 'as for ~' (after a vowel)",
+"ko": "는",
+"hint": "particle/ending meaning"
+},
+"9962": {
+"en": "Marks what you're talking about. 저는 = 'as for me'. Pairs with 은 for consonant endings. The hardest single grammar point for English speakers — contrast with 이/가.",
+"ko": "",
+"hint": "note about 는"
+},
+"9963": {
+"en": "subject marker (after a consonant)",
+"ko": "이",
+"hint": "particle/ending meaning"
+},
+"9964": {
+"en": "Marks the new-information subject. 비가 와요 = 'rain is falling' (focus: rain). Pairs with 가 for vowel endings.",
+"ko": "",
+"hint": "note about 이"
+},
+"9965": {
+"en": "object marker (after a consonant)",
+"ko": "을",
+"hint": "particle/ending meaning"
+},
+"9966": {
+"en": "Marks the direct object. 책을 읽어요 = 'I read a book'. Pairs with 를 for vowel endings.",
+"ko": "",
+"hint": "note about 을"
+},
+"9967": {
+"en": "subject marker (after a vowel)",
+"ko": "가",
+"hint": "particle/ending meaning"
+},
+"9968": {
+"en": "Same role as 이 but used after vowel endings. 친구가 와요 = 'a friend is coming'.",
+"ko": "",
+"hint": "note about 가"
+},
+"9969": {
+"en": "past-tense marker after a bright vowel",
+"ko": "았",
+"hint": "particle/ending meaning"
+},
+"9970": {
+"en": "Inserted between verb stem and final ending. 가 + 았 + 어요 → 갔어요 ('went').",
+"ko": "",
+"hint": "note about 았"
+},
+"9971": {
+"en": "past-tense marker after a dark vowel",
+"ko": "었",
+"hint": "particle/ending meaning"
+},
+"9972": {
+"en": "Pairs with 았. 먹 + 었 + 어요 → 먹었어요 ('ate').",
+"ko": "",
+"hint": "note about 었"
+},
+"9973": {
+"en": "'to / at / in / on' — location or time",
+"ko": "에",
+"hint": "particle/ending meaning"
+},
+"9974": {
+"en": "Static location or destination. 학교에 가요 ('I go to school'). 세 시에 ('at 3 o'clock'). Different from 에서 (action's location).",
+"ko": "",
+"hint": "note about 에"
+},
+"9975": {
+"en": "polite-style ending (-haeyo-che)",
+"ko": "어요",
+"hint": "particle/ending meaning"
+},
+"9976": {
+"en": "Default polite form for strangers, classes, learners. 가요 ('go'), 먹어요 ('eat'). Always your safe choice.",
+"ko": "",
+"hint": "note about 어요"
+},
+"9977": {
+"en": "'right?' / soft confirmation",
+"ko": "지",
+"hint": "particle/ending meaning"
+},
+"9978": {
+"en": "Seeks agreement or implies shared understanding. 좋지? ('it's good, right?'). Also used as a connector ('and').",
+"ko": "",
+"hint": "note about 지"
+},
+"9979": {
+"en": "topic marker — 'as for ~' (after a consonant)",
+"ko": "은",
+"hint": "particle/ending meaning"
+},
+"9980": {
+"en": "Consonant-ending counterpart of 는. 책은 ('as for the book').",
+"ko": "",
+"hint": "note about 은"
+},
+"9981": {
+"en": "'and (then)' connector",
+"ko": "고",
+"hint": "particle/ending meaning"
+},
+"9982": {
+"en": "Joins two verbs in sequence. 먹고 가요 ('eat and go'). Also: -고 있어요 = '-ing' (progressive).",
+"ko": "",
+"hint": "note about 고"
+},
+"9983": {
+"en": "casual question / declarative ending",
+"ko": "야",
+"hint": "particle/ending meaning"
+},
+"9984": {
+"en": "Banmal sentence-final particle. 뭐야? ('what is it?'). With names → vocative: 'John아!' to call someone.",
+"ko": "",
+"hint": "note about 야"
+},
+"9985": {
+"en": "'s / of (possessive)",
+"ko": "의",
+"hint": "particle/ending meaning"
+},
+"9986": {
+"en": "Marks possession. 친구의 책 ('a friend's book'). Often dropped in casual speech: 친구 책 also works.",
+"ko": "",
+"hint": "note about 의"
+},
+"9987": {
+"en": "object marker (after a vowel)",
+"ko": "를",
+"hint": "particle/ending meaning"
+},
+"9988": {
+"en": "Vowel-ending counterpart of 을. 김치를 좋아해요 ('I like kimchi').",
+"ko": "",
+"hint": "note about 를"
+},
+"9989": {
+"en": "'also / too'",
+"ko": "도",
+"hint": "particle/ending meaning"
+},
+"9990": {
+"en": "Replaces 은/는 or 이/가 to add 'also'. 저도 가요 ('I'm going too').",
+"ko": "",
+"hint": "note about 도"
+},
+"9991": {
+"en": "honorific marker (inserted before final ending)",
+"ko": "시",
+"hint": "particle/ending meaning"
+},
+"9992": {
+"en": "Shows respect for the subject of the verb. 가시다 ('to go' — honorific). Common in formal speech and toward elders.",
+"ko": "",
+"hint": "note about 시"
+},
+"9993": {
+"en": "Ordering at a Seoul cafe",
+"ko": "",
+"hint": "scene title"
+},
+"9994": {
+"en": "A small cafe near Hongdae, mid-morning",
+"ko": "",
+"hint": "scene setting"
+},
+"9995": {
+"en": "John steps in for an iced Americano. He greets the barista, places his order, picks a size, and pays by card.",
+"ko": "",
+"hint": "scene summary"
+},
+"9996": {
+"en": "Taxi to the guesthouse",
+"ko": "",
+"hint": "scene title"
+},
+"9997": {
+"en": "Outside Seoul Station, evening",
+"ko": "",
+"hint": "scene setting"
+},
+"9998": {
+"en": "John shows the driver the guesthouse address on his phone. They confirm the route, talk through the fare, and pay by card on arrival.",
+"ko": "",
+"hint": "scene summary"
+},
+"9999": {
+"en": "Late-night convenience store",
+"ko": "",
+"hint": "scene title"
+},
+"10000": {
+"en": "A CU convenience store at 11pm",
+"ko": "",
+"hint": "scene setting"
+},
+"10001": {
+"en": "John grabs ramen, water, and a snack. The clerk asks about a bag and totals the items.",
+"ko": "",
+"hint": "scene summary"
+},
+"10002": {
+"en": "Meeting a Korean friend's friend",
+"ko": "",
+"hint": "scene title"
+},
+"10003": {
+"en": "A friend's birthday gathering at a bar in Itaewon",
+"ko": "",
+"hint": "scene setting"
+},
+"10004": {
+"en": "John is introduced to his Korean friend's friend, Minjun. They exchange a polite first greeting, John explains where he's from and how long he's been in Korea.",
+"ko": "",
+"hint": "scene summary"
+},
+"10005": {
+"en": "Trying a Korean dish with a friend",
+"ko": "",
+"hint": "scene title"
+},
+"10006": {
+"en": "A casual Korean restaurant in Mapo, lunchtime",
+"ko": "",
+"hint": "scene setting"
+},
+"10007": {
+"en": "John's Korean friend recommends bibimbap. They order, the server checks if spicy food is OK, and they ask for water.",
+"ko": "",
+"hint": "scene summary"
+},
+"10008": {
+"en": "Asking subway directions",
+"ko": "",
+"hint": "scene title"
+},
+"10009": {
+"en": "A Seoul subway station, midday",
+"ko": "",
+"hint": "scene setting"
+},
+"10010": {
+"en": "John stops a stranger to ask how to get to Gangnam Station. They confirm the transfer and how long it'll take.",
+"ko": "",
+"hint": "scene summary"
+},
+"10011": {
+"en": "Haggling for apples at the market",
+"ko": "",
+"hint": "scene title"
+},
+"10012": {
+"en": "Namdaemun market fruit stall, afternoon",
+"ko": "",
+"hint": "scene setting"
+},
+"10013": {
+"en": "John tries to bargain with the vendor over a bag of apples. They settle on a two-bag discount.",
+"ko": "",
+"hint": "scene summary"
+},
+"10014": {
+"en": "Pharmacy visit for a cold",
+"ko": "",
+"hint": "scene title"
+},
+"10015": {
+"en": "A neighbourhood pharmacy, morning",
+"ko": "",
+"hint": "scene setting"
+},
+"10016": {
+"en": "John walks in with cold symptoms. The pharmacist asks what's wrong and explains how to take the medicine.",
+"ko": "",
+"hint": "scene summary"
+},
+"10017": {
+"en": "Hi there. Can I help you with your order?",
+"ko": "",
+"hint": "line meaning"
+},
+"10018": {
+"en": "도와드릴까요 = 'shall I help you?' — humble offering form. Standard service greeting in any Korean shop.",
+"ko": "",
+"hint": "learner note"
+},
+"10019": {
+"en": "Yes, one iced Americano please.",
+"ko": "",
+"hint": "line meaning"
+},
+"10020": {
+"en": "한 잔 = 'one cup'. 한 is the native Korean counter prefix; 잔 is the counter for cups/glasses. -주세요 = 'please give me'.",
+"ko": "",
+"hint": "learner note"
+},
+"10021": {
+"en": "How would you like the size?",
+"ko": "",
+"hint": "line meaning"
+},
+"10022": {
+"en": "Note 는 marking 사이즈 — 'as for the size'. 어떻게 = 'how'. The barista is asking which size to make for you.",
+"ko": "",
+"hint": "learner note"
+},
+"10023": {
+"en": "Tall, please.",
+"ko": "",
+"hint": "line meaning"
+},
+"10024": {
+"en": "로 = 'in/with/as' — marks the form you want. Korean cafes use the same Tall/Grande/Venti words as Starbucks worldwide.",
+"ko": "",
+"hint": "learner note"
+},
+"10025": {
+"en": "Will you be paying by card?",
+"ko": "",
+"hint": "line meaning"
+},
+"10026": {
+"en": "하시겠어요 = honorific 시 + future-intent 겠 + polite 어요. Service Korean stacks politeness markers like this constantly.",
+"ko": "",
+"hint": "learner note"
+},
+"10027": {
+"en": "Yes, I'll pay by card.",
+"ko": "",
+"hint": "line meaning"
+},
+"10028": {
+"en": "할게요 = 'I'll do it' — declaring your own intent. Common pattern when committing to an action.",
+"ko": "",
+"hint": "learner note"
+},
+"10029": {
+"en": "I'll give you a buzzer. Please wait just a moment.",
+"ko": "",
+"hint": "line meaning"
+},
+"10030": {
+"en": "진동벨 (vibration bell) = the puck-shaped pager that buzzes when your drink is ready. 잠시만 = 'just a moment'.",
+"ko": "",
+"hint": "learner note"
+},
+"10031": {
+"en": "감사합니다 is the formal 'thank you'. Use this with strangers, staff, elders. The casual version is 고마워요 / 고마워.",
+"ko": "",
+"hint": "learner note"
+},
+"10032": {
+"en": "Hello. Please go to this address.",
+"ko": "",
+"hint": "line meaning"
+},
+"10033": {
+"en": "주소로 = 'to the address' — 로 marks destination. 가주세요 = literally 'please go-give-me' (do this favor for me).",
+"ko": "",
+"hint": "learner note"
+},
+"10034": {
+"en": "Ah, that's near Hongdae.",
+"ko": "",
+"hint": "line meaning"
+},
+"10035": {
+"en": "-네요 ending = mild discovery, 'oh, I see'. Common when reacting to new information.",
+"ko": "",
+"hint": "learner note"
+},
+"10036": {
+"en": "Yes, that's right. How long does it take?",
+"ko": "",
+"hint": "line meaning"
+},
+"10037": {
+"en": "맞아요 = 'that's right' — useful confirming phrase. 얼마나 = 'how much / how long'.",
+"ko": "",
+"hint": "learner note"
+},
+"10038": {
+"en": "About 20 minutes.",
+"ko": "",
+"hint": "line meaning"
+},
+"10039": {
+"en": "정도 = 'about / approximately'. Korean Sino-Korean numbers used for minutes: 이십분 = 20 minutes.",
+"ko": "",
+"hint": "learner note"
+},
+"10040": {
+"en": "We're here. That's 12,000 won.",
+"ko": "",
+"hint": "line meaning"
+},
+"10041": {
+"en": "다 왔어요 = 'we've arrived' (literally 'all came'). 만 = 10,000; 이천 = 2,000. 입니다 is the formal copula 'it is'.",
+"ko": "",
+"hint": "learner note"
+},
+"10042": {
+"en": "Here's my card. Thank you.",
+"ko": "",
+"hint": "line meaning"
+},
+"10043": {
+"en": "Tagging a noun with -요 turns it into a polite phrase: '카드요' = 'card, please / here's the card'.",
+"ko": "",
+"hint": "learner note"
+},
+"10044": {
+"en": "OK. Have a great trip.",
+"ko": "",
+"hint": "line meaning"
+},
+"10045": {
+"en": "되세요 = 'become / be (honorific)'. Set phrase: 좋은 ~ 되세요 = 'have a good ~'.",
+"ko": "",
+"hint": "learner note"
+},
+"10046": {
+"en": "Hi. Do you need a bag?",
+"ko": "",
+"hint": "line meaning"
+},
+"10047": {
+"en": "필요하세요 = 'do you need ~?' — honorific 시 inserted. Standard checkout question in Korea.",
+"ko": "",
+"hint": "learner note"
+},
+"10048": {
+"en": "Yes, one bag please.",
+"ko": "",
+"hint": "line meaning"
+},
+"10049": {
+"en": "하나 = 'one' (native Korean number used with counters or for standalone counting).",
+"ko": "",
+"hint": "learner note"
+},
+"10050": {
+"en": "The bag is 100 won.",
+"ko": "",
+"hint": "line meaning"
+},
+"10051": {
+"en": "백 = 100. -이에요 is the casual copula 'is'. Korean bag fees are usually 50–200 won.",
+"ko": "",
+"hint": "learner note"
+},
+"10052": {
+"en": "Yes, that's fine.",
+"ko": "",
+"hint": "line meaning"
+},
+"10053": {
+"en": "괜찮아요 is a Swiss-army phrase: 'it's OK / I'm fine / no problem / no thank you'. Tone and context decide which.",
+"ko": "",
+"hint": "learner note"
+},
+"10054": {
+"en": "That's 13,000 won total.",
+"ko": "",
+"hint": "line meaning"
+},
+"10055": {
+"en": "다 해서 = 'all together'. 만 삼천 = 10,000 + 3,000 = 13,000.",
+"ko": "",
+"hint": "learner note"
+},
+"10056": {
+"en": "I'll pay by card.",
+"ko": "",
+"hint": "line meaning"
+},
+"10057": {
+"en": "Same pattern as cafe scene — 로 marks 'by / with', 할게요 = 'I'll do it'.",
+"ko": "",
+"hint": "learner note"
+},
+"10058": {
+"en": "Minjun, this is my friend John. He's from the US.",
+"ko": "",
+"hint": "line meaning"
+},
+"10059": {
+"en": "이쪽 = 'this side / this person' — the standard introduction frame. -아 after a name is a casual vocative used among friends.",
+"ko": "",
+"hint": "learner note"
+},
+"10060": {
+"en": "Hello. It's nice to meet you.",
+"ko": "",
+"hint": "line meaning"
+},
+"10061": {
+"en": "처음 뵙겠습니다 is the formal first-meeting phrase. -겠습니다 sounds polished and respectful — common when meeting someone's family or a senior.",
+"ko": "",
+"hint": "learner note"
+},
+"10062": {
+"en": "My name is John.",
+"ko": "",
+"hint": "line meaning"
+},
+"10063": {
+"en": "-(이)라고 합니다 = 'I am called ~'. The polite formal self-introduction frame.",
+"ko": "",
+"hint": "learner note"
+},
+"10064": {
+"en": "Pleased to meet you. Where are you from?",
+"ko": "",
+"hint": "line meaning"
+},
+"10065": {
+"en": "반갑습니다 is more formal than 반가워요. 어디서 = 'from where'. 오셨어요 = honorific past polite of 오다 (to come).",
+"ko": "",
+"hint": "learner note"
+},
+"10066": {
+"en": "I'm from the US. From Chicago.",
+"ko": "",
+"hint": "line meaning"
+},
+"10067": {
+"en": "에서 marks origin/source. Tagging a noun with -요 turns a one-word answer into a polite phrase.",
+"ko": "",
+"hint": "learner note"
+},
+"10068": {
+"en": "엔 = 에 + 는 (location topic, contracted). 계시다 is the honorific form of 있다 ('to be / stay').",
+"ko": "",
+"hint": "learner note"
+},
+"10069": {
+"en": "Two months. Please be good to me.",
+"ko": "",
+"hint": "line meaning"
+},
+"10070": {
+"en": "잘 부탁드립니다 (literally 'I humbly ask for your favor') is a set closing phrase when starting a relationship — work, study, friendship.",
+"ko": "",
+"hint": "learner note"
+},
+"10071": {
+"en": "The bibimbap here is really famous. Try it once.",
+"ko": "",
+"hint": "line meaning"
+},
+"10072": {
+"en": "한번 -아/어 봐 = 'try ~ once'. Casual register because they're friends — note no -요.",
+"ko": "",
+"hint": "learner note"
+},
+"10073": {
+"en": "OK. Then I'll have bibimbap.",
+"ko": "",
+"hint": "line meaning"
+},
+"10074": {
+"en": "그럼 = 'then / in that case'. -ㄹ게 is the casual version of -ㄹ게요 (committed intent).",
+"ko": "",
+"hint": "learner note"
+},
+"10075": {
+"en": "Welcome. Would you like to order?",
+"ko": "",
+"hint": "line meaning"
+},
+"10076": {
+"en": "어서 오세요 is the universal Korean welcome to a guest. Servers, shopkeepers, hosts all use it.",
+"ko": "",
+"hint": "learner note"
+},
+"10077": {
+"en": "Two bibimbap and one kimchi stew, please.",
+"ko": "",
+"hint": "line meaning"
+},
+"10078": {
+"en": "Counters: 두 개 = 'two (general items)', 하나 = 'one' (used standalone). -랑 = casual 'and / with'.",
+"ko": "",
+"hint": "learner note"
+},
+"10079": {
+"en": "Is spicy food OK?",
+"ko": "",
+"hint": "line meaning"
+},
+"10080": {
+"en": "매운 거 = 'spicy thing'. Korean restaurants commonly check spice tolerance with foreigners.",
+"ko": "",
+"hint": "learner note"
+},
+"10081": {
+"en": "A little spicy is fine.",
+"ko": "",
+"hint": "line meaning"
+},
+"10082": {
+"en": "건 = 거 + 는 (contracted). The whole noun phrase '매운 것' is the topic of comment.",
+"ko": "",
+"hint": "learner note"
+},
+"10083": {
+"en": "What would you like to drink?",
+"ko": "",
+"hint": "line meaning"
+},
+"10084": {
+"en": "Same 'how shall I do?' frame as the cafe scenario — 어떻게 하시겠어요 covers many service questions.",
+"ko": "",
+"hint": "learner note"
+},
+"10085": {
+"en": "Two glasses of water is fine. Thank you.",
+"ko": "",
+"hint": "line meaning"
+},
+"10086": {
+"en": "-이면 돼요 = '~ is enough / that's all I need'. Useful for politely declining upsells.",
+"ko": "",
+"hint": "learner note"
+},
+"10087": {
+"en": "Excuse me. How do I get to Gangnam Station?",
+"ko": "",
+"hint": "line meaning"
+},
+"10088": {
+"en": "저, 죄송한데요 is the standard polite opener for stopping a stranger. 어떻게 가요 = 'how do you go'.",
+"ko": "",
+"hint": "learner note"
+},
+"10089": {
+"en": "Take Line 2.",
+"ko": "",
+"hint": "line meaning"
+},
+"10090": {
+"en": "2호선 = 'Line 2'. -시면 돼요 = '~ then it's fine' — extremely common in directions and instructions.",
+"ko": "",
+"hint": "learner note"
+},
+"10091": {
+"en": "Do I have to transfer here?",
+"ko": "",
+"hint": "line meaning"
+},
+"10092": {
+"en": "갈아타다 = 'to transfer (between trains/buses)'. -아야 돼요 = 'have to ~' (obligation).",
+"ko": "",
+"hint": "learner note"
+},
+"10093": {
+"en": "Yes, transfer at the next station.",
+"ko": "",
+"hint": "line meaning"
+},
+"10094": {
+"en": "다음 역 = 'next station'. -세요 attached to a verb is a polite directive — softer than a command.",
+"ko": "",
+"hint": "learner note"
+},
+"10095": {
+"en": "How long does it take?",
+"ko": "",
+"hint": "line meaning"
+},
+"10096": {
+"en": "Same phrase you saw in the taxi scenario — works for any duration question.",
+"ko": "",
+"hint": "learner note"
+},
+"10097": {
+"en": "한 (before a number) = 'about'. 쯤 attached to a number/time = 'approximately'. Use either or both.",
+"ko": "",
+"hint": "learner note"
+},
+"10098": {
+"en": "Excuse me, how much are these apples?",
+"ko": "",
+"hint": "line meaning"
+},
+"10099": {
+"en": "사장님 = 'boss / owner' (honorific 님). The standard way to address shopkeepers and stall vendors.",
+"ko": "",
+"hint": "learner note"
+},
+"10100": {
+"en": "Five thousand won per bag.",
+"ko": "",
+"hint": "line meaning"
+},
+"10101": {
+"en": "한 봉지 = 'one bag'. -에 (distributive) gives the 'per/each' meaning: 한 봉지에 = 'per bag'.",
+"ko": "",
+"hint": "learner note"
+},
+"10102": {
+"en": "That's a bit pricey — can you give me a discount?",
+"ko": "",
+"hint": "line meaning"
+},
+"10103": {
+"en": "깎다 literally means 'to shave / cut'. 깎아 주세요 = 'please cut (the price) for me' — the standard haggling request.",
+"ko": "",
+"hint": "learner note"
+},
+"10104": {
+"en": "Aw no, can't do that. Buy two bags and I'll knock off 1,000 won.",
+"ko": "",
+"hint": "line meaning"
+},
+"10105": {
+"en": "에이 is a soft refusal interjection. 사시면 = honorific conditional ('if you buy'). 빼 드릴게요 = humble 'I'll subtract for you'.",
+"ko": "",
+"hint": "learner note"
+},
+"10106": {
+"en": "Two bags then, please.",
+"ko": "",
+"hint": "line meaning"
+},
+"10107": {
+"en": "그럼 = 'then / in that case'. Accepts the vendor's compromise.",
+"ko": "",
+"hint": "learner note"
+},
+"10108": {
+"en": "OK, that's 9,000 won. Enjoy.",
+"ko": "",
+"hint": "line meaning"
+},
+"10109": {
+"en": "맛있게 드세요 (literally 'eat deliciously') is the universal Korean food farewell — vendors, hosts, parents all use it.",
+"ko": "",
+"hint": "learner note"
+},
+"10110": {
+"en": "Formal thank-you, used to close any transaction.",
+"ko": "",
+"hint": "learner note"
+},
+"10111": {
+"en": "Hi. I think I've caught a cold.",
+"ko": "",
+"hint": "line meaning"
+},
+"10112": {
+"en": "감기에 걸리다 = 'to catch a cold'. -ㄴ/은 거 같아요 = 'it seems like ~' — useful for hedging.",
+"ko": "",
+"hint": "learner note"
+},
+"10113": {
+"en": "What symptoms do you have?",
+"ko": "",
+"hint": "line meaning"
+},
+"10114": {
+"en": "어떤 = 'what kind of'. 증상 = 'symptoms'. 있으세요 = honorific 'do you have'.",
+"ko": "",
+"hint": "learner note"
+},
+"10115": {
+"en": "I'm coughing and my throat hurts.",
+"ko": "",
+"hint": "line meaning"
+},
+"10116": {
+"en": "기침 = 'cough'. -하고 connects clauses: 'cough + and'. 목이 아파요 = 'throat hurts'.",
+"ko": "",
+"hint": "learner note"
+},
+"10117": {
+"en": "Take this medicine and you should feel better.",
+"ko": "",
+"hint": "line meaning"
+},
+"10118": {
+"en": "드시다 = honorific of 먹다. 나아지다 = 'to get better'. -ㄹ 거예요 = future ('will ~').",
+"ko": "",
+"hint": "learner note"
+},
+"10119": {
+"en": "How many times a day?",
+"ko": "",
+"hint": "line meaning"
+},
+"10120": {
+"en": "하루에 = 'per day' (distributive 에). 몇 번 = 'how many times'.",
+"ko": "",
+"hint": "learner note"
+},
+"10121": {
+"en": "Three times after meals.",
+"ko": "",
+"hint": "line meaning"
+},
+"10122": {
+"en": "식후 = 'after meals' (식 'meal' + 후 'after' — Sino-Korean). 세 번 = 'three times'. 드세요 = polite honorific 'take/eat'.",
+"ko": "",
+"hint": "learner note"
+},
+"10123": {
+"en": "'Hello' — polite (-하세요 form). The all-purpose Korean greeting.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10124": {
+"en": "'shall I help you?' — 도와 (help) + 드릴 (humble give) + ㄹ까요 (shall I/we...?).",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10125": {
+"en": "Native counter prefix meaning 'one'. Pairs with counters like 잔 (cup), 명 (person), 개 (general thing).",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10126": {
+"en": "'please give (me)' — the workhorse polite request form. 주 (give) + 세요 (honorific polite).",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10127": {
+"en": "Topic marker: 'as for the size...'. Frames the size as the topic the speaker will comment on.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10128": {
+"en": "'how' — interrogative adverb. Common in service questions.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10129": {
+"en": "'as / with / in (the form of)'. Tags the chosen variant — here, the Tall size.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10130": {
+"en": "Topic marker: 'as for the payment...'.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10131": {
+"en": "Polite future intent: 하 (do) + 시 (honorific) + 겠 (will/intend) + 어요 (polite).",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10132": {
+"en": "'I'll do (it)' — speaker's own committed intent. -ㄹ게요 marks a promise or decision.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10133": {
+"en": "Humble 'I'll give'. Service speakers use 드리다 (humble give) instead of plain 주다.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10134": {
+"en": "'wait' (verb 기다리 + 어). Often followed by 주세요 to make a polite request.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10135": {
+"en": "Formal 'thank you'. -합니다 is the most formal ending — used in service, business, news.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10136": {
+"en": "Destination marker: 'to this address'.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10137": {
+"en": "'please go (for me)' — 가 (go) + 주 (give/favor) + 세요 (polite).",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10138": {
+"en": "근처 (nearby) + -네요 (mild discovery). 'Ah, it's nearby!' — speaker just realized.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10139": {
+"en": "'that's right'. Confirming response. From 맞다 (to be correct).",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10140": {
+"en": "'how much / how long' — interrogative adverb for quantity or duration.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10141": {
+"en": "'about / approximately'. Place after a quantity to soften it.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10142": {
+"en": "'we've arrived' — literally 'all came'. Set phrase used by taxi/bus drivers.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10143": {
+"en": "Formal copula 'it is'. Service form of -이에요 / -예요.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10144": {
+"en": "Polite-marking particle attached to a noun makes it a polite phrase: '카드요' = 'here's the card'.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10145": {
+"en": "'may you become / have'. Used in set phrases: 좋은 하루 되세요 (have a good day).",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10146": {
+"en": "'do you need?' — 필요하 (need) + 세요 (honorific polite question).",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10147": {
+"en": "'one' — native Korean number. Stands alone or before counters.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10148": {
+"en": "Topic marker: 'as for the bag...'.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10149": {
+"en": "원 (won, currency) + -이에요 (casual copula 'is').",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10150": {
+"en": "'it's OK / I'm fine / no thanks'. Multi-purpose phrase; tone clarifies meaning.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10151": {
+"en": "'all together / in total'. Combines 다 (all) + 해서 (doing-and-so).",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10152": {
+"en": "Same pattern as above. Casual 'is X won'.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10153": {
+"en": "'by card' — 카드 (card) + 로 (means/instrument particle).",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10154": {
+"en": "'I'll do (it)' — committed personal intent.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10155": {
+"en": "'this side / this person here'. Standard frame for introducing someone.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10156": {
+"en": "Topic marker: 'as for this person...'.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10157": {
+"en": "'from' — marks origin / source.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10158": {
+"en": "Formal first-meeting phrase. Literally 'I shall meet for the first time'. Use with elders, in-laws, business contacts.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10159": {
+"en": "'I am called ~'. The standard formal self-introduction template: [name] + (이)라고 합니다.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10160": {
+"en": "'Pleased to meet you' (formal). 반가워요 is the slightly less formal version.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10161": {
+"en": "'from where' — 어디 (where) + 서 (contracted 에서, action site / origin).",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10162": {
+"en": "Honorific past polite of 오다 ('to come'): 오 + 시 (honorific) + 었 (past) + 어요 (polite).",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10163": {
+"en": "Contraction of 에 + 는. Marks the location AND topicalizes it: 'as for in Korea...'.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10164": {
+"en": "'how much / how long'. Asks about quantity or duration.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10165": {
+"en": "Honorific past polite of 있다 / 계시다 ('to be / stay'). Used because the subject is the listener — respect.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10166": {
+"en": "'It became / it's been'. From 되다. Used for elapsed time, age, completion.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10167": {
+"en": "Formal goodwill closing. Literally 'I humbly ask for [your] favor well'. Standard phrase when starting a relationship.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10168": {
+"en": "Subject marker — 'the bibimbap (specifically) is famous'.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10169": {
+"en": "'Try ~ once' frame: 한번 + verb + -아/어 봐. Friendly suggestion.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10170": {
+"en": "'Then / in that case'. Bridges the friend's suggestion to John's decision.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10171": {
+"en": "Casual committed intent: 'I'll eat (it)'. The polite version is 먹을게요.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10172": {
+"en": "Universal Korean welcome to a guest. Heard in shops, restaurants, hotels.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10173": {
+"en": "Polite future-intent question: 주문 (order) + 하 (do) + 시 (honorific) + 겠 (will) + 어요 (polite).",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10174": {
+"en": "'Two (general items)'. 두 is the native counter prefix; 개 is the generic counter.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10175": {
+"en": "Casual 'and / with'. Polite equivalent: 와/과 or 하고.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10176": {
+"en": "'Spicy thing/food'. 매운 (spicy, attributive) + 거 (informal 것).",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10177": {
+"en": "Polite honorific 'are you OK with ~?'. The honorific 시 inserts before -어요.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10178": {
+"en": "'A little'. Softens a statement — a beloved Korean conversational tool.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10179": {
+"en": "Contraction of 거 + 는 (topic marker on the informal 것).",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10180": {
+"en": "Topic marker: 'as for drinks...'.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10181": {
+"en": "'How'. Goes with 하다 to ask how someone wants something done.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10182": {
+"en": "'(If it's) ~ then it's fine'. Useful for politely declining upsells: 그것만 있으면 돼요 ('only that is enough').",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10183": {
+"en": "Formal 'thank you' — also used to end a transactional exchange.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10184": {
+"en": "'Excuse me / sorry but ~'. The standard opener when stopping a stranger.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10185": {
+"en": "Destination marker — 'to Gangnam Station'.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10186": {
+"en": "Honorific 시 + condition 면 + 돼요 ('is fine'). Together: 'you can take ~'. Universal pattern for instructions.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10187": {
+"en": "'From here'. 여기 (here) + 서 (contracted 에서, action site).",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10188": {
+"en": "'Have to transfer'. -아/어야 돼요 expresses obligation.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10189": {
+"en": "Marks the location where the action (transfer) happens.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10190": {
+"en": "'How long / how much'. Asks duration or quantity.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10191": {
+"en": "'About (with a number)'. Native Korean approximation word.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10192": {
+"en": "'Approximately'. Attaches to a number/time. Can co-occur with 한.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10193": {
+"en": "'Boss / owner' (honorific 님). Standard way to address a shopkeeper or stall vendor.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10194": {
+"en": "'How much is it?'. The single most useful shopping phrase in Korean.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10195": {
+"en": "'One bag'. Native counter 한 + 봉지 (bag).",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10196": {
+"en": "Distributive: 'per / each'. So 한 봉지에 = 'per bag'.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10197": {
+"en": "'A bit / kindly'. Softens the complaint about the price.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10198": {
+"en": "'Please give me a discount' — literally 'shave (price) for me, please'. The classic haggling request.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10199": {
+"en": "'No / can't do that' (literally 'not works'). Standard polite refusal.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10200": {
+"en": "Honorific conditional: 'if you (would) buy'. Vendor flatters the buyer with 시.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10201": {
+"en": "Humble 'I'll subtract for you'. 드리다 = humble version of 주다 (give).",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10202": {
+"en": "'Then / in that case'. Accepts the counter-offer.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10203": {
+"en": "'Enjoy your meal' (literally 'eat deliciously'). Universal Korean food farewell from vendors, hosts, family.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10204": {
+"en": "'A cold (illness)'. 감기에 걸리다 = 'to catch a cold'.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10205": {
+"en": "'It seems I've caught (it)'. The -ㄴ/은 거 같아요 frame softens any medical claim.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10206": {
+"en": "'What kind of'. Use before a noun: 어떤 책 = 'what kind of book'.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10207": {
+"en": "'Symptoms'. Sino-Korean (證狀) — same kanji concept Japanese speakers will recognize.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10208": {
+"en": "Honorific 'do you have?'. 있다 + 으세요.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10209": {
+"en": "'Cough'. 기침하다 = 'to cough'.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10210": {
+"en": "'And / with' (also used as a connector after verbs and nouns).",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10211": {
+"en": "'Hurts / is sore'. 아프다 → 아파요 in polite form. The 으-irregular drops 으 before 아/어.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10212": {
+"en": "'Medicine'. Sino-Korean (藥).",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10213": {
+"en": "Honorific conditional of 먹다 (eat): 'if you take/eat'.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10214": {
+"en": "'(You) will get better' — 나아지다 (to get better) + 시 (honorific) + ㄹ (future attributive).",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10215": {
+"en": "Distributive: 'per (day)'.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10216": {
+"en": "'How many times'. 몇 = 'how many' (small numbers); 번 = counter for occurrences.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10217": {
+"en": "'After meals' — 식 (meal, 食) + 후 (after, 後). Sino-Korean compound seen on every pill bottle.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10218": {
+"en": "Honorific polite imperative: 'please take / eat (this)'. Softer than 먹으세요.",
+"ko": "",
+"hint": "grammar annotation"
+},
+"10219": {
+"en": "(ending)",
+"ko": "어",
+"hint": "word meaning"
+},
+"10220": {
+"en": "(particle)",
+"ko": "이",
+"hint": "word meaning"
+},
+"10221": {
+"en": "(my) mother",
+"ko": "엄마",
+"hint": "word meaning"
+},
+"10222": {
+"en": "(profanity)",
+"ko": "씨발",
+"hint": "word meaning"
+},
+"10223": {
+"en": "(name)",
+"ko": "윤",
+"hint": "word meaning"
+},
+"10224": {
+"en": "(fragment)",
+"ko": "계",
+"hint": "word meaning"
+},
+"10225": {
+"en": "(one's) height",
+"ko": "키",
+"hint": "word meaning"
+},
+"10226": {
+"en": "(rude) eat",
+"ko": "처먹다",
+"hint": "word meaning"
+},
+"10227": {
+"en": "(rude) die",
+"ko": "뒈지다",
+"hint": "word meaning"
+},
+"10228": {
+"en": "(title)",
+"ko": "좌상",
+"hint": "word meaning"
+},
+"10229": {
+"en": "Did you drink?",
+"ko": "술 마셨어?",
+"hint": "dialogue line meaning"
+},
+"10230": {
+"en": "No, I only had cola. Really.",
+"ko": "아니, 난 콜라만 마셨어. 진짜야.",
+"hint": "dialogue line meaning"
+},
+"10231": {
+"en": "You sound really tired.",
+"ko": "목소리가 많이 피곤한 사람 같은데?",
+"hint": "dialogue line meaning"
+},
+"10232": {
+"en": "(Going down) Yes, but we don't have a car. I think you called the wrong unit.",
+"ko": "(내려가서) 네, 저희는 차 없는데요. 잘못 부르신 거 같아요.",
+"hint": "dialogue line meaning"
+}
+}
