@@ -68,10 +68,13 @@ class _VocabularyScreenState extends State<VocabularyScreen> {
     final rows = await (db.select(db.vocab)..orderBy([(t) => OrderingTerm.asc(t.rank)])).get();
     final roman = DramaService.instance.romanOf;
     // 문법 조각(조사·어미·접사)은 그림을 그릴 수 없어 언어감각 「G 문법 조각」으로 옮김(사용자 12-10). 하다 뿌리(죄송→죄송하다)만 낱말로 남긴다.
-    final roots = await _grammarRoots();
+    final gp = await _grammarPieces();
+    final roots = (gp['roots'] as Map?)?.cast<String, dynamic>() ?? const <String, dynamic>{};
+    // moved = 의존명사·굳은 표현(언어감각으로 옮김), hide = 이름·분석 조각·욕설
+    final out = {...?(gp['moved'] as List?)?.cast<String>(), ...?(gp['hide'] as List?)?.cast<String>()};
     final cliff = [
       for (final v in rows)
-        if (v.rank <= maxRank && !BasicWords.skip.contains(v.word))
+        if (v.rank <= maxRank && !BasicWords.skip.contains(v.word) && !out.contains(v.word))
           if (v.pos != 'grammar' || v.word == '하다')
             _Word(v.rank, v.word, roman[v.word] ?? '', gl(v.glossEn ?? ''), regionOf(v.rank))
           else if (roots[v.word] case final r?)
@@ -86,11 +89,10 @@ class _VocabularyScreenState extends State<VocabularyScreen> {
     } catch (_) {}
   }
 
-  /// `grammar/grammar_pieces_ko.json` 의 roots — {뿌리: {word, rd, en}}. 없으면 빈 표(문법 조각은 모두 빠짐).
-  static Future<Map<String, dynamic>> _grammarRoots() async {
+  /// `grammar/grammar_pieces_ko.json` — {roots: {뿌리: {word, rd, en}}, moved: [...], hide: [...]}. 없으면 빈 표.
+  static Future<Map<String, dynamic>> _grammarPieces() async {
     try {
-      final j = json.decode(await ScriptSync.instance.load('grammar/grammar_pieces_ko.json')) as Map<String, dynamic>;
-      return (j['roots'] as Map?)?.cast<String, dynamic>() ?? const {};
+      return json.decode(await ScriptSync.instance.load('grammar/grammar_pieces_ko.json')) as Map<String, dynamic>;
     } catch (_) {
       return const {};
     }

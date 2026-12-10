@@ -1,0 +1,194 @@
+[
+{
+"ranks": [
+61
+],
+"cat": "bound",
+"word": "수",
+"head": "-(으)ㄹ 수 있다/없다",
+"en": "can / cannot",
+"tip": "Bound noun 수 \"way, possibility\". Verb + -(으)ㄹ 수 있다 = can; 없다 = cannot.",
+"ko": "저는 한국어를 읽을 수 있어요.",
+"en_ex": "I can read Korean."
+},
+{
+"ranks": [
+140
+],
+"cat": "bound",
+"word": "적",
+"head": "-(으)ㄴ 적이 있다/없다 · -적",
+"en": "have (never) done; -ic, -al",
+"tip": "As a bound noun 적 means \"an occasion\": -(으)ㄴ 적이 있다 = have done before. As a suffix, -적 makes adjectives like 문화적 (cultural).",
+"ko": "제주도에 가 본 적이 있어요?",
+"en_ex": "Have you ever been to Jeju?"
+},
+{
+"ranks": [
+150
+],
+"cat": "bound",
+"word": "데",
+"head": "-는 데",
+"en": "place; in doing ~",
+"tip": "Bound noun 데 \"place, point, case\". Written apart from the verb, unlike the linking ending -는데 (but).",
+"ko": "이 근처에 조용히 공부할 데가 있어요?",
+"en_ex": "Is there a quiet place to study near here?"
+},
+{
+"ranks": [
+186
+],
+"cat": "bound",
+"word": "줄",
+"head": "-(으)ㄹ 줄 알다/모르다",
+"en": "know how to; thought that",
+"tip": "Verb + -(으)ㄹ 줄 알다 = know how to do. -(으)ㄴ/는 줄 알았다 = I thought (wrongly) that.",
+"ko": "저는 김치찌개를 만들 줄 알아요.",
+"en_ex": "I know how to make kimchi stew."
+},
+{
+"ranks": [
+188
+],
+"cat": "bound",
+"word": "때문",
+"head": "때문에",
+"en": "because of",
+"tip": "Noun + 때문에, or verb + -기 때문에. Gives a reason, often for something negative.",
+"ko": "비 때문에 약속에 늦었어요.",
+"en_ex": "I was late for the appointment because of the rain."
+},
+{
+"ranks": [
+194
+],
+"cat": "bound",
+"word": "터",
+"head": "-(으)ㄹ 테니까 · -(으)ㄹ 텐데",
+"en": "I will ~, so; it would be ~",
+"tip": "터 \"intention, expectation\" only appears inside set endings: -(으)ㄹ 테니까 (I will ~, so you ~), -(으)ㄹ 텐데 (it must be ~).",
+"ko": "제가 살 테니까 많이 드세요.",
+"en_ex": "It is on me, so eat a lot."
+},
+{
+"ranks": [
+330
+],
+"cat": "bound",
+"word": "대로",
+"head": "대로",
+"en": "as; according to; as soon as",
+"tip": "After a noun or -는/-(으)ㄴ: \"just as, following\". -는 대로 can also mean \"as soon as\".",
+"ko": "선생님이 말한 대로 했어요.",
+"en_ex": "I did it just as the teacher said."
+},
+{
+"ranks": [
+482
+],
+"cat": "bound",
+"word": "건",
+"head": "건 (것은)",
+"en": "the thing is; as for the thing",
+"tip": "Spoken short form of 것은. Likewise 게 = 것이, 걸 = 것을, 거 = 것.",
+"ko": "제가 좋아하는 건 매운 음식이에요.",
+"en_ex": "What I like is spicy food."
+},
+{
+"ranks": [
+618
+],
+"cat": "bound",
+"word": "만큼",
+"head": "만큼",
+"en": "as much as; to the extent",
+"tip": "After a noun or -는/-(으)ㄴ/-(으)ㄹ: equal amount or degree.",
+"ko": "저도 민준 씨만큼 키가 커요.",
+"en_ex": "I am as tall as Minjun."
+},
+{
+"ranks": [
+941
+],
+"cat": "bound",
+"word": "듯",
+"head": "-(으)ㄴ/는/-(으)ㄹ 듯(하다)",
+"en": "as if; seems like",
+"tip": "A guess or likeness: \"it seems ~, as if ~\". A little bookish; in speech -는 것 같다 is more common.",
+"ko": "오늘은 비가 올 듯해요.",
+"en_ex": "It looks like it will rain today."
+},
+{
+"ranks": [
+951
+],
+"cat": "bound",
+"word": "채",
+"head": "-(으)ㄴ 채(로)",
+"en": "while still ~ (state kept)",
+"tip": "Doing something while a previous state stays unchanged.",
+"ko": "불을 켠 채로 잠들었어요.",
+"en_ex": "I fell asleep with the light on."
+},
+{
+"ranks": [
+1956
+],
+"cat": "bound",
+"word": "겸",
+"head": "겸",
+"en": "and also; combined with",
+"tip": "Between two nouns (아침 겸 점심 = brunch) or after -(으)ㄹ: doing two things at once.",
+"ko": "산책할 겸 편의점에 다녀왔어요.",
+"en_ex": "I went to the convenience store, partly to take a walk."
+},
+{
+"ranks": [
+57
+],
+"cat": "bound",
+"word": "씨",
+"head": "씨",
+"en": "Mr. / Ms. (after a name)",
+"tip": "Polite title after a full or given name, for equals. Not used for yourself or for someone clearly senior — use a job title there.",
+"ko": "유진 씨, 주말에 뭐 했어요?",
+"en_ex": "Yujin, what did you do on the weekend?"
+},
+{
+"ranks": [
+345
+],
+"cat": "bound",
+"word": "대하다",
+"head": "에 대해(서) · 에 대한",
+"en": "about; regarding",
+"tip": "Almost always in the set forms N에 대해(서) \"about N\" and N에 대한 + noun.",
+"ko": "한국 문화에 대해 더 알고 싶어요.",
+"en_ex": "I want to know more about Korean culture."
+},
+{
+"ranks": [
+1934
+],
+"cat": "bound",
+"word": "관하다",
+"head": "에 관해(서) · 에 관한",
+"en": "concerning; on",
+"tip": "Formal twin of 에 대해. Common in titles and news: N에 관한 + noun.",
+"ko": "환경에 관한 책을 읽고 있어요.",
+"en_ex": "I am reading a book on the environment."
+},
+{
+"ranks": [
+388
+],
+"cat": "bound",
+"word": "란",
+"head": "(이)란",
+"en": "as for; what is called",
+"tip": "Short for (이)라는 것은. Defines or sums up a topic: \"X is, you know, ...\".",
+"ko": "친구란 힘들 때 옆에 있어 주는 사람이에요.",
+"en_ex": "A friend is someone who stays by you in hard times."
+}
+]

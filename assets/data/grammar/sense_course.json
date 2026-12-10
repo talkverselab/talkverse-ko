@@ -3204,6 +3204,189 @@
      ]
     },
     {
+     "id": "G-bound",
+     "kind": "ref",
+     "title": "Bound nouns & set phrases",
+     "points": [
+      {
+       "head": "씨  Mr. / Ms. (after a name)",
+       "tip": "Polite title after a full or given name, for equals. Not used for yourself or for someone clearly senior — use a job title there.",
+       "sentences": [
+        {
+         "ko": "유진 씨, 주말에 뭐 했어요?",
+         "rd": "yujin ssi, jumare mwo haesseoyo?",
+         "en": "Yujin, what did you do on the weekend?"
+        }
+       ]
+      },
+      {
+       "head": "-(으)ㄹ 수 있다/없다  can / cannot",
+       "tip": "Bound noun 수 \"way, possibility\". Verb + -(으)ㄹ 수 있다 = can; 없다 = cannot.",
+       "sentences": [
+        {
+         "ko": "저는 한국어를 읽을 수 있어요.",
+         "rd": "jeoneun hangugeoreul ilgeul su isseoyo.",
+         "en": "I can read Korean."
+        }
+       ]
+      },
+      {
+       "head": "-(으)ㄴ 적이 있다/없다 · -적  have (never) done; -ic, -al",
+       "tip": "As a bound noun 적 means \"an occasion\": -(으)ㄴ 적이 있다 = have done before. As a suffix, -적 makes adjectives like 문화적 (cultural).",
+       "sentences": [
+        {
+         "ko": "제주도에 가 본 적이 있어요?",
+         "rd": "jejudoe ga bon jeogi isseoyo?",
+         "en": "Have you ever been to Jeju?"
+        }
+       ]
+      },
+      {
+       "head": "-는 데  place; in doing ~",
+       "tip": "Bound noun 데 \"place, point, case\". Written apart from the verb, unlike the linking ending -는데 (but).",
+       "sentences": [
+        {
+         "ko": "이 근처에 조용히 공부할 데가 있어요?",
+         "rd": "i geuncheoe joyonghi gongbuhal dega isseoyo?",
+         "en": "Is there a quiet place to study near here?"
+        }
+       ]
+      },
+      {
+       "head": "-(으)ㄹ 줄 알다/모르다  know how to; thought that",
+       "tip": "Verb + -(으)ㄹ 줄 알다 = know how to do. -(으)ㄴ/는 줄 알았다 = I thought (wrongly) that.",
+       "sentences": [
+        {
+         "ko": "저는 김치찌개를 만들 줄 알아요.",
+         "rd": "jeoneun gimchijjigaereul mandeul jul arayo.",
+         "en": "I know how to make kimchi stew."
+        }
+       ]
+      },
+      {
+       "head": "때문에  because of",
+       "tip": "Noun + 때문에, or verb + -기 때문에. Gives a reason, often for something negative.",
+       "sentences": [
+        {
+         "ko": "비 때문에 약속에 늦었어요.",
+         "rd": "bi ttaemune yaksoge neujeosseoyo.",
+         "en": "I was late for the appointment because of the rain."
+        }
+       ]
+      },
+      {
+       "head": "-(으)ㄹ 테니까 · -(으)ㄹ 텐데  I will ~, so; it would be ~",
+       "tip": "터 \"intention, expectation\" only appears inside set endings: -(으)ㄹ 테니까 (I will ~, so you ~), -(으)ㄹ 텐데 (it must be ~).",
+       "sentences": [
+        {
+         "ko": "제가 살 테니까 많이 드세요.",
+         "rd": "jega sal tenikka mani deuseyo.",
+         "en": "It is on me, so eat a lot."
+        }
+       ]
+      },
+      {
+       "head": "대로  as; according to; as soon as",
+       "tip": "After a noun or -는/-(으)ㄴ: \"just as, following\". -는 대로 can also mean \"as soon as\".",
+       "sentences": [
+        {
+         "ko": "선생님이 말한 대로 했어요.",
+         "rd": "seonsaengnimi malhan daero haesseoyo.",
+         "en": "I did it just as the teacher said."
+        }
+       ]
+      },
+      {
+       "head": "에 대해(서) · 에 대한  about; regarding",
+       "tip": "Almost always in the set forms N에 대해(서) \"about N\" and N에 대한 + noun.",
+       "sentences": [
+        {
+         "ko": "한국 문화에 대해 더 알고 싶어요.",
+         "rd": "hanguk munhwae daehae deo algo sipeoyo.",
+         "en": "I want to know more about Korean culture."
+        }
+       ]
+      },
+      {
+       "head": "(이)란  as for; what is called",
+       "tip": "Short for (이)라는 것은. Defines or sums up a topic: \"X is, you know, ...\".",
+       "sentences": [
+        {
+         "ko": "친구란 힘들 때 옆에 있어 주는 사람이에요.",
+         "rd": "chinguran himdeul ttae yeope isseo juneun saramieyo.",
+         "en": "A friend is someone who stays by you in hard times."
+        }
+       ]
+      },
+      {
+       "head": "건 (것은)  the thing is; as for the thing",
+       "tip": "Spoken short form of 것은. Likewise 게 = 것이, 걸 = 것을, 거 = 것.",
+       "sentences": [
+        {
+         "ko": "제가 좋아하는 건 매운 음식이에요.",
+         "rd": "jega joahaneun geon maeun eumsigieyo.",
+         "en": "What I like is spicy food."
+        }
+       ]
+      },
+      {
+       "head": "만큼  as much as; to the extent",
+       "tip": "After a noun or -는/-(으)ㄴ/-(으)ㄹ: equal amount or degree.",
+       "sentences": [
+        {
+         "ko": "저도 민준 씨만큼 키가 커요.",
+         "rd": "jeodo minjun ssimankeum kiga keoyo.",
+         "en": "I am as tall as Minjun."
+        }
+       ]
+      },
+      {
+       "head": "-(으)ㄴ/는/-(으)ㄹ 듯(하다)  as if; seems like",
+       "tip": "A guess or likeness: \"it seems ~, as if ~\". A little bookish; in speech -는 것 같다 is more common.",
+       "sentences": [
+        {
+         "ko": "오늘은 비가 올 듯해요.",
+         "rd": "oneureun biga ol deuthaeyo.",
+         "en": "It looks like it will rain today."
+        }
+       ]
+      },
+      {
+       "head": "-(으)ㄴ 채(로)  while still ~ (state kept)",
+       "tip": "Doing something while a previous state stays unchanged.",
+       "sentences": [
+        {
+         "ko": "불을 켠 채로 잠들었어요.",
+         "rd": "bureul kyeon chaero jamdeureosseoyo.",
+         "en": "I fell asleep with the light on."
+        }
+       ]
+      },
+      {
+       "head": "에 관해(서) · 에 관한  concerning; on",
+       "tip": "Formal twin of 에 대해. Common in titles and news: N에 관한 + noun.",
+       "sentences": [
+        {
+         "ko": "환경에 관한 책을 읽고 있어요.",
+         "rd": "hwangyeonge gwanhan chaegeul ikgo isseoyo.",
+         "en": "I am reading a book on the environment."
+        }
+       ]
+      },
+      {
+       "head": "겸  and also; combined with",
+       "tip": "Between two nouns (아침 겸 점심 = brunch) or after -(으)ㄹ: doing two things at once.",
+       "sentences": [
+        {
+         "ko": "산책할 겸 편의점에 다녀왔어요.",
+         "rd": "sanchaekal gyeom pyeonuijeome danyeowasseoyo.",
+         "en": "I went to the convenience store, partly to take a walk."
+        }
+       ]
+      }
+     ]
+    },
+    {
      "id": "G-affix",
      "kind": "ref",
      "title": "Prefixes & suffixes",
