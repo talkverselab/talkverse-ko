@@ -28,6 +28,7 @@ def line(e, t):
     return f'{who}「{ko}」'
 eps = sorted(f for f in glob.glob(f'{ROOT}/assets/data/dialogues/R[0-4]/*/*.json') if os.path.basename(f).startswith(pre))
 eps.sort(key=lambda f: os.path.basename(f), reverse='--rev' in sys.argv)  # --rev = 뒤에서부터(크롬 두 개로 나눠 돌릴 때)
+NOTES = json.load(open(f'{ART}/redo_notes.json', encoding='utf-8')) if os.path.exists(f'{ART}/redo_notes.json') else {}
 reqs = 0; fails = 0; room = False
 for f in eps:
     e = json.load(open(f, encoding='utf-8')); eid = e['id']; out = f'{ART}/{eid}'; os.makedirs(out, exist_ok=True)
@@ -44,16 +45,21 @@ for f in eps:
             grp = miss[i:i + 4]
             cast = ' / '.join(CAST.get(eid, {}).get(k) or f'{k} {v}' for k, v in e['speakers'].items())
             body = [f"Generate exactly {len(grp)} separate images now, one per cut, in order. No text reply.",
-                    "Style for every image: soft 3D clay/felt doll figures, round faces, pastel colors, warm bright lighting, soft shadows, wide horizontal 16:9.",
-                    "No speech bubbles, no letters, no captions, no numbers, no logos anywhere; phone and monitor screens blank. Empty space above the heads. Everyday realistic scene, 12+.",
+                    "Style for every image: soft 3D clay/felt doll figures, round faces, pastel colors, warm bright lighting, soft shadows, wide horizontal 16:9, picture fills the whole frame (no white bands or borders).",
+                    "Keep every person and every important object inside the CENTER 3:2 area; the left and right edges (about 8% each) will be cropped.",
+                    "No speech bubbles, no letters, no captions, no numbers, no logos, no signs with writing anywhere; phone and monitor screens blank. No alcohol, no bottles. Empty space above the heads. Everyday realistic scene, 12+.",
                     f"Scene (Korean): {e['scene']}",
-                    f"Fixed cast - draw them exactly like this in EVERY image, never change hair color, hairstyle or clothes colors: {cast}"]
+                    f"Fixed cast - draw them exactly like this in EVERY image: {cast}",
+                    "Continuity rules for EVERY image: same face, same age, same hair length, hair color and hair texture (straight hair stays straight, never curly or wavy unless written above); same clothes and the same clothes colors; nobody gains a beard, mustache, hat, glasses or accessories that are not in the cast list; pets and objects keep the same colors."]
+            if NOTES.get(eid):
+                body.append('Must show: ' + NOTES[eid])
             if e.get('kind') == 'chat':
                 body.append("Chat episode: the two people are texting from two DIFFERENT rooms. EVERY image MUST be a vertical split-screen with a clear divider: left half = one person alone in their own room, right half = the other person alone in a different room, each looking at their own phone. Never put them on the same sofa or in the same room.")
             cmd = ['/usr/bin/python3', f'{here}/grok_images.py', f'{out}/req.md', f'{out}/tmp', str(len(grp)), '--tab', 'grok.com', '--wait', '420']
-            if os.path.exists(f'{out}/cut1.jpg'):
-                cmd += ['--attach', f'{out}/cut1.jpg']
-                body.append("The attached image is cut 1 of this same episode: keep the same faces, hair, clothes and place.")
+            ref = next((k for k in range(1, n + 1) if os.path.exists(f'{out}/cut{k}.jpg')), None)   # 컷1 을 다시 그릴 때는 남은 컷 중 첫 컷을 참고로
+            if ref:
+                cmd += ['--attach', f'{out}/cut{ref}.jpg']
+                body.append(f"The attached image is cut {ref} of this same episode. The people in every new image must be EXACTLY these people: identical faces, identical hair (length, color, straight/curly), identical clothes and colors, same age, same place.")
             for k in grp:
                 body.append(f'Cut {k} (show the moment with expressions and gestures only): ' + ' -> '.join(line(e, t) for t in cuts[k - 1]))
             open(f'{out}/req.md', 'w', encoding='utf-8').write('\n'.join(body) + '\n')
