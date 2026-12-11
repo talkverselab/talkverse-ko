@@ -55,7 +55,7 @@ for f in eps:
                 body.append('Must show: ' + NOTES[eid])
             if e.get('kind') == 'chat':
                 body.append("Chat episode: the two people are texting from two DIFFERENT rooms. EVERY image MUST be a vertical split-screen with a clear divider: left half = one person alone in their own room, right half = the other person alone in a different room, each looking at their own phone. Never put them on the same sofa or in the same room. Each person's room is EXACTLY the same in every image (same sofa or bed, same blanket and cushions with the same colors, same wall color, same lamp and furniture) and each person keeps the same phone color.")
-            cmd = ['/usr/bin/python3', f'{here}/grok_images.py', f'{out}/req.md', f'{out}/tmp', str(len(grp)), '--tab', 'grok.com', '--wait', '420']
+            cmd = ['/usr/bin/python3', f'{here}/grok_images.py', f'{out}/req.md', f'{out}/tmp', str(len(grp)), '--tab', 'grok.com', '--wait', '180']
             ref = next((k for k in range(1, n + 1) if os.path.exists(f'{out}/cut{k}.jpg')), None)   # 컷1 을 다시 그릴 때는 남은 컷 중 첫 컷을 참고로
             if ref:
                 cmd += ['--attach', f'{out}/cut{ref}.jpg']
