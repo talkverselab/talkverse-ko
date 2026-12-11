@@ -7,7 +7,7 @@ import '../../core/l10n.dart';
 import '../../drama/drama_theme.dart';
 import '../../services/script_sync.dart';
 
-/// 동네 지도의 장소 하나 — `assets/data/map_places.json`(서버 원고가 있으면 그것). x·y = 지도 안 자리(0~1).
+/// 동네 지도의 장소 하나 — `assets/data/map_places.json`(서버 원고가 있으면 그것). 지도 안 자리(0~1) = 그림 지도용 ix·iy(없으면 옛 x·y).
 class L0Place {
   final String id, name, emoji;
   final double x, y;
@@ -15,7 +15,7 @@ class L0Place {
 
   static List<L0Place> parse(String raw) => [
         for (final p in ((jsonDecode(raw) as Map<String, dynamic>)['places'] as List).cast<Map<String, dynamic>>())
-          L0Place(p['id'] as String, p['name'] as String, p['emoji'] as String? ?? '📍', (p['x'] as num).toDouble(), (p['y'] as num).toDouble()),
+          L0Place(p['id'] as String, p['name'] as String, p['emoji'] as String? ?? '📍', ((p['ix'] ?? p['x']) as num).toDouble(), ((p['iy'] ?? p['y']) as num).toDouble()),
       ];
 
   static Future<List<L0Place>>? _f;
@@ -26,7 +26,8 @@ class L0Place {
 /// 지도 비율 3:2.
 const double _aspect = 3 / 2;
 
-/// L0 상황 지도 — 그림 파일 없이 코드로 그린 동네(길·한강·나무·건물 자리) 위에 장소 핀.
+/// L0 상황 지도 — 그림 지도(assets/images/map/l0_town.jpg, 사용자 12-11 「지도 그록으로 새로 그려서 바꿔」) 위에 장소 핀.
+/// 그림을 못 읽으면 코드로 그린 동네(_TownPainter)를 깐다.
 /// 본보기 = 베트남어앱 `widgets/home_map.dart` 의 PlaceMap(핀 + 끝낸 묶음 수). 핀을 누르면 [onTap].
 class L0PlaceMap extends StatelessWidget {
   final List<L0Place> places;
@@ -44,7 +45,9 @@ class L0PlaceMap extends StatelessWidget {
           child: LayoutBuilder(builder: (context, c) {
             final pin = (c.maxWidth / 10).clamp(32.0, 58.0);
             return Stack(children: [
-              const Positioned.fill(child: CustomPaint(painter: _TownPainter())),
+              Positioned.fill(
+                child: Image.asset('assets/images/map/l0_town.jpg', fit: BoxFit.cover, errorBuilder: (_, _, _) => const CustomPaint(painter: _TownPainter())),
+              ),
               for (final p in places)
                 Positioned(
                   left: p.x * c.maxWidth - pin / 2,

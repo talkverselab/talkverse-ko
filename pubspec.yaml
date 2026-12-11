@@ -94,6 +94,7 @@ flutter:
     - assets/data/i18n/
     - assets/data/i18n_content/
     - assets/images/ipa/
+    - assets/images/map/
     - assets/data/freq/conv_words_ko.json
     - assets/data/sentences/ko_l0_sentences.json
     - assets/data/sentences/ko_l0_bundles.json
