@@ -49,7 +49,8 @@
      "오다",
      "oda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_02/cut1"
   },
   {
    "num": 2,
@@ -123,7 +124,8 @@
      "걸리다",
      "geollida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_02/cut2"
   },
   {
    "num": 4,
@@ -177,7 +179,8 @@
      "피우다",
      "piuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_02/cut3"
   },
   {
    "num": 6,
@@ -226,7 +229,8 @@
      "쉬다",
      "swida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_02/cut4"
   },
   {
    "num": 8,
@@ -275,7 +279,8 @@
      "깨끗하다",
      "kkaekkeuthada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_02/cut5"
   },
   {
    "num": 10,
@@ -349,7 +354,8 @@
      "일",
      "il"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_02/cut6"
   },
   {
    "num": 12,
@@ -418,7 +424,8 @@
      "쓰다",
      "sseuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_02/cut7"
   },
   {
    "num": 14,
@@ -512,7 +519,8 @@
      "오다",
      "oda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_02/cut8"
   },
   {
    "num": 16,
@@ -542,5 +550,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

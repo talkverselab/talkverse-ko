@@ -64,7 +64,8 @@
      "일",
      "il"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_25/cut1"
   },
   {
    "num": 2,
@@ -108,7 +109,8 @@
      "말",
      "mal"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_25/cut2"
   },
   {
    "num": 4,
@@ -152,7 +154,8 @@
      "이유",
      "iyu"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_25/cut3"
   },
   {
    "num": 6,
@@ -196,7 +199,8 @@
      "벌",
      "beol"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_25/cut4"
   },
   {
    "num": 8,
@@ -231,5 +235,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

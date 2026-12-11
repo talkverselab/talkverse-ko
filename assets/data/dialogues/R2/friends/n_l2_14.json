@@ -54,7 +54,8 @@
      "도저히",
      "dojeohi"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_14/cut1"
   },
   {
    "num": 2,
@@ -113,7 +114,8 @@
      "결국",
      "gyeolguk"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_14/cut2"
   },
   {
    "num": 4,
@@ -167,7 +169,8 @@
      "일기장",
      "ilgijang"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_14/cut3"
   },
   {
    "num": 6,
@@ -226,7 +229,8 @@
      "끝",
      "kkeut"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_14/cut4"
   },
   {
    "num": 8,
@@ -290,7 +294,8 @@
      "시키다",
      "sikida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_14/cut5"
   },
   {
    "num": 10,
@@ -339,7 +344,8 @@
      "진짜",
      "jinjja"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_14/cut6"
   },
   {
    "num": 12,
@@ -379,5 +385,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

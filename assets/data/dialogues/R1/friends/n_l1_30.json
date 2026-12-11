@@ -59,7 +59,8 @@
      "가다",
      "gada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_30/cut1"
   },
   {
    "num": 2,
@@ -103,7 +104,8 @@
      "타다",
      "tada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_30/cut2"
   },
   {
    "num": 4,
@@ -162,7 +164,8 @@
      "비밀",
      "bimil"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_30/cut3"
   },
   {
    "num": 6,
@@ -216,7 +219,8 @@
      "만나다",
      "mannada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_30/cut4"
   },
   {
    "num": 8,
@@ -246,5 +250,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

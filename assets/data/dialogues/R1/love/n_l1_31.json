@@ -44,7 +44,8 @@
      "벌써",
      "beolsseo"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_31/cut1"
   },
   {
    "num": 2,
@@ -103,7 +104,8 @@
      "마시다",
      "masida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_31/cut2"
   },
   {
    "num": 4,
@@ -172,7 +174,8 @@
      "사람",
      "saram"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_31/cut3"
   },
   {
    "num": 6,
@@ -246,7 +249,8 @@
      "자다",
      "jada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_31/cut4"
   },
   {
    "num": 8,
@@ -271,5 +275,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

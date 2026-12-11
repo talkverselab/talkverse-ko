@@ -54,7 +54,8 @@
      "말",
      "mal"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_02/cut1"
   },
   {
    "num": 2,
@@ -128,7 +129,8 @@
      "똑같다",
      "ttokgatda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_02/cut2"
   },
   {
    "num": 4,
@@ -187,7 +189,8 @@
      "식사",
      "siksa"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_02/cut3"
   },
   {
    "num": 6,
@@ -236,7 +239,8 @@
      "망하다",
      "manghada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_02/cut4"
   },
   {
    "num": 8,
@@ -285,7 +289,8 @@
      "약속",
      "yaksok"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_02/cut5"
   },
   {
    "num": 10,
@@ -344,7 +349,8 @@
      "기대",
      "gidae"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_02/cut6"
   },
   {
    "num": 12,
@@ -379,5 +385,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

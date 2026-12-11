@@ -64,7 +64,8 @@
      "학년",
      "hangnyeon"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_26/cut1"
   },
   {
    "num": 2,
@@ -118,7 +119,8 @@
      "찍다",
      "jjikda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_26/cut2"
   },
   {
    "num": 4,
@@ -202,7 +204,8 @@
      "쓰다",
      "sseuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_26/cut3"
   },
   {
    "num": 6,
@@ -276,7 +279,8 @@
      "가다",
      "gada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_26/cut4"
   },
   {
    "num": 8,
@@ -340,7 +344,8 @@
      "움직이다",
      "umjigida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_26/cut5"
   },
   {
    "num": 10,
@@ -424,7 +429,8 @@
      "최고",
      "choego"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_26/cut6"
   },
   {
    "num": 12,
@@ -498,7 +504,8 @@
      "칸",
      "kan"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_26/cut7"
   },
   {
    "num": 14,
@@ -562,7 +569,8 @@
      "쓰다",
      "sseuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_26/cut8"
   },
   {
    "num": 16,
@@ -587,5 +595,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

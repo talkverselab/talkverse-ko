@@ -54,7 +54,8 @@
      "배고프다",
      "baegopeuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_09/cut1"
   },
   {
    "num": 2,
@@ -93,7 +94,8 @@
      "끓이다",
      "kkeulida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_09/cut2"
   },
   {
    "num": 4,
@@ -132,7 +134,8 @@
      "맛있다",
      "masitda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_09/cut3"
   },
   {
    "num": 6,
@@ -191,7 +194,8 @@
      "넣다",
      "neota"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_09/cut4"
   },
   {
    "num": 8,
@@ -221,5 +225,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

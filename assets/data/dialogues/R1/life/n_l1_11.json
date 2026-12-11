@@ -64,7 +64,8 @@
      "전화",
      "jeonhwa"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_11/cut1"
   },
   {
    "num": 2,
@@ -118,7 +119,8 @@
      "말",
      "mal"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_11/cut2"
   },
   {
    "num": 4,
@@ -177,7 +179,8 @@
      "괜찮다",
      "gwaenchanta"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_11/cut3"
   },
   {
    "num": 6,
@@ -246,7 +249,8 @@
      "말",
      "mal"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_11/cut4"
   },
   {
    "num": 8,
@@ -271,5 +275,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

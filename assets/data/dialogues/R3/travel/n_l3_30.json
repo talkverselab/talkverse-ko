@@ -59,7 +59,8 @@
      "보이다",
      "boida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_30/cut1"
   },
   {
    "num": 2,
@@ -118,7 +119,8 @@
      "넘다",
      "neomda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_30/cut2"
   },
   {
    "num": 4,
@@ -187,7 +189,8 @@
      "내다",
      "naeda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_30/cut3"
   },
   {
    "num": 6,
@@ -251,7 +254,8 @@
      "오다",
      "oda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_30/cut4"
   },
   {
    "num": 8,
@@ -325,7 +329,8 @@
      "커지다",
      "keojida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_30/cut5"
   },
   {
    "num": 10,
@@ -404,7 +409,8 @@
      "타다",
      "tada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_30/cut6"
   },
   {
    "num": 12,
@@ -473,7 +479,8 @@
      "담다",
      "damda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_30/cut7"
   },
   {
    "num": 14,
@@ -532,7 +539,8 @@
      "내다",
      "naeda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_30/cut8"
   },
   {
    "num": 16,
@@ -567,5 +575,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

@@ -59,7 +59,8 @@
      "가다",
      "gada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_15/cut1"
   },
   {
    "num": 2,
@@ -143,7 +144,8 @@
      "반",
      "ban"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_15/cut2"
   },
   {
    "num": 4,
@@ -207,7 +209,8 @@
      "찾다",
      "chatda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_15/cut3"
   },
   {
    "num": 6,
@@ -276,7 +279,8 @@
      "도와주다",
      "dowajuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_15/cut4"
   },
   {
    "num": 8,
@@ -306,5 +310,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

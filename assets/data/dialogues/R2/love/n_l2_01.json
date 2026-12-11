@@ -64,7 +64,8 @@
      "보다",
      "boda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_01/cut1"
   },
   {
    "num": 2,
@@ -133,7 +134,8 @@
      "그러다",
      "geureoda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_01/cut2"
   },
   {
    "num": 4,
@@ -202,7 +204,8 @@
      "흘리다",
      "heullida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_01/cut3"
   },
   {
    "num": 6,
@@ -251,7 +254,8 @@
      "대체",
      "daeche"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_01/cut4"
   },
   {
    "num": 8,
@@ -310,7 +314,8 @@
      "마찬가지",
      "machangaji"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_01/cut5"
   },
   {
    "num": 10,
@@ -394,7 +399,8 @@
      "얘기",
      "yaegi"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_01/cut6"
   },
   {
    "num": 12,
@@ -429,5 +435,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

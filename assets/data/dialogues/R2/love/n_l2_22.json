@@ -59,7 +59,8 @@
      "밟다",
      "balda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_22/cut1"
   },
   {
    "num": 2,
@@ -138,7 +139,8 @@
      "싸우다",
      "ssauda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_22/cut2"
   },
   {
    "num": 4,
@@ -207,7 +209,8 @@
      "왼쪽",
      "oenjjok"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_22/cut3"
   },
   {
    "num": 6,
@@ -271,7 +274,8 @@
      "대단하다",
      "daedanhada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_22/cut4"
   },
   {
    "num": 8,
@@ -340,7 +344,8 @@
      "주차",
      "jucha"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_22/cut5"
   },
   {
    "num": 10,
@@ -409,7 +414,8 @@
      "끝나다",
      "kkeunnada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_22/cut6"
   },
   {
    "num": 12,
@@ -449,5 +455,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

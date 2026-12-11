@@ -64,7 +64,8 @@
      "생신",
      "saengsin"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_14/cut1"
   },
   {
    "num": 2,
@@ -118,7 +119,8 @@
      "정도",
      "jeongdo"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_14/cut2"
   },
   {
    "num": 4,
@@ -162,7 +164,8 @@
      "좋다",
      "jota"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_14/cut3"
   },
   {
    "num": 6,
@@ -206,7 +209,8 @@
      "시작",
      "sijak"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_14/cut4"
   },
   {
    "num": 8,
@@ -241,5 +245,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }
