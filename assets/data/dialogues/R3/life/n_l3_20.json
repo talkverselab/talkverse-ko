@@ -59,7 +59,8 @@
      "오다",
      "oda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_20/cut1"
   },
   {
    "num": 2,
@@ -138,7 +139,8 @@
      "떨어지다",
      "tteoreojida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_20/cut2"
   },
   {
    "num": 4,
@@ -182,7 +184,8 @@
      "아래쪽",
      "araejjok"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_20/cut3"
   },
   {
    "num": 6,
@@ -241,7 +244,8 @@
      "비싸다",
      "bissada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_20/cut4"
   },
   {
    "num": 8,
@@ -305,7 +309,8 @@
      "걸리다",
      "geollida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_20/cut5"
   },
   {
    "num": 10,
@@ -354,7 +359,8 @@
      "백업",
      "baegeop"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_20/cut6"
   },
   {
    "num": 12,
@@ -418,7 +424,8 @@
      "정리",
      "jeongni"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_20/cut7"
   },
   {
    "num": 14,
@@ -482,7 +489,9 @@
      "뭐",
      "mwo"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_20/cut8"
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

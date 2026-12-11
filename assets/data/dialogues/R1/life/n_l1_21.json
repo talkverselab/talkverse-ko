@@ -59,7 +59,8 @@
      "선물",
      "seonmul"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_21/cut1"
   },
   {
    "num": 2,
@@ -128,7 +129,8 @@
      "등산화",
      "deungsanhwa"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_21/cut2"
   },
   {
    "num": 4,
@@ -177,7 +179,8 @@
      "넘다",
      "neomda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_21/cut3"
   },
   {
    "num": 6,
@@ -226,7 +229,8 @@
      "비밀",
      "bimil"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_21/cut4"
   },
   {
    "num": 8,
@@ -250,5 +254,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

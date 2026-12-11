@@ -54,7 +54,8 @@
      "잃어버리다",
      "ileobeorida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_12/cut1"
   },
   {
    "num": 2,
@@ -113,7 +114,8 @@
      "보다",
      "boda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_12/cut2"
   },
   {
    "num": 4,
@@ -167,7 +169,8 @@
      "나다",
      "nada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_12/cut3"
   },
   {
    "num": 6,
@@ -231,7 +234,8 @@
      "알리다",
      "allida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_12/cut4"
   },
   {
    "num": 8,
@@ -260,5 +264,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

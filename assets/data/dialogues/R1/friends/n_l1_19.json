@@ -54,7 +54,8 @@
      "사람",
      "saram"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_19/cut1"
   },
   {
    "num": 2,
@@ -103,7 +104,8 @@
      "소개",
      "sogae"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_19/cut2"
   },
   {
    "num": 4,
@@ -157,7 +159,8 @@
      "보내다",
      "bonaeda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_19/cut3"
   },
   {
    "num": 6,
@@ -206,7 +209,8 @@
      "만나다",
      "mannada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_19/cut4"
   },
   {
    "num": 8,
@@ -230,5 +234,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

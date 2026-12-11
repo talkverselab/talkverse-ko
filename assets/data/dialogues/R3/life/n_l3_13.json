@@ -59,7 +59,8 @@
      "죄송",
      "joesong"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_13/cut1"
   },
   {
    "num": 2,
@@ -123,7 +124,8 @@
      "넘다",
      "neomda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_13/cut2"
   },
   {
    "num": 4,
@@ -182,7 +184,8 @@
      "나다",
      "nada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_13/cut3"
   },
   {
    "num": 6,
@@ -231,7 +234,8 @@
      "떨어뜨리다",
      "tteoreotteurida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_13/cut4"
   },
   {
    "num": 8,
@@ -280,7 +284,8 @@
      "시간",
      "sigan"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_13/cut5"
   },
   {
    "num": 10,
@@ -344,7 +349,8 @@
      "어른",
      "eoreun"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_13/cut6"
   },
   {
    "num": 12,
@@ -423,7 +429,8 @@
      "당기다",
      "danggida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_13/cut7"
   },
   {
    "num": 14,
@@ -457,5 +464,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

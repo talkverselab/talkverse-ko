@@ -44,7 +44,8 @@
      "오늘",
      "oneul"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_08/cut1"
   },
   {
    "num": 2,
@@ -108,7 +109,8 @@
      "자르다",
      "jareuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_08/cut2"
   },
   {
    "num": 4,
@@ -162,7 +164,8 @@
      "드리다",
      "deurida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_08/cut3"
   },
   {
    "num": 6,
@@ -226,7 +229,8 @@
      "좋다",
      "jota"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_08/cut4"
   },
   {
    "num": 8,
@@ -290,7 +294,8 @@
      "많다",
      "manta"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_08/cut5"
   },
   {
    "num": 10,
@@ -359,7 +364,8 @@
      "착각",
      "chakgak"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_08/cut6"
   },
   {
    "num": 12,
@@ -448,7 +454,8 @@
      "올림머리",
      "ollimmeori"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_08/cut7"
   },
   {
    "num": 14,
@@ -477,5 +484,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

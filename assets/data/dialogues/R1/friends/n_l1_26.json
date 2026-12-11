@@ -69,7 +69,8 @@
      "나오다",
      "naoda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_26/cut1"
   },
   {
    "num": 2,
@@ -118,7 +119,8 @@
      "집",
      "jip"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_26/cut2"
   },
   {
    "num": 4,
@@ -172,7 +174,8 @@
      "쉬다",
      "swida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_26/cut3"
   },
   {
    "num": 6,
@@ -220,7 +223,8 @@
    "note": "",
    "tags": [],
    "new": [],
-   "lemmas": []
+   "lemmas": [],
+   "art": "scene/ko/n_l1_26/cut4"
   },
   {
    "num": 8,
@@ -254,5 +258,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

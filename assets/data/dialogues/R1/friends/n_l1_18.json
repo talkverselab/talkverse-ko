@@ -54,7 +54,8 @@
      "시작",
      "sijak"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_18/cut1"
   },
   {
    "num": 2,
@@ -113,7 +114,8 @@
      "버리다",
      "beorida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_18/cut2"
   },
   {
    "num": 4,
@@ -172,7 +174,8 @@
      "죽다",
      "jukda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_18/cut3"
   },
   {
    "num": 6,
@@ -241,7 +244,8 @@
      "끝",
      "kkeut"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_18/cut4"
   },
   {
    "num": 8,
@@ -270,5 +274,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

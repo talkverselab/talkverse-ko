@@ -44,7 +44,8 @@
      "결혼",
      "gyeolhon"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_07/cut1"
   },
   {
    "num": 2,
@@ -98,7 +99,8 @@
      "알다",
      "alda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_07/cut2"
   },
   {
    "num": 4,
@@ -142,7 +144,8 @@
      "만나다",
      "mannada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_07/cut3"
   },
   {
    "num": 6,
@@ -211,7 +214,8 @@
      "오다",
      "oda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_07/cut4"
   },
   {
    "num": 8,
@@ -240,5 +244,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

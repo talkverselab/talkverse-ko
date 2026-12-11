@@ -49,7 +49,8 @@
      "소담",
      "sodam"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_09/cut1"
   },
   {
    "num": 2,
@@ -102,7 +103,8 @@
    "note": "",
    "tags": [],
    "new": [],
-   "lemmas": []
+   "lemmas": [],
+   "art": "scene/ko/n_l3_09/cut2"
   },
   {
    "num": 4,
@@ -151,7 +153,8 @@
      "룸",
      "rum"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_09/cut3"
   },
   {
    "num": 6,
@@ -215,7 +218,8 @@
      "가리다",
      "garida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_09/cut4"
   },
   {
    "num": 8,
@@ -279,7 +283,8 @@
      "덜",
      "deol"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_09/cut5"
   },
   {
    "num": 10,
@@ -333,7 +338,8 @@
      "준비",
      "junbi"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_09/cut6"
   },
   {
    "num": 12,
@@ -402,7 +408,8 @@
      "성함",
      "seongham"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_09/cut7"
   },
   {
    "num": 14,
@@ -471,7 +478,8 @@
      "괜찮다",
      "gwaenchanta"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_09/cut8"
   },
   {
    "num": 16,
@@ -500,5 +508,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

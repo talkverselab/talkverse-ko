@@ -49,7 +49,8 @@
      "자료",
      "jaryo"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_25/cut1"
   },
   {
    "num": 2,
@@ -128,7 +129,8 @@
      "정하다",
      "jeonghada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_25/cut2"
   },
   {
    "num": 4,
@@ -182,7 +184,8 @@
      "남다",
      "namda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_25/cut3"
   },
   {
    "num": 6,
@@ -236,7 +239,8 @@
      "매번",
      "maebeon"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_25/cut4"
   },
   {
    "num": 8,
@@ -315,7 +319,8 @@
      "음식",
      "eumsik"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_25/cut5"
   },
   {
    "num": 10,
@@ -374,7 +379,8 @@
      "시키다",
      "sikida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_25/cut6"
   },
   {
    "num": 12,
@@ -428,7 +434,8 @@
      "오다",
      "oda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_25/cut7"
   },
   {
    "num": 14,
@@ -482,7 +489,8 @@
      "좋다",
      "jota"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_25/cut8"
   },
   {
    "num": 16,
@@ -516,5 +524,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

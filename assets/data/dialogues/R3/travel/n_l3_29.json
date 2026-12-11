@@ -59,7 +59,8 @@
      "찾다",
      "chatda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_29/cut1"
   },
   {
    "num": 2,
@@ -123,7 +124,8 @@
      "내리다",
      "naerida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_29/cut2"
   },
   {
    "num": 4,
@@ -157,7 +159,8 @@
      "초록색",
      "choroksaek"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_29/cut3"
   },
   {
    "num": 6,
@@ -231,7 +234,8 @@
      "붙다",
      "butda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_29/cut4"
   },
   {
    "num": 8,
@@ -300,7 +304,8 @@
      "많다",
      "manta"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_29/cut5"
   },
   {
    "num": 10,
@@ -364,7 +369,8 @@
      "알다",
      "alda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_29/cut6"
   },
   {
    "num": 12,
@@ -418,7 +424,8 @@
      "표정",
      "pyojeong"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_29/cut7"
   },
   {
    "num": 14,
@@ -477,7 +484,8 @@
      "쓰다",
      "sseuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_29/cut8"
   },
   {
    "num": 16,
@@ -516,5 +524,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

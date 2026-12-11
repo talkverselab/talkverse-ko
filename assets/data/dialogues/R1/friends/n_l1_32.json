@@ -64,7 +64,8 @@
      "생기다",
      "saenggida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_32/cut1"
   },
   {
    "num": 2,
@@ -108,7 +109,8 @@
      "힘들다",
      "himdeulda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_32/cut2"
   },
   {
    "num": 4,
@@ -162,7 +164,8 @@
      "다니다",
      "danida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_32/cut3"
   },
   {
    "num": 6,
@@ -231,7 +234,8 @@
      "생각",
      "saenggak"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_32/cut4"
   },
   {
    "num": 8,
@@ -265,5 +269,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

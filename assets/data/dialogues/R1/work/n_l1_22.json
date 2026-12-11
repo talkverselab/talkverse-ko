@@ -54,7 +54,8 @@
      "그림",
      "geurim"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_22/cut1"
   },
   {
    "num": 2,
@@ -108,7 +109,8 @@
      "그리다",
      "geurida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_22/cut2"
   },
   {
    "num": 4,
@@ -167,7 +169,8 @@
      "그리다",
      "geurida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_22/cut3"
   },
   {
    "num": 6,
@@ -221,7 +224,8 @@
      "그리다",
      "geurida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_22/cut4"
   },
   {
    "num": 8,
@@ -260,5 +264,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }
