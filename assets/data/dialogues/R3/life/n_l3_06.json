@@ -54,7 +54,8 @@
      "깨끗하다",
      "kkaekkeuthada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_06/cut1"
   },
   {
    "num": 2,
@@ -113,7 +114,8 @@
      "따뜻",
      "ttatteut"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_06/cut2"
   },
   {
    "num": 4,
@@ -172,7 +174,8 @@
      "앞",
      "ap"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_06/cut3"
   },
   {
    "num": 6,
@@ -216,7 +219,8 @@
      "빠르다",
      "ppareuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_06/cut4"
   },
   {
    "num": 8,
@@ -280,7 +284,8 @@
      "따로",
      "ttaro"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_06/cut5"
   },
   {
    "num": 10,
@@ -349,7 +354,8 @@
      "나오다",
      "naoda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_06/cut6"
   },
   {
    "num": 12,
@@ -428,7 +434,8 @@
      "중요",
      "jungyo"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_06/cut7"
   },
   {
    "num": 14,
@@ -473,5 +480,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

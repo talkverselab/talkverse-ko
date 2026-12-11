@@ -54,7 +54,8 @@
      "그만두다",
      "geumanduda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_11/cut1"
   },
   {
    "num": 2,
@@ -118,7 +119,8 @@
      "지옥",
      "jiok"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_11/cut2"
   },
   {
    "num": 4,
@@ -167,7 +169,8 @@
      "올리다",
      "ollida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_11/cut3"
   },
   {
    "num": 6,
@@ -226,7 +229,8 @@
      "장사",
      "jangsa"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_11/cut4"
   },
   {
    "num": 8,
@@ -264,7 +268,8 @@
    "note": "",
    "tags": [],
    "new": [],
-   "lemmas": []
+   "lemmas": [],
+   "art": "scene/ko/n_l2_11/cut5"
   },
   {
    "num": 10,
@@ -338,7 +343,8 @@
      "그만두다",
      "geumanduda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_11/cut6"
   },
   {
    "num": 12,
@@ -383,5 +389,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

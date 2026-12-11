@@ -54,7 +54,8 @@
      "알다",
      "alda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_10/cut1"
   },
   {
    "num": 2,
@@ -113,7 +114,8 @@
      "모르다",
      "moreuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_10/cut2"
   },
   {
    "num": 4,
@@ -182,7 +184,8 @@
      "알다",
      "alda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_10/cut3"
   },
   {
    "num": 6,
@@ -231,7 +234,8 @@
      "서운",
      "seoun"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_10/cut4"
   },
   {
    "num": 8,
@@ -310,7 +314,8 @@
      "끝나다",
      "kkeunnada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_10/cut5"
   },
   {
    "num": 10,
@@ -389,7 +394,8 @@
      "벌써",
      "beolsseo"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_10/cut6"
   },
   {
    "num": 12,
@@ -419,5 +425,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

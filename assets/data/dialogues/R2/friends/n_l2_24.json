@@ -44,7 +44,8 @@
      "헤어지다",
      "heeojida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_24/cut1"
   },
   {
    "num": 2,
@@ -108,7 +109,8 @@
      "식다",
      "sikda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_24/cut2"
   },
   {
    "num": 4,
@@ -177,7 +179,8 @@
      "종일",
      "jongil"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_24/cut3"
   },
   {
    "num": 6,
@@ -231,7 +234,8 @@
      "입맛",
      "immat"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_24/cut4"
   },
   {
    "num": 8,
@@ -295,7 +299,8 @@
      "놀리다",
      "nollida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_24/cut5"
   },
   {
    "num": 10,
@@ -354,7 +359,8 @@
      "울다",
      "ulda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_24/cut6"
   },
   {
    "num": 12,
@@ -394,5 +400,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

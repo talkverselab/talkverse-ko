@@ -74,7 +74,8 @@
      "힘들다",
      "himdeulda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_31/cut1"
   },
   {
    "num": 2,
@@ -153,7 +154,8 @@
      "다니다",
      "danida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_31/cut2"
   },
   {
    "num": 4,
@@ -202,7 +204,8 @@
      "남친",
      "namchin"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_31/cut3"
   },
   {
    "num": 6,
@@ -271,7 +274,8 @@
      "애",
      "ae"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_31/cut4"
   },
   {
    "num": 8,
@@ -350,7 +354,8 @@
      "소개",
      "sogae"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_31/cut5"
   },
   {
    "num": 10,
@@ -419,7 +424,8 @@
      "집사",
      "jipsa"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_31/cut6"
   },
   {
    "num": 12,
@@ -473,7 +479,8 @@
      "정신",
      "jeongsin"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_31/cut7"
   },
   {
    "num": 14,
@@ -542,7 +549,8 @@
      "마저",
      "majeo"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_31/cut8"
   },
   {
    "num": 16,
@@ -577,5 +585,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

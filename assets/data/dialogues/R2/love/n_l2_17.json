@@ -64,7 +64,8 @@
      "졸리다",
      "jollida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_17/cut1"
   },
   {
    "num": 2,
@@ -143,7 +144,8 @@
      "버리다",
      "beorida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_17/cut2"
   },
   {
    "num": 4,
@@ -227,7 +229,8 @@
      "사다",
      "sada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_17/cut3"
   },
   {
    "num": 6,
@@ -311,7 +314,8 @@
      "일",
      "il"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_17/cut4"
   },
   {
    "num": 8,
@@ -370,7 +374,8 @@
      "자다",
      "jada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_17/cut5"
   },
   {
    "num": 10,
@@ -429,7 +434,8 @@
      "통화",
      "tonghwa"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_17/cut6"
   },
   {
    "num": 12,
@@ -459,5 +465,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

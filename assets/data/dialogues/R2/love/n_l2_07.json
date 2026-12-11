@@ -59,7 +59,8 @@
      "전",
      "jeon"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_07/cut1"
   },
   {
    "num": 2,
@@ -128,7 +129,8 @@
      "울보",
      "ulbo"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_07/cut2"
   },
   {
    "num": 4,
@@ -192,7 +194,8 @@
      "곁",
      "gyeot"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_07/cut3"
   },
   {
    "num": 6,
@@ -261,7 +264,8 @@
      "설레다",
      "seolleda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_07/cut4"
   },
   {
    "num": 8,
@@ -315,7 +319,8 @@
      "놀이터",
      "noriteo"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_07/cut5"
   },
   {
    "num": 10,
@@ -374,7 +379,8 @@
      "대답",
      "daedap"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_07/cut6"
   },
   {
    "num": 12,
@@ -414,5 +420,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

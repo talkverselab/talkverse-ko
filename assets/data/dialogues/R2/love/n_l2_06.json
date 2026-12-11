@@ -69,7 +69,8 @@
      "밟히다",
      "balhida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_06/cut1"
   },
   {
    "num": 2,
@@ -153,7 +154,8 @@
      "닿다",
      "data"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_06/cut2"
   },
   {
    "num": 4,
@@ -212,7 +214,8 @@
      "바닥",
      "badak"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_06/cut3"
   },
   {
    "num": 6,
@@ -261,7 +264,8 @@
      "주다",
      "juda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_06/cut4"
   },
   {
    "num": 8,
@@ -325,7 +329,8 @@
      "기대",
      "gidae"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_06/cut5"
   },
   {
    "num": 10,
@@ -394,7 +399,8 @@
      "조용히",
      "joyonghi"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_06/cut6"
   },
   {
    "num": 12,
@@ -429,5 +435,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

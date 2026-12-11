@@ -49,7 +49,8 @@
      "이상",
      "isang"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_20/cut1"
   },
   {
    "num": 2,
@@ -108,7 +109,8 @@
      "보다",
      "boda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_20/cut2"
   },
   {
    "num": 4,
@@ -172,7 +174,8 @@
      "서운",
      "seoun"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_20/cut3"
   },
   {
    "num": 6,
@@ -236,7 +239,8 @@
      "변하다",
      "byeonhada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_20/cut4"
   },
   {
    "num": 8,
@@ -295,7 +299,8 @@
      "말",
      "mal"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_20/cut5"
   },
   {
    "num": 10,
@@ -364,7 +369,8 @@
      "집",
      "jip"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_20/cut6"
   },
   {
    "num": 12,
@@ -399,5 +405,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }
