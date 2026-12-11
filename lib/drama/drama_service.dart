@@ -214,7 +214,10 @@ class DramaService {
     final next = <String, DramaEpisode>{};
     for (final rel in rels) {
       try {
-        final e = DramaEpisode.fromJson(json.decode(await sync.load(rel)) as Map<String, dynamic>);
+        final j = json.decode(await sync.load(rel)) as Map<String, dynamic>;
+        // 「hidden」: 장면 그림이 다 붙기 전 편은 목록에서 숨긴다(첫 심사 그림 빈칸 금지 12-11) — 서버 원고로 풀면 나타난다
+        if (j['hidden'] == true) continue;
+        final e = DramaEpisode.fromJson(j);
         if (e.turns.isNotEmpty) next[e.id] = e;
       } catch (_) {}
     }

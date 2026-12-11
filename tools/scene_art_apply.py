@@ -43,6 +43,7 @@ for eid in args:
         print(eid, f'컷 {len(cuts)}/{n} — 건너뜀'); continue
     if onserver is not None and any((eid, k) not in onserver for k in cuts):
         print(eid, '서버 매니페스트에 아직 없음 — 건너뜀'); continue
+    d.pop('hidden', None)   # 그림이 다 붙으면 숨김을 푼다(심사 동안 그림 없는 편은 hidden — 12-11)
     if tsv_only:
         pass
     elif review:
