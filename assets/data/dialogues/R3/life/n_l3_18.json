@@ -54,7 +54,8 @@
      "오다",
      "oda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_18/cut1"
   },
   {
    "num": 2,
@@ -133,7 +134,8 @@
      "키우다",
      "kiuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_18/cut2"
   },
   {
    "num": 4,
@@ -217,7 +219,8 @@
      "생각",
      "saenggak"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_18/cut3"
   },
   {
    "num": 6,
@@ -256,7 +259,8 @@
      "반값",
      "bangap"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_18/cut4"
   },
   {
    "num": 8,
@@ -300,7 +304,8 @@
      "환불",
      "hwanbul"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_18/cut5"
   },
   {
    "num": 10,
@@ -354,7 +359,8 @@
      "많다",
      "manta"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_18/cut6"
   },
   {
    "num": 12,
@@ -418,7 +424,8 @@
      "바로",
      "baro"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_18/cut7"
   },
   {
    "num": 14,
@@ -457,5 +464,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

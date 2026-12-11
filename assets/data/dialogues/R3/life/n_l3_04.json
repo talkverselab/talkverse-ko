@@ -64,7 +64,8 @@
      "오다",
      "oda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_04/cut1"
   },
   {
    "num": 2,
@@ -128,7 +129,8 @@
      "가져오다",
      "gajyeooda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_04/cut2"
   },
   {
    "num": 4,
@@ -177,7 +179,8 @@
      "확인",
      "hwagin"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_04/cut3"
   },
   {
    "num": 6,
@@ -251,7 +254,8 @@
      "알다",
      "alda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_04/cut4"
   },
   {
    "num": 8,
@@ -310,7 +314,8 @@
      "빚",
      "bit"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_04/cut5"
   },
   {
    "num": 10,
@@ -354,7 +359,8 @@
      "괜찮다",
      "gwaenchanta"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_04/cut6"
   },
   {
    "num": 12,
@@ -428,7 +434,8 @@
      "드리다",
      "deurida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_04/cut7"
   },
   {
    "num": 14,
@@ -497,7 +504,8 @@
      "쓰다",
      "sseuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_04/cut8"
   },
   {
    "num": 16,
@@ -516,5 +524,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

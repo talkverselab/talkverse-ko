@@ -64,7 +64,8 @@
      "빠르다",
      "ppareuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_28/cut1"
   },
   {
    "num": 2,
@@ -128,7 +129,8 @@
      "통째",
      "tongjjae"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_28/cut2"
   },
   {
    "num": 4,
@@ -202,7 +204,8 @@
      "단톡방",
      "dantokbang"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_28/cut3"
   },
   {
    "num": 6,
@@ -256,7 +259,8 @@
      "보이다",
      "boida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_28/cut4"
   },
   {
    "num": 8,
@@ -325,7 +329,8 @@
      "빠르다",
      "ppareuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_28/cut5"
   },
   {
    "num": 10,
@@ -359,7 +364,8 @@
      "동갑",
      "donggap"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_28/cut6"
   },
   {
    "num": 12,
@@ -398,5 +404,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

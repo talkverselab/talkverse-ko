@@ -54,7 +54,8 @@
      "반대",
      "bandae"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_26/cut1"
   },
   {
    "num": 2,
@@ -113,7 +114,8 @@
      "드시다",
      "deusida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_26/cut2"
   },
   {
    "num": 4,
@@ -172,7 +174,8 @@
      "불안",
      "buran"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_26/cut3"
   },
   {
    "num": 6,
@@ -241,7 +244,8 @@
      "마디",
      "madi"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_26/cut4"
   },
   {
    "num": 8,
@@ -300,7 +304,8 @@
      "만들다",
      "mandeulda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_26/cut5"
   },
   {
    "num": 10,
@@ -379,7 +384,8 @@
      "나서다",
      "naseoda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_26/cut6"
   },
   {
    "num": 12,
@@ -418,5 +424,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

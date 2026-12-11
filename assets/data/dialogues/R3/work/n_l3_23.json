@@ -54,7 +54,8 @@
      "끄다",
      "kkeuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_23/cut1"
   },
   {
    "num": 2,
@@ -133,7 +134,8 @@
      "흘리다",
      "heullida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_23/cut2"
   },
   {
    "num": 4,
@@ -212,7 +214,8 @@
      "답답",
      "dapdap"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_23/cut3"
   },
   {
    "num": 6,
@@ -276,7 +279,8 @@
      "찾아보다",
      "chajaboda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_23/cut4"
   },
   {
    "num": 8,
@@ -345,7 +349,8 @@
      "돌리다",
      "dollida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_23/cut5"
   },
   {
    "num": 10,
@@ -383,7 +388,8 @@
      "보이다",
      "boida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_23/cut6"
   },
   {
    "num": 12,
@@ -432,7 +438,8 @@
      "찾다",
      "chatda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_23/cut7"
   },
   {
    "num": 14,
@@ -466,5 +473,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }
