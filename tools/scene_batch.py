@@ -52,7 +52,7 @@ for f in eps:
                     f"Fixed cast - draw them exactly like this in EVERY image: {cast}",
                     "Continuity rules for EVERY image: same face, same age, same hair length, hair color and hair texture (straight hair stays straight, never curly or wavy unless written above); same clothes and the same clothes colors; nobody gains a beard, mustache, hat, glasses or accessories that are not in the cast list; pets and objects keep the same colors."]
             if NOTES.get(eid):
-                body.append('Must show: ' + NOTES[eid])
+                body.insert(1, 'Must show: ' + NOTES[eid])   # 편별 주의는 맨 앞에(리뷰 4)
             if e.get('kind') == 'chat':
                 body.append("Chat episode: the two people are texting from two DIFFERENT rooms. EVERY image MUST be a vertical split-screen with a clear divider: left half = one person alone in their own room, right half = the other person alone in a different room, each looking at their own phone. Never put them on the same sofa or in the same room. Each person's room is EXACTLY the same in every image (same sofa or bed, same blanket and cushions with the same colors, same wall color, same lamp and furniture) and each person keeps the same phone color.")
             cmd = ['/usr/bin/python3', f'{here}/grok_images.py', f'{out}/req.md', f'{out}/tmp', str(len(grp)), '--tab', 'grok.com', '--wait', '180']
