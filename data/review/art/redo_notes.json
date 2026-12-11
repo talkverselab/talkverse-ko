@@ -1,9 +1,20 @@
 {
- "n_l3_19": "the cat is a gray-and-white short-haired cat in every image (gray back and head, white face, chest and paws).",
- "n_l3_26": "a university photo club room for adults (not a kids' room); the senior holds a camera and the new student holds a camera or phone; photos pinned on the wall are plain landscapes without text.",
+ "n_l3_19": "the cat is a gray-and-white short-haired cat; the pet carrier is the same light gray carrier in every image.",
+ "n_l3_26": "a university photo club room for adults: a long table, laptop, framed landscape photos on the wall, camera bags; the senior holds a camera in every image; the senior wears the same green button shirt as in the attached image.",
  "n_l1_31": "only clear water or tea in plain glasses or mugs; no bottles, no amber drinks, no wine or beer anywhere.",
- "n_l3_28": "the backpack is the same brown backpack in every image; the neighborhood man is in his early 60s, healthy, not very old.",
+ "n_l3_28": "the neighborhood man is in his early 60s: smooth face with few wrinkles, short gray-and-white hair, not elderly; the backpack is the same brown backpack in every image.",
  "n_l1_16": "the car is the same beige sedan in every image.",
- "n_l3_11": "no station signs or boards with writing; the driver has short gray hair in every image.",
- "n_l3_12": "the station staff wears no hat; the passenger's backpack keeps the same color as in the attached image."
+ "n_l3_11": "the taxi driver has short medium-gray hair in every image (not white, not dark); the passenger's suitcase is the same color as in the attached image; no white haze at the top.",
+ "n_l3_12": "the station staff wears no hat; the passenger's backpack keeps the same color as in the attached image.",
+ "n_l3_16": "the grandfather has a small white mustache in every image (this overrides the cast list).",
+ "n_l3_21": "the applicant has short curly hair in every image, like the attached image.",
+ "n_l3_17": "the wall boiler is the same modern white boiler as in the attached image in every image.",
+ "n_l3_30": "the passenger's travel bag is the same brown bag in every image, also on the scale.",
+ "n_l3_15": "the customer wears the same navy dress trousers in every image.",
+ "n_l3_01": "the customer has straight hair in every image, never wavy.",
+ "n_l3_02": "the doctor has the same curly gray hair and the same clothes as in the attached image.",
+ "n_l1_08": "the courier stands at the apartment front door holding a cardboard parcel box; Jisoo is OUTSIDE (on the street or in a cafe), not at home; each place stays the same as in the attached image.",
+ "n_l1_13": "the professor wears the same blue shirt and trousers as in the attached image; the student has no hair clip.",
+ "n_l2_25": "the scene is inside a photo studio: backdrop screen, studio lights and a camera on a tripod; the man wears the same dark gray T-shirt and black shoes in every image.",
+ "n_l2_29": "the man wears the same light brown jacket over the same beige shirt with the same hair; the woman wears the same outfit as in the attached image."
 }
