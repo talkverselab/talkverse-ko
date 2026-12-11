@@ -59,7 +59,8 @@
      "보내다",
      "bonaeda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_39/cut1"
   },
   {
    "num": 2,
@@ -128,7 +129,8 @@
      "보내다",
      "bonaeda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_39/cut2"
   },
   {
    "num": 4,
@@ -202,7 +204,8 @@
      "쓰다",
      "sseuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_39/cut3"
   },
   {
    "num": 6,
@@ -246,7 +249,8 @@
      "방법",
      "bangbeop"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_39/cut4"
   },
   {
    "num": 8,
@@ -330,7 +334,8 @@
      "뜨다",
      "tteuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_39/cut5"
   },
   {
    "num": 10,
@@ -389,7 +394,8 @@
      "혼나다",
      "honnada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_39/cut6"
   },
   {
    "num": 12,
@@ -453,7 +459,8 @@
      "오다",
      "oda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_39/cut7"
   },
   {
    "num": 14,
@@ -491,7 +498,8 @@
      "수정",
      "sujeong"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_39/cut8"
   },
   {
    "num": 16,

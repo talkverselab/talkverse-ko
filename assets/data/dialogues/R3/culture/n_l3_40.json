@@ -64,7 +64,8 @@
      "오다",
      "oda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_40/cut1"
   },
   {
    "num": 2,
@@ -123,7 +124,8 @@
      "옷",
      "ot"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_40/cut2"
   },
   {
    "num": 4,
@@ -177,7 +179,8 @@
      "좋아하다",
      "joahada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_40/cut3"
   },
   {
    "num": 6,
@@ -236,7 +239,8 @@
      "엄청",
      "eomcheong"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_40/cut4"
   },
   {
    "num": 8,
@@ -295,7 +299,8 @@
      "흘리다",
      "heullida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_40/cut5"
   },
   {
    "num": 10,
@@ -343,7 +348,8 @@
    "note": "",
    "tags": [],
    "new": [],
-   "lemmas": []
+   "lemmas": [],
+   "art": "scene/ko/n_l3_40/cut6"
   },
   {
    "num": 12,
@@ -412,7 +418,8 @@
      "먹다",
      "meokda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_40/cut7"
   },
   {
    "num": 14,
@@ -496,7 +503,8 @@
      "한국",
      "hanguk"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_40/cut8"
   },
   {
    "num": 16,

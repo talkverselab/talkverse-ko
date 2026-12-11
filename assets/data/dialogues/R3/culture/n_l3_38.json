@@ -74,7 +74,8 @@
      "사다",
      "sada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_38/cut1"
   },
   {
    "num": 2,
@@ -143,7 +144,8 @@
      "다르다",
      "dareuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_38/cut2"
   },
   {
    "num": 4,
@@ -227,7 +229,8 @@
      "좋아하다",
      "joahada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_38/cut3"
   },
   {
    "num": 6,
@@ -306,7 +309,8 @@
      "출발",
      "chulbal"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_38/cut4"
   },
   {
    "num": 8,
@@ -365,7 +369,8 @@
      "같이",
      "gachi"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_38/cut5"
   },
   {
    "num": 10,
@@ -419,7 +424,8 @@
      "태우다",
      "taeuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_38/cut6"
   },
   {
    "num": 12,
@@ -483,7 +489,8 @@
      "지켜보다",
      "jikyeoboda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_38/cut7"
   },
   {
    "num": 14,
@@ -537,7 +544,8 @@
      "협박",
      "hyeopbak"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_38/cut8"
   },
   {
    "num": 16,

@@ -49,7 +49,8 @@
      "아래",
      "arae"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_34/cut1"
   },
   {
    "num": 2,
@@ -108,7 +109,8 @@
      "버리다",
      "beorida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_34/cut2"
   },
   {
    "num": 4,
@@ -177,7 +179,8 @@
      "계단",
      "gyedan"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_34/cut3"
   },
   {
    "num": 6,
@@ -251,7 +254,8 @@
      "그러다",
      "geureoda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_34/cut4"
   },
   {
    "num": 8,
@@ -320,7 +324,8 @@
      "남다",
      "namda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_34/cut5"
   },
   {
    "num": 10,
@@ -369,7 +374,8 @@
      "도와주다",
      "dowajuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_34/cut6"
   },
   {
    "num": 12,
@@ -453,7 +459,8 @@
      "사장",
      "sajang"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_34/cut7"
   },
   {
    "num": 14,
@@ -502,7 +509,8 @@
      "생각",
      "saenggak"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_34/cut8"
   },
   {
    "num": 16,

@@ -303,8 +303,8 @@
 "dialogues/R2/work/r2_work_b3.json": "53f9059d8168",
 "dialogues/R2/work/r2_work_b4.json": "2396aa45a1af",
 "dialogues/R3/culture/n_l3_31.json": "a661a2d0833d",
-"dialogues/R3/culture/n_l3_38.json": "5b98ec311116",
-"dialogues/R3/culture/n_l3_40.json": "d7bf65b5b234",
+"dialogues/R3/culture/n_l3_38.json": "5754c41132c3",
+"dialogues/R3/culture/n_l3_40.json": "06b2c38a307c",
 "dialogues/R3/culture/r3_culture_b1.json": "e46eb482795a",
 "dialogues/R3/culture/r3_culture_b2.json": "5a865a79be7e",
 "dialogues/R3/culture/r3_culture_b3.json": "c96dfe38167b",
@@ -326,7 +326,7 @@
 "dialogues/R3/life/n_l3_18.json": "b712d5441b00",
 "dialogues/R3/life/n_l3_19.json": "6613a565f4f6",
 "dialogues/R3/life/n_l3_20.json": "0a85dde26f8a",
-"dialogues/R3/life/n_l3_34.json": "40fd6558e6d2",
+"dialogues/R3/life/n_l3_34.json": "e30c254a7ca2",
 "dialogues/R3/life/r3_life_b1.json": "62a0b88f0997",
 "dialogues/R3/love/r3_love_b1.json": "4665427596b3",
 "dialogues/R3/love/r3_love_b2.json": "6fb31ad50d51",
@@ -355,9 +355,9 @@
 "dialogues/R3/work/n_l3_22.json": "fb333fbc08b7",
 "dialogues/R3/work/n_l3_23.json": "e9c9c8119804",
 "dialogues/R3/work/n_l3_24.json": "0913fe35681e",
-"dialogues/R3/work/n_l3_35.json": "96e0052358f8",
-"dialogues/R3/work/n_l3_37.json": "0eed56e97bbe",
-"dialogues/R3/work/n_l3_39.json": "38b5b25e41ce",
+"dialogues/R3/work/n_l3_35.json": "26ce3a4455b9",
+"dialogues/R3/work/n_l3_37.json": "207497df8cc7",
+"dialogues/R3/work/n_l3_39.json": "e6fee775772e",
 "dialogues/R3/work/r3_work_b1.json": "2eeb2c2c6bd3",
 "dialogues/R3/work/r3_work_b2.json": "7142fb78bafd",
 "freq/conv_words_ko.json": "85cc33874a68",
@@ -413,5 +413,5 @@
 "topik/practice_ko.json": "beb2c828687f",
 "vocab/loanwords.json": "2745d4052618"
 },
-"rev": 20
+"rev": 21
 }

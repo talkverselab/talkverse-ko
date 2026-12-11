@@ -54,7 +54,8 @@
      "괜찮다",
      "gwaenchanta"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_37/cut1"
   },
   {
    "num": 2,
@@ -108,7 +109,8 @@
      "쓰다",
      "sseuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_37/cut2"
   },
   {
    "num": 4,
@@ -182,7 +184,8 @@
      "오다",
      "oda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_37/cut3"
   },
   {
    "num": 6,
@@ -241,7 +244,8 @@
      "가다",
      "gada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_37/cut4"
   },
   {
    "num": 8,
@@ -315,7 +319,8 @@
      "사과",
      "sagwa"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_37/cut5"
   },
   {
    "num": 10,
@@ -384,7 +389,8 @@
      "만들다",
      "mandeulda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_37/cut6"
   },
   {
    "num": 12,
@@ -458,7 +464,8 @@
      "걱정",
      "geokjeong"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_37/cut7"
   },
   {
    "num": 14,
@@ -501,7 +508,8 @@
    "note": "",
    "tags": [],
    "new": [],
-   "lemmas": []
+   "lemmas": [],
+   "art": "scene/ko/n_l3_37/cut8"
   },
   {
    "num": 16,
