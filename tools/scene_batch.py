@@ -65,6 +65,7 @@ for f in eps:
             for t in glob.glob(f'{out}/tmp*.jpg'): os.remove(t)
             log(eid, '컷', grp, res)
             fails = 0 if got == len(grp) else fails + 1
+            if got != len(grp): room = None   # Grok 이 그림 대신 도구 호출 글을 내놓은 방은 버리고 새 방에서 다시(12-11)
             if fails >= 3: log('연속 실패 3 — 멈춤(한도?)'); sys.exit(2)
     if all(os.path.exists(f'{out}/cut{k}.jpg') for k in range(1, n + 1)):
         if not os.path.exists(f'{SHEETS}/{eid}.jpg'): sheet(eid, n); log(eid, '시트', n)
