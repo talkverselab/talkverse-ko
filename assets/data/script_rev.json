@@ -407,11 +407,11 @@
 "i18n_content/uz.json": "b72dd8023005",
 "i18n_content/vi.json": "410f0348f5f3",
 "i18n_content/zh-Hant.json": "0d41b52bf242",
-"map_places.json": "7d757dfd4d46",
+"map_places.json": "265935e67119",
 "sentences/ko_l0_bundles.json": "4beeb415df73",
 "sentences/ko_l0_sentences.json": "2434d8b7558d",
 "topik/practice_ko.json": "beb2c828687f",
 "vocab/loanwords.json": "2745d4052618"
 },
-"rev": 25
+"rev": 26
 }
