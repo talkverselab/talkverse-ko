@@ -23,10 +23,18 @@ class BasicWords {
   static const skip = {'새끼', '놈', '년', '죽다', '죽이다', '아이씨', '이씨', '아씨', '취하다'}; // 12+ — 비속어 감탄사·「취하다(drunk)」도 뺀다(uk 공통 판정 10)
 
   static Future<List<BasicWord>>? _f;
-  static Future<List<BasicWord>> load() => _f ??= rootBundle.loadString(assetPath('assets/seed/vocab.json')).then(parse);
+  static Future<List<BasicWord>> load() => _f ??= () async {
+        final raw = await rootBundle.loadString(assetPath('assets/seed/vocab.json'));
+        var drop = const <String>{};
+        try { // 단어 목록과 같게 — 언어감각 「G 문법 조각」으로 옮긴 의존명사(씨·수·데·줄·때문·터…)와 숨김 낱말은 뺀다(12-11 그림 빈칸 정리)
+          final g = jsonDecode(await rootBundle.loadString(assetPath('assets/data/grammar/grammar_pieces_ko.json'))) as Map<String, dynamic>;
+          drop = {...(g['moved'] as List? ?? const []).cast<String>(), ...(g['hide'] as List? ?? const []).cast<String>()};
+        } catch (_) {}
+        return parse(raw, drop: drop);
+      }();
 
   /// 내용어만 — 어미·조사(grammar, 뜻이 「(ending)」 같은 괄호)는 뺀다. 한글로만 된 낱말, 순위 순.
-  static List<BasicWord> parse(String raw) {
+  static List<BasicWord> parse(String raw, {Set<String> drop = const {}}) {
     final seen = <String>{};
     final out = <BasicWord>[];
     for (final m in (jsonDecode(raw) as List).cast<Map<String, dynamic>>()) {
@@ -34,7 +42,7 @@ class BasicWords {
       final en = (m['gloss_en'] as String? ?? '').trim();
       final pos = m['pos'] as String? ?? '';
       if (pos == 'grammar' || en.isEmpty || en.startsWith('(')) continue;
-      if (!RegExp(r'^[가-힣]+$').hasMatch(w) || skip.contains(w) || !seen.add(w)) continue;
+      if (!RegExp(r'^[가-힣]+$').hasMatch(w) || skip.contains(w) || drop.contains(w) || !seen.add(w)) continue;
       out.add(BasicWord((m['rank'] as num?)?.toInt() ?? 0, w, en, pos));
     }
     out.sort((a, b) => a.rank.compareTo(b.rank));

@@ -1,0 +1,2 @@
+Same style as the two attached reference images: clay-doll figures, pastel background, square 1:1, 1024x1024. No text, no letters, no numbers, no logos, no flags anywhere in the picture. People look Korean. Generate exactly 1 square image:
+1. "War" shown gently for children: two teams of kids having a playful snowball fight in a snowy park, each team behind a small snow wall, laughing. No weapons, no injuries, no blood.
