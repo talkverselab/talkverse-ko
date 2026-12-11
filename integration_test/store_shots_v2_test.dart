@@ -83,14 +83,32 @@ void main() {
       providers: [Provider<AppDatabase>.value(value: db), ChangeNotifierProvider(create: (_) => AppState())],
       child: const KUniverseApp(),
     ));
-    await shot(t, '01_home', before: 5000);
+    await wait(t, 5000);
+    // 심사 스크린숏에 「L4 · 준비 중」 줄이 보이지 않게 — 절벽 단어 줄을 맨 위로 올려 L4 를 화면 위로 넘긴다(uk 12-11)
+    final cliff = find.textContaining('L0~L3');
+    final wide = t.view.physicalSize.shortestSide / t.view.devicePixelRatio >= 600;
+    if (wide) {
+      // iPad: 목록이 짧아 L4 줄을 화면 밖으로 못 넘긴다 → 「탐색」 탭에서 절벽 단어를 오른쪽 칸에 연 화면
+      await t.tap(find.text(tr('탐색')).first, warnIfMissed: false);
+      await wait(t, 1500);
+      await t.tap(find.textContaining('L0~L3').first, warnIfMissed: false);
+      await wait(t, 2500);
+    } else if (cliff.evaluate().isNotEmpty) {
+      await Scrollable.ensureVisible(t.element(cliff.first), alignment: 0.0);
+      await wait(t, 800);
+    }
+    await shot(t, '01_home', before: 1500);
+    if (wide) {
+      await t.tap(find.text(tr('배우기')).first, warnIfMissed: false);
+      await wait(t, 1500);
+    }
     final nav = t.state<NavigatorState>(find.byType(Navigator).first);
     Future<void> back() async {
       nav.pop();
       await wait(t, 900);
     }
 
-    final ep = DramaService.instance.byId('r1_love_a1') ?? DramaService.instance.list('R1').first;
+    final ep = DramaService.instance.byId('r1_survival_s2') ?? DramaService.instance.list('R1').first;
     nav.push(MaterialPageRoute(builder: (_) => EpisodeScreen(ep: ep, unlocked: true)));
     await wait(t, 3000);
     // 새 단어 → 문법 한 장을 넘겨 대사 화면으로
