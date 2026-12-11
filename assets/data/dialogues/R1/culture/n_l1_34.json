@@ -64,7 +64,8 @@
      "날",
      "nal"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_34/cut1"
   },
   {
    "num": 2,
@@ -133,7 +134,8 @@
      "가다",
      "gada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_34/cut2"
   },
   {
    "num": 4,
@@ -192,7 +194,8 @@
      "사람",
      "saram"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_34/cut3"
   },
   {
    "num": 6,
@@ -251,7 +254,8 @@
      "생각나다",
      "saenggangnada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_34/cut4"
   },
   {
    "num": 8,
@@ -275,5 +279,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

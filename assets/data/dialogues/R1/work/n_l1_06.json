@@ -59,7 +59,8 @@
      "준비",
      "junbi"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_06/cut1"
   },
   {
    "num": 2,
@@ -108,7 +109,8 @@
      "보다",
      "boda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_06/cut2"
   },
   {
    "num": 4,
@@ -167,7 +169,8 @@
      "오다",
      "oda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_06/cut3"
   },
   {
    "num": 6,
@@ -236,7 +239,8 @@
      "걱정",
      "geokjeong"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_06/cut4"
   },
   {
    "num": 8,
@@ -260,5 +264,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

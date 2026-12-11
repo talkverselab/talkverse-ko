@@ -59,7 +59,8 @@
      "김하늘",
      "gimhaneul"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_13/cut1"
   },
   {
    "num": 2,
@@ -113,7 +114,8 @@
      "계시다",
      "gyesida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_13/cut2"
   },
   {
    "num": 4,
@@ -167,7 +169,8 @@
      "괜찮다",
      "gwaenchanta"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_13/cut3"
   },
   {
    "num": 6,
@@ -216,7 +219,8 @@
      "그때",
      "geuttae"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_13/cut4"
   },
   {
    "num": 8,
@@ -245,5 +249,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

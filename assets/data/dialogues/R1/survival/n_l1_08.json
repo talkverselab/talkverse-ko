@@ -69,7 +69,8 @@
      "계세",
      "gyese"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_08/cut1"
   },
   {
    "num": 2,
@@ -133,7 +134,8 @@
      "맞다",
      "matda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_08/cut2"
   },
   {
    "num": 4,
@@ -192,7 +194,8 @@
      "세우다",
      "seuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_08/cut3"
   },
   {
    "num": 6,
@@ -241,7 +244,8 @@
      "보내다",
      "bonaeda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_08/cut4"
   },
   {
    "num": 8,
@@ -265,5 +269,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

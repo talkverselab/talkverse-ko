@@ -54,7 +54,8 @@
      "모르다",
      "moreuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_27/cut1"
   },
   {
    "num": 2,
@@ -113,7 +114,8 @@
      "기억나다",
      "gieongnada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_27/cut2"
   },
   {
    "num": 4,
@@ -172,7 +174,8 @@
      "깨우다",
      "kkaeuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_27/cut3"
   },
   {
    "num": 6,
@@ -236,7 +239,8 @@
      "지르다",
      "jireuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_27/cut4"
   },
   {
    "num": 8,
@@ -265,5 +269,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

@@ -54,7 +54,8 @@
      "전화",
      "jeonhwa"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_36/cut1"
   },
   {
    "num": 2,
@@ -103,7 +104,8 @@
      "알다",
      "alda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_36/cut2"
   },
   {
    "num": 4,
@@ -162,7 +164,8 @@
      "주다",
      "juda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_36/cut3"
   },
   {
    "num": 6,
@@ -201,7 +204,8 @@
      "영화",
      "yeonghwa"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_36/cut4"
   },
   {
    "num": 8,
@@ -230,5 +234,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

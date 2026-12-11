@@ -64,7 +64,8 @@
      "죄송",
      "joesong"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_16/cut1"
   },
   {
    "num": 2,
@@ -118,7 +119,8 @@
      "치다",
      "chida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_16/cut2"
   },
   {
    "num": 4,
@@ -162,7 +164,8 @@
      "사람",
      "saram"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_16/cut3"
   },
   {
    "num": 6,
@@ -226,7 +229,8 @@
      "주다",
      "juda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_16/cut4"
   },
   {
    "num": 8,
@@ -250,5 +254,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

@@ -54,7 +54,8 @@
      "보내다",
      "bonaeda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_04/cut1"
   },
   {
    "num": 2,
@@ -123,7 +124,8 @@
      "정하다",
      "jeonghada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_04/cut2"
   },
   {
    "num": 4,
@@ -167,7 +169,8 @@
      "좋다",
      "jota"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_04/cut3"
   },
   {
    "num": 6,
@@ -231,7 +234,8 @@
      "오다",
      "oda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_04/cut4"
   },
   {
    "num": 8,
@@ -265,5 +269,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

@@ -54,7 +54,8 @@
      "비밀번호",
      "bimilbeonho"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_35/cut1"
   },
   {
    "num": 2,
@@ -108,7 +109,8 @@
      "보이다",
      "boida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_35/cut2"
   },
   {
    "num": 4,
@@ -152,7 +154,8 @@
      "진짜로",
      "jinjjaro"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_35/cut3"
   },
   {
    "num": 6,
@@ -196,7 +199,8 @@
      "살다",
      "salda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_35/cut4"
   },
   {
    "num": 8,
@@ -225,5 +229,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

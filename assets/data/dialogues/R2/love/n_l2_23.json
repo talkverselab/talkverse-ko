@@ -54,7 +54,8 @@
      "물어보다",
      "mureoboda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_23/cut1"
   },
   {
    "num": 2,
@@ -123,7 +124,8 @@
      "영수증",
      "yeongsujeung"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_23/cut2"
   },
   {
    "num": 4,
@@ -176,7 +178,8 @@
      "만나다",
      "mannada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_23/cut3"
   },
   {
    "num": 6,
@@ -235,7 +238,8 @@
      "말",
      "mal"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_23/cut4"
   },
   {
    "num": 8,
@@ -289,7 +293,8 @@
      "기념일",
      "ginyeomil"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_23/cut5"
   },
   {
    "num": 10,
@@ -363,7 +368,8 @@
      "사람",
      "saram"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_23/cut6"
   },
   {
    "num": 12,
@@ -412,5 +418,6 @@
     ]
    ]
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }

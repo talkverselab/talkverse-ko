@@ -54,7 +54,8 @@
      "모시다",
      "mosida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_11/cut1"
   },
   {
    "num": 2,
@@ -108,7 +109,8 @@
      "빠듯",
      "ppadeut"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_11/cut2"
   },
   {
    "num": 4,
@@ -177,7 +179,8 @@
      "시간",
      "sigan"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_11/cut3"
   },
   {
    "num": 6,
@@ -231,7 +234,8 @@
      "가다",
      "gada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_11/cut4"
   },
   {
    "num": 8,
@@ -280,7 +284,8 @@
      "훤하다",
      "hwonhada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_11/cut5"
   },
   {
    "num": 10,
@@ -334,7 +339,8 @@
      "오다",
      "oda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_11/cut6"
   },
   {
    "num": 12,
@@ -403,7 +409,8 @@
      "보다",
      "boda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_11/cut7"
   },
   {
    "num": 14,
@@ -467,7 +474,9 @@
      "꽉",
      "kkwak"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_11/cut8"
   }
- ]
+ ],
+ "art_review": "opus-1211"
 }
