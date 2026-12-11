@@ -122,10 +122,11 @@ class _VocabularyScreenState extends State<VocabularyScreen> {
                   Expanded(
                     child: SegmentedButton<bool>(
                       showSelectedIcon: false,
-                      style: SegmentedButton.styleFrom(visualDensity: VisualDensity.compact, selectedBackgroundColor: DramaColors.jade, selectedForegroundColor: Colors.white, textStyle: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800)),
+                      // 영어처럼 긴 말은 두 줄이 된다 — compact 높이(32)에서는 둘째 줄이 잘려서 기본 높이 + 두 줄 허용(화면 훑기 12-11)
+                      style: SegmentedButton.styleFrom(selectedBackgroundColor: DramaColors.jade, selectedForegroundColor: Colors.white, textStyle: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800, height: 1.15)),
                       segments: [
-                        ButtonSegment(value: false, label: Text(tr('절벽구간 단어만'))),
-                        ButtonSegment(value: true, label: Text(trf('회화 단어 포함 (+{0})', [_conv.length]))),
+                        ButtonSegment(value: false, label: Text(tr('절벽구간 단어만'), maxLines: 2, textAlign: TextAlign.center, overflow: TextOverflow.ellipsis)),
+                        ButtonSegment(value: true, label: Text(trf('회화 단어 포함 (+{0})', [_conv.length]), maxLines: 2, textAlign: TextAlign.center, overflow: TextOverflow.ellipsis)),
                       ],
                       selected: {_withConv},
                       onSelectionChanged: (s) => setState(() {

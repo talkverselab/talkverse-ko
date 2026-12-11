@@ -236,19 +236,8 @@ class _IslandGrid extends StatelessWidget {
   Widget build(BuildContext context) {
     final svc = DramaService.instance;
     final islands = DramaService.islands.where((i) => ['R0', 'R1', 'R2', 'R3'].any((r) => svc.list(r, island: i).isNotEmpty)).toList();
-    // 카드 높이 = 가장 줄이 많은 주제 기준(고정 182 는 줄 1~2개 카드에 빈 공간이 컸다 — 폰 확인 2026-11-04)
-    var maxRows = 1;
-    for (final i in islands) {
-      final n = ['R0', 'R1', 'R2', 'R3'].where((r) => svc.list(r, island: i).isNotEmpty).length;
-      if (n > maxRows) maxRows = n;
-    }
-    final extent = 14 * 2 + 20 + 8 + maxRows * 22 + 6 + 14.0;
-    return GridView.builder(
-      shrinkWrap: true,
-      physics: const NeverScrollableScrollPhysics(),
-      gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: columns, mainAxisSpacing: 10, crossAxisSpacing: 10, mainAxisExtent: extent),
-      itemCount: islands.length,
-      itemBuilder: (context, i) {
+    // 카드 높이 = 한 줄에 놓인 카드 중 가장 긴 것(고정 높이 격자는 영어·큰 글씨에서 아래가 넘쳤다 — 화면 훑기 12-11)
+    Widget card(int i) {
         final isl = islands[i];
         final rows = <Widget>[];
         var exprRight = 0, exprTotal = 0;
@@ -286,7 +275,20 @@ class _IslandGrid extends StatelessWidget {
             Text(exprTotal > 0 ? trf('핵심 표현 {0}/{1} 기억', [exprRight, exprTotal]) : tr('그림 카드로 표현을 확인해 보세요'), style: const TextStyle(fontSize: 10, fontWeight: FontWeight.w700, color: DramaColors.jade)),
           ]),
         );
-      },
-    );
+    }
+
+    return Column(children: [
+      for (var r = 0; r < islands.length; r += columns) ...[
+        if (r > 0) const SizedBox(height: 10),
+        IntrinsicHeight(
+          child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            for (var c = 0; c < columns; c++) ...[
+              if (c > 0) const SizedBox(width: 10),
+              Expanded(child: r + c < islands.length ? card(r + c) : const SizedBox()),
+            ],
+          ]),
+        ),
+      ],
+    ]);
   }
 }

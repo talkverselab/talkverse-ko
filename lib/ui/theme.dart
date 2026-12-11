@@ -86,7 +86,9 @@ ThemeData _baseTheme(ColorScheme cs, Color scaffoldBg) {
     filledButtonTheme: FilledButtonThemeData(
       style: FilledButton.styleFrom(
         shape: const StadiumBorder(),
-        padding: const EdgeInsets.symmetric(horizontal: 28, vertical: 18),
+        // 세로 여백은 작게 — 높이는 minimumSize(56)가 정한다. 18 이면 높이를 50 으로 고정한 단추(새 단어 「다음 단어」 등 18곳)에서
+        // 글자 칸이 14pt 만 남아 글자가 바닥으로 밀려 잘렸다(12-11 아이패드 TestFlight).
+        padding: const EdgeInsets.symmetric(horizontal: 28, vertical: 8),
         textStyle: KType.labelLarge.copyWith(
           fontSize: 16,
           fontWeight: FontWeight.w600,

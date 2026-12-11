@@ -38,6 +38,7 @@ import '../services/achievements.dart';
 import 'progress/progress_screen.dart';
 import 'topik/topik_menu_screen.dart';
 import 'appendix/appendix_screen.dart';
+import '../core/embed_env.dart';
 
 /// 메인 — 탭 4개: 배우기 · 복습 · 탐색 · 나. 일본어앱 `main_screen.dart` 와 같은 구조(사용자 지시 2026-11-07).
 /// 넓은 화면(isWide): 레일 + 왼쪽 탭 목록 + 오른쪽 칸(자기 Navigator). 폰: 하단 탭 + 내용 전체 화면.
@@ -62,8 +63,35 @@ class _MainShellState extends State<MainShell> {
 
   @override
   Widget build(BuildContext context) {
+    final sw = Embed.onSwitchLanguage;
     final appBar = AppBar(
       centerTitle: false,
+      // 통합 앱이면 맨 위 왼쪽에 늘 「Talkverse」 단추 — 누르면 언어 고르기로(uk 12-11 사용자 지시). 단독 앱에서는 없음.
+      leading: sw == null
+          ? null
+          : Padding(
+              padding: const EdgeInsets.only(left: 10),
+              child: Center(
+                child: Material(
+                  key: const ValueKey('switch-language'),
+                  color: DramaColors.ink,
+                  borderRadius: BorderRadius.circular(10),
+                  child: InkWell(
+                    borderRadius: BorderRadius.circular(10),
+                    onTap: sw,
+                    child: Tooltip(
+                      message: tr('다른 언어 배우기'),
+                      child: const SizedBox(
+                        width: 36,
+                        height: 36,
+                        child: Center(child: Text('T', style: TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.w900, height: 1))),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+      leadingWidth: sw == null ? null : 56,
       title: const Text(
         'Korean Universe',
         style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, letterSpacing: -0.5, color: DramaColors.jade),

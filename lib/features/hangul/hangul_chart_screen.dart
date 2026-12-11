@@ -254,7 +254,13 @@ class _HangulChartScreenState extends State<HangulChartScreen> {
         child: SizedBox(
           height: height,
           child: Stack(children: [
-            Positioned(top: 6, right: 8, child: Text(label, style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: c))),
+            // 칸이 좁으면 제목을 줄여 맞춘다(영어 「Sound examples」 앞이 잘렸다 — 화면 훑기 12-11)
+            Positioned(
+              top: 6,
+              left: 8,
+              right: 8,
+              child: FittedBox(fit: BoxFit.scaleDown, alignment: Alignment.centerRight, child: Text(label, maxLines: 1, style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: c))),
+            ),
             Center(
               child: Padding(
                 padding: const EdgeInsets.fromLTRB(8, 16, 8, 4),

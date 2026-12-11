@@ -163,20 +163,22 @@ class _WordCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final art = ContentSync.instance.wordArt(w.word);
+    // 아이패드(넓은 화면)에서는 카드·그림을 키운다 — 420 고정이면 가로 화면 가운데에 작게 떴다(12-11)
+    final wide = MediaQuery.sizeOf(context).shortestSide >= 600;
     return Center(
       child: SingleChildScrollView(
         padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
         child: GestureDetector(
           onTap: onTap,
           child: Container(
-            constraints: const BoxConstraints(maxWidth: 420),
+            constraints: BoxConstraints(maxWidth: wide ? 600 : 420),
             padding: const EdgeInsets.fromLTRB(20, 22, 20, 24),
             decoration: BoxDecoration(color: DramaColors.card, border: Border.all(color: DramaColors.line), borderRadius: BorderRadius.circular(20)),
             child: Column(mainAxisSize: MainAxisSize.min, children: [
               if (art != null) ...[
                 ClipRRect(
                   borderRadius: BorderRadius.circular(14),
-                  child: Image(image: artProvider(art), height: 190, fit: BoxFit.contain, errorBuilder: (_, _, _) => const SizedBox.shrink()),
+                  child: Image(image: artProvider(art), height: wide ? 300 : 190, fit: BoxFit.contain, errorBuilder: (_, _, _) => const SizedBox.shrink()),
                 ),
                 const SizedBox(height: 16),
               ],
