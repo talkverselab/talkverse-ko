@@ -6,7 +6,7 @@
 import glob, json, os, re, subprocess, sys, time
 here = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(here); sys.path.insert(0, here)
 from grok_base import g  # noqa: E402
-ART = f'{ROOT}/data/review/art'; SHEETS = os.path.expanduser('~/talkverse/READY/ko_scene_sheets'); os.makedirs(SHEETS, exist_ok=True)
+ART = f'{ROOT}/data/review/art'; CAST = json.load(open(f'{ROOT}/data/review/art/cast_new.json', encoding='utf-8')); SHEETS = os.path.expanduser('~/talkverse/READY/ko_scene_sheets'); os.makedirs(SHEETS, exist_ok=True)
 pre = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith('--') else 'n_'
 def log(*a):
     s = time.strftime('%m-%d %H:%M:%S ') + ' '.join(map(str, a)); print(s, flush=True); open(f'{ART}/scene_batch.log', 'a').write(s + '\n')
@@ -15,9 +15,7 @@ def new_room():
     c = g.CDP(g.tab('grok.com'))
     m = c.ev("[...document.querySelectorAll('button')].map(b=>b.innerText.trim()).filter(x=>['빠른','전문가','자동','헤비'].includes(x)).join(',')")
     if m != '빠른': log('MODEL', m); sys.exit(1)
-    att = ','.join([f'{ART}/r0_culture_a1/cut1.jpg', f'{ART}/r1_friends_a1/cut2.jpg', f'{ROOT}/data/review/uxui/sian_04.jpg'])
-    subprocess.run(['/usr/bin/python3', f'{here}/grok_send.py', f'{ART}/new_rules.md', f'{ART}/new_rules_ans.md', '--tab', 'grok.com', '--wait', '90', '--attach', att], capture_output=True, text=True)
-    time.sleep(4); log('새 방', g.tab('grok.com')['url'][:60])
+    log('새 방')   # 규칙 메시지 없이 바로 요청(12-11: 규칙+첨부 3장 방에서는 Grok 이 그림 대신 도구 호출 글을 내놓음)
 def sheet(eid, n):
     ins = []; 
     for k in range(1, n + 1): ins += ['-i', f'{ART}/{eid}/cut{k}.jpg']
@@ -33,19 +31,33 @@ eps.sort(key=lambda f: os.path.basename(f), reverse='--rev' in sys.argv)  # --re
 reqs = 0; fails = 0; room = False
 for f in eps:
     e = json.load(open(f, encoding='utf-8')); eid = e['id']; out = f'{ART}/{eid}'; os.makedirs(out, exist_ok=True)
+    lock = f'{out}/.claim'
+    if os.path.exists(lock) and open(lock).read().strip() != os.environ.get('GROK_CDP_PORT', ''): continue   # 다른 크롬이 맡은 편
+    open(lock, 'w').write(os.environ.get('GROK_CDP_PORT', ''))
     turns = e['turns']; cuts = [turns[i:i + 2] for i in range(0, len(turns), 2)]; n = len(cuts)
     for tries in range(3):
         miss = [k for k in range(1, n + 1) if not os.path.exists(f'{out}/cut{k}.jpg')]
         if not miss: break
         for i in range(0, len(miss), 4):
             if os.path.exists(f'{ART}/STOP'): log('STOP'); sys.exit(0)
-            if not room or reqs >= 25: new_room(); room = True; reqs = 0
+            if room != eid: new_room(); room = eid; reqs = 0
             grp = miss[i:i + 4]
-            parts = [f"{eid}{' (채팅)' if e.get('kind') == 'chat' else ''}", f"장면: {e['scene']}", '인물: ' + ', '.join(f'{k} {v}' for k, v in e['speakers'].items())]
+            cast = ' / '.join(CAST.get(eid, {}).get(k) or f'{k} {v}' for k, v in e['speakers'].items())
+            body = [f"Generate exactly {len(grp)} separate images now, one per cut, in order. No text reply.",
+                    "Style for every image: soft 3D clay/felt doll figures, round faces, pastel colors, warm bright lighting, soft shadows, wide horizontal 16:9.",
+                    "No speech bubbles, no letters, no captions, no numbers, no logos anywhere; phone and monitor screens blank. Empty space above the heads. Everyday realistic scene, 12+.",
+                    f"Scene (Korean): {e['scene']}",
+                    f"Fixed cast - draw them exactly like this in EVERY image, never change hair color, hairstyle or clothes colors: {cast}"]
+            if e.get('kind') == 'chat':
+                body.append("Chat episode: the two people are texting from two DIFFERENT rooms. EVERY image MUST be a vertical split-screen with a clear divider: left half = one person alone in their own room, right half = the other person alone in a different room, each looking at their own phone. Never put them on the same sofa or in the same room.")
+            cmd = ['/usr/bin/python3', f'{here}/grok_images.py', f'{out}/req.md', f'{out}/tmp', str(len(grp)), '--tab', 'grok.com', '--wait', '420']
+            if os.path.exists(f'{out}/cut1.jpg'):
+                cmd += ['--attach', f'{out}/cut1.jpg']
+                body.append("The attached image is cut 1 of this same episode: keep the same faces, hair, clothes and place.")
             for k in grp:
-                parts.append(f'컷{k}: ' + ' → '.join(line(e, t) for t in cuts[k - 1]))
-            open(f'{out}/req.md', 'w', encoding='utf-8').write(' | '.join(parts) + f'\n(그림 {len(grp)}장, 컷 번호 순서대로)\n')
-            r = subprocess.run(['/usr/bin/python3', f'{here}/grok_images.py', f'{out}/req.md', f'{out}/tmp', str(len(grp)), '--tab', 'grok.com', '--wait', '420'], capture_output=True, text=True)
+                body.append(f'Cut {k} (show the moment with expressions and gestures only): ' + ' -> '.join(line(e, t) for t in cuts[k - 1]))
+            open(f'{out}/req.md', 'w', encoding='utf-8').write('\n'.join(body) + '\n')
+            r = subprocess.run(cmd, capture_output=True, text=True)
             res = (r.stdout.strip().splitlines() or ['?'])[-1]; reqs += 1
             got = int(res.split()[1]) if res.split()[0] in ('OK', 'PARTIAL') else 0
             for j, k in enumerate(grp[:got], 1):

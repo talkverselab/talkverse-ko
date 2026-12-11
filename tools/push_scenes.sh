@@ -1,7 +1,7 @@
 #!/bin/bash
 # 생성된 장면 컷(data/review/art/<편id>/cutN.jpg)을 공용 그림 저장소 talkverselab/talkversehanja 의
 # talkverse_art/scene/ko/<편id>/cutN.jpg 로 푸시한다(uk 세션이 R2 로 올려 /art/ko/scene/manifest 로 제공, 2026-11-02 약속).
-# 사용: tools/push_scenes.sh   — 새로 생긴 jpg 만 복사해 한 커밋. 작업용 얕은 클론은 세션 스크래치(없으면 다시 만든다).
+# 사용: tools/push_scenes.sh [편id …]   — 새로 생긴 jpg 만 복사해 한 커밋. 작업용 얕은 클론은 세션 스크래치(없으면 다시 만든다).
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 S="${SCRATCH:-/private/tmp/claude-501/-Users-talkverse-talkverse-ko/d426f6f0-237f-46e3-9ed2-a988e0712508/scratchpad}"
@@ -14,8 +14,10 @@ fi
 git -C "$C" reset -q --hard
 git -C "$C" pull -q --rebase origin main
 count=0
+ONLY=" $* "   # 편id 를 주면 그 편만(리뷰 통과한 편만 올릴 때) — 없으면 전부
 for f in "$ROOT"/data/review/art/*/cut*.jpg; do
   id=$(basename "$(dirname "$f")"); b=$(basename "$f")
+  [ -n "$*" ] && [[ "$ONLY" != *" $id "* ]] && continue
   [[ "$id" =~ ^[a-z0-9_]+$ ]] || continue
   dst="$C/talkverse_art/scene/ko/$id/$b"
   if [ ! -f "$dst" ] || ! cmp -s "$f" "$dst"; then mkdir -p "$(dirname "$dst")"; cp "$f" "$dst"; count=$(( count + 1 )); fi
