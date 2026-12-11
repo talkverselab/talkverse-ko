@@ -308,8 +308,8 @@
 "dialogues/R3/culture/r3_culture_b1.json": "e46eb482795a",
 "dialogues/R3/culture/r3_culture_b2.json": "5a865a79be7e",
 "dialogues/R3/culture/r3_culture_b3.json": "c96dfe38167b",
-"dialogues/R3/friends/n_l3_32.json": "1d02801c87cb",
-"dialogues/R3/friends/n_l3_33.json": "38fdbec0c9cf",
+"dialogues/R3/friends/n_l3_32.json": "deedd19ea10d",
+"dialogues/R3/friends/n_l3_33.json": "49c517acb9cc",
 "dialogues/R3/friends/r3_friends_b1.json": "f414e8e9b4b6",
 "dialogues/R3/friends/r3_friends_b3.json": "7bb82a58ae9d",
 "dialogues/R3/life/n_l3_04.json": "c3e6bc93b486",
@@ -413,5 +413,5 @@
 "topik/practice_ko.json": "beb2c828687f",
 "vocab/loanwords.json": "2745d4052618"
 },
-"rev": 30
+"rev": 31
 }

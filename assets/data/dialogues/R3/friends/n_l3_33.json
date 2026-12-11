@@ -59,7 +59,8 @@
      "찾다",
      "chatda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_33/cut1"
   },
   {
    "num": 2,
@@ -138,7 +139,8 @@
      "들어오다",
      "deureooda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_33/cut2"
   },
   {
    "num": 4,
@@ -207,7 +209,8 @@
      "요리",
      "yori"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_33/cut3"
   },
   {
    "num": 6,
@@ -281,7 +284,8 @@
      "연습",
      "yeonseup"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_33/cut4"
   },
   {
    "num": 8,
@@ -340,7 +344,8 @@
      "넣다",
      "neota"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_33/cut5"
   },
   {
    "num": 10,
@@ -419,7 +424,8 @@
      "넣다",
      "neota"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_33/cut6"
   },
   {
    "num": 12,
@@ -483,7 +489,8 @@
      "맥주",
      "maekju"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_33/cut7"
   },
   {
    "num": 14,
@@ -557,7 +564,8 @@
      "시키다",
      "sikida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_33/cut8"
   },
   {
    "num": 16,
@@ -612,5 +620,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }
