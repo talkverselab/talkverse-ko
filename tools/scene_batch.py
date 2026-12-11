@@ -29,6 +29,7 @@ def line(e, t):
 eps = sorted(f for f in glob.glob(f'{ROOT}/assets/data/dialogues/R[0-4]/*/*.json') if os.path.basename(f).startswith(pre))
 eps.sort(key=lambda f: os.path.basename(f), reverse='--rev' in sys.argv)  # --rev = 뒤에서부터(크롬 두 개로 나눠 돌릴 때)
 NOTES = json.load(open(f'{ART}/redo_notes.json', encoding='utf-8')) if os.path.exists(f'{ART}/redo_notes.json') else {}
+GROUP = int(os.environ.get('SCENE_GROUP', '8'))   # 한 요청에 컷 몇 장 — 기본은 편 하나의 남은 컷 전부(사용자 12-11 「다이얼로그 단위로」)
 reqs = 0; fails = 0; room = False
 for f in eps:
     e = json.load(open(f, encoding='utf-8')); eid = e['id']; out = f'{ART}/{eid}'; os.makedirs(out, exist_ok=True)
@@ -39,10 +40,10 @@ for f in eps:
     for tries in range(3):
         miss = [k for k in range(1, n + 1) if not os.path.exists(f'{out}/cut{k}.jpg')]
         if not miss: break
-        for i in range(0, len(miss), 4):
+        for i in range(0, len(miss), GROUP):
             if os.path.exists(f'{ART}/STOP'): log('STOP'); sys.exit(0)
             if room != eid: new_room(); room = eid; reqs = 0
-            grp = miss[i:i + 4]
+            grp = miss[i:i + GROUP]
             cast = ' / '.join(CAST.get(eid, {}).get(k) or f'{k} {v}' for k, v in e['speakers'].items())
             body = [f"Generate exactly {len(grp)} separate images now, one per cut, in order. No text reply.",
                     "Style for every image: soft 3D clay/felt doll figures, round faces, pastel colors, warm bright lighting, soft shadows, wide horizontal 16:9, picture fills the whole frame (no white bands or borders).",
