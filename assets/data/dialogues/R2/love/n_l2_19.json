@@ -54,7 +54,8 @@
      "풀리다",
      "pullida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_19/cut1"
   },
   {
    "num": 2,
@@ -133,7 +134,8 @@
      "말",
      "mal"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_19/cut2"
   },
   {
    "num": 4,
@@ -187,7 +189,8 @@
      "미안",
      "mian"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_19/cut3"
   },
   {
    "num": 6,
@@ -251,7 +254,8 @@
      "오다",
      "oda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_19/cut4"
   },
   {
    "num": 8,
@@ -315,7 +319,8 @@
      "아프다",
      "apeuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_19/cut5"
   },
   {
    "num": 10,
@@ -384,7 +389,8 @@
      "풀리다",
      "pullida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_19/cut6"
   },
   {
    "num": 12,
@@ -419,5 +425,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

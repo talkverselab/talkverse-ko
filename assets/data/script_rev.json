@@ -109,7 +109,7 @@
 "dialogues/R1/friends/n_l1_32.json": "b972c5898d29",
 "dialogues/R1/friends/n_l1_36.json": "01ed7b00db47",
 "dialogues/R1/friends/n_l1_38.json": "153acdcbd51b",
-"dialogues/R1/friends/n_l1_39.json": "2a961a0364b4",
+"dialogues/R1/friends/n_l1_39.json": "d9122a3f5efb",
 "dialogues/R1/friends/n_l1_40.json": "c5c9bd611d0d",
 "dialogues/R1/friends/r1_friends_a1.json": "945545ef9483",
 "dialogues/R1/friends/r1_friends_a10.json": "d9352e0a9f51",
@@ -268,7 +268,7 @@
 "dialogues/R2/love/n_l2_16.json": "23db252d262a",
 "dialogues/R2/love/n_l2_17.json": "aaa66fbb3b0d",
 "dialogues/R2/love/n_l2_18.json": "9e5f651348ef",
-"dialogues/R2/love/n_l2_19.json": "05f483ca9512",
+"dialogues/R2/love/n_l2_19.json": "55b7954e7f58",
 "dialogues/R2/love/n_l2_20.json": "8e65e3800bbf",
 "dialogues/R2/love/n_l2_21.json": "88535ac308c1",
 "dialogues/R2/love/n_l2_22.json": "a82f741bdd98",
@@ -315,7 +315,7 @@
 "dialogues/R3/life/n_l3_04.json": "c3e6bc93b486",
 "dialogues/R3/life/n_l3_05.json": "11cb62727ce6",
 "dialogues/R3/life/n_l3_06.json": "3be2b3950e0e",
-"dialogues/R3/life/n_l3_07.json": "d15981da75b1",
+"dialogues/R3/life/n_l3_07.json": "ab7f4b821f89",
 "dialogues/R3/life/n_l3_08.json": "60d8617e59c8",
 "dialogues/R3/life/n_l3_09.json": "54ab8ff219ac",
 "dialogues/R3/life/n_l3_13.json": "74e41a024c37",
@@ -338,7 +338,7 @@
 "dialogues/R3/love/r3_love_b8.json": "f7d4986c7da4",
 "dialogues/R3/study/n_l3_25.json": "2c26bf2b0522",
 "dialogues/R3/study/n_l3_26.json": "b8d9980cdd4f",
-"dialogues/R3/study/n_l3_36.json": "ad2118596b82",
+"dialogues/R3/study/n_l3_36.json": "5c85e9a4e3be",
 "dialogues/R3/study/r3_study_b1.json": "603828159633",
 "dialogues/R3/survival/n_l3_01.json": "3eddf66eba73",
 "dialogues/R3/survival/n_l3_02.json": "f377c22202f5",
@@ -413,5 +413,5 @@
 "topik/practice_ko.json": "beb2c828687f",
 "vocab/loanwords.json": "2745d4052618"
 },
-"rev": 29
+"rev": 30
 }

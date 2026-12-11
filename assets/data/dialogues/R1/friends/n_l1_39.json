@@ -54,7 +54,8 @@
      "괜찮다",
      "gwaenchanta"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_39/cut1"
   },
   {
    "num": 2,
@@ -113,7 +114,8 @@
      "먹다",
      "meokda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_39/cut2"
   },
   {
    "num": 4,
@@ -177,7 +179,8 @@
      "좋아하다",
      "joahada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_39/cut3"
   },
   {
    "num": 6,
@@ -246,7 +249,8 @@
      "누르다",
      "nureuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_39/cut4"
   },
   {
    "num": 8,
@@ -266,5 +270,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

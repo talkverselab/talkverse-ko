@@ -59,7 +59,8 @@
      "시작",
      "sijak"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_36/cut1"
   },
   {
    "num": 2,
@@ -133,7 +134,8 @@
      "끄다",
      "kkeuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_36/cut2"
   },
   {
    "num": 4,
@@ -192,7 +194,8 @@
      "먹다",
      "meokda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_36/cut3"
   },
   {
    "num": 6,
@@ -246,7 +249,8 @@
      "지금",
      "jigeum"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_36/cut4"
   },
   {
    "num": 8,
@@ -295,7 +299,8 @@
      "계속",
      "gyesok"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_36/cut5"
   },
   {
    "num": 10,
@@ -374,7 +379,8 @@
      "만들다",
      "mandeulda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_36/cut6"
   },
   {
    "num": 12,
@@ -423,7 +429,8 @@
      "만두",
      "mandu"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_36/cut7"
   },
   {
    "num": 14,
@@ -477,7 +484,8 @@
      "마무리",
      "mamuri"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_36/cut8"
   },
   {
    "num": 16,
@@ -527,5 +535,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }
