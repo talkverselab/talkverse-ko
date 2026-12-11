@@ -59,7 +59,8 @@
      "보다",
      "boda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_38/cut1"
   },
   {
    "num": 2,
@@ -118,7 +119,8 @@
      "사다",
      "sada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_38/cut2"
   },
   {
    "num": 4,
@@ -187,7 +189,8 @@
      "남다",
      "namda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_38/cut3"
   },
   {
    "num": 6,
@@ -251,7 +254,8 @@
      "사다",
      "sada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_38/cut4"
   },
   {
    "num": 8,
@@ -281,5 +285,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

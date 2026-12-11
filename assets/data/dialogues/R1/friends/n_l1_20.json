@@ -59,7 +59,8 @@
      "정신",
      "jeongsin"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_20/cut1"
   },
   {
    "num": 2,
@@ -118,7 +119,8 @@
      "먹다",
      "meokda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_20/cut2"
   },
   {
    "num": 4,
@@ -177,7 +179,8 @@
      "나오다",
      "naoda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_20/cut3"
   },
   {
    "num": 6,
@@ -236,7 +239,8 @@
      "가다",
      "gada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_20/cut4"
   },
   {
    "num": 8,
@@ -261,5 +265,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

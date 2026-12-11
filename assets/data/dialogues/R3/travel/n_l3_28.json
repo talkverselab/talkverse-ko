@@ -64,7 +64,8 @@
      "시장",
      "sijang"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_28/cut1"
   },
   {
    "num": 2,
@@ -118,7 +119,8 @@
      "유명",
      "yumyeong"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_28/cut2"
   },
   {
    "num": 4,
@@ -207,7 +209,8 @@
      "헷갈리다",
      "hetgallida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_28/cut3"
   },
   {
    "num": 6,
@@ -276,7 +279,8 @@
      "걸리다",
      "geollida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_28/cut4"
   },
   {
    "num": 8,
@@ -330,7 +334,8 @@
      "먹다",
      "meokda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_28/cut5"
   },
   {
    "num": 10,
@@ -399,7 +404,8 @@
      "먹다",
      "meokda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_28/cut6"
   },
   {
    "num": 12,
@@ -463,7 +469,8 @@
      "사다",
      "sada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_28/cut7"
   },
   {
    "num": 14,
@@ -512,7 +519,8 @@
      "왜",
      "wae"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_28/cut8"
   },
   {
    "num": 16,
@@ -567,5 +575,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

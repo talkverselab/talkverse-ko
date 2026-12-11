@@ -54,7 +54,8 @@
      "오다",
      "oda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_01/cut1"
   },
   {
    "num": 2,
@@ -108,7 +109,8 @@
      "계속",
      "gyesok"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_01/cut2"
   },
   {
    "num": 4,
@@ -152,7 +154,8 @@
      "오래",
      "orae"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_01/cut3"
   },
   {
    "num": 6,
@@ -206,7 +209,8 @@
      "말",
      "mal"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_01/cut4"
   },
   {
    "num": 8,
@@ -231,5 +235,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

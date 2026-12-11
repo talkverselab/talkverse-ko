@@ -44,7 +44,8 @@
      "오다",
      "oda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_19/cut1"
   },
   {
    "num": 2,
@@ -92,7 +93,8 @@
    "note": "",
    "tags": [],
    "new": [],
-   "lemmas": []
+   "lemmas": [],
+   "art": "scene/ko/n_l3_19/cut2"
   },
   {
    "num": 4,
@@ -166,7 +168,8 @@
      "환경",
      "hwangyeong"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_19/cut3"
   },
   {
    "num": 6,
@@ -245,7 +248,8 @@
      "보다",
      "boda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_19/cut4"
   },
   {
    "num": 8,
@@ -299,7 +303,8 @@
      "아야",
      "aya"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_19/cut5"
   },
   {
    "num": 10,
@@ -358,7 +363,8 @@
      "충분",
      "chungbun"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_19/cut6"
   },
   {
    "num": 12,
@@ -432,7 +438,8 @@
      "주다",
      "juda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_19/cut7"
   },
   {
    "num": 14,
@@ -521,8 +528,9 @@
      "줄이다",
      "jurida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_19/cut8"
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

@@ -49,7 +49,8 @@
      "당하다",
      "danghada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_40/cut1"
   },
   {
    "num": 2,
@@ -103,7 +104,8 @@
      "보다",
      "boda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_40/cut2"
   },
   {
    "num": 4,
@@ -147,7 +149,8 @@
      "연락",
      "yeollak"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_40/cut3"
   },
   {
    "num": 6,
@@ -206,7 +209,8 @@
      "상하다",
      "sanghada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_40/cut4"
   },
   {
    "num": 8,
@@ -236,5 +240,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

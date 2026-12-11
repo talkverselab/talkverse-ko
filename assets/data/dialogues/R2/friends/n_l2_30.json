@@ -44,7 +44,8 @@
      "부탁",
      "butak"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_30/cut1"
   },
   {
    "num": 2,
@@ -98,7 +99,8 @@
      "축사",
      "chuksa"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_30/cut2"
   },
   {
    "num": 4,
@@ -172,7 +174,8 @@
      "사람",
      "saram"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_30/cut3"
   },
   {
    "num": 6,
@@ -236,7 +239,8 @@
      "좋아하다",
      "joahada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_30/cut4"
   },
   {
    "num": 8,
@@ -300,7 +304,8 @@
      "모르다",
      "moreuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_30/cut5"
   },
   {
    "num": 10,
@@ -369,7 +374,8 @@
      "울다",
      "ulda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_30/cut6"
   },
   {
    "num": 12,
@@ -404,5 +410,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

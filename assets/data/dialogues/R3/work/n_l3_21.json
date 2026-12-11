@@ -54,7 +54,8 @@
      "앉다",
      "anda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_21/cut1"
   },
   {
    "num": 2,
@@ -123,7 +124,8 @@
      "천천히",
      "cheoncheonhi"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_21/cut2"
   },
   {
    "num": 4,
@@ -192,7 +194,8 @@
      "말씀",
      "malsseum"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_21/cut3"
   },
   {
    "num": 6,
@@ -281,7 +284,8 @@
      "생각",
      "saenggak"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_21/cut4"
   },
   {
    "num": 8,
@@ -345,7 +349,8 @@
      "사진",
      "sajin"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_21/cut5"
   },
   {
    "num": 10,
@@ -399,7 +404,8 @@
      "빠르다",
      "ppareuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_21/cut6"
   },
   {
    "num": 12,
@@ -488,7 +494,8 @@
      "보내다",
      "bonaeda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_21/cut7"
   },
   {
    "num": 14,
@@ -528,5 +535,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

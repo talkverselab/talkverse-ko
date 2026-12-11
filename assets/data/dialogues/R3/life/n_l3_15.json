@@ -54,7 +54,8 @@
      "맡기다",
      "matgida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_15/cut1"
   },
   {
    "num": 2,
@@ -107,7 +108,8 @@
      "남다",
      "namda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_15/cut2"
   },
   {
    "num": 4,
@@ -166,7 +168,8 @@
      "저녁",
      "jeonyeok"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_15/cut3"
   },
   {
    "num": 6,
@@ -205,7 +208,8 @@
      "빼다",
      "ppaeda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_15/cut4"
   },
   {
    "num": 8,
@@ -259,7 +263,8 @@
      "잊어버리다",
      "ijeobeorida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_15/cut5"
   },
   {
    "num": 10,
@@ -318,7 +323,8 @@
      "맞다",
      "matda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_15/cut6"
   },
   {
    "num": 12,
@@ -367,7 +373,8 @@
      "얼마",
      "eolma"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_15/cut7"
   },
   {
    "num": 14,
@@ -426,7 +433,8 @@
      "좋다",
      "jota"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_15/cut8"
   },
   {
    "num": 16,
@@ -471,5 +479,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

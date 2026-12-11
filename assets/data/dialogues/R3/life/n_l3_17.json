@@ -59,7 +59,8 @@
      "주다",
      "juda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_17/cut1"
   },
   {
    "num": 2,
@@ -113,7 +114,8 @@
      "보다",
      "boda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_17/cut2"
   },
   {
    "num": 4,
@@ -162,7 +164,8 @@
      "바꾸다",
      "bakkuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_17/cut3"
   },
   {
    "num": 6,
@@ -236,7 +239,8 @@
      "정상",
      "jeongsang"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_17/cut4"
   },
   {
    "num": 8,
@@ -305,7 +309,8 @@
      "빠지다",
      "ppajida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_17/cut5"
   },
   {
    "num": 10,
@@ -338,7 +343,8 @@
      "건드리다",
      "geondeurida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_17/cut6"
   },
   {
    "num": 12,
@@ -402,7 +408,8 @@
      "출장비",
      "chuljangbi"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_17/cut7"
   },
   {
    "num": 14,
@@ -442,5 +449,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

@@ -59,7 +59,8 @@
      "떨리다",
      "tteollida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_18/cut1"
   },
   {
    "num": 2,
@@ -133,7 +134,8 @@
      "좋다",
      "jota"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_18/cut2"
   },
   {
    "num": 4,
@@ -202,7 +204,8 @@
      "물어보다",
      "mureoboda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_18/cut3"
   },
   {
    "num": 6,
@@ -291,7 +294,8 @@
      "마시다",
      "masida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_18/cut4"
   },
   {
    "num": 8,
@@ -345,7 +349,8 @@
      "알다",
      "alda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_18/cut5"
   },
   {
    "num": 10,
@@ -419,7 +424,8 @@
      "제일",
      "jeil"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_18/cut6"
   },
   {
    "num": 12,
@@ -454,5 +460,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

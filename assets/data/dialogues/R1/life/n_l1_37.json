@@ -54,7 +54,8 @@
      "시키다",
      "sikida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_37/cut1"
   },
   {
    "num": 2,
@@ -108,7 +109,8 @@
      "족발",
      "jokbal"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_37/cut2"
   },
   {
    "num": 4,
@@ -167,7 +169,8 @@
      "내다",
      "naeda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_37/cut3"
   },
   {
    "num": 6,
@@ -216,7 +219,8 @@
      "걸리다",
      "geollida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_37/cut4"
   },
   {
    "num": 8,
@@ -246,5 +250,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

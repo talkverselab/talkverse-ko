@@ -74,7 +74,8 @@
      "떨리다",
      "tteollida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_12/cut1"
   },
   {
    "num": 2,
@@ -138,7 +139,8 @@
      "어떡하다",
      "eotteokada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_12/cut2"
   },
   {
    "num": 4,
@@ -197,7 +199,8 @@
      "어쩌다",
      "eojjeoda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_12/cut3"
   },
   {
    "num": 6,
@@ -256,7 +259,8 @@
      "내다",
      "naeda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_12/cut4"
   },
   {
    "num": 8,
@@ -315,7 +319,8 @@
      "주다",
      "juda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_12/cut5"
   },
   {
    "num": 10,
@@ -379,7 +384,8 @@
      "갚다",
      "gapda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l2_12/cut6"
   },
   {
    "num": 12,
@@ -404,5 +410,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

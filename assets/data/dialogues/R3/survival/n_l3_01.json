@@ -64,7 +64,8 @@
      "데다",
      "deda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_01/cut1"
   },
   {
    "num": 2,
@@ -133,7 +134,8 @@
      "점점",
      "jeomjeom"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_01/cut2"
   },
   {
    "num": 4,
@@ -197,7 +199,8 @@
      "자다",
      "jada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_01/cut3"
   },
   {
    "num": 6,
@@ -256,7 +259,8 @@
      "붙이다",
      "buchida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_01/cut4"
   },
   {
    "num": 8,
@@ -320,7 +324,8 @@
      "괜찮다",
      "gwaenchanta"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_01/cut5"
   },
   {
    "num": 10,
@@ -369,7 +374,8 @@
      "구경",
      "gugyeong"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_01/cut6"
   },
   {
    "num": 12,
@@ -418,7 +424,8 @@
      "탁",
      "tak"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_01/cut7"
   },
   {
    "num": 14,
@@ -454,5 +461,5 @@
   }
  ],
  "free": true,
- "hidden": true
+ "art_review": "opus-1211"
 }

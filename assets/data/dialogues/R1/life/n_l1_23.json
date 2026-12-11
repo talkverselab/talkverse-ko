@@ -54,7 +54,8 @@
      "오다",
      "oda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_23/cut1"
   },
   {
    "num": 2,
@@ -118,7 +119,8 @@
      "들어가다",
      "deureogada"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_23/cut2"
   },
   {
    "num": 4,
@@ -172,7 +174,8 @@
      "집",
      "jip"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_23/cut3"
   },
   {
    "num": 6,
@@ -221,7 +224,8 @@
      "돌아오다",
      "doraoda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_23/cut4"
   },
   {
    "num": 8,
@@ -261,5 +265,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

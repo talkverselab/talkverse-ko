@@ -54,7 +54,8 @@
      "벌리다",
      "beollida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_03/cut1"
   },
   {
    "num": 2,
@@ -128,7 +129,8 @@
      "오래",
      "orae"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_03/cut2"
   },
   {
    "num": 4,
@@ -197,7 +199,8 @@
      "드세다",
      "deuseda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_03/cut3"
   },
   {
    "num": 6,
@@ -271,7 +274,8 @@
      "무리",
      "muri"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_03/cut4"
   },
   {
    "num": 8,
@@ -330,7 +334,8 @@
      "버티다",
      "beotida"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_03/cut5"
   },
   {
    "num": 10,
@@ -394,7 +399,8 @@
      "아프다",
      "apeuda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_03/cut6"
   },
   {
    "num": 12,
@@ -453,7 +459,8 @@
      "빼다",
      "ppaeda"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l3_03/cut7"
   },
   {
    "num": 14,
@@ -483,5 +490,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }

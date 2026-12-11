@@ -44,7 +44,8 @@
      "어젯밤",
      "eojetbam"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_17/cut1"
   },
   {
    "num": 2,
@@ -98,7 +99,8 @@
      "여자",
      "yeoja"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_17/cut2"
   },
   {
    "num": 4,
@@ -157,7 +159,8 @@
      "말",
      "mal"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_17/cut3"
   },
   {
    "num": 6,
@@ -206,7 +209,8 @@
      "말",
      "mal"
     ]
-   ]
+   ],
+   "art": "scene/ko/n_l1_17/cut4"
   },
   {
    "num": 8,
@@ -241,5 +245,5 @@
    ]
   }
  ],
- "hidden": true
+ "art_review": "opus-1211"
 }
