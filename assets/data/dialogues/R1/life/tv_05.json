@@ -1,0 +1,333 @@
+{
+ "id": "tv_05",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "큰 숫자 필수 다이얼로그 · 이 억요?",
+ "emoji": "🏠",
+ "scene": "부동산. 방을 구하러 온 '나'와 사장님.",
+ "speakers": {
+  "A": "{name}",
+  "B": "부동산 사장님"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [],
+ "goal": "Must-know big numbers dialogue: 만, 십만, 백만, 천만, 억",
+ "series": "토크버스 추천 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "안녕하세요. 방을 구하고 있어요.",
+   "rd": "annyeonghaseyo. bangeul guhago isseoyo.",
+   "en": "Hello. I'm looking for a room.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "안녕",
+     "안녕",
+     "annyeong"
+    ],
+    [
+     "방",
+     "방",
+     "bang"
+    ],
+    [
+     "구하",
+     "구하다",
+     "guhada"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "어서 오세요. 이 방 어때요? 월세가 오십만 원이에요.",
+   "rd": "eoseo oseyo. i bang eottaeyo? wolsega osimman wonieyo.",
+   "en": "Welcome. How about this room? The rent is 500,000 won a month.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어서",
+     "어서",
+     "eoseo"
+    ],
+    [
+     "오",
+     "오다",
+     "oda"
+    ],
+    [
+     "방",
+     "방",
+     "bang"
+    ],
+    [
+     "월세",
+     "월세",
+     "wolse"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "오십만 원요? 좋아요! 관리비는요?",
+   "rd": "osimman wonyo? joayo! gwallibineunyo?",
+   "en": "500,000 won? Great! And the maintenance fee?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "좋",
+     "좋다",
+     "jota"
+    ],
+    [
+     "관리비",
+     "관리비",
+     "gwallibi"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "관리비는 한 달에 십오만 원이에요.",
+   "rd": "gwallibineun han dare siboman wonieyo.",
+   "en": "The maintenance fee is 150,000 won a month.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "관리비",
+     "관리비",
+     "gwallibi"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "괜찮네요. 지금 계약할게요.",
+   "rd": "gwaenchanneyo. jigeum gyeyakalgeyo.",
+   "en": "That's fine. I'll sign now.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ],
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "계약",
+     "계약",
+     "gyeyak"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "네. 보증금은 천만 원이에요.",
+   "rd": "ne. bojeunggeumeun cheonman wonieyo.",
+   "en": "Okay. The deposit is 10 million won.",
+   "note": "보증금 is the deposit you pay up front and get back when you move out.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "보증금",
+     "보증금",
+     "bojeunggeum"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "천… 만 원요? 저는 백만 원밖에 없어요.",
+   "rd": "cheon… man wonyo? jeoneun baengman wonbakke eopseoyo.",
+   "en": "Ten… million won? I only have one million won.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그럼 전세는 어때요? 월세가 없어요.",
+   "rd": "geureom jeonseneun eottaeyo? wolsega eopseoyo.",
+   "en": "Then how about jeonse? There's no monthly rent.",
+   "note": "전세 is a Korean rental system: instead of monthly rent you leave a very large deposit and get it back at the end.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "전세",
+     "전세",
+     "jeonse"
+    ],
+    [
+     "월세",
+     "월세",
+     "wolse"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "월세가 없어요? 공짜예요?",
+   "rd": "wolsega eopseoyo? gongjjayeyo?",
+   "en": "No monthly rent? Is it free?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "월세",
+     "월세",
+     "wolse"
+    ],
+    [
+     "공짜",
+     "공짜",
+     "gongjja"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "네, 이 억만 내면 돼요.",
+   "rd": "ne, i eongman naemyeon dwaeyo.",
+   "en": "Yes, you just pay 200 million.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "내",
+     "내다",
+     "naeda"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "이… 억요? 일, 십, 백, 천, 만, 십만, 백만, 천만, 억…",
+   "rd": "i… eogyo? il, sip, baek, cheon, man, simman, baengman, cheonman, eok…",
+   "en": "Two… hundred million? One, ten, hundred, thousand, ten thousand, hundred thousand, million, ten million, hundred million…",
+   "note": "Korean counts big numbers in units of 만 (10,000): 십만 = 100,000, 백만 = 1,000,000, 천만 = 10,000,000, 억 = 100,000,000.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "요",
+     "요",
+     "yo"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "맞아요. 숫자를 잘 세네요.",
+   "rd": "majayo. sutjareul jal seneyo.",
+   "en": "That's right. You count well.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ],
+    [
+     "숫자",
+     "숫자",
+     "sutja"
+    ],
+    [
+     "세",
+     "세다",
+     "seda"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "사장님, 혹시 오만 원짜리 방은 없어요?",
+   "rd": "sajangnim, hoksi oman wonjjari bangeun eopseoyo?",
+   "en": "Sir, is there by any chance a 50,000-won room?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "사장",
+     "사장",
+     "sajang"
+    ],
+    [
+     "혹시",
+     "혹시",
+     "hoksi"
+    ],
+    [
+     "방",
+     "방",
+     "bang"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "있어요. 찜질방이요.",
+   "rd": "isseoyo. jjimjilbangiyo.",
+   "en": "There is. A jjimjilbang.",
+   "note": "찜질방 is a Korean sauna where you can stay overnight cheaply — and the word ends in 방 “room”.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "찜질방",
+     "찜질방",
+     "jjimjilbang"
+    ]
+   ]
+  }
+ ],
+ "free": true
+}

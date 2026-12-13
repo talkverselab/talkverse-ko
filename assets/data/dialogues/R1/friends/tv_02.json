@@ -1,0 +1,416 @@
+{
+ "id": "tv_02",
+ "region": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "draft": false,
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "시간 읽기 필수 다이얼로그 · 오 분만!",
+ "emoji": "⏰",
+ "scene": "저녁, 카페 앞에서 친구 지우를 기다리는 '나'. 메시지로 주고받는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "지우"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [],
+ "goal": "Must-know time dialogue: 세 시 십 분 — hours and minutes",
+ "series": "토크버스 추천 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "지우야, 우리 저녁 몇 시에 만나?",
+   "rd": "jiuya, uri jeonyeok myeot sie manna?",
+   "en": "Jiu, what time are we meeting this evening?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "저녁",
+     "저녁",
+     "jeonyeok"
+    ],
+    [
+     "만나",
+     "만나다",
+     "mannada"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "여섯 시에 만나자. 카페 앞에서.",
+   "rd": "yeoseot sie mannaja. kape apeseo.",
+   "en": "Let's meet at six. In front of the café.",
+   "note": "Hours use native Korean numbers in their short form: 한 시, 두 시, 세 시, 네 시, then 다섯 시 … 열한 시, 열두 시.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "만나",
+     "만나다",
+     "mannada"
+    ],
+    [
+     "카페",
+     "카페",
+     "kape"
+    ],
+    [
+     "앞",
+     "앞",
+     "ap"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "나 도착했어. 지금 여섯 시 십 분 전이야. 어디야?",
+   "rd": "na dochakaesseo. jigeum yeoseot si sip bun jeoniya. eodiya?",
+   "en": "I'm here. It's ten to six now. Where are you?",
+   "note": "전 means “before”: 여섯 시 십 분 전 = ten minutes before six (5:50).",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "도착",
+     "도착",
+     "dochak"
+    ],
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "전",
+     "전",
+     "jeon"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "미안! 여섯 시 십 분까지 갈게.",
+   "rd": "mian! yeoseot si sip bunkkaji galge.",
+   "en": "Sorry! I'll be there by 6:10.",
+   "note": "Minutes use Sino-Korean numbers: 오 분, 십 분, 십오 분. So 6:10 is 여섯 시 십 분 — two number systems in one phrase. 까지 = “by”.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "미안",
+     "미안",
+     "mian"
+    ],
+    [
+     "갈",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "지금 여섯 시 십오 분이야.",
+   "rd": "jigeum yeoseot si sibo buniya.",
+   "en": "It's 6:15 now.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "진짜 미안. 여섯 시 반까지는 꼭 갈게.",
+   "rd": "jinjja mian. yeoseot si bankkajineun kkok galge.",
+   "en": "I'm really sorry. I'll definitely be there by half past six.",
+   "note": "반 means “half”: 여섯 시 반 = 여섯 시 삼십 분 = 6:30.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "미안",
+     "미안",
+     "mian"
+    ],
+    [
+     "반",
+     "반",
+     "ban"
+    ],
+    [
+     "꼭",
+     "꼭",
+     "kkok"
+    ],
+    [
+     "갈",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "지금 일곱 시야. 한 시간 기다렸어.",
+   "rd": "jigeum ilgop siya. han sigan gidaryeosseo.",
+   "en": "It's seven o'clock now. I've waited an hour.",
+   "note": "시 is the clock hour (일곱 시 = 7 o'clock); 시간 is a length of time (한 시간 = one hour).",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ],
+    [
+     "시간",
+     "시간",
+     "sigan"
+    ],
+    [
+     "기다렸",
+     "기다리다",
+     "gidarida"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "거의 다 왔어. 여덟 시! 늦어도 아홉 시까지는 갈게.",
+   "rd": "geoui da wasseo. yeodeol si! neujeodo ahop sikkajineun galge.",
+   "en": "I'm almost there. Eight o'clock! Nine at the latest.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "거의",
+     "거의",
+     "geoui"
+    ],
+    [
+     "왔",
+     "오다",
+     "oda"
+    ],
+    [
+     "늦",
+     "늦다",
+     "neutda"
+    ],
+    [
+     "갈",
+     "가다",
+     "gada"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "아홉 시, 열 시, 열한 시… 곧 열두 시야!",
+   "rd": "ahop si, yeol si, yeolhan si… got yeoldu siya!",
+   "en": "Nine o'clock, ten o'clock, eleven o'clock… it's almost twelve!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "곧",
+     "곧",
+     "got"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "오 분만! 진짜 오 분만 기다려 줘.",
+   "rd": "o bunman! jinjja o bunman gidaryeo jwo.",
+   "en": "Just five minutes! Really, wait just five more minutes.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "기다려",
+     "기다리다",
+     "gidarida"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "카페는 열 시에 문 닫았어. 솔직히 말해. 지금 어디야?",
+   "rd": "kapeneun yeol sie mun dadasseo. soljiki malhae. jigeum eodiya?",
+   "en": "The café closed at ten. Be honest. Where are you right now?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "카페",
+     "카페",
+     "kape"
+    ],
+    [
+     "문",
+     "문",
+     "mun"
+    ],
+    [
+     "솔직히",
+     "솔직히",
+     "soljiki"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
+    ],
+    [
+     "지금",
+     "지금",
+     "jigeum"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "…사실 나 아직도 집이야.",
+   "rd": "…sasil na ajikdo jibiya.",
+   "en": "…Actually, I'm still at home.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "사실",
+     "사실",
+     "sasil"
+    ],
+    [
+     "아직",
+     "아직",
+     "ajik"
+    ],
+    [
+     "집",
+     "집",
+     "jip"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "뭐? 그럼 내일 몇 시에 올 수 있어?",
+   "rd": "mwo? geureom naeil myeot sie ol su isseo?",
+   "en": "What? Then what time can you come tomorrow?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "뭐",
+     "뭐",
+     "mwo"
+    ],
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ],
+    [
+     "올",
+     "오다",
+     "oda"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "음… 내일은 한 시, 두 시, 세 시, 네 시, 다섯 시 다 괜찮아!",
+   "rd": "eum… naeireun han si, du si, se si, ne si, daseot si da gwaenchana!",
+   "en": "Hmm… tomorrow one, two, three, four, five o'clock are all fine!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "내일",
+     "내일",
+     "naeil"
+    ],
+    [
+     "괜찮",
+     "괜찮다",
+     "gwaenchanta"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "너 진짜 너무한다.",
+   "rd": "neo jinjja neomuhanda.",
+   "en": "You're really too much.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ]
+   ]
+  }
+ ],
+ "free": true
+}

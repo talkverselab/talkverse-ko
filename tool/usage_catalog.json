@@ -1,5 +1,5 @@
 {
- "build": 71,
+ "build": 92,
  "pages": [
   {
    "page": "ep/r0_culture_a1",
@@ -632,6 +632,16 @@
    "title": "짤 보내기"
   },
   {
+   "page": "ep/tv_02",
+   "tier": "free",
+   "title": "시간 읽기 필수 다이얼로그 · 오 분만!"
+  },
+  {
+   "page": "ep/tv_03",
+   "tier": "free",
+   "title": "요일 필수 다이얼로그 · 금요일에 만나요"
+  },
+  {
    "page": "ep/n_l1_01",
    "tier": "pro",
    "title": "아빠 연락"
@@ -745,6 +755,16 @@
    "page": "ep/r1_life_c4",
    "tier": "pro",
    "title": "택배 도둑?"
+  },
+  {
+   "page": "ep/tv_01",
+   "tier": "free",
+   "title": "숫자 외우기 필수 다이얼로그 · 번호 좀 주세요"
+  },
+  {
+   "page": "ep/tv_05",
+   "tier": "free",
+   "title": "큰 숫자 필수 다이얼로그 · 이 억요?"
   },
   {
    "page": "ep/n_l1_17",
@@ -1050,6 +1070,11 @@
    "page": "ep/r1_survival_s9",
    "tier": "pro",
    "title": "은행 통장"
+  },
+  {
+   "page": "ep/tv_04",
+   "tier": "free",
+   "title": "돈 세기 필수 다이얼로그 · 삼천 달러요?"
   },
   {
    "page": "ep/n_l1_10",

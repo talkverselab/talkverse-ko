@@ -1,0 +1,350 @@
+{
+ "id": "tv_04",
+ "region": "R1",
+ "island": "survival",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "title": "돈 세기 필수 다이얼로그 · 삼천 달러요?",
+ "emoji": "💰",
+ "scene": "길거리 분식 포장마차. 한국 돈이 낯선 '나'와 사장님.",
+ "speakers": {
+  "A": "{name}",
+  "B": "분식집 사장님"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [],
+ "goal": "Must-know money dialogue: 백 원, 천 원, 만 원",
+ "series": "토크버스 추천 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "사장님, 떡볶이 얼마예요?",
+   "rd": "sajangnim, tteokbokki eolmayeyo?",
+   "en": "Excuse me, how much is the tteokbokki?",
+   "note": "얼마예요? = “How much is it?”",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "사장",
+     "사장",
+     "sajang"
+    ],
+    [
+     "떡볶이",
+     "떡볶이",
+     "tteokbokki"
+    ],
+    [
+     "얼마",
+     "얼마",
+     "eolma"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "삼천 원이에요.",
+   "rd": "samcheon wonieyo.",
+   "en": "It's 3,000 won.",
+   "note": "Prices use Sino-Korean numbers + 원: 백 원 (100), 천 원 (1,000), 만 원 (10,000). For 1,000 and 10,000 say just 천 원, 만 원 — no 일.",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "삼천…? 삼천 달러요? 너무 비싸요!",
+   "rd": "samcheon…? samcheon dalleoyo? neomu bissayo!",
+   "en": "Three thousand…? Three thousand dollars? That's too expensive!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "비싸",
+     "비싸다",
+     "bissada"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "하하, 달러가 아니에요. 삼천 원이에요. 이 달러쯤 돼요.",
+   "rd": "haha, dalleoga anieyo. samcheon wonieyo. i dalleojjeum dwaeyo.",
+   "en": "Haha, not dollars. It's 3,000 won. That's about two dollars.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "하하",
+     "하하",
+     "haha"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "이 달러요? 정말 싸네요! 그럼 이거는 얼마예요?",
+   "rd": "i dalleoyo? jeongmal ssaneyo! geureom igeoneun eolmayeyo?",
+   "en": "Two dollars? That's really cheap! Then how much is this?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "정말",
+     "정말",
+     "jeongmal"
+    ],
+    [
+     "싸",
+     "싸다",
+     "ssada"
+    ],
+    [
+     "얼마",
+     "얼마",
+     "eolma"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "어묵은 한 개에 천 원이에요.",
+   "rd": "eomugeun han gaee cheon wonieyo.",
+   "en": "Fish cake is 1,000 won each.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어묵",
+     "어묵",
+     "eomuk"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "어묵? 이거 오뎅이라는 거 맞죠?",
+   "rd": "eomuk? igeo odengiraneun geo matjyo?",
+   "en": "Eomuk? This is what people call odeng, right?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "어묵",
+     "어묵",
+     "eomuk"
+    ],
+    [
+     "오뎅",
+     "오뎅",
+     "odeng"
+    ],
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "네, 맞아요. 어묵도 오뎅도 같은 거예요.",
+   "rd": "ne, majayo. eomukdo odengdo gateun geoyeyo.",
+   "en": "Yes, that's right. Eomuk and odeng are the same thing.",
+   "note": "어묵 is the standard word for fish cake; 오뎅 is the everyday word you will hear at street stalls.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "맞",
+     "맞다",
+     "matda"
+    ],
+    [
+     "어묵",
+     "어묵",
+     "eomuk"
+    ],
+    [
+     "오뎅",
+     "오뎅",
+     "odeng"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "그럼 튀김은요?",
+   "rd": "geureom twigimeunyo?",
+   "en": "And the fried snacks?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "튀김",
+     "튀김",
+     "twigim"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "튀김은 오백 원이에요.",
+   "rd": "twigimeun obaek wonieyo.",
+   "en": "Fried snacks are 500 won.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "튀김",
+     "튀김",
+     "twigim"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "오백 원? 와, 여기는 다 싸요. 오뎅 열 개 주세요!",
+   "rd": "obaek won? wa, yeogineun da ssayo. odeng yeol gae juseyo!",
+   "en": "Five hundred won? Wow, everything here is cheap. Ten fish cakes, please!",
+   "note": "Counting items uses native Korean numbers: 하나, 열 개.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "싸",
+     "싸다",
+     "ssada"
+    ],
+    [
+     "오뎅",
+     "오뎅",
+     "odeng"
+    ],
+    [
+     "주",
+     "주다",
+     "juda"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "열 개요? 열 개는 만 원이에요.",
+   "rd": "yeol gaeyo? yeol gaeneun man wonieyo.",
+   "en": "Ten? Ten is 10,000 won.",
+   "note": "천 원 × 열 개 = 만 원 (10,000 won). Say 만 원, not 일만 원.",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "만 원…? 만 원은 비싸요?",
+   "rd": "man won…? man woneun bissayo?",
+   "en": "Ten thousand won…? Is 10,000 won expensive?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "비싸",
+     "비싸다",
+     "bissada"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "음… 칠 달러쯤 돼요.",
+   "rd": "eum… chil dalleojjeum dwaeyo.",
+   "en": "Hmm… it's about seven dollars.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "칠 달러! 싸네요. 여기 오만 원이요.",
+   "rd": "chil dalleo! ssaneyo. yeogi oman woniyo.",
+   "en": "Seven dollars! That's cheap. Here's 50,000 won.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "싸",
+     "싸다",
+     "ssada"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "네, 거스름돈 사만 원이에요. 그런데 열 개를 혼자 다 먹어요?",
+   "rd": "ne, geoseureumdon saman wonieyo. geureonde yeol gaereul honja da meogeoyo?",
+   "en": "Okay, here's 40,000 won change. But are you eating all ten by yourself?",
+   "note": "거스름돈 = change. 오만 원 − 만 원 = 사만 원.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "거스름돈",
+     "거스름돈",
+     "geoseureumdon"
+    ],
+    [
+     "혼자",
+     "혼자",
+     "honja"
+    ],
+    [
+     "먹",
+     "먹다",
+     "meokda"
+    ]
+   ]
+  }
+ ],
+ "free": true
+}

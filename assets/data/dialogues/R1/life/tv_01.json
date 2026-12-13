@@ -1,0 +1,390 @@
+{
+ "id": "tv_01",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "숫자 외우기 필수 다이얼로그 · 번호 좀 주세요",
+ "emoji": "🔢",
+ "scene": "카페 계산대. 손님들이 직원 수아에게 전화번호를 묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "수아",
+  "C": "손님 1",
+  "D": "손님 2"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [],
+ "goal": "Must-know numbers dialogue: 하나 둘 셋 and 일 이 삼",
+ "series": "토크버스 추천 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "ko": "아메리카노 하나 주세요. 그리고 전화번호도 하나 주세요.",
+   "rd": "amerikano hana juseyo. geurigo jeonhwabeonhodo hana juseyo.",
+   "en": "One americano, please. And one phone number, too.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "아메리카노",
+     "아메리카노",
+     "amerikano"
+    ],
+    [
+     "주",
+     "주다",
+     "juda"
+    ],
+    [
+     "전화번호",
+     "전화번호",
+     "jeonhwabeonho"
+    ],
+    [
+     "주",
+     "주다",
+     "juda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 팔이팔이 일일구예요. 다음 손님!",
+   "rd": "ne, paripari irilguyeyo. daeum sonnim!",
+   "en": "Sure, it's 8282-119. Next customer!",
+   "note": "팔이팔이(8282) sounds like 빨리빨리 “hurry, hurry”; 일일구(119) is the fire and ambulance number in Korea — she is turning him down with a joke.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다음",
+     "다음",
+     "daeum"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "D",
+   "ko": "라떼 둘이요. 저는 진짜 번호를 받고 싶어요.",
+   "rd": "ratte duriyo. jeoneun jinjja beonhoreul batgo sipeoyo.",
+   "en": "Two lattes. I'd like a real number, please.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "라떼",
+     "라떼",
+     "ratte"
+    ],
+    [
+     "진짜",
+     "진짜",
+     "jinjja"
+    ],
+    [
+     "번호",
+     "번호",
+     "beonho"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "네, 손님 번호는 삼 번이에요.",
+   "rd": "ne, sonnim beonhoneun sam beonieyo.",
+   "en": "Sure, your number is number three.",
+   "note": "Sino-Korean numbers (일, 이, 삼…) are used for numbered things: 삼 번 = number 3.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "번호",
+     "번호",
+     "beonho"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "D",
+   "ko": "삼 번요? 너무 짧은데요?",
+   "rd": "sam beonyo? neomu jjalbeundeyo?",
+   "en": "Number three? Isn't that too short?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "너무",
+     "너무",
+     "neomu"
+    ],
+    [
+     "짧",
+     "짧다",
+     "jjalda"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "진동벨 번호예요. 삼 번 손님, 저쪽에서 기다리세요.",
+   "rd": "jindongbel beonhoyeyo. sam beon sonnim, jeojjogeseo gidariseyo.",
+   "en": "It's your buzzer number. Customer number three, please wait over there.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "진동",
+     "진동",
+     "jindong"
+    ],
+    [
+     "벨",
+     "벨",
+     "bel"
+    ],
+    [
+     "번호",
+     "번호",
+     "beonho"
+    ],
+    [
+     "손",
+     "손",
+     "son"
+    ],
+    [
+     "기다리",
+     "기다리다",
+     "gidarida"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "안녕하세요. 쿠폰 도장을 다 모았어요.",
+   "rd": "annyeonghaseyo. kupon dojangeul da moasseoyo.",
+   "en": "Hello. I've collected all the stamps on my card.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "안녕",
+     "안녕",
+     "annyeong"
+    ],
+    [
+     "쿠폰",
+     "쿠폰",
+     "kupon"
+    ],
+    [
+     "도장",
+     "도장",
+     "dojang"
+    ],
+    [
+     "모았",
+     "모으다",
+     "moeuda"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "볼게요. 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열! 열 개네요. 한 잔은 무료예요.",
+   "rd": "bolgeyo. hana, dul, set, net, daseot, yeoseot, ilgop, yeodeol, ahop, yeol! yeol gaeneyo. han janeun muryoyeyo.",
+   "en": "Let me see. One, two, three, four, five, six, seven, eight, nine, ten! That's ten. One drink is free.",
+   "note": "Native Korean numbers (하나, 둘, 셋…) are used for counting things one by one.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "볼",
+     "보다",
+     "boda"
+    ],
+    [
+     "잔",
+     "잔",
+     "jan"
+    ],
+    [
+     "무료",
+     "무료",
+     "muryo"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "와, 감사합니다. 그럼 딸기 주스 주세요.",
+   "rd": "wa, gamsahamnida. geureom ttalgi juseu juseyo.",
+   "en": "Wow, thank you. Then a strawberry juice, please.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "감사",
+     "감사",
+     "gamsa"
+    ],
+    [
+     "딸기",
+     "딸기",
+     "ttalgi"
+    ],
+    [
+     "주스",
+     "주스",
+     "juseu"
+    ],
+    [
+     "주",
+     "주다",
+     "juda"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "적립해 드릴게요. 전화번호 좀 불러 주세요.",
+   "rd": "jeongnipae deurilgeyo. jeonhwabeonho jom bulleo juseyo.",
+   "en": "I'll add your points. Could you tell me your phone number?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "적립",
+     "적립",
+     "jeongnip"
+    ],
+    [
+     "전화",
+     "전화",
+     "jeonhwa"
+    ],
+    [
+     "번호",
+     "번호",
+     "beonho"
+    ],
+    [
+     "불",
+     "부르다",
+     "bureuda"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "공일공, 이삼사오, 육칠팔구예요.",
+   "rd": "gongilgong, isamsao, yukchilpalguyeyo.",
+   "en": "It's 010-2345-6789.",
+   "note": "Phone numbers are read digit by digit with Sino-Korean numbers; 0 is 공.",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "알았어요. 제 번호도 찍어 드릴게요. 구팔칠육, 오사삼이.",
+   "rd": "arasseoyo. je beonhodo jjigeo deurilgeyo. gupalchiryuk, osasami.",
+   "en": "Got it. I'll put my number in for you, too. 9876-5432.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "알",
+     "알다",
+     "alda"
+    ],
+    [
+     "번호",
+     "번호",
+     "beonho"
+    ],
+    [
+     "찍",
+     "찍다",
+     "jjikda"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "네? 정말요?",
+   "rd": "ne? jeongmaryo?",
+   "en": "What? Really?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "정말",
+     "정말",
+     "jeongmal"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "네. 저 십 분 뒤에 끝나요.",
+   "rd": "ne. jeo sip bun dwie kkeunnayo.",
+   "en": "Yes. I get off in ten minutes.",
+   "note": "Minutes use Sino-Korean numbers: 십 분 = ten minutes.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "저",
+     "저",
+     "jeo"
+    ],
+    [
+     "뒤",
+     "뒤",
+     "dwi"
+    ],
+    [
+     "끝나",
+     "끝나다",
+     "kkeunnada"
+    ]
+   ]
+  }
+ ],
+ "free": true
+}
