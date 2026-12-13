@@ -66,41 +66,41 @@
   {
    "num": 9,
    "speaker": "A",
-   "ko": "오백 원? 와, 여기는 다 싸요. 떡볶이 열 개 주세요!",
-   "en": "Five hundred won? Wow, everything here is cheap. Ten tteokbokki, please!",
+   "ko": "오백 원? 와, 여기는 다 싸요. 어묵 열 개 주세요!",
+   "en": "Five hundred won? Wow, everything here is cheap. Ten fish cakes, please!",
    "note": "Counting items uses native Korean numbers: 하나, 열 개."
   },
   {
    "num": 10,
    "speaker": "B",
-   "ko": "열 개요? 열 개는 삼만 원이에요.",
-   "en": "Ten? Ten is 30,000 won.",
-   "note": "삼만 원 = 3 × 만 (10,000) = 30,000 won."
+   "ko": "열 개요? 열 개는 만 원이에요.",
+   "en": "Ten? Ten is 10,000 won.",
+   "note": "천 원 × 열 개 = 만 원 (10,000 won). Say 만 원, not 일만 원."
   },
   {
    "num": 11,
    "speaker": "A",
-   "ko": "삼만 원…? 삼만 원은 비싸요?",
-   "en": "Thirty thousand won…? Is 30,000 won expensive?"
+   "ko": "만 원…? 만 원은 비싸요?",
+   "en": "Ten thousand won…? Is 10,000 won expensive?"
   },
   {
    "num": 12,
    "speaker": "B",
-   "ko": "음… 이십 달러쯤 돼요.",
-   "en": "Hmm… it's about twenty dollars."
+   "ko": "음… 칠 달러쯤 돼요.",
+   "en": "Hmm… it's about seven dollars."
   },
   {
    "num": 13,
    "speaker": "A",
-   "ko": "이십 달러! 그럼… 하나만 주세요. 여기 만 원이요.",
-   "en": "Twenty dollars! Then… just one, please. Here's 10,000 won."
+   "ko": "칠 달러! 싸네요. 여기 오만 원이요.",
+   "en": "Seven dollars! That's cheap. Here's 50,000 won."
   },
   {
    "num": 14,
    "speaker": "B",
-   "ko": "네, 거스름돈 칠천 원이에요. 어묵 국물은 공짜예요!",
-   "en": "Okay, here's 7,000 won change. The fish cake broth is free!",
-   "note": "거스름돈 = change. Street stalls usually give fish cake broth for free."
+   "ko": "네, 거스름돈 사만 원이에요. 그런데 열 개를 혼자 다 먹어요?",
+   "en": "Okay, here's 40,000 won change. But are you eating all ten by yourself?",
+   "note": "거스름돈 = change. 오만 원 − 만 원 = 사만 원."
   }
  ]
 }
