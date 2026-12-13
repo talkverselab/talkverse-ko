@@ -6,7 +6,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../services/script_sync.dart';
 import 'l10n_dict.dart';
 
-/// 화면 언어(설명 언어) — 출시 43개국에서 쓰는 말 21개(uk 공지 c9ea6be2, vi d0b2495 와 같은 목록).
+/// 화면 언어(설명 언어) — 출시 43개국에서 쓰는 말 21개(uk 공지 c9ea6be2, vi d0b2495 와 같은 목록)
+/// + 사용자 12-13 추가 8개(간체 중국어·러시아어·튀르키예어·폴란드어·헝가리어·그리스어·아랍어·페르시아어) = 29개.
 /// 화면 문구(메뉴·버튼·안내)만 바뀐다. 회화·단어 콘텐츠(한국어)는 그대로.
 /// 한국어앱은 가르치는 말이 원문 언어라 「한국어」는 목록 맨 끝(사용자 12-03).
 class AppLang {
@@ -39,8 +40,19 @@ class AppLang {
     AppLang('fr', 'Français'),
     AppLang('it', 'Italiano'),
     AppLang('nl', 'Nederlands'),
+    AppLang('zh-Hans', '简体中文'),
+    AppLang('ru', 'Русский'),
+    AppLang('tr', 'Türkçe'),
+    AppLang('pl', 'Polski'),
+    AppLang('hu', 'Magyar'),
+    AppLang('el', 'Ελληνικά'),
+    AppLang('ar', 'العربية'),
+    AppLang('fa', 'فارسی'),
     ko,
   ];
+
+  /// 오른쪽에서 왼쪽으로 쓰는 말(아랍어·페르시아어) — 앱 틀이 화면 전체를 RTL 로 그린다.
+  bool get rtl => code == 'ar' || code == 'fa';
 
   static AppLang of(String code) => all.firstWhere((l) => l.code == code, orElse: () => en);
 
@@ -66,14 +78,19 @@ class AppLangPrefs {
   /// 기기 언어에서 짐작한 첫 제안 — 목록에 없으면 English(사용자 12-03 「폰 언어, 없으면 영어」).
   static AppLang guess() {
     final l = PlatformDispatcher.instance.locale;
-    final c = switch (l.languageCode) { 'zh' => 'zh-Hant', 'tl' => 'fil', final x => x };
+    final c = switch (l.languageCode) {
+      // 중국어: 간체(본토·싱가포르, 또는 글자 표시 Hans) / 번체(대만·홍콩·마카오)
+      'zh' => (l.scriptCode == 'Hans' || (l.scriptCode == null && const {'CN', 'SG', 'MY'}.contains(l.countryCode))) ? 'zh-Hans' : 'zh-Hant',
+      'tl' => 'fil',
+      final x => x,
+    };
     return AppLang.all.firstWhere((x) => x.code == c, orElse: () => AppLang.en);
   }
 
   static Future<void> load() async {
     final p = await SharedPreferences.getInstance();
     var v = p.getString(_key);
-    if (v == 'zh') v = 'zh-Hant'; // 옛 「中文」(간체) → 번체(대만 표기)
+    if (v == 'zh') v = 'zh-Hans'; // 옛 「中文」(간체) → 간체(12-13 간체가 다시 생김)
     chosen = v != null;
     final l = v == null ? guess() : AppLang.of(v);
     await _loadBundle(l.code);
@@ -130,6 +147,7 @@ String? _lookup(String ko) {
       switch (l.code) {
         'ja' => kDictJa[ko],
         'zh-Hant' => null, // 앱 안 中文 사전은 간체라 번체 묶음이 없으면 영어로
+        'zh-Hans' => kDictZh[ko], // 앱 안 中文 사전 = 간체
         _ => null,
       } ??
       kDictEn[ko]; // 번역이 없으면 영어(한국어보다 학습자가 읽기 쉽다)
