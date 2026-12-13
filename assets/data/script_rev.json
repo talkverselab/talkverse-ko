@@ -126,7 +126,7 @@
 "dialogues/R1/friends/r1_friends_c2.json": "f76887419af2",
 "dialogues/R1/friends/r1_friends_c3.json": "4d1b4a67f9ee",
 "dialogues/R1/friends/r1_friends_c4.json": "861c1d9a2fac",
-"dialogues/R1/friends/tv_02.json": "24a60a23b7a1",
+"dialogues/R1/friends/tv_02.json": "e861615b01d9",
 "dialogues/R1/friends/tv_03.json": "c4829e7b68bb",
 "dialogues/R1/life/n_l1_01.json": "fb8ad8679dd2",
 "dialogues/R1/life/n_l1_05.json": "e841c4531fab",
@@ -152,7 +152,7 @@
 "dialogues/R1/life/r1_life_c3.json": "92a49bb8cde3",
 "dialogues/R1/life/r1_life_c4.json": "508c8e67f044",
 "dialogues/R1/life/tv_01.json": "6ccad521dafc",
-"dialogues/R1/life/tv_05.json": "29aa1139d159",
+"dialogues/R1/life/tv_05.json": "0b19cf93e5a1",
 "dialogues/R1/love/n_l1_17.json": "c2483db73cbd",
 "dialogues/R1/love/n_l1_31.json": "e419197315a7",
 "dialogues/R1/love/r1_love_a1.json": "a625cd7b4b0c",
@@ -418,5 +418,5 @@
 "topik/practice_ko.json": "beb2c828687f",
 "vocab/loanwords.json": "2745d4052618"
 },
-"rev": 35
+"rev": 36
 }

@@ -46,7 +46,8 @@
      "만나다",
      "mannada"
     ]
-   ]
+   ],
+   "art": "scene/ko/tv_02/cut1"
   },
   {
    "num": 2,
@@ -100,7 +101,8 @@
      "전",
      "jeon"
     ]
-   ]
+   ],
+   "art": "scene/ko/tv_02/cut2"
   },
   {
    "num": 4,
@@ -139,7 +141,8 @@
      "지금",
      "jigeum"
     ]
-   ]
+   ],
+   "art": "scene/ko/tv_02/cut3"
   },
   {
    "num": 6,
@@ -203,7 +206,8 @@
      "기다리다",
      "gidarida"
     ]
-   ]
+   ],
+   "art": "scene/ko/tv_02/cut4"
   },
   {
    "num": 8,
@@ -252,7 +256,8 @@
      "곧",
      "got"
     ]
-   ]
+   ],
+   "art": "scene/ko/tv_02/cut5"
   },
   {
    "num": 10,
@@ -311,7 +316,8 @@
      "지금",
      "jigeum"
     ]
-   ]
+   ],
+   "art": "scene/ko/tv_02/cut6"
   },
   {
    "num": 12,
@@ -365,7 +371,8 @@
      "오다",
      "oda"
     ]
-   ]
+   ],
+   "art": "scene/ko/tv_02/cut7"
   },
   {
    "num": 14,
@@ -409,7 +416,8 @@
      "너무",
      "neomu"
     ]
-   ]
+   ],
+   "art": "scene/ko/tv_02/cut8"
   }
  ],
  "free": true
