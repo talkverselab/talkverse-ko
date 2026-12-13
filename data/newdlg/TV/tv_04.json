@@ -42,8 +42,8 @@
   {
    "num": 5,
    "speaker": "A",
-   "ko": "이 달러요? 정말 싸네요! 그럼 어묵은 얼마예요?",
-   "en": "Two dollars? That's really cheap! Then how much is the fish cake?"
+   "ko": "이 달러요? 정말 싸네요! 그럼 이거는 얼마예요?",
+   "en": "Two dollars? That's really cheap! Then how much is this?"
   },
   {
    "num": 6,
@@ -54,49 +54,62 @@
   {
    "num": 7,
    "speaker": "A",
-   "ko": "천 원! 그럼 튀김은요?",
-   "en": "A thousand won! And the fried snacks?"
+   "ko": "어묵? 이거 오뎅이라는 거 맞죠?",
+   "en": "Eomuk? This is what people call odeng, right?"
   },
   {
    "num": 8,
+   "speaker": "B",
+   "ko": "네, 맞아요. 어묵도 오뎅도 같은 거예요.",
+   "en": "Yes, that's right. Eomuk and odeng are the same thing.",
+   "note": "어묵 is the standard word for fish cake; 오뎅 is the everyday word you will hear at street stalls."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "그럼 튀김은요?",
+   "en": "And the fried snacks?"
+  },
+  {
+   "num": 10,
    "speaker": "B",
    "ko": "튀김은 오백 원이에요.",
    "en": "Fried snacks are 500 won."
   },
   {
-   "num": 9,
+   "num": 11,
    "speaker": "A",
-   "ko": "오백 원? 와, 여기는 다 싸요. 어묵 열 개 주세요!",
+   "ko": "오백 원? 와, 여기는 다 싸요. 오뎅 열 개 주세요!",
    "en": "Five hundred won? Wow, everything here is cheap. Ten fish cakes, please!",
    "note": "Counting items uses native Korean numbers: 하나, 열 개."
   },
   {
-   "num": 10,
+   "num": 12,
    "speaker": "B",
    "ko": "열 개요? 열 개는 만 원이에요.",
    "en": "Ten? Ten is 10,000 won.",
    "note": "천 원 × 열 개 = 만 원 (10,000 won). Say 만 원, not 일만 원."
   },
   {
-   "num": 11,
+   "num": 13,
    "speaker": "A",
    "ko": "만 원…? 만 원은 비싸요?",
    "en": "Ten thousand won…? Is 10,000 won expensive?"
   },
   {
-   "num": 12,
+   "num": 14,
    "speaker": "B",
    "ko": "음… 칠 달러쯤 돼요.",
    "en": "Hmm… it's about seven dollars."
   },
   {
-   "num": 13,
+   "num": 15,
    "speaker": "A",
    "ko": "칠 달러! 싸네요. 여기 오만 원이요.",
    "en": "Seven dollars! That's cheap. Here's 50,000 won."
   },
   {
-   "num": 14,
+   "num": 16,
    "speaker": "B",
    "ko": "네, 거스름돈 사만 원이에요. 그런데 열 개를 혼자 다 먹어요?",
    "en": "Okay, here's 40,000 won change. But are you eating all ten by yourself?",
