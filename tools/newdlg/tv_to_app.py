@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""토크버스 추천 회화(data/newdlg/TV/tv_*.json) 가운데 확정(confirmed)한 편 → 앱 편 JSON(assets/data/dialogues/R<n>/<주제>/<id>.json).
+"""토크버스 필수 회화(data/newdlg/TV/tv_*.json) 가운데 확정(confirmed)한 편 → 앱 편 JSON(assets/data/dialogues/R<n>/<주제>/<id>.json).
   python3 tools/newdlg/tv_to_app.py   — 그 뒤 add_lemmas(kiwi) · set_free · usage_catalog · script_publish
 새 회화 to_app.py 와 같은 꼴. 턴의 note 는 원고에 적은 것을 그대로, 주제(island)는 아래 표. 음성·그림은 아직 없음(기기 음성으로 재생)."""
 import glob, json, sys

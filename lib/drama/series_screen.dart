@@ -63,6 +63,7 @@ class _SeriesScreenState extends State<SeriesScreen> {
                   ]),
                 ),
                 const SizedBox(height: 8),
+                _series(context, null),
                 for (final isl in s.islandsOf(_level)) _series(context, isl),
               ],
             ),
@@ -97,20 +98,22 @@ class _SeriesScreenState extends State<SeriesScreen> {
     );
   }
 
-  Widget _series(BuildContext context, String isl) {
-    final eps = DramaService.instance.list(_level, island: isl);
+  /// 주제 한 줄. [isl] 이 없으면 맨 위 「토크버스 필수 회화」 줄(주제 줄에서는 그 편을 뺀다).
+  Widget _series(BuildContext context, String? isl) {
+    final eps = isl == null ? DramaService.instance.essentials([_level]) : DramaService.instance.list(_level, island: isl).where((e) => !e.essential).toList();
+    if (eps.isEmpty) return const SizedBox.shrink();
     final watched = eps.where((e) => DramaService.instance.watched.contains(e.id)).length;
     return Padding(
       padding: const EdgeInsets.only(top: 14),
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         Row(children: [
-          Text('${DramaService.islandEmoji[isl]}  ${tr(DramaService.islandKo[isl]!)}', style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w900, color: DramaColors.ink)),
+          Text(isl == null ? '⭐  ${tr('토크버스 필수 회화')}' : '${DramaService.islandEmoji[isl]}  ${tr(DramaService.islandKo[isl]!)}', style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w900, color: DramaColors.ink)),
           const SizedBox(width: 8),
           Text(trf('{0}/{1}회', [watched, eps.length]), style: const TextStyle(fontSize: 12, color: DramaColors.muted, fontWeight: FontWeight.w700)),
         ]),
         const SizedBox(height: 8),
         SizedBox(
-          height: 168,
+          height: isl == null ? 188 : 168,
           child: ListView.separated(
             scrollDirection: Axis.horizontal,
             itemCount: eps.length,
@@ -152,8 +155,8 @@ class _EpisodeCard extends StatelessWidget {
                 left: 8, top: 8,
                 child: Container(
                   padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-                  decoration: BoxDecoration(color: DramaColors.ink.withValues(alpha: 0.8), borderRadius: BorderRadius.circular(10)),
-                  child: Text('EP.$no${ep.cliche ? ' 🎬' : ''}', style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w800)),
+                  decoration: BoxDecoration(color: ep.essential ? const Color(0xFFC44536) : DramaColors.ink.withValues(alpha: 0.8), borderRadius: BorderRadius.circular(10)),
+                  child: Text(ep.essential ? '★ ${tr('필수')} $no' : 'EP.$no${ep.cliche ? ' 🎬' : ''}', style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w800)),
                 ),
               ),
               if (!Entitlement.canOpenEpisode(ep))
@@ -163,7 +166,7 @@ class _EpisodeCard extends StatelessWidget {
             ]),
             Padding(
               padding: const EdgeInsets.fromLTRB(10, 8, 10, 0),
-              child: Text(ep.titleShown, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: DramaColors.ink)),
+              child: Text(ep.titleShown, maxLines: ep.essential ? 2 : 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 14, height: 1.25, fontWeight: FontWeight.w800, color: DramaColors.ink)),
             ),
           ]),
         ),
