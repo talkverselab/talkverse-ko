@@ -2,9 +2,9 @@
  "id": "tv_03",
  "level": "L1",
  "title": "요일 필수 다이얼로그 · 금요일에 만나요",
- "scene": "'나'가 서연에게 같이 저녁을 먹자고 한다. 서연은 요일마다 핑계가 있다.",
+ "scene": "'나'가 친구 서연에게 소개팅한 남자를 언제 다시 만나는지 묻는다. 서연은 요일마다 핑계가 있다.",
  "goal": "Must-know days of the week dialogue: 월화수목금토일",
- "register": "polite",
+ "register": "casual",
  "speakers": {
   "A": "{name}",
   "B": "서연"
@@ -16,90 +16,92 @@
   {
    "num": 1,
    "speaker": "A",
-   "ko": "서연 씨, 우리 같이 저녁 먹어요. 월요일 어때요?",
-   "en": "Seoyeon, let's have dinner together. How about Monday?",
-   "note": "The days of the week: 월요일, 화요일, 수요일, 목요일, 금요일, 토요일, 일요일."
+   "ko": "서연아, 소개팅한 남자 언제 또 만나? 월요일?",
+   "en": "Seoyeon, when are you seeing that blind-date guy again? Monday?",
+   "note": "The days of the week: 월요일, 화요일, 수요일, 목요일, 금요일, 토요일, 일요일. 소개팅 is a blind date set up by a friend."
   },
   {
    "num": 2,
    "speaker": "B",
-   "ko": "월요일은 안 돼요. 월요일은 월요일이라서 슬퍼요.",
-   "en": "Not Monday. Monday is sad because it's Monday."
+   "ko": "월요일은 원래 바쁘거든.",
+   "en": "Mondays are always busy, you know."
   },
   {
    "num": 3,
    "speaker": "A",
-   "ko": "그럼 화요일은요?",
-   "en": "Then how about Tuesday?",
-   "note": "…은요? is a short way to ask “and what about …?”"
+   "ko": "그럼 화요일은?",
+   "en": "Then Tuesday?"
   },
   {
    "num": 4,
    "speaker": "B",
-   "ko": "화요일은 우리 고양이가 목욕하는 날이에요.",
-   "en": "Tuesday is the day my cat takes a bath."
+   "ko": "화요일은 회사에서 화가 날 것 같아.",
+   "en": "On Tuesday I think I'll be angry at work.",
+   "note": "A pun to remember the day: 화요일 and 화 “anger” start with the same sound."
   },
   {
    "num": 5,
    "speaker": "A",
-   "ko": "수요일은요?",
-   "en": "And Wednesday?"
+   "ko": "수요일은?",
+   "en": "Wednesday?"
   },
   {
    "num": 6,
    "speaker": "B",
-   "ko": "수요일은 비가 와요. 비가 오면 제 머리가 엉망이에요.",
-   "en": "It rains on Wednesday. When it rains, my hair is a mess."
+   "ko": "수요일은 수박 따러 친척 집에 가야 해.",
+   "en": "On Wednesday I have to go to my relatives' to pick watermelons.",
+   "note": "수요일 and 수박 “watermelon” start with the same sound."
   },
   {
    "num": 7,
    "speaker": "A",
-   "ko": "목요일은요? 목요일은 비 안 와요!",
-   "en": "And Thursday? It won't rain on Thursday!"
+   "ko": "수박? …그럼 목요일은?",
+   "en": "Watermelons? …Then Thursday?"
   },
   {
    "num": 8,
    "speaker": "B",
-   "ko": "목요일은 금요일을 기다려야 해서 바빠요.",
-   "en": "On Thursday I'm busy waiting for Friday."
+   "ko": "목요일은 목이 아플 것 같아.",
+   "en": "On Thursday I think I'll have a sore throat.",
+   "note": "목요일 and 목 “throat” start with the same sound."
   },
   {
    "num": 9,
    "speaker": "A",
-   "ko": "그럼… 금요일은요?",
-   "en": "Then… how about Friday?"
+   "ko": "그럼 무슨 요일이 좋아?",
+   "en": "Then which day is good?",
+   "note": "무슨 요일 = “which day of the week”."
   },
   {
    "num": 10,
    "speaker": "B",
-   "ko": "금요일 좋아요! 금요일에 만나요.",
-   "en": "Friday is good! Let's meet on Friday.",
-   "note": "Time words take 에: 금요일에 = on Friday."
+   "ko": "금요일이 좋아. 금요일에 만날 거야.",
+   "en": "Friday is good. I'll see him on Friday."
   },
   {
    "num": 11,
    "speaker": "A",
-   "ko": "정말요? 그런데 왜 금요일이에요?",
-   "en": "Really? But why Friday?"
+   "ko": "금요일은 황금 같은 시간인데 괜찮아?",
+   "en": "Friday night is golden time. Are you okay with that?",
+   "note": "금요일 and 황금 “gold” share 금. 황금 같은 시간 = precious, golden time."
   },
   {
    "num": 12,
    "speaker": "B",
-   "ko": "금요일에 만나면 토요일, 일요일에도 만날 수 있잖아요.",
-   "en": "If we meet on Friday, we can meet on Saturday and Sunday, too.",
-   "note": "…에도 = “on … too”: 토요일에도 = on Saturday as well."
+   "ko": "응. 토요일, 일요일은 주말이니까 푹 쉬어야지.",
+   "en": "Yeah. Saturday and Sunday are the weekend, so I have to rest."
   },
   {
    "num": 13,
    "speaker": "A",
-   "ko": "네? 그럼 금요일, 토요일, 일요일 다 만나요?",
-   "en": "What? So we meet Friday, Saturday and Sunday?"
+   "ko": "아, 그래서 금요일이구나. 그 남자 마음에 들어?",
+   "en": "Ah, so that's why Friday. Do you like him?"
   },
   {
    "num": 14,
    "speaker": "B",
-   "ko": "네. 그런데 월요일은 안 돼요. 월요일은 슬퍼요.",
-   "en": "Yes. But not Monday. Monday is sad."
+   "ko": "응. 그래서 황금 같은 금요일을 주는 거야.",
+   "en": "Yeah. That's why I'm giving him my golden Friday."
   }
  ]
 }
