@@ -16,28 +16,29 @@
   {
    "num": 1,
    "speaker": "A",
-   "ko": "지우야, 우리 몇 시에 만나?",
-   "en": "Jiu, what time are we meeting?"
+   "ko": "지우야, 우리 몇 시에 만나? 한 시? 두 시?",
+   "en": "Jiu, what time are we meeting? One? Two?",
+   "note": "Hours use native Korean numbers in their short form: 한 시, 두 시, 세 시, 네 시, then 다섯 시 … 열한 시, 열두 시."
   },
   {
    "num": 2,
    "speaker": "B",
    "ko": "세 시에 만나자. 카페 앞에서.",
-   "en": "Let's meet at three. In front of the café.",
-   "note": "Hours use native Korean numbers in their short form: 한 시, 두 시, 세 시, 네 시, 다섯 시…"
+   "en": "Let's meet at three. In front of the café."
   },
   {
    "num": 3,
    "speaker": "A",
-   "ko": "나 도착했어. 지금 세 시야. 어디야?",
-   "en": "I'm here. It's three o'clock now. Where are you?"
+   "ko": "나 도착했어. 지금 세 시 십 분 전이야. 어디야?",
+   "en": "I'm here. It's ten to three now. Where are you?",
+   "note": "전 means “before”: 세 시 십 분 전 = ten minutes before three (2:50)."
   },
   {
    "num": 4,
    "speaker": "B",
-   "ko": "미안! 세 시 십 분에 갈게.",
-   "en": "Sorry! I'll be there at 3:10.",
-   "note": "Minutes use Sino-Korean numbers: 오 분, 십 분, 십오 분. So 3:10 is 세 시 십 분 — two number systems in one phrase."
+   "ko": "미안! 세 시 십 분까지 갈게.",
+   "en": "Sorry! I'll be there by 3:10.",
+   "note": "Minutes use Sino-Korean numbers: 오 분, 십 분, 십오 분. So 3:10 is 세 시 십 분 — two number systems in one phrase. 까지 = “by”."
   },
   {
    "num": 5,
@@ -48,8 +49,8 @@
   {
    "num": 6,
    "speaker": "B",
-   "ko": "진짜 미안. 세 시 삼십 분! 세 시 반에는 꼭 갈게.",
-   "en": "I'm really sorry. 3:30! I'll definitely be there by half past three.",
+   "ko": "진짜 미안. 세 시 반까지는 꼭 갈게.",
+   "en": "I'm really sorry. I'll definitely be there by half past three.",
    "note": "반 means “half”: 세 시 반 = 세 시 삼십 분 = 3:30."
   },
   {
@@ -57,19 +58,19 @@
    "speaker": "A",
    "ko": "지금 네 시야. 한 시간 기다렸어.",
    "en": "It's four o'clock now. I've waited an hour.",
-   "note": "시 is the clock hour (세 시 = 3 o'clock); 시간 is a length of time (한 시간 = one hour)."
+   "note": "시 is the clock hour (네 시 = 4 o'clock); 시간 is a length of time (한 시간 = one hour)."
   },
   {
    "num": 8,
    "speaker": "B",
-   "ko": "거의 다 왔어. 네 시 오 분에 도착해.",
-   "en": "I'm almost there. I'll arrive at 4:05."
+   "ko": "거의 다 왔어. 다섯 시! 늦어도 여섯 시까지는 갈게.",
+   "en": "I'm almost there. Five o'clock! Six at the latest."
   },
   {
    "num": 9,
    "speaker": "A",
-   "ko": "지금 다섯 시야! 두 시간 기다렸어.",
-   "en": "It's five o'clock now! I've waited two hours."
+   "ko": "여섯 시, 일곱 시, 여덟 시, 아홉 시, 열 시… 지금 열한 시야!",
+   "en": "Six, seven, eight, nine, ten o'clock… it's eleven o'clock now!"
   },
   {
    "num": 10,
@@ -80,8 +81,8 @@
   {
    "num": 11,
    "speaker": "A",
-   "ko": "솔직히 말해. 지금 어디야?",
-   "en": "Be honest. Where are you right now?"
+   "ko": "카페는 열두 시에 문 닫아. 솔직히 말해. 지금 어디야?",
+   "en": "The café closes at twelve. Be honest. Where are you right now?"
   },
   {
    "num": 12,
