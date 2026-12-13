@@ -1,0 +1,105 @@
+{
+ "id": "tv_02",
+ "level": "L1",
+ "title": "시간 읽기 필수 다이얼로그 · 오 분만!",
+ "scene": "카페 앞에서 친구 지우를 기다리는 '나'. 메시지로 주고받는다.",
+ "goal": "Must-know time dialogue: 세 시 십 분 — hours and minutes",
+ "register": "casual",
+ "speakers": {
+  "A": "{name}",
+  "B": "지우"
+ },
+ "by": "claude 2026-12-13 (사용자와 함께 다듬음)",
+ "series": "토크버스 추천 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "지우야, 우리 몇 시에 만나?",
+   "en": "Jiu, what time are we meeting?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "세 시에 만나자. 카페 앞에서.",
+   "en": "Let's meet at three. In front of the café.",
+   "note": "Hours use native Korean numbers in their short form: 한 시, 두 시, 세 시, 네 시, 다섯 시…"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "나 도착했어. 지금 세 시야. 어디야?",
+   "en": "I'm here. It's three o'clock now. Where are you?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "미안! 세 시 십 분에 갈게.",
+   "en": "Sorry! I'll be there at 3:10.",
+   "note": "Minutes use Sino-Korean numbers: 오 분, 십 분, 십오 분. So 3:10 is 세 시 십 분 — two number systems in one phrase."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "지금 세 시 십오 분이야.",
+   "en": "It's 3:15 now."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "진짜 미안. 세 시 삼십 분! 세 시 반에는 꼭 갈게.",
+   "en": "I'm really sorry. 3:30! I'll definitely be there by half past three.",
+   "note": "반 means “half”: 세 시 반 = 세 시 삼십 분 = 3:30."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "지금 네 시야. 한 시간 기다렸어.",
+   "en": "It's four o'clock now. I've waited an hour.",
+   "note": "시 is the clock hour (세 시 = 3 o'clock); 시간 is a length of time (한 시간 = one hour)."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "거의 다 왔어. 네 시 오 분에 도착해.",
+   "en": "I'm almost there. I'll arrive at 4:05."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "지금 다섯 시야! 두 시간 기다렸어.",
+   "en": "It's five o'clock now! I've waited two hours."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "오 분만! 진짜 오 분만 기다려 줘.",
+   "en": "Just five minutes! Really, wait just five more minutes."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "솔직히 말해. 지금 어디야?",
+   "en": "Be honest. Where are you right now?"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "…사실 지금 일어났어.",
+   "en": "…Actually, I just woke up."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "뭐? 그럼 몇 시에 올 수 있어?",
+   "en": "What? Then what time can you come?"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "음… 내일 세 시?",
+   "en": "Hmm… tomorrow at three?"
+  }
+ ]
+}
