@@ -137,6 +137,9 @@ class AppLangPrefs {
   static void setBundleForTest(Map<String, String> b) => _bundle = b;
 }
 
+/// 「A → B」 화살표 — 오른쪽에서 왼쪽으로 쓰는 화면(아랍어·페르시아어)에서는 차례가 거꾸로 그려지므로 ←(12-13).
+String get arrowFwd => AppLangPrefs.lang.value.rtl ? '←' : '→';
+
 /// 학습 자료의 영어 뜻풀이 → 고른 화면 언어(없으면 영어 그대로).
 String gl(String en) => AppLangPrefs._gloss[en] ?? en;
 
