@@ -14,12 +14,14 @@ import '../curriculum/custom_script_screen.dart' show kCustomScriptLive;
 /// 스토어 규정: 가격·기간·자동 갱신·해지 방법을 구매 버튼 가까이, 평생은 「서비스 운영 기간 동안」, 구매 복원, 미리 선택된 상품 없음,
 /// 약관·개인정보처리방침 링크. 앱 안에서 사이트 가격을 안내·유도하지 않는다.
 class PaywallScreen extends StatefulWidget {
-  const PaywallScreen({super.key});
+  /// true = TOPIK 자물쇠에서 열었다 — TOPIK 말하기를 여는 상품(프로+TOPIK·평생·종합)만 보인다.
+  final bool exam;
+  const PaywallScreen({super.key, this.exam = false});
 
-  static Future<void> show(BuildContext context) {
+  static Future<void> show(BuildContext context, {bool exam = false}) {
     Purchase.status.value = null;
     if (Purchase.loadState.value != 'ok') Purchase.loadProducts(); // 창을 열 때마다 다시 받아 본다 — 「연결하는 중」에 머물지 않게
-    return showModalBottomSheet(context: context, isScrollControlled: true, showDragHandle: true, backgroundColor: Colors.white, constraints: const BoxConstraints(maxWidth: 640), builder: (_) => const PaywallScreen());
+    return showModalBottomSheet(context: context, isScrollControlled: true, showDragHandle: true, backgroundColor: Colors.white, constraints: const BoxConstraints(maxWidth: 640), builder: (_) => PaywallScreen(exam: exam));
   }
 
   @override
@@ -28,6 +30,10 @@ class PaywallScreen extends StatefulWidget {
 
 class _PaywallScreenState extends State<PaywallScreen> {
   String? _sel; // 미리 고르지 않는다
+
+  /// 보여 줄 상품 — 스토어 가격을 받은 것만, TOPIK 에서 열었으면 TOPIK 을 여는 것만(Purchase.ownsExam 과 같은 기준).
+  Iterable<Plan> _shown(bool bundle) => Purchase.plans.where((x) =>
+      x.bundle == bundle && Purchase.price(x.id) != null && (!widget.exam || x.exam || x.lifetime || x.bundle));
 
   String _title(Plan p) => p.exam ? trf('프로+TOPIK {0} · TOPIK 말하기 포함', [_span(p)]) : _span(p);
 
@@ -63,17 +69,20 @@ class _PaywallScreenState extends State<PaywallScreen> {
           builder: (c, _, _) {
             final sel = _sel == null ? null : Purchase.plan(_sel!);
             final selPrice = sel == null ? null : Purchase.price(sel.id);
+            final langPlans = _shown(false).toList(), bundlePlans = _shown(true).toList();
+            final anyPlan = langPlans.isNotEmpty || bundlePlans.isNotEmpty;
             return SafeArea(
               top: false,
-              child: SingleChildScrollView(
+              child: Stack(children: [
+              SingleChildScrollView(
                 padding: EdgeInsets.fromLTRB(20, 0, 20, 16 + bottomInset(context)),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    Text(
+                    Padding(padding: const EdgeInsets.only(right: 40), child: Text(
                       'Talkverse',
                       style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: DramaColors.jade),
-                    ),
+                    )),
                     Text(
                       tr('이용권 선택'),
                       style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: DramaColors.ink),
@@ -88,20 +97,27 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     // 상품을 아직 못 받았거나 실패해도 아래 해지 경로·복원·결제 안내·약관은 항상 보인다(uk 12-08, vi 와 같게)
                     if (ls != 'ok')
                       _notReady(c, ls)
+                    else if (!anyPlan)
+                      _notReady(c, 'failed')
                     else ...[
-                      Text(
-                        tr('한국어'),
-                        style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: DramaColors.muted),
-                      ),
-                      const SizedBox(height: 6),
-                      for (final p in Purchase.plans.where((x) => !x.bundle && Purchase.price(x.id) != null)) _planTile(p, busy),
-                      const SizedBox(height: 8),
-                      Text(
-                        tr('종합 패키지 — Talkverse 모든 언어 앱'),
-                        style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: DramaColors.muted),
-                      ),
-                      const SizedBox(height: 6),
-                      for (final p in Purchase.plans.where((x) => x.bundle && Purchase.price(x.id) != null)) _planTile(p, busy),
+                      // 상품이 없는 묶음은 제목도 그리지 않는다(빈 제목 숨김)
+                      if (langPlans.isNotEmpty) ...[
+                        Text(
+                          tr('한국어'),
+                          style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: DramaColors.muted),
+                        ),
+                        const SizedBox(height: 6),
+                        for (final p in langPlans) _planTile(p, busy),
+                        const SizedBox(height: 8),
+                      ],
+                      if (bundlePlans.isNotEmpty) ...[
+                        Text(
+                          tr('종합 패키지 — Talkverse 모든 언어 앱'),
+                          style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: DramaColors.muted),
+                        ),
+                        const SizedBox(height: 6),
+                        for (final p in bundlePlans) _planTile(p, busy),
+                      ],
                     ],
                     const SizedBox(height: 10),
                     if (st == 'error')
@@ -128,7 +144,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                           style: const TextStyle(fontSize: 12, color: DramaColors.ink, height: 1.45, fontWeight: FontWeight.w600),
                         ),
                       ),
-                    if (ls == 'ok')
+                    if (ls == 'ok' && anyPlan)
                       FilledButton(
                         style: FilledButton.styleFrom(
                           backgroundColor: DramaColors.jade,
@@ -150,7 +166,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                       ),
                     const SizedBox(height: 8),
                     Text(
-                      isIOS ? tr('구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소') : tr('구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → Talkverse → 해지'),
+                      isIOS ? tr('구독 해지: 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소') : tr('구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → Talkverse → 해지'),
                       textAlign: TextAlign.center,
                       style: const TextStyle(fontSize: 11.5, color: DramaColors.muted, height: 1.4),
                     ),
@@ -191,6 +207,17 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   ],
                 ),
               ),
+              // 오른쪽 위 닫기 — 스크롤과 상관없이 항상 보인다(외부 리뷰 12-13)
+              Positioned(
+                top: 0,
+                right: 4,
+                child: IconButton(
+                  tooltip: tr('닫기'),
+                  icon: const Icon(Icons.close, color: DramaColors.ink),
+                  onPressed: () => Navigator.maybePop(c),
+                ),
+              ),
+              ]),
             );
           },
         ),

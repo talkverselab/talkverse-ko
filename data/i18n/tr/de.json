@@ -156,7 +156,6 @@
 "구간": "Stufe",
 "구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → Talkverse → 해지": "Abo kündigen: Google Play → Profil → Zahlungen und Abos → Abos → Talkverse → Kündigen",
 "구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → 한국어 유니버스 → 해지": "Abo kündigen: Google Play → Profil → Zahlungen und Abos → Abos → Koreanisch-Universum → Kündigen",
-"구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소": "Abo kündigen: iPhone-Einstellungen → dein Name (Apple-ID) → Abonnements → Talkverse → Abo kündigen",
 "구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → 한국어 유니버스 → 구독 취소": "Abo kündigen: iPhone-Einstellungen → mein Name (Apple-ID) → Abonnements → Koreanisch-Universum → Abo kündigen",
 "구매": "Kaufen",
 "구매 복원": "Käufe wiederherstellen",
@@ -571,7 +570,6 @@
 "월": "Mo",
 "유럽 포르투갈어 (Portugal)": "Europäisches Portugiesisch (Portugal)",
 "유료 화면 열람률": "Aufrufquote der Bezahlbildschirme",
-"유료 화면의 {0}% 이상을 열람하면 환불되지 않습니다.": "Es gibt keine Erstattung, wenn du {0} % oder mehr der Bezahlbildschirme aufgerufen hast.",
 "음성 인식을 쓸 수 없습니다. 마이크 권한과 Google 음성 인식 설치를 확인해 주세요.": "Die Spracherkennung ist nicht verfügbar. Bitte prüfe die Mikrofonberechtigung und ob die Google-Spracherkennung installiert ist.",
 "음절표": "Silbentabelle",
 "응원할 때": "Jemanden anfeuern",
@@ -958,6 +956,8 @@
 "예: 한옥 게스트하우스에 늦게 도착해서 체크인": "z. B.: Spät in einer Hanok-Pension ankommen und einchecken",
 "인사·자기소개·아주 쉬운 일상": "Begrüßung · sich vorstellen · ganz einfacher Alltag",
 "장보기·길 묻기·약속": "Einkaufen · nach dem Weg fragen · Verabredungen",
-"여행·일·감정 표현": "Reisen · Arbeit · Gefühle ausdrücken"
+"여행·일·감정 표현": "Reisen · Arbeit · Gefühle ausdrücken",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소": "Abo kündigen: Einstellungen → dein Name (Apple-ID) → Abonnements → Talkverse → Abo kündigen",
+"환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.": "Erstattungen richten sich nach den Richtlinien des Stores, in dem du gekauft hast (App Store · Google Play)."
 }
 }

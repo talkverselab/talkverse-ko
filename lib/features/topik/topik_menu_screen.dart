@@ -1,7 +1,7 @@
+import '../../screens/paywall_screen.dart';
 import 'package:flutter/material.dart';
 
 import '../../core/l10n.dart';
-import '../../data/entitlement.dart';
 import '../../drama/drama_theme.dart';
 import 'topik_practice_screen.dart';
 
@@ -26,7 +26,7 @@ class _TopikMenuScreenState extends State<TopikMenuScreen> {
 
   Future<void> _open(int index, Map<String, dynamic> topic) async {
     if (TopikPractice.locked(index)) {
-      await Entitlement.showPaywall(context);
+      await PaywallScreen.show(context, exam: true); // TOPIK 을 여는 상품만
       if (mounted) setState(() {});
       return;
     }

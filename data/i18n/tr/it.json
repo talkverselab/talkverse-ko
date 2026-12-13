@@ -156,7 +156,6 @@
 "구간": "Livello",
 "구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → Talkverse → 해지": "Disdire l'abbonamento: Google Play → Profilo → Pagamenti e abbonamenti → Abbonamenti → Talkverse → Annulla",
 "구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → 한국어 유니버스 → 해지": "Annulla l'abbonamento: Google Play → Profilo → Pagamenti e abbonamenti → Abbonamenti → Universo Coreano → Annulla",
-"구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소": "Disdire l'abbonamento: Impostazioni iPhone → Il tuo nome (Apple ID) → Abbonamenti → Talkverse → Annulla abbonamento",
 "구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → 한국어 유니버스 → 구독 취소": "Annulla l'abbonamento: Impostazioni dell'iPhone → il tuo nome (Apple ID) → Abbonamenti → Universo Coreano → Annulla abbonamento",
 "구매": "Acquista",
 "구매 복원": "Ripristina acquisti",
@@ -571,7 +570,6 @@
 "월": "Lun",
 "유럽 포르투갈어 (Portugal)": "Portoghese europeo (Portugal)",
 "유료 화면 열람률": "Percentuale di schermate a pagamento viste",
-"유료 화면의 {0}% 이상을 열람하면 환불되지 않습니다.": "Se hai visto il {0}% o più delle schermate a pagamento, il rimborso non è possibile.",
 "음성 인식을 쓸 수 없습니다. 마이크 권한과 Google 음성 인식 설치를 확인해 주세요.": "Riconoscimento vocale non disponibile. Controlla l'autorizzazione al microfono e che il riconoscimento vocale di Google sia installato.",
 "음절표": "Tabella delle sillabe",
 "응원할 때": "Per fare il tifo",
@@ -958,6 +956,8 @@
 "예: 한옥 게스트하우스에 늦게 도착해서 체크인": "Es.: Arrivare tardi in una guesthouse hanok e fare il check-in",
 "인사·자기소개·아주 쉬운 일상": "Saluti · presentarsi · vita quotidiana molto semplice",
 "장보기·길 묻기·약속": "Spesa · chiedere la strada · appuntamenti",
-"여행·일·감정 표현": "Viaggi · lavoro · esprimere emozioni"
+"여행·일·감정 표현": "Viaggi · lavoro · esprimere emozioni",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소": "Disdire l'abbonamento: Impostazioni → Il tuo nome (Apple ID) → Abbonamenti → Talkverse → Annulla abbonamento",
+"환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.": "I rimborsi seguono la politica dello store in cui hai acquistato (App Store · Google Play)."
 }
 }

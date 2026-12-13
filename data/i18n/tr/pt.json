@@ -156,7 +156,6 @@
 "구간": "Nível",
 "구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → Talkverse → 해지": "Cancelar assinatura: Google Play → Perfil → Pagamentos e assinaturas → Assinaturas → Talkverse → Cancelar",
 "구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → 한국어 유니버스 → 해지": "Cancelar assinatura: Google Play → Perfil → Pagamentos e assinaturas → Assinaturas → Universo Coreano → Cancelar assinatura",
-"구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소": "Cancelar assinatura: Ajustes do iPhone → seu nome (Apple ID) → Assinaturas → Talkverse → Cancelar assinatura",
 "구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → 한국어 유니버스 → 구독 취소": "Cancelar assinatura: Ajustes do iPhone → Meu nome (Apple ID) → Assinaturas → Universo Coreano → Cancelar assinatura",
 "구매": "Comprar",
 "구매 복원": "Restaurar compras",
@@ -571,7 +570,6 @@
 "월": "Seg",
 "유럽 포르투갈어 (Portugal)": "Português europeu (Portugal)",
 "유료 화면 열람률": "Taxa de visualização das telas pagas",
-"유료 화면의 {0}% 이상을 열람하면 환불되지 않습니다.": "Não há reembolso se você visualizar {0}% ou mais das telas pagas.",
 "음성 인식을 쓸 수 없습니다. 마이크 권한과 Google 음성 인식 설치를 확인해 주세요.": "O reconhecimento de voz não está disponível. Verifique a permissão do microfone e se o reconhecimento de voz do Google está instalado.",
 "음절표": "Tabela de sílabas",
 "응원할 때": "Para dar força",
@@ -958,6 +956,8 @@
 "예: 한옥 게스트하우스에 늦게 도착해서 체크인": "Ex.: Chegar tarde a uma pousada hanok e fazer o check-in",
 "인사·자기소개·아주 쉬운 일상": "Cumprimentos · apresentar-se · dia a dia bem simples",
 "장보기·길 묻기·약속": "Compras · pedir informações · marcar encontros",
-"여행·일·감정 표현": "Viagem · trabalho · expressar sentimentos"
+"여행·일·감정 표현": "Viagem · trabalho · expressar sentimentos",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소": "Cancelar assinatura: Ajustes → seu nome (Apple ID) → Assinaturas → Talkverse → Cancelar assinatura",
+"환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.": "Os reembolsos seguem a política da loja onde você comprou (App Store · Google Play)."
 }
 }

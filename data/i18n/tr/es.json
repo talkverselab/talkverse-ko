@@ -156,7 +156,6 @@
 "구간": "Nivel",
 "구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → Talkverse → 해지": "Cancelar suscripción: Google Play → Perfil → Pagos y suscripciones → Suscripciones → Talkverse → Cancelar",
 "구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → 한국어 유니버스 → 해지": "Cancelar suscripción: Google Play → Perfil → Pagos y suscripciones → Suscripciones → Universo Coreano → Cancelar",
-"구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소": "Cancelar suscripción: Ajustes del iPhone → Tu nombre (Apple ID) → Suscripciones → Talkverse → Cancelar suscripción",
 "구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → 한국어 유니버스 → 구독 취소": "Cancelar suscripción: Ajustes del iPhone → Mi nombre (Apple ID) → Suscripciones → Universo Coreano → Cancelar suscripción",
 "구매": "Comprar",
 "구매 복원": "Restaurar compras",
@@ -571,7 +570,6 @@
 "월": "Lun",
 "유럽 포르투갈어 (Portugal)": "Portugués europeo (Portugal)",
 "유료 화면 열람률": "Porcentaje de pantallas de pago vistas",
-"유료 화면의 {0}% 이상을 열람하면 환불되지 않습니다.": "Si has visto el {0}% o más de las pantallas de pago, no hay reembolso.",
 "음성 인식을 쓸 수 없습니다. 마이크 권한과 Google 음성 인식 설치를 확인해 주세요.": "El reconocimiento de voz no está disponible. Revisa el permiso del micrófono y que el reconocimiento de voz de Google esté instalado.",
 "음절표": "Tabla de sílabas",
 "응원할 때": "Para dar ánimos",
@@ -958,6 +956,8 @@
 "예: 한옥 게스트하우스에 늦게 도착해서 체크인": "Ej.: Llegar tarde a una casa de huéspedes hanok y registrarse",
 "인사·자기소개·아주 쉬운 일상": "Saludos · presentarse · vida diaria muy sencilla",
 "장보기·길 묻기·약속": "Compras · preguntar el camino · quedar",
-"여행·일·감정 표현": "Viajes · trabajo · expresar sentimientos"
+"여행·일·감정 표현": "Viajes · trabajo · expresar sentimientos",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소": "Cancelar suscripción: Ajustes → Tu nombre (Apple ID) → Suscripciones → Talkverse → Cancelar suscripción",
+"환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.": "Los reembolsos siguen la política de la tienda donde compraste (App Store · Google Play)."
 }
 }

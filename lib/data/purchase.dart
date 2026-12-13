@@ -124,7 +124,14 @@ class Purchase {
     }
     status.value = 'pending';
     // 자동 갱신 구독도 이 호출로 산다(in_app_purchase 는 구독·비소모성을 같은 경로로 처리).
-    return InAppPurchase.instance.buyNonConsumable(purchaseParam: PurchaseParam(productDetails: d));
+    try {
+      final ok = await InAppPurchase.instance.buyNonConsumable(purchaseParam: PurchaseParam(productDetails: d));
+      if (!ok) status.value = 'error';
+      return ok;
+    } catch (_) {
+      status.value = 'error'; // 스토어 호출 예외 — 'pending' 에 멈추지 않게
+      return false;
+    }
   }
 
   /// 구매 복원(스토어 심사 요구). 결과는 [status] 로: 'restored' 또는 'nothing'.
@@ -132,7 +139,13 @@ class Purchase {
     _restoring = true;
     _restoredAny = false;
     status.value = 'pending';
-    await InAppPurchase.instance.restorePurchases();
+    try {
+      await InAppPurchase.instance.restorePurchases().timeout(const Duration(seconds: 20));
+    } catch (_) {
+      _restoring = false;
+      status.value = _restoredAny ? 'restored' : 'error'; // 예외·시간 초과 — 'pending' 에 멈추지 않게
+      return;
+    }
     // 복원할 것이 없으면 스트림에 아무것도 안 오는 플랫폼이 있다 — 잠시 뒤 결과를 정한다
     Future.delayed(const Duration(seconds: 4), () {
       if (_restoring) {
@@ -172,6 +185,13 @@ class Purchase {
         case PurchaseStatus.restored:
           if (id != null) {
             await _grant(id, pd);
+            final exp = owned.value[id] ?? 0;
+            final live = exp == 0 || exp > DateTime.now().millisecondsSinceEpoch;
+            if (pd.status == PurchaseStatus.restored && !live) {
+              // 기한 지난 구독은 「복원됨」으로 세지 않는다
+              if (pd.pendingCompletePurchase && !Embed.embedded) await InAppPurchase.instance.completePurchase(pd);
+              continue;
+            }
             _restoredAny = true;
             if (!(_silent && pd.status == PurchaseStatus.restored)) status.value = pd.status == PurchaseStatus.restored ? 'restored' : 'done';
             if (_restoring) _restoring = false;
@@ -233,9 +253,9 @@ class Purchase {
             body: jsonEncode({...jsonDecode(s) as Map<String, dynamic>, 'client_id': Account.clientId})).timeout(const Duration(seconds: 15));
         if (r.statusCode == 200) {
           sent = true;
-        } else if (r.statusCode >= 500 || r.statusCode == 401) {
-          left.add(s); // 서버 준비 전·일시 오류 → 다시
-        } // 400(잘못된 영수증)은 버린다
+        } else if (r.statusCode != 400) {
+          left.add(s); // 401·403·404·409·429·5xx 등 → 남겨 두고 다시
+        } // 400(잘못된 영수증)만 버린다
       } catch (_) {
         left.add(s);
       }

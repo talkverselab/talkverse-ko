@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:k_universe/features/main_shell.dart';
 import 'package:k_universe/ui/theme.dart';
 import 'core/l10n.dart';
+import 'core/platform.dart';
 import 'review/review_ui.dart';
 import 'screens/sync_screen.dart';
 import 'screens/ui_lang_select_screen.dart';
@@ -35,7 +36,7 @@ class KUniverseApp extends StatelessWidget {
             data: mq.copyWith(
               textScaler: mq.textScaler.clamp(maxScaleFactor: 1.2),
             ),
-            child: child ?? const SizedBox.shrink(),
+            child: Builder(builder: (c) => avoidDisplayFeatures(c, child ?? const SizedBox.shrink())), // 듀오 경첩·가림 비키기(core/platform.dart)
           );
         },
       );

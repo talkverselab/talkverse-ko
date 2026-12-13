@@ -31,8 +31,8 @@ class RefundRule {
   static const noRefundPct = 30;
   static const url = 'https://talkverse.uk/refund/';
 
-  /// 내 정보 쪽 안내 문구(tr 키, {0} = noRefundPct).
-  static const profileText = '유료 화면의 {0}% 이상을 열람하면 환불되지 않습니다.';
+  /// 내 정보 쪽 안내 문구(tr 키) — 앱 안 결제는 스토어가 환불을 정하므로 스토어 정책 안내(외부 리뷰 12-13, 30% 문구 뺌).
+  static const profileText = '환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.';
 
   /// 결제 화면 안내 문구 — 앱 안 결제는 스토어가 환불을 정하므로 30% 문구 대신 이 한 줄(사용자 확정 2026-11-28, USAGE_LOG.md 7). 바꾸면 l10n 사전 세 곳도.
   static const paywallText = '환불 심사 때 이용 기록이 스토어에 제공될 수 있습니다.';

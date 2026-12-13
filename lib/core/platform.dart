@@ -11,3 +11,36 @@ double bottomInset(BuildContext context) => MediaQuery.paddingOf(context).bottom
 
 /// 두 화면 기준 — 가로 720 이상이면 왼쪽 목록 + 오른쪽 칸(일본어앱 `TWO_PANE_UX.md` 와 같은 값).
 bool isWide(BuildContext context) => MediaQuery.sizeOf(context).width >= 720;
+
+/// 두 화면·접는 기기(듀오 등) — MediaQuery.displayFeatures 를 읽어 가려지는 만큼 비킨다(외부 리뷰 12-13, 앱 틀 한 곳 = app.dart builder).
+/// - 가운데를 가르는 경첩·접힘: 한쪽 화면에만 그린다(DisplayFeatureSubScreen — 글자가 경첩에 걸리지 않게).
+/// - 가장자리에 붙은 가림(카메라 구멍 등): 그 깊이만큼 안쪽 여백.
+Widget avoidDisplayFeatures(BuildContext context, Widget child) {
+  final mq = MediaQuery.of(context);
+  final feats = mq.displayFeatures.where((f) => !f.bounds.isEmpty).toList();
+  if (feats.isEmpty) return child;
+  final size = mq.size;
+  double l = 0, t = 0, r = 0, b = 0;
+  var splits = false;
+  for (final f in feats) {
+    final x = f.bounds;
+    final edge = x.left <= 0 || x.top <= 0 || x.right >= size.width || x.bottom >= size.height;
+    final spansV = x.top <= 0 && x.bottom >= size.height; // 위아래로 가로지름(세로 경첩)
+    final spansH = x.left <= 0 && x.right >= size.width;
+    if ((spansV && x.left > 0 && x.right < size.width) || (spansH && x.top > 0 && x.bottom < size.height)) {
+      splits = true; // 화면을 둘로 가름
+    } else if (edge) {
+      if (x.left <= 0 && !spansH) l = l > x.right ? l : x.right;
+      if (x.right >= size.width && !spansH) r = r > size.width - x.left ? r : size.width - x.left;
+      if (x.top <= 0 && !spansV) t = t > x.bottom ? t : x.bottom;
+      if (x.bottom >= size.height && !spansV) b = b > size.height - x.top ? b : size.height - x.top;
+    }
+  }
+  // 시스템 여백(SafeArea)이 이미 덮는 만큼은 빼고 모자란 만큼만 더한다
+  final p = mq.padding;
+  final extra = EdgeInsets.fromLTRB((l - p.left).clamp(0, double.infinity), (t - p.top).clamp(0, double.infinity),
+      (r - p.right).clamp(0, double.infinity), (b - p.bottom).clamp(0, double.infinity));
+  Widget out = extra == EdgeInsets.zero ? child : Padding(padding: extra, child: child);
+  if (splits) out = DisplayFeatureSubScreen(child: out);
+  return out;
+}

@@ -10,6 +10,8 @@ import 'package:flutter_web_auth_2/flutter_web_auth_2.dart';
 import 'package:http/http.dart' as http;
 import 'package:sign_in_with_apple/sign_in_with_apple.dart';
 
+import '../usage_log.dart';
+
 /// Talkverse ID — 한자유니버스·다른 언어앱·talkverse.uk 와 같은 공용 계정(auth.talkverse.uk, 2026-11-02).
 /// 로그인은 선택: 안 해도 앱 전체가 동작한다. 로그인하면 이용권(lang = 'ko')을 서버에서 받는다.
 /// 앱: 브라우저(ASWebAuthenticationSession/Custom Tabs)로 /oauth/<p>/start(PKCE) → talkverse.ko://auth?code= → POST /token.
@@ -181,6 +183,7 @@ class Account {
     user.value = null;
     entitlements.value = const [];
     examLangs.value = const [];
+    await UsageLog.clear(); // 로그아웃·탈퇴 — 보내지 못한 이용 기록도 지운다
     await _store.deleteAll();
   }
 

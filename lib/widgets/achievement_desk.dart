@@ -254,7 +254,15 @@ class _IslandGrid extends StatelessWidget {
           rows.add(Padding(
             padding: const EdgeInsets.only(bottom: 6),
             child: Row(children: [
-              SizedBox(width: 38, child: Text(tr(DramaService.levelKo[r] ?? r), style: const TextStyle(fontSize: 9.5, fontWeight: FontWeight.w700, color: DramaColors.muted))),
+              // 레벨 이름은 낱말 중간에서 끊지 않는다 — 한 줄로 두고 칸보다 길면 글자를 줄인다(외부 리뷰 12-13 「Absolu/te begi/nner」)
+              SizedBox(
+                width: 60,
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  alignment: Alignment.centerLeft,
+                  child: Text(tr(DramaService.levelKo[r] ?? r), maxLines: 1, softWrap: false, style: const TextStyle(fontSize: 9.5, fontWeight: FontWeight.w700, color: DramaColors.muted)),
+                ),
+              ),
               Expanded(
                 child: Stack(children: [
                   Container(height: 7, decoration: BoxDecoration(color: DramaColors.line, borderRadius: BorderRadius.circular(4))),
