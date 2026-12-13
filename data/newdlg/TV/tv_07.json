@@ -1,0 +1,116 @@
+{
+ "id": "tv_07",
+ "level": "L1",
+ "title": "호칭 필수 다이얼로그 · 오빠라고 불러요",
+ "scene": "친구들 모임에 처음 온 '나'. 서로 부르는 말이 다 달라서 놀란다. 민준이 제일 나이가 많고, 수아, 지호, 하나 순서다.",
+ "goal": "Must-know titles dialogue: 오빠, 형, 누나, 언니, 동생",
+ "register": "polite",
+ "speakers": {
+  "A": "{name}",
+  "B": "수아",
+  "C": "지호",
+  "D": "민준",
+  "E": "하나"
+ },
+ "by": "claude 2026-12-13 (사용자와 함께 다듬음)",
+ "series": "토크버스 추천 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "ko": "민준 오빠, 여기예요!",
+   "en": "Minjun oppa, over here!",
+   "note": "오빠 = what a woman calls an older brother or an older male friend."
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "ko": "민준이 형, 안녕하세요!",
+   "en": "Minjun hyeong, hello!",
+   "note": "형 = what a man calls an older brother or an older male friend."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "어? 수아 씨는 오빠, 지호 씨는 형? 민준 씨는 이름이 두 개예요?",
+   "en": "Huh? Sua says oppa, Jiho says hyeong? Does Minjun have two names?"
+  },
+  {
+   "num": 4,
+   "speaker": "D",
+   "ko": "하하, 아니에요. 여자는 오빠라고 불러요. 남자는 형이라고 불러요.",
+   "en": "Haha, no. Women call me oppa. Men call me hyeong."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "그럼 수아 씨는 뭐라고 불러요?",
+   "en": "Then what do you call Sua?"
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "ko": "저는 수아 누나라고 불러요. 누나가 저보다 나이가 많아요.",
+   "en": "I call her Sua nuna. She's older than me.",
+   "note": "누나 = what a man calls an older sister or an older female friend."
+  },
+  {
+   "num": 7,
+   "speaker": "E",
+   "ko": "저는 수아 언니라고 불러요. 저는 여자니까요.",
+   "en": "I call her Sua eonni. Because I'm a woman.",
+   "note": "언니 = what a woman calls an older sister or an older female friend."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "ko": "오빠, 형, 누나, 언니… 어려워요! 그럼 하나 씨는요?",
+   "en": "Oppa, hyeong, nuna, eonni… that's hard! Then what about Hana?"
+  },
+  {
+   "num": 9,
+   "speaker": "D",
+   "ko": "하나는 우리 동생이에요. 제일 어려요. 그냥 “하나야” 하고 불러요.",
+   "en": "Hana is our dongsaeng. She's the youngest. We just call her “Hana-ya”.",
+   "note": "동생 = a younger sibling or younger friend. You just call them by name, often with 아/야."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "ko": "동생은 이름만 불러요? 그건 쉽네요.",
+   "en": "You just use the name for a younger one? That's easy."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그럼 하나 씨는 지호 씨를 뭐라고 불러요?",
+   "en": "Then what does Hana call Jiho?"
+  },
+  {
+   "num": 12,
+   "speaker": "E",
+   "ko": "…지호 오빠요.",
+   "en": "…Jiho oppa.",
+   "note": "Being called 오빠 for the first time can feel special — that is why Jiho blushes."
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "ko": "어… 한 번만 더 불러 줘.",
+   "en": "Uh… say that one more time."
+  },
+  {
+   "num": 14,
+   "speaker": "E",
+   "ko": "싫어요, 지호 씨.",
+   "en": "No, Jiho-ssi."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "ko": "하하, 지호 얼굴이 빨개졌어요!",
+   "en": "Haha, Jiho's face has turned red!"
+  }
+ ]
+}
