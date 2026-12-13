@@ -53,6 +53,12 @@ def main():
             u = json.loads(ui.read_text(encoding='utf-8'))['s']
             for r in json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))['s']:
                 if r['en'] and r['ko'] in u: s.setdefault(r['en'], u[r['ko']])
+            # 화면 원본에서 빠졌지만 영어 원고(tr/en.json)에 남은 회화 편 제목 등(12-13: 새 언어에서 33개가 빠졌던 것)
+            en_tr = json.loads((ROOT / 'data/i18n/tr/en.json').read_text(encoding='utf-8'))['s']
+            own = json.loads((ROOT / f'data/i18n/tr/{d.name}.json').read_text(encoding='utf-8'))['s'] if (ROOT / f'data/i18n/tr/{d.name}.json').exists() else {}
+            for k, v in own.items():
+                e = en_tr.get(k)
+                if e and v and not HAN.search(v): s.setdefault(e, v)
         if only:
             for n, k, w in bad[:80]: print(f'  {n}.json #{k} {w}')
             continue

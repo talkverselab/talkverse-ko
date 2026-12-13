@@ -199,7 +199,7 @@ class _LoanwordScreenState extends State<LoanwordScreen> {
                 valueListenable: LearnerPrefs.roman,
                 builder: (_, on, _) => on && w.rd.isNotEmpty ? Text(w.rd, style: const TextStyle(fontSize: 11.5, color: DramaColors.muted)) : const SizedBox.shrink(),
               ),
-              Text(w.meaning == w.en ? w.en : '${w.en} → ${w.meaning}', style: const TextStyle(fontSize: 13, color: DramaColors.jade, fontWeight: FontWeight.w700)),
+              Text(w.meaning == w.en ? w.en : '${w.en} $arrowFwd ${w.meaning}', style: const TextStyle(fontSize: 13, color: DramaColors.jade, fontWeight: FontWeight.w700)),
               if (w.note != null) Text(w.note!, style: const TextStyle(fontSize: 12, color: DramaColors.muted, height: 1.4)),
             ]),
           ),
@@ -226,7 +226,7 @@ class _LoanwordScreenState extends State<LoanwordScreen> {
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Expanded(flex: 4, child: Text(r.isNotEmpty ? r[0] : '', style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: DramaColors.ink))),
-                  const Padding(padding: EdgeInsets.symmetric(horizontal: 6), child: Text('→', style: TextStyle(color: DramaColors.muted))),
+                  Padding(padding: const EdgeInsets.symmetric(horizontal: 6), child: Text(arrowFwd, style: const TextStyle(color: DramaColors.muted))),
                   Expanded(flex: 5, child: Text(r.length > 1 ? r[1] : '', style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: DramaColors.jade))),
                 ]),
                 if (r.length > 2) ...[

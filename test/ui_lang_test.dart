@@ -6,8 +6,9 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:k_universe/core/l10n.dart';
 
 void main() {
-  test('화면 언어 21개 + 한국어는 맨 끝, 묶음마다 자리표·한글 검사', () {
-    expect(AppLang.all.length, 22);
+  test('화면 언어 29개 + 한국어는 맨 끝, 묶음마다 자리표·한글 검사', () {
+    expect(AppLang.all.length, 30);
+    expect(AppLang.all.where((l) => l.rtl).map((l) => l.code).toList(), ['ar', 'fa']);
     expect(AppLang.all.last, AppLang.ko);
     expect(AppLang.all.first, AppLang.en);
     final src = [for (final r in (json.decode(File('data/i18n/ui_src.json').readAsStringSync())['s'] as List)) r['ko'] as String];
