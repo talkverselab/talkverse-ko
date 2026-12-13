@@ -29,87 +29,74 @@
   {
    "num": 3,
    "speaker": "A",
-   "ko": "아, 그럼 아버지 성함은 뭐예요?",
-   "en": "Ah, then what is your father's name?",
-   "note": "성함 is the polite word for 이름 “name”, used for older people such as someone's parents."
+   "ko": "아, 그럼 아버지와 어머니 모두 김으로 시작하겠네요.",
+   "en": "Ah, then your father's and mother's names must both start with Kim."
   },
   {
    "num": 4,
    "speaker": "B",
-   "ko": "아버지는 김영수예요.",
-   "en": "My father is Kim Yeongsu."
+   "ko": "아니요. 아버지는 김영수, 어머니는 박미숙이에요.",
+   "en": "No. My father is Kim Yeongsu, and my mother is Park Misuk."
   },
   {
    "num": 5,
-   "speaker": "A",
-   "ko": "어머니는요?",
-   "en": "And your mother?"
-  },
-  {
-   "num": 6,
-   "speaker": "B",
-   "ko": "어머니는 박미숙이에요.",
-   "en": "My mother is Park Misuk."
-  },
-  {
-   "num": 7,
    "speaker": "A",
    "ko": "어? 어머니는 성이 다르네요?",
    "en": "Oh? Your mother has a different family name?"
   },
   {
-   "num": 8,
+   "num": 6,
    "speaker": "B",
    "ko": "네, 한국에서는 결혼해도 성이 안 바뀌어요.",
    "en": "Yes, in Korea your family name doesn't change when you marry.",
    "note": "Korean women keep their own family name after marriage."
   },
   {
-   "num": 9,
+   "num": 7,
    "speaker": "A",
    "ko": "그럼 할머니도 성이 달라요?",
    "en": "Then is your grandmother's family name different, too?"
   },
   {
-   "num": 10,
+   "num": 8,
    "speaker": "B",
    "ko": "네, 할아버지는 김 씨, 할머니는 이 씨예요.",
    "en": "Yes, my grandfather is a Kim and my grandmother is a Lee.",
    "note": "Family name + 씨 means “a member of the … family”: 김 씨, 이 씨. Family words: 아버지, 어머니, 할아버지, 할머니."
   },
   {
-   "num": 11,
+   "num": 9,
    "speaker": "A",
    "ko": "와, 가족인데 김, 박, 이… 다 다르네요.",
    "en": "Wow, one family, but Kim, Park, Lee… all different."
   },
   {
-   "num": 12,
+   "num": 10,
    "speaker": "B",
    "ko": "아이는 보통 아버지 성을 받아요. 그래서 저는 김지호예요.",
    "en": "Children usually take their father's family name. That's why I'm Kim Jiho.",
    "note": "Children usually take the father's family name."
   },
   {
-   "num": 13,
+   "num": 11,
    "speaker": "A",
    "ko": "그럼 저도 한국 사람이랑 결혼하면 성이 그대로예요?",
    "en": "So if I marry a Korean, my family name stays the same, too?"
   },
   {
-   "num": 14,
+   "num": 12,
    "speaker": "B",
    "ko": "네, 그대로예요. …저랑 결혼해도요.",
    "en": "Yes, it stays the same. …Even if you marry me."
   },
   {
-   "num": 15,
+   "num": 13,
    "speaker": "A",
    "ko": "네? 지금 뭐라고 했어요?",
    "en": "What? What did you just say?"
   },
   {
-   "num": 16,
+   "num": 14,
    "speaker": "B",
    "ko": "아, 아니에요! 그냥… 예를 들면요.",
    "en": "Oh, nothing! Just… for example."
