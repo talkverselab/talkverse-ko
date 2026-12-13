@@ -1,9 +1,9 @@
 {
  "id": "tv_01",
  "level": "L1",
- "title": "번호 좀 주세요",
+ "title": "숫자 외우기 필수 다이얼로그 · 번호 좀 주세요",
  "scene": "카페 계산대. 손님들이 직원 수아에게 전화번호를 묻는다.",
- "goal": "Counting two ways: 하나 둘 셋 and 일 이 삼",
+ "goal": "Must-know numbers dialogue: 하나 둘 셋 and 일 이 삼",
  "register": "polite",
  "speakers": {
   "A": "{name}",
