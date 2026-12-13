@@ -127,7 +127,7 @@
 "dialogues/R1/friends/r1_friends_c3.json": "4d1b4a67f9ee",
 "dialogues/R1/friends/r1_friends_c4.json": "861c1d9a2fac",
 "dialogues/R1/friends/tv_02.json": "24a60a23b7a1",
-"dialogues/R1/friends/tv_03.json": "9687d65033ae",
+"dialogues/R1/friends/tv_03.json": "c4829e7b68bb",
 "dialogues/R1/life/n_l1_01.json": "fb8ad8679dd2",
 "dialogues/R1/life/n_l1_05.json": "e841c4531fab",
 "dialogues/R1/life/n_l1_09.json": "e139de677191",
@@ -151,7 +151,7 @@
 "dialogues/R1/life/r1_life_c2.json": "9254ac85e452",
 "dialogues/R1/life/r1_life_c3.json": "92a49bb8cde3",
 "dialogues/R1/life/r1_life_c4.json": "508c8e67f044",
-"dialogues/R1/life/tv_01.json": "a990324ee553",
+"dialogues/R1/life/tv_01.json": "6ccad521dafc",
 "dialogues/R1/life/tv_05.json": "29aa1139d159",
 "dialogues/R1/love/n_l1_17.json": "c2483db73cbd",
 "dialogues/R1/love/n_l1_31.json": "e419197315a7",
@@ -214,7 +214,7 @@
 "dialogues/R1/survival/r1_survival_s7.json": "478d7aa96634",
 "dialogues/R1/survival/r1_survival_s8.json": "1b8b61bc86c3",
 "dialogues/R1/survival/r1_survival_s9.json": "e29e3834a24b",
-"dialogues/R1/survival/tv_04.json": "a4c861c403d2",
+"dialogues/R1/survival/tv_04.json": "dc003e6fc236",
 "dialogues/R1/travel/n_l1_10.json": "03d5c3856275",
 "dialogues/R1/travel/r1_travel_a1.json": "8b0568f19342",
 "dialogues/R1/travel/r1_travel_a2.json": "c68890857860",
@@ -418,5 +418,5 @@
 "topik/practice_ko.json": "beb2c828687f",
 "vocab/loanwords.json": "2745d4052618"
 },
-"rev": 34
+"rev": 35
 }

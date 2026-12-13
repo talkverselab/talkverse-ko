@@ -61,7 +61,8 @@
      "월요일",
      "woryoil"
     ]
-   ]
+   ],
+   "art": "scene/ko/tv_03/cut1"
   },
   {
    "num": 2,
@@ -105,7 +106,8 @@
      "화요일",
      "hwayoil"
     ]
-   ]
+   ],
+   "art": "scene/ko/tv_03/cut2"
   },
   {
    "num": 4,
@@ -154,7 +156,8 @@
      "수요일",
      "suyoil"
     ]
-   ]
+   ],
+   "art": "scene/ko/tv_03/cut3"
   },
   {
    "num": 6,
@@ -218,7 +221,8 @@
      "목요일",
      "mogyoil"
     ]
-   ]
+   ],
+   "art": "scene/ko/tv_03/cut4"
   },
   {
    "num": 8,
@@ -267,7 +271,8 @@
      "좋다",
      "jota"
     ]
-   ]
+   ],
+   "art": "scene/ko/tv_03/cut5"
   },
   {
    "num": 10,
@@ -331,7 +336,8 @@
      "괜찮다",
      "gwaenchanta"
     ]
-   ]
+   ],
+   "art": "scene/ko/tv_03/cut6"
   },
   {
    "num": 12,
@@ -400,7 +406,8 @@
      "들다",
      "deulda"
     ]
-   ]
+   ],
+   "art": "scene/ko/tv_03/cut7"
   },
   {
    "num": 14,
