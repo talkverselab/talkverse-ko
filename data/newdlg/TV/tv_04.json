@@ -1,0 +1,106 @@
+{
+ "id": "tv_04",
+ "level": "L1",
+ "title": "돈 세기 필수 다이얼로그 · 삼천 달러요?",
+ "scene": "길거리 분식 포장마차. 한국 돈이 낯선 '나'와 사장님.",
+ "goal": "Must-know money dialogue: 백 원, 천 원, 만 원",
+ "register": "polite",
+ "speakers": {
+  "A": "{name}",
+  "B": "분식집 사장님"
+ },
+ "by": "claude 2026-12-13 (사용자와 함께 다듬음)",
+ "series": "토크버스 추천 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "사장님, 떡볶이 얼마예요?",
+   "en": "Excuse me, how much is the tteokbokki?",
+   "note": "얼마예요? = “How much is it?”"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "삼천 원이에요.",
+   "en": "It's 3,000 won.",
+   "note": "Prices use Sino-Korean numbers + 원: 백 원 (100), 천 원 (1,000), 만 원 (10,000). For 1,000 and 10,000 say just 천 원, 만 원 — no 일."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "삼천…? 삼천 달러요? 너무 비싸요!",
+   "en": "Three thousand…? Three thousand dollars? That's too expensive!"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "하하, 달러가 아니에요. 삼천 원이에요. 이 달러쯤 돼요.",
+   "en": "Haha, not dollars. It's 3,000 won. That's about two dollars."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "이 달러요? 정말 싸네요! 그럼 어묵은 얼마예요?",
+   "en": "Two dollars? That's really cheap! Then how much is the fish cake?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "어묵은 한 개에 천 원이에요.",
+   "en": "Fish cake is 1,000 won each."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "천 원! 그럼 튀김은요?",
+   "en": "A thousand won! And the fried snacks?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "튀김은 오백 원이에요.",
+   "en": "Fried snacks are 500 won."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "오백 원? 와, 여기는 다 싸요. 떡볶이 열 개 주세요!",
+   "en": "Five hundred won? Wow, everything here is cheap. Ten tteokbokki, please!",
+   "note": "Counting items uses native Korean numbers: 하나, 열 개."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "열 개요? 열 개는 삼만 원이에요.",
+   "en": "Ten? Ten is 30,000 won.",
+   "note": "삼만 원 = 3 × 만 (10,000) = 30,000 won."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "삼만 원…? 삼만 원은 비싸요?",
+   "en": "Thirty thousand won…? Is 30,000 won expensive?"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "음… 이십 달러쯤 돼요.",
+   "en": "Hmm… it's about twenty dollars."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "이십 달러! 그럼… 하나만 주세요. 여기 만 원이요.",
+   "en": "Twenty dollars! Then… just one, please. Here's 10,000 won."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "네, 거스름돈 칠천 원이에요. 어묵 국물은 공짜예요!",
+   "en": "Okay, here's 7,000 won change. The fish cake broth is free!",
+   "note": "거스름돈 = change. Street stalls usually give fish cake broth for free."
+  }
+ ]
+}
