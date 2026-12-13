@@ -35,8 +35,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "ko": "아니요. 아버지는 김영수, 어머니는 박미숙이에요.",
-   "en": "No. My father is Kim Yeongsu, and my mother is Park Misuk."
+   "ko": "아니요. 아버지는 김 씨, 어머니는 박 씨세요.",
+   "en": "No. My father is a Kim, and my mother is a Park.",
+   "note": "Family name + 씨 means “a member of the … family”: 김 씨, 박 씨. …세요 is the polite ending used when talking about older people such as parents."
   },
   {
    "num": 5,
@@ -62,7 +63,7 @@
    "speaker": "B",
    "ko": "네, 할아버지는 김 씨, 할머니는 이 씨예요.",
    "en": "Yes, my grandfather is a Kim and my grandmother is a Lee.",
-   "note": "Family name + 씨 means “a member of the … family”: 김 씨, 이 씨. Family words: 아버지, 어머니, 할아버지, 할머니."
+   "note": "Family words: 아버지, 어머니, 할아버지, 할머니."
   },
   {
    "num": 9,
