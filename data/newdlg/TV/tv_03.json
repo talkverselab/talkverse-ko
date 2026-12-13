@@ -1,0 +1,105 @@
+{
+ "id": "tv_03",
+ "level": "L1",
+ "title": "요일 필수 다이얼로그 · 금요일에 만나요",
+ "scene": "'나'가 서연에게 만날 날을 묻는다. 서연은 요일마다 핑계가 있다.",
+ "goal": "Must-know days of the week dialogue: 월화수목금토일",
+ "register": "polite",
+ "speakers": {
+  "A": "{name}",
+  "B": "서연"
+ },
+ "by": "claude 2026-12-13 (사용자와 함께 다듬음)",
+ "series": "토크버스 추천 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "서연 씨, 우리 언제 만나요? 월요일 어때요?",
+   "en": "Seoyeon, when shall we meet? How about Monday?",
+   "note": "The days of the week: 월요일, 화요일, 수요일, 목요일, 금요일, 토요일, 일요일."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "월요일은 너무 피곤해요. 월요일이잖아요.",
+   "en": "Monday is too tiring. It's Monday, you know."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그럼 화요일은요?",
+   "en": "Then how about Tuesday?",
+   "note": "…은요? is a short way to ask “and what about …?”"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "화요일은 요가 수업이 있어요.",
+   "en": "I have a yoga class on Tuesday."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "수요일은 어때요?",
+   "en": "How about Wednesday?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "수요일은 비가 온대요.",
+   "en": "They say it will rain on Wednesday."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "목요일은요? 목요일은 비 안 와요.",
+   "en": "And Thursday? It won't rain on Thursday."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "목요일은 금요일 전날이라서 바빠요.",
+   "en": "Thursday is the day before Friday, so I'm busy."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "그럼 무슨 요일이 좋아요?",
+   "en": "Then which day is good?",
+   "note": "무슨 요일 = “which day of the week”."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "금요일이요. 금요일에 만나요!",
+   "en": "Friday. Let's meet on Friday!",
+   "note": "Time words take 에: 금요일에 = on Friday."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "좋아요! 그런데 오늘이 무슨 요일이에요?",
+   "en": "Great! By the way, what day is it today?"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "오늘은 토요일이에요.",
+   "en": "Today is Saturday."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "토요일요? 그럼 내일 일요일에 만나요!",
+   "en": "Saturday? Then let's meet tomorrow, on Sunday!"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "일요일은 쉬어야죠. 금요일에 만나요!",
+   "en": "Sunday is for resting. See you on Friday!"
+  }
+ ]
+}
