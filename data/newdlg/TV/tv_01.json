@@ -1,0 +1,108 @@
+{
+ "id": "tv_01",
+ "level": "L1",
+ "title": "번호 좀 주세요",
+ "scene": "카페 계산대. 손님들이 직원 수아에게 전화번호를 묻는다.",
+ "goal": "Counting two ways: 하나 둘 셋 and 일 이 삼",
+ "register": "polite",
+ "speakers": {
+  "A": "{name}",
+  "B": "수아",
+  "C": "손님 1",
+  "D": "손님 2"
+ },
+ "by": "claude 2026-12-13 (사용자와 함께 다듬음)",
+ "series": "토크버스 추천 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "ko": "아메리카노 하나 주세요. 그리고 전화번호도 하나 주세요.",
+   "en": "One americano, please. And one phone number, too."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "네, 팔이팔이 일일구예요. 다음 손님!",
+   "en": "Sure, it's 8282-119. Next customer!",
+   "note": "팔이팔이(8282) sounds like 빨리빨리 “hurry, hurry”; 일일구(119) is the fire and ambulance number in Korea — she is turning him down with a joke."
+  },
+  {
+   "num": 3,
+   "speaker": "D",
+   "ko": "라떼 둘이요. 저는 진짜 번호를 받고 싶어요.",
+   "en": "Two lattes. I'd like a real number, please."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "네, 손님 번호는 삼 번이에요.",
+   "en": "Sure, your number is number three.",
+   "note": "Sino-Korean numbers (일, 이, 삼…) are used for numbered things: 삼 번 = number 3."
+  },
+  {
+   "num": 5,
+   "speaker": "D",
+   "ko": "삼 번요? 너무 짧은데요?",
+   "en": "Number three? Isn't that too short?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "진동벨 번호예요. 삼 번 손님, 저쪽에서 기다리세요.",
+   "en": "It's your buzzer number. Customer number three, please wait over there."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "안녕하세요. 쿠폰 도장을 다 모았어요.",
+   "en": "Hello. I've collected all the stamps on my card."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "볼게요. 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열! 열 개네요. 한 잔은 무료예요.",
+   "en": "Let me see. One, two, three, four, five, six, seven, eight, nine, ten! That's ten. One drink is free.",
+   "note": "Native Korean numbers (하나, 둘, 셋…) are used for counting things one by one."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "와, 감사합니다. 그럼 딸기 주스 주세요.",
+   "en": "Wow, thank you. Then a strawberry juice, please."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "적립해 드릴게요. 전화번호 좀 불러 주세요.",
+   "en": "I'll add your points. Could you tell me your phone number?"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "공일공, 이삼사오, 육칠팔구예요.",
+   "en": "It's 010-2345-6789.",
+   "note": "Phone numbers are read digit by digit with Sino-Korean numbers; 0 is 공."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "알았어요. 제 번호도 찍어 드릴게요. 구팔칠구, 오사삼이.",
+   "en": "Got it. I'll put my number in for you, too. 9879-5432."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "네? 정말요?",
+   "en": "What? Really?"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "네. 저 십 분 뒤에 끝나요.",
+   "en": "Yes. I get off in ten minutes.",
+   "note": "Minutes use Sino-Korean numbers: 십 분 = ten minutes."
+  }
+ ]
+}
