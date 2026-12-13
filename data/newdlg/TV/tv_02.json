@@ -69,8 +69,8 @@
   {
    "num": 9,
    "speaker": "A",
-   "ko": "아홉 시, 열 시… 지금 열한 시야!",
-   "en": "Nine o'clock, ten o'clock… it's eleven o'clock now!"
+   "ko": "아홉 시, 열 시, 열한 시… 곧 열두 시야!",
+   "en": "Nine o'clock, ten o'clock, eleven o'clock… it's almost twelve!"
   },
   {
    "num": 10,
@@ -81,8 +81,8 @@
   {
    "num": 11,
    "speaker": "A",
-   "ko": "카페는 열두 시에 문 닫아. 솔직히 말해. 지금 어디야?",
-   "en": "The café closes at twelve. Be honest. Where are you right now?"
+   "ko": "카페는 열 시에 문 닫았어. 솔직히 말해. 지금 어디야?",
+   "en": "The café closed at ten. Be honest. Where are you right now?"
   },
   {
    "num": 12,
