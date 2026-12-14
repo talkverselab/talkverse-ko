@@ -1,148 +1,118 @@
 {
  "id": "tv_08",
  "level": "L2",
- "title": "나이 필수 다이얼로그 · 두 살이나 더 먹었네요",
- "scene": "처음 만난 민준이 '나'에게 나이를 묻고, 한국 나이와 만 나이를 알려 준다.",
- "goal": "Must-know age dialogue: 나이 묻기, 스물·서른 native numbers, 한국 나이, 만 나이, 몇 년생, 동갑, 말 놓기",
+ "title": "나이 필수 다이얼로그 · 나이가 세 개예요?",
+ "scene": "처음 만난 민준이 '나'에게 나이를 묻는다. 두 살 차이인 줄 알았는데, 한국 나이·만 나이·연 나이를 따져 보니 둘은 동갑이다.",
+ "goal": "Must-know age dialogue: 나이 묻기, 스물·서른 native numbers + 살, 한국 나이(세는나이)·만 나이·연 나이, 동갑, 몇 년생",
  "register": "polite",
  "speakers": {
   "A": "{name}",
   "B": "민준"
  },
- "by": "claude 2026-12-13 (사용자와 함께 다듬음)",
+ "by": "claude 2026-12-14 (세 나이로 다시 씀)",
  "series": "토크버스 필수 회화",
  "draft": true,
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "ko": "만나서 반가워요. 실례지만 나이가 어떻게 되세요?",
-   "en": "Nice to meet you. Excuse me, but may I ask your age?",
-   "note": "나이가 어떻게 되세요? is the polite way to ask age. In Korea people often ask early, to know how to speak to each other."
+   "ko": "실례지만 나이가 어떻게 되세요?",
+   "en": "Excuse me, but may I ask how old you are?",
+   "note": "나이가 어떻게 되세요? is the polite way to ask someone's age. Koreans often ask early, to know how to speak to each other."
   },
   {
    "num": 2,
    "speaker": "A",
-   "ko": "스물다섯 살인데요. 민준 씨는요?",
+   "ko": "스물다섯 살이에요. 민준 씨는요?",
    "en": "I'm twenty-five. And you, Minjun?",
-   "note": "Ages use native numbers + 살. -인데요 softly leaves the answer open."
+   "note": "Ages use native Korean numbers + 살: 스물 (20), 서른 (30). 스물다섯 살 = 25 years old."
   },
   {
    "num": 3,
    "speaker": "B",
-   "ko": "제가 몇 살처럼 보여요?",
-   "en": "How old do I look?",
-   "note": "처럼 보이다 = to look like."
+   "ko": "저는 스물일곱 살이에요.",
+   "en": "I'm twenty-seven."
   },
   {
    "num": 4,
    "speaker": "A",
-   "ko": "음… 서른 살쯤 된 것 같아요.",
-   "en": "Hmm… I think you're about thirty.",
-   "note": "쯤 = about. -(으)ㄴ 것 같아요 = I think / it seems."
+   "ko": "아, 저보다 두 살 많으시네요.",
+   "en": "Oh, you're two years older than me.",
+   "note": "보다 = than. 두 살 많다 = to be two years older."
   },
   {
    "num": 5,
    "speaker": "B",
-   "ko": "네? 서른 살요? 저 스물일곱 살밖에 안 됐어요!",
-   "en": "What? Thirty? I'm only twenty-seven!",
-   "note": "밖에 + negative = only."
+   "ko": "잠깐만요. 그거 만 나이죠? 올해 생일 지났어요?",
+   "en": "Wait. That's your international age, right? Has your birthday passed this year?",
+   "note": "만 나이 = age counted from your birthday, the international way. Since June 2023 it is the standard in Korean law and paperwork."
   },
   {
    "num": 6,
    "speaker": "A",
-   "ko": "아, 죄송해요. 어른스러워 보여서요. 그럼 저보다 두 살 많으시네요.",
-   "en": "Oh, I'm sorry. It's because you look mature. Then you're two years older than me.",
-   "note": "-아/어 보이다 = to look (adjective). 보다 = than."
+   "ko": "아니요, 아직 안 지났어요.",
+   "en": "No, not yet."
   },
   {
    "num": 7,
    "speaker": "B",
-   "ko": "잠깐만요. 스물다섯 살은 만 나이로 말한 거예요?",
-   "en": "Wait. Did you say twenty-five in international age?",
-   "note": "만 나이 = age counted from your birthday, the international way."
+   "ko": "그럼 한국 나이로는 스물일곱 살이에요. 우리 동갑이에요!",
+   "en": "Then in Korean age you're twenty-seven. We're the same age!",
+   "note": "한국 나이 (formally 세는나이) is the traditional count. Birthday not passed yet: 만 나이 + 2. 동갑 = people born in the same year."
   },
   {
    "num": 8,
    "speaker": "A",
-   "ko": "만 나이요? 한국에는 나이가 두 가지 있어요?",
-   "en": "International age? Are there two kinds of age in Korea?",
-   "note": "가지 = kind, sort."
+   "ko": "네? 방금 두 살이나 더 먹었어요?",
+   "en": "What? Did I just get two years older?",
+   "note": "나이를 먹다 = to get older, literally 'to eat age'. 이나 after a number shows surprise at the amount."
   },
   {
    "num": 9,
    "speaker": "B",
-   "ko": "네. 한국 나이는 태어나자마자 한 살이에요. 그리고 새해가 되면 모두 같이 한 살을 더 먹어요.",
-   "en": "Yes. In Korean age you're one as soon as you're born. And when the new year comes, everyone gets a year older together.",
-   "note": "-자마자 = as soon as. 나이를 먹다 = to get older, literally 'eat age'."
+   "ko": "네. 태어나면 한 살, 새해마다 한 살 더 먹어요.",
+   "en": "Yes. You're one when you're born, and one more every New Year.",
+   "note": "마다 = every. In 한국 나이 everyone gets older together on January 1st, not on their birthday."
   },
   {
    "num": 10,
    "speaker": "A",
-   "ko": "그럼 저는 한국 나이로 스물여섯 살이겠네요.",
-   "en": "Then I must be twenty-six in Korean age.",
-   "note": "-겠네요 = must be (a guess)."
+   "ko": "그럼 민준 씨도 만 나이는 스물다섯 살이에요?",
+   "en": "Then is your international age twenty-five too?"
   },
   {
    "num": 11,
    "speaker": "B",
-   "ko": "올해 생일이 지났어요?",
-   "en": "Has your birthday passed this year?"
+   "ko": "아니요. 저는 생일이 지나서 만 스물여섯 살이에요.",
+   "en": "No. My birthday has passed, so I'm twenty-six in international age.",
+   "note": "만 + age: 만 스물여섯 살. His birthday has passed, so 한국 나이 − 1."
   },
   {
    "num": 12,
    "speaker": "A",
-   "ko": "아니요, 아직 안 지났어요. 제 생일은 십이월 말이거든요.",
-   "en": "No, not yet. My birthday is at the end of December, you see.",
-   "note": "-거든요 gives a reason the listener doesn't know yet."
+   "ko": "스물다섯, 스물여섯, 스물일곱… 동갑인데 다 달라요!",
+   "en": "Twenty-five, twenty-six, twenty-seven… we're the same age, but they're all different!"
   },
   {
    "num": 13,
    "speaker": "B",
-   "ko": "그러면 스물일곱 살이에요. 몇 년생이에요?",
-   "en": "Then you're twenty-seven. What year were you born?",
-   "note": "몇 년생 = born in what year. Koreans often compare birth years."
+   "ko": "하나 더 있어요. 연 나이로는 우리 둘 다 스물여섯 살이에요.",
+   "en": "There's one more. In year age we're both twenty-six.",
+   "note": "연 나이 = this year − the year you were born. Some laws use it, such as military service and youth protection. Same birth year, same 연 나이."
   },
   {
    "num": 14,
    "speaker": "A",
-   "ko": "이천 년생이에요.",
-   "en": "I was born in 2000."
+   "ko": "나이가 세 개예요? 한국 사람들은 안 헷갈려요?",
+   "en": "Three ages? Don't Koreans get confused?",
+   "note": "헷갈리다 = to get confused, mix things up."
   },
   {
    "num": 15,
    "speaker": "B",
-   "ko": "저도 이천 년생이에요! 우리 동갑이네요.",
-   "en": "I was born in 2000 too! We're the same age.",
-   "note": "동갑 = the same age."
-  },
-  {
-   "num": 16,
-   "speaker": "A",
-   "ko": "한국에 오자마자 두 살이나 더 먹었네요. 좀 억울해요.",
-   "en": "I got two years older as soon as I came to Korea. That feels a bit unfair.",
-   "note": "이나 after a number shows surprise at the amount. 억울하다 = to feel it's unfair."
-  },
-  {
-   "num": 17,
-   "speaker": "B",
-   "ko": "걱정하지 마세요. 요즘은 한국에서도 만 나이를 쓰기로 했어요. 다시 스물다섯 살이에요.",
-   "en": "Don't worry. These days Korea has decided to use international age too. You're twenty-five again.",
-   "note": "-기로 하다 = to decide to."
-  },
-  {
-   "num": 18,
-   "speaker": "A",
-   "ko": "다행이네요. 그럼 동갑이니까 우리 말 놓을까요?",
-   "en": "What a relief. Then since we're the same age, shall we speak casually?",
-   "note": "말을 놓다 = to drop polite speech. Same-age people often do this."
-  },
-  {
-   "num": 19,
-   "speaker": "B",
-   "ko": "좋아. 그런데 서른 살처럼 보인다는 말은 평생 안 잊을 거야.",
-   "en": "Okay. But I'll never forget that you said I look thirty.",
-   "note": "He switches to casual speech right away. 평생 = for one's whole life."
+   "ko": "헷갈려요. 그래서 그냥 \"몇 년생이에요?\" 하고 물어봐요.",
+   "en": "We do. So we just ask, \"What year were you born?\"",
+   "note": "몇 년생이에요? = What year were you born? The birth year never changes, so many Koreans really do ask this instead."
   }
  ]
 }
