@@ -1,0 +1,121 @@
+{
+ "id": "hada",
+ "level": "L1",
+ "title": "명사 + 하다 다이얼로그 · 커피했어요?",
+ "scene": "저녁. 한국어를 배우는 '나'가 친구 지우에게 오늘 한 일을 말한다. 「하다」를 배운 '나'는 신이 나서 아무 낱말에나 하다를 붙이고, 지우가 하나씩 고쳐 준다. 마지막에 틀린 줄 알았던 말이 맞는 말이다.",
+ "goal": "Noun + 하다 dialogue: activity word + 하다 = verb (운동하다, 청소하다, 요리하다, 숙제하다, 전화하다), loanword + 하다 (쇼핑하다, 게임하다, 데이트하다), 해요 / 했어요 / 할 거예요. Things are not activities: 커피 마시다, 피자 먹다.",
+ "register": "polite",
+ "speakers": {
+  "A": "{name}",
+  "B": "지우"
+ },
+ "by": "claude 2026-12-14 (언어감각 「명사 + 하다」 편 짝 대화, 새로 씀)",
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "ko": "오늘 뭐 했어요?",
+   "en": "What did you do today?",
+   "note": "했어요 = the past of 하다 (do). 했 = 해 + ㅆ. 뭐 했어요? = “What did you do?”"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "ko": "아침에 운동했어요. 그리고 청소했어요.",
+   "en": "I worked out in the morning. And I cleaned.",
+   "note": "운동 (exercise) + 하다 = 운동하다. 청소 (cleaning) + 하다 = 청소하다. The word stays the same; only 하다 changes."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "ko": "와, 부지런하네요! 점심에는요?",
+   "en": "Wow, you're hardworking! And at lunchtime?",
+   "note": "부지런하다 = to be hardworking. Here 하다 is not “do” but “be”: it describes how someone is."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "ko": "집에서 요리했어요. 그리고 커피했어요.",
+   "en": "I cooked at home. And I coffee-d.",
+   "note": "요리 (cooking) + 하다 = 요리하다 is right. 커피했어요 is a mistake — see the next line."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "ko": "커피했어요? 하하, 커피는 \"마셨어요\"예요.",
+   "en": "You coffee-d? Haha, with coffee it's “drank”.",
+   "note": "커피 is a thing, not an activity, so 하다 does not work. Say 커피 마셨어요 = “I drank coffee” (마시다 = to drink)."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "ko": "아, 커피 마셨어요. 그럼 쇼핑은요? 쇼핑했어요?",
+   "en": "Oh, I drank coffee. Then what about shopping? Is it 쇼핑했어요?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "ko": "네, 맞아요. 쇼핑은 하는 일이에요.",
+   "en": "Yes, that's right. Shopping is something you do.",
+   "note": "Borrowed words take 하다 too: 쇼핑하다 = to shop. 하는 일 = something you do, an activity."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "ko": "저녁에는 친구랑 게임했어요. 그리고 피자했어요.",
+   "en": "In the evening I played games with a friend. And I pizza-d.",
+   "note": "게임하다 = to play a game. 랑 = with. 피자했어요 is a mistake again."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "ko": "피자는 \"먹었어요\"! 피자는 하는 일이 아니에요.",
+   "en": "With pizza it's “ate”! Pizza is not something you do.",
+   "note": "피자 먹었어요 = “I ate pizza” (먹다 = to eat). 먹다 and 마시다 are verbs that stand alone, without 하다."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "ko": "어렵네요. 내일은 숙제할 거예요. 그리고 지우 씨한테 전화할 거예요.",
+   "en": "That's hard. Tomorrow I'm going to do my homework. And I'm going to call you, Jiu.",
+   "note": "할 거예요 = going to do. 할 = 하 + ㄹ. 숙제 (homework) + 하다, 전화 (phone call) + 하다. 한테 = to (a person)."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "ko": "와, 다 맞았어요! 그런데 저한테 왜 전화해요?",
+   "en": "Wow, all correct! But why are you calling me?",
+   "note": "전화해요 = the present shape. One word, three shapes: 전화해요 / 전화했어요 / 전화할 거예요."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "ko": "내일 같이 저녁 해요!",
+   "en": "Let's do dinner together tomorrow!",
+   "note": "해요 can also be a suggestion: “let's …”. 같이 = together."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "ko": "저녁은 \"먹어요\"… 어? \"저녁 해요\"도 맞는 말이네요.",
+   "en": "With dinner it's “eat”… huh? “Do dinner” is correct too.",
+   "note": "저녁 = evening, and also the evening meal. 저녁 먹어요 is the usual way, but Koreans also say 저녁 같이 해요 = “let's have dinner together”."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "ko": "정말요? 그럼 내일 데이트해요!",
+   "en": "Really? Then let's go on a date tomorrow!",
+   "note": "데이트 (date) + 하다 = 데이트하다, to go on a date."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "ko": "…그것도 맞는 말이에요. 좋아요, 해요!",
+   "en": "…That one is correct too. All right, let's do it!",
+   "note": "해요! on its own = “Let's do it!”"
+  }
+ ]
+}
