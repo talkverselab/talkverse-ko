@@ -104,16 +104,9 @@
   {
    "num": 14,
    "speaker": "A",
-   "ko": "일요일은 쉬는 날이잖아!",
-   "en": "But Sunday is a day off!",
-   "note": "쉬는 날 = a day off, literally “resting day”. 잖아 = “you know it is!”"
-  },
-  {
-   "num": 15,
-   "speaker": "B",
-   "ko": "아니야. ‘일’요일이잖아. 일하는 날.",
-   "en": "No. It's “il”-yoil. The day you “il” — work.",
-   "note": "A pun: the 일 in 일요일 really means “sun”, but it sounds exactly like 일 “work”, so he reads it as 일하는 날 “working day”."
+   "ko": "에고, 일하다가 정신이 나가 버렸구나.",
+   "en": "Oh no, you've worked so much you've lost your mind.",
+   "note": "에고 = a sigh of pity, “oh dear”. 정신이 나가다 = to lose one’s mind, literally “the mind goes out”. 구나 shows you just realized something."
   }
  ]
 }
