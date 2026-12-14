@@ -1,0 +1,113 @@
+{
+ "id": "tv_09",
+ "level": "L2",
+ "title": "시제 필수 다이얼로그 · 지난주에도 갔어",
+ "scene": "놀이공원. '나'는 서연 앞에서 매운 떡볶이도, 롤러코스터도, 귀신의 집도 다 해 봤다고 큰소리친다. 두 번은 똑같이 자신만만하다가 세 번째 귀신의 집에서 무너진다.",
+ "goal": "Must-know tense dialogue: three verbs (먹다, 타다, 가다), each in three forms — 아/어 봤어 (have tried), 았/었어 (did), (으)ㄹ 거야 (will). The verb changes; the endings stay the same.",
+ "register": "casual",
+ "speakers": {
+  "A": "{name}",
+  "B": "서연"
+ },
+ "by": "claude 2026-12-14 (동사 셋 × 세 꼴, 놀이공원 허세 안)",
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "ko": "여기 매운 떡볶이 먹어 봤어?",
+   "en": "Have you tried the spicy tteokbokki here?",
+   "note": "먹어 봤어 = 먹어 + 보 + ㅆ: “eat” + “see” + past = “have tried eating”."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "ko": "그럼, 먹어 봤어. 지난주에도 먹었어.",
+   "en": "Of course I have. I ate it last week too.",
+   "note": "먹었어 = 먹 + 어 + ㅆ (ㅆ = before). 그럼 = of course. 지난주에도 = last week too."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "ko": "오늘도 먹을 거야?",
+   "en": "Are you going to eat it today too?",
+   "note": "먹을 거야 = 먹 + 으 + ㄹ 거야 (ㄹ = later). English changes the whole word: eat, ate, eaten. Korean keeps 먹."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "ko": "당연하지. 먹을 거야.",
+   "en": "Obviously. I will.",
+   "note": "당연하지 = “obviously, of course”."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "ko": "저 롤러코스터는 타 봤어?",
+   "en": "Have you ridden that roller coaster?",
+   "note": "타다 = to ride. 타 봤어 = 타 + 보 + ㅆ. Same ending, new verb."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "ko": "그럼, 타 봤어. 지난주에도 탔어.",
+   "en": "Of course I have. I rode it last week too.",
+   "note": "탔어 = 타 + ㅆ."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "ko": "오늘도 탈 거야?",
+   "en": "Are you going to ride it today too?",
+   "note": "탈 거야 = 타 + ㄹ 거야."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "ko": "당연하지. 탈 거야.",
+   "en": "Obviously. I will."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "ko": "그럼 귀신의 집은 가 봤어?",
+   "en": "Then have you been to the haunted house?",
+   "note": "귀신의 집 = haunted house (귀신 = ghost). 가 봤어 = 가 + 보 + ㅆ = “have been”."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "ko": "그럼, 가 봤어. 지난주에도 갔어.",
+   "en": "Of course I have. I went last week too.",
+   "note": "갔어 = 가 + ㅆ."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "ko": "오늘도 갈 거야?",
+   "en": "Are you going today too?",
+   "note": "갈 거야 = 가 + ㄹ 거야."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "ko": "…아니. 안 갈 거야.",
+   "en": "…No. I'm not going.",
+   "note": "안 갈 거야 = “won't go”."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "ko": "왜?",
+   "en": "Why?"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "ko": "지난주에 갔어. 그리고 울었어.",
+   "en": "I went last week. And I cried.",
+   "note": "울다 = to cry → 울었어 = 울 + 어 + ㅆ. The past is always ㅆ."
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "tv_09",
+ "level": "L2",
+ "title": "시제 필수 다이얼로그 · 너 한국 사람 맞아?",
+ "scene": "한국에 온 지 얼마 안 된 '나'가 한국인 친구 서연에게 산낙지·남산 케이블카·제주도를 해 봤냐고 묻는다. 알고 보니 '나'는 다 해 봤고 또 할 건데, 정작 한국 사람인 서연은 하나도 안 해 봤다.",
+ "goal": "Must-know tense dialogue: three verbs (먹다, 타다, 가다), each in three forms — 아/어 봤어 (have tried), 았/었어 (did), (으)ㄹ 거야 (will). The verb changes; the endings stay the same.",
+ "register": "casual",
+ "speakers": {
+  "A": "{name}",
+  "B": "서연"
+ },
+ "by": "claude 2026-12-14 (동사 셋 × 세 꼴로 다시 씀: 먹다·타다·가다)",
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "서연아, 산낙지 먹어 봤어?",
+   "en": "Seoyeon, have you ever tried live octopus?",
+   "note": "먹어 봤어 = 먹어 + 보 + ㅆ: “eat” + “see” + past = “have tried eating”. 산낙지 = live octopus, a Korean dish."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "아니, 안 먹어 봤어. 너는?",
+   "en": "No, I've never tried it. Have you?",
+   "note": "안 goes in front: 안 먹어 봤어 = “haven't tried eating”."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "먹어 봤어. 어제 먹었어. 내일 또 먹을 거야.",
+   "en": "I have. I ate it yesterday. I'm going to eat it again tomorrow.",
+   "note": "먹었어 = 먹 + 어 + ㅆ (ㅆ = before). 먹을 거야 = 먹 + 으 + ㄹ 거야 (ㄹ = later). English changes the whole word: eat, ate, eaten. Korean keeps 먹."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "진짜? 그럼 남산 케이블카는 타 봤어?",
+   "en": "Really? Then have you ridden the Namsan cable car?",
+   "note": "타다 = to ride. 타 봤어 = 타 + 보 + ㅆ. Same ending, new verb."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "타 봤어. 지난주에 탔어. 이번 주에 또 탈 거야.",
+   "en": "I have. I rode it last week. I'm going to ride it again this week.",
+   "note": "탔어 = 타 + ㅆ. 탈 거야 = 타 + ㄹ 거야. 지난주 = last week, 이번 주 = this week."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "나는 안 타 봤어… 그럼 제주도는? 가 봤어?",
+   "en": "I've never ridden it… What about Jeju Island, then? Have you been?",
+   "note": "가다 = to go. 가 봤어 = 가 + 보 + ㅆ = “have been (there)”."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "가 봤어. 지난달에 갔어. 다음 달에 또 갈 거야.",
+   "en": "I have. I went last month. I'm going again next month.",
+   "note": "갔어 = 가 + ㅆ. 갈 거야 = 가 + ㄹ 거야. 지난달 = last month, 다음 달 = next month."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "뭐야, 나는 한 번도 안 가 봤어.",
+   "en": "What? I've never been, not even once.",
+   "note": "한 번도 안 = not even once."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "너 한국 사람 맞아? 다음 달에 같이 가.",
+   "en": "Are you sure you're Korean? Come with me next month.",
+   "note": "맞아? = “is that right?” 같이 = together."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "좋아, 갈 거야!",
+   "en": "Okay, I'll go!"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "가서 산낙지도 먹을 거야?",
+   "en": "And will you eat live octopus there too?",
+   "note": "가서 = “go and then”. 도 = too."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "…그건 안 먹을 거야.",
+   "en": "…That, I will not eat.",
+   "note": "안 먹을 거야 = “won't eat”. 그건 = 그것은, “that one”."
+  }
+ ]
+}
