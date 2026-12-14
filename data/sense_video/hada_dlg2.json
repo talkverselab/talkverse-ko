@@ -30,8 +30,8 @@
   {
    "num": 3,
    "speaker": "A",
-   "ko": "아, 들었어요? 음… 매일 전화해요. 매일 얘기해요.",
-   "en": "Oh, you heard that? Um… we call every day. We talk every day.",
+   "ko": "아… 매일 전화해요. 매일 얘기해요.",
+   "en": "Oh… we call every day. We talk every day.",
    "note": "얘기 (talk, story) + 하다 = talk, chat. 전화해요, 얘기해요 = the “now / usually” shape. 매일 = every day."
   },
   {
@@ -44,8 +44,8 @@
   {
    "num": 5,
    "speaker": "A",
-   "ko": "미안해요. 조금 부끄러웠어요.",
-   "en": "I'm sorry. I was a little shy.",
+   "ko": "미안해요.",
+   "en": "I'm sorry.",
    "note": "미안해요 = I'm sorry. Here 하다 is “be”, not “do”: a feeling, not an activity. The shapes change the same way."
   },
   {
