@@ -1,0 +1,114 @@
+{
+ "id": "tense_2",
+ "level": "L2",
+ "title": "시제 2 다이얼로그 · 십 년 동안 끓여 왔어요",
+ "scene": "요리 교실 첫날. 옆자리 하은이 '나'에게 요리를 배워 봤는지 묻는다. 십 년 동안 매일 끓여 왔다는 말에 놀라지만, 알고 보니 끓여 온 것은 라면뿐이다.",
+ "goal": "Tense 2 dialogue: verb + 보다 (see) + ㅆ = I've tried it (배워 봤어요, 끓여 봤어요, 먹어 봤어요) and verb + 오다 (come) + ㅆ = I've been doing it (끓여 왔어요, 시켜 왔어요).",
+ "register": "polite",
+ "speakers": {
+  "A": "{name}",
+  "B": "하은"
+ },
+ "by": "claude 2026-12-14 (언어감각 시제 2편 짝 대화, 규칙동사 중심으로 새로 씀)",
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "ko": "요리 교실은 처음이에요? 요리 배워 봤어요?",
+   "en": "Is this your first cooking class? Have you ever learned to cook?",
+   "note": "배워 봤어요 = 배워 (learn) + 보 (see) + ㅆ. “I learned it and saw” → I've tried learning it."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "ko": "아니요, 안 배워 봤어요. 그런데 십 년 동안 매일 끓여 왔어요.",
+   "en": "No, I've never taken lessons. But I've been cooking on the stove every day for ten years.",
+   "note": "끓여 왔어요 = 끓여 (boil) + 오 (come) + ㅆ. You started back then and came all the way to now → I've been doing it. 동안 = for (a length of time)."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "ko": "십 년 동안 매일요? 와, 그럼 김치찌개도 끓여 봤어요?",
+   "en": "Every day for ten years? Wow, then have you made kimchi stew too?",
+   "note": "끓여 봤어요 = 끓여 (boil) + 보 (see) + ㅆ. 끓이다 = to boil, to cook soup, stew or noodles."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "ko": "아니요, 그건 안 끓여 봤어요.",
+   "en": "No, I've never made that.",
+   "note": "안 + 끓여 봤어요 = haven't tried making it."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "ko": "그럼 미역국은 끓여 봤어요?",
+   "en": "Then have you made seaweed soup?",
+   "note": "미역국 = seaweed soup, the soup Koreans eat on birthdays."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "ko": "아니요, 먹어만 봤어요.",
+   "en": "No, I've only eaten it.",
+   "note": "먹어 봤어요 = 먹어 (eat) + 보 (see) + ㅆ. 만 = only, and it can slip in between: 먹어만 봤어요 = “I've only eaten it.”"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "ko": "어… 그럼 십 년 동안 뭘 끓여 왔어요?",
+   "en": "Um… then what have you been cooking for ten years?",
+   "note": "뭘 = 무엇을. Same verb, different helper: 끓여 봤어요 (see: tried it) / 끓여 왔어요 (come: all the way to now)."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "ko": "라면요. 십 년 동안 매일 라면을 끓여 왔어요.",
+   "en": "Ramyeon. I've been making ramyeon every day for ten years.",
+   "note": "매일 = every day."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "ko": "라면만요? 십 년 동안요?",
+   "en": "Only ramyeon? For ten years?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "ko": "네. 달걀도 넣어 봤고, 치즈도 넣어 봤어요.",
+   "en": "Yes. I've tried adding egg, and I've tried adding cheese too.",
+   "note": "넣어 봤어요 = 넣어 (put in) + 보 (see) + ㅆ. 고 = and."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "ko": "하하, 그럼 라면은 정말 잘 끓이겠네요.",
+   "en": "Haha, then you must be really good at making ramyeon.",
+   "note": "겠네요 = “you must…, I bet…” — a guess you make on the spot."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "ko": "그럼요. 하은 씨는 뭘 만들어 봤어요?",
+   "en": "Of course. What have you tried making, Haeun?",
+   "note": "만들어 봤어요 = 만들어 (make) + 보 (see) + ㅆ. 그럼요 = of course."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "ko": "저요? 저는 라면도 안 끓여 봤어요. 지금까지 배달만 시켜 왔어요.",
+   "en": "Me? I've never even made ramyeon. I've only been ordering delivery all this time.",
+   "note": "시켜 왔어요 = 시켜 (order) + 오 (come) + ㅆ. 지금까지 = up to now. 배달 = delivery."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "ko": "그럼 제가 선배네요. 오늘은 저만 믿으세요.",
+   "en": "Then I'm your senior. Just trust me today.",
+   "note": "선배 = someone who started before you (at school, work, or any skill). 저만 믿으세요 = “just trust me”."
+  }
+ ]
+}
