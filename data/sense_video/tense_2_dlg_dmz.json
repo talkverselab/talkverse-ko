@@ -1,0 +1,113 @@
+{
+ "id": "tense_2_dmz",
+ "level": "L2",
+ "title": "시제 2 다이얼로그(DMZ) · 북한 보러? 아니, 너 보러",
+ "scene": "'나'가 친한 친구 수아에게 DMZ 에 가 봤냐고 묻는다. 수아는 작년에 열 번이나 가 봤었다. 북한을 보러 간 것이 아니다. 남자 친구가 파주 임진각 근처 부대의 군인이었고, 헤어지기 전까지 일 년을 기다려 왔었다. 헤어진 지금도 그리워서 한 번씩 간다. 그러자 '나'가 같이 가자고 한다. 북한이 아니라 수아를 보러.",
+ "goal": "Tense 2 dialogue with all four shapes: 가 봤어 (have been), 가 봤었어 (had been), 기다려 왔었어 (had been waiting, it stopped), 기다려 왔어 (have been waiting, still going on). One more ㅆ turns have into had.",
+ "register": "casual",
+ "speakers": {
+  "A": "{name}",
+  "B": "수아"
+ },
+ "by": "claude 2026-12-14 (사용자 줄거리 「남자친구가 거기 군인… 기다려왔어… 아직도 그리워하고 있어… 생각나서 한번씩 가보고 있어」, DMZ·네 꼴)",
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "수아야, 너 DMZ 가 봤어?",
+   "en": "Sua, have you ever been to the DMZ?",
+   "note": "가 봤어 = 가 (go) + 보 (see) + ㅆ. One ㅆ → “have been”. Most DMZ tours start from 임진각, a park in 파주, about an hour north of Seoul."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "응, 가 봤어. 작년에는 열 번이나 가 봤었어.",
+   "en": "Yeah, I have. Last year I had been there ten whole times.",
+   "note": "가 봤었어 = 가 + 봤 + 었: count the ㅆ, there are two. One more ㅆ turns “have been” into “had been”: that was back then, and things are different now. 이나 after a number = “as many as”."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "열 번? 북한 보러?",
+   "en": "Ten times? To see North Korea?",
+   "note": "북한 = North Korea. 보러 = in order to see. Visitors look across the border from the observatories."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "…아니. 남자 친구 보러. 그 근처 부대에 군인으로 있었어.",
+   "en": "…No. To see my boyfriend. He was a soldier at a base near there.",
+   "note": "부대 = a military unit, an army base. 군인 = soldier. 근처 = nearby. Most young Korean men serve in the military; army service is 18 months."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "아! 오래 기다렸어?",
+   "en": "Oh! Did you wait long?",
+   "note": "기다렸 = 기다려 + ㅆ: plain “waited”."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "응. 헤어지기 전까지 일 년 동안 기다려 왔었어.",
+   "en": "Yeah. Until we parted ways, I had been waiting for a year.",
+   "note": "기다려 왔었어 = 기다려 (wait) + 왔 + 었: two ㅆ → “had been waiting”. The waiting went on until they parted, then stopped. 헤어지다 = to part ways. 동안 = for."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "헤어졌어? 그런데 요즘도 가?",
+   "en": "You parted ways? But you still go these days?",
+   "note": "요즘도 = even these days."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "응. 아직도 그리워하고 있어. 그 사람이 생각나서 한 번씩 가 보고 있어.",
+   "en": "Yeah. I still miss him. He comes to mind, so I go there once in a while.",
+   "note": "그리워하다 = to miss (someone). 고 있어 = “am …ing” right now. 생각나다 = to come to mind. 한 번씩 = once in a while. 아직도 = still."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "혼자? 다음에는 나랑 가. 나는 한 번도 안 가 봤어.",
+   "en": "Alone? Go with me next time. I've never been there.",
+   "note": "안 가 봤어 = have never been. 한 번도 = not even once. 나랑 = with me."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "너도 북한 보러?",
+   "en": "You too, to see North Korea?"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "…아니. 너 보러.",
+   "en": "…No. To see you.",
+   "note": "The same answer as line 4, turned around."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "나? 왜?",
+   "en": "Me? Why?"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "나도 계속 너를 기다려 왔어.",
+   "en": "I've been waiting for you all this time, too.",
+   "note": "기다려 왔어 = 기다려 (wait) + 오 (come) + ㅆ: one ㅆ, still going on now → have been waiting. Compare 기다려 왔었어 in line 6: one more ㅆ, and it is over → had been waiting."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "…이번 주말에 DMZ 갈 거야?",
+   "en": "…Are you going to the DMZ this weekend?",
+   "note": "갈 거야 = 가 + ㄹ 거야 (ㄹ = will). 이번 주말 = this weekend."
+  }
+ ]
+}
