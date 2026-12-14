@@ -128,7 +128,6 @@
 "dialogues/R1/friends/r1_friends_c4.json": "861c1d9a2fac",
 "dialogues/R1/friends/tv_02.json": "e861615b01d9",
 "dialogues/R1/friends/tv_03.json": "f6dcaccf90d8",
-"dialogues/R1/friends/tv_08.json": "469eef013bf0",
 "dialogues/R1/life/n_l1_01.json": "fb8ad8679dd2",
 "dialogues/R1/life/n_l1_05.json": "e841c4531fab",
 "dialogues/R1/life/n_l1_09.json": "e139de677191",
@@ -255,6 +254,7 @@
 "dialogues/R2/friends/r2_friends_b3.json": "c65234a601c1",
 "dialogues/R2/friends/r2_friends_b4.json": "41030db710c5",
 "dialogues/R2/friends/r2_friends_b5.json": "42280a1ecbda",
+"dialogues/R2/friends/tv_08.json": "3970c1ae4ef9",
 "dialogues/R2/life/r2_life_b1.json": "ad5806128e7e",
 "dialogues/R2/life/r2_life_b2.json": "50f9e4956ce1",
 "dialogues/R2/life/r2_life_b3.json": "81dbec47c356",
@@ -419,5 +419,5 @@
 "topik/practice_ko.json": "beb2c828687f",
 "vocab/loanwords.json": "2745d4052618"
 },
-"rev": 40
+"rev": 41
 }
