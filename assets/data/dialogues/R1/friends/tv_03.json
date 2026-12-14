@@ -10,12 +10,12 @@
  "domain": [
   "friends"
  ],
- "title": "요일 필수 다이얼로그 · 금요일에 만나요",
+ "title": "요일 필수 다이얼로그 · 월월월화수목금",
  "emoji": "📅",
- "scene": "'나'가 친구 서연에게 소개팅한 남자를 언제 다시 만나는지 묻는다. 서연은 요일마다 핑계가 있다.",
+ "scene": "수요일 점심. 친구 도윤이 멍한 얼굴로 '나'에게 오늘·어제·그저께·내일·모레가 무슨 요일인지 자꾸 묻는다. 알고 보니 주말에도 계속 일했다.",
  "speakers": {
   "A": "{name}",
-  "B": "서연"
+  "B": "도윤"
  },
  "register": "casual",
  "twist": 7,
@@ -23,214 +23,165 @@
  "flags": [],
  "kdrama": "",
  "expressions": [],
- "goal": "Must-know days of the week dialogue: 월화수목금토일",
+ "goal": "Must-know days of the week dialogue: 그저께·어제·오늘·내일·모레, 무슨 요일이야?, 월화수목금토일",
  "series": "토크버스 필수 회화",
  "turns": [
   {
    "num": 1,
-   "speaker": "A",
-   "ko": "서연아, 소개팅한 남자 언제 또 만나? 월요일?",
-   "rd": "seoyeona, sogaetinghan namja eonje tto manna? woryoil?",
-   "en": "Seoyeon, when are you seeing that blind-date guy again? Monday?",
-   "note": "The days of the week: 월요일, 화요일, 수요일, 목요일, 금요일, 토요일, 일요일. 소개팅 is a blind date set up by a friend.",
+   "speaker": "B",
+   "ko": "오늘 무슨 요일이야?",
+   "rd": "oneul museun yoiriya?",
+   "en": "What day is it today?",
+   "note": "무슨 요일이야? = “What day of the week is it?” The seven days: 월요일, 화요일, 수요일, 목요일, 금요일, 토요일, 일요일.",
    "tags": [],
    "new": [],
    "lemmas": [
     [
-     "소개팅",
-     "소개팅",
-     "sogaeting"
+     "오늘",
+     "오늘",
+     "oneul"
     ],
     [
-     "남자",
-     "남자",
-     "namja"
-    ],
-    [
-     "언제",
-     "언제",
-     "eonje"
-    ],
-    [
-     "만나",
-     "만나다",
-     "mannada"
-    ],
-    [
-     "월요일",
-     "월요일",
-     "woryoil"
+     "요일",
+     "요일",
+     "yoil"
     ]
-   ],
-   "art": "scene/ko/tv_03/cut1"
+   ]
   },
   {
    "num": 2,
-   "speaker": "B",
-   "ko": "월요일은 원래 바쁘거든.",
-   "rd": "woryoireun wollae bappeugeodeun.",
-   "en": "Mondays are always busy, you know.",
+   "speaker": "A",
+   "ko": "오늘? 수요일이야.",
+   "rd": "oneul? suyoiriya.",
+   "en": "Today? It's Wednesday.",
    "note": "",
    "tags": [],
    "new": [],
    "lemmas": [
     [
-     "월요일",
-     "월요일",
-     "woryoil"
+     "오늘",
+     "오늘",
+     "oneul"
     ],
     [
-     "원래",
-     "원래",
-     "wollae"
-    ],
-    [
-     "바쁘",
-     "바쁘다",
-     "bappeuda"
+     "수요일",
+     "수요일",
+     "suyoil"
     ]
    ]
   },
   {
    "num": 3,
-   "speaker": "A",
-   "ko": "그럼 화요일은?",
-   "rd": "geureom hwayoireun?",
-   "en": "Then Tuesday?",
-   "note": "",
+   "speaker": "B",
+   "ko": "그럼 어제는 무슨 요일이었어?",
+   "rd": "geureom eojeneun museun yoirieosseo?",
+   "en": "Then what day was it yesterday?",
+   "note": "어제 = yesterday. 이었어 is the past of 이야: 무슨 요일이었어? = “What day was it?”",
    "tags": [],
    "new": [],
    "lemmas": [
     [
-     "화요일",
-     "화요일",
-     "hwayoil"
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "요일",
+     "요일",
+     "yoil"
     ]
-   ],
-   "art": "scene/ko/tv_03/cut2"
+   ]
   },
   {
    "num": 4,
-   "speaker": "B",
-   "ko": "화요일은 회사에서 화가 날 것 같아.",
-   "rd": "hwayoireun hoesaeseo hwaga nal geot gata.",
-   "en": "On Tuesday I think I'll be angry at work.",
-   "note": "A pun to remember the day: 화요일 and 화 “anger” start with the same sound.",
+   "speaker": "A",
+   "ko": "어제는 화요일이었지.",
+   "rd": "eojeneun hwayoirieotji.",
+   "en": "Yesterday was Tuesday, obviously.",
+   "note": "The ending 지 adds “of course, as you should know”.",
    "tags": [],
    "new": [],
    "lemmas": [
     [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
      "화요일",
      "화요일",
      "hwayoil"
-    ],
-    [
-     "회사",
-     "회사",
-     "hoesa"
-    ],
-    [
-     "화",
-     "화",
-     "hwa"
-    ],
-    [
-     "날",
-     "나다",
-     "nada"
     ]
    ]
   },
   {
    "num": 5,
-   "speaker": "A",
-   "ko": "수요일은?",
-   "rd": "suyoireun?",
-   "en": "Wednesday?",
-   "note": "",
+   "speaker": "B",
+   "ko": "그저께는?",
+   "rd": "geujeokkeneun?",
+   "en": "And the day before yesterday?",
+   "note": "그저께 = the day before yesterday. Often shortened to 그제.",
    "tags": [],
    "new": [],
    "lemmas": [
     [
-     "수요일",
-     "수요일",
-     "suyoil"
+     "그저께",
+     "그저께",
+     "geujeokke"
     ]
-   ],
-   "art": "scene/ko/tv_03/cut3"
+   ]
   },
   {
    "num": 6,
-   "speaker": "B",
-   "ko": "수요일은 수박 따러 친척 집에 가야 해.",
-   "rd": "suyoireun subak ttareo chincheok jibe gaya hae.",
-   "en": "On Wednesday I have to go to my relatives' to pick watermelons.",
-   "note": "수요일 and 수박 “watermelon” start with the same sound.",
+   "speaker": "A",
+   "ko": "월요일. 너 바보니?",
+   "rd": "woryoil. neo baboni?",
+   "en": "Monday. Are you dumb?",
+   "note": "바보 = fool, dummy. 너 바보니? is playful teasing between close friends only.",
    "tags": [],
    "new": [],
    "lemmas": [
     [
-     "수요일",
-     "수요일",
-     "suyoil"
+     "월요일",
+     "월요일",
+     "woryoil"
     ],
     [
-     "수박",
-     "수박",
-     "subak"
-    ],
-    [
-     "따",
-     "따다",
-     "ttada"
-    ],
-    [
-     "친척",
-     "친척",
-     "chincheok"
-    ],
-    [
-     "집",
-     "집",
-     "jip"
-    ],
-    [
-     "가",
-     "가다",
-     "gada"
+     "바보",
+     "바보",
+     "babo"
     ]
    ]
   },
   {
    "num": 7,
-   "speaker": "A",
-   "ko": "수박? …그럼 목요일은?",
-   "rd": "subak? …geureom mogyoireun?",
-   "en": "Watermelons? …Then Thursday?",
-   "note": "",
+   "speaker": "B",
+   "ko": "그럼 내일은 무슨 요일이야?",
+   "rd": "geureom naeireun museun yoiriya?",
+   "en": "Then what day is it tomorrow?",
+   "note": "내일 = tomorrow.",
    "tags": [],
    "new": [],
    "lemmas": [
     [
-     "수박",
-     "수박",
-     "subak"
+     "내일",
+     "내일",
+     "naeil"
     ],
     [
-     "목요일",
-     "목요일",
-     "mogyoil"
+     "요일",
+     "요일",
+     "yoil"
     ]
-   ],
-   "art": "scene/ko/tv_03/cut4"
+   ]
   },
   {
    "num": 8,
-   "speaker": "B",
-   "ko": "목요일은 목이 아플 것 같아.",
-   "rd": "mogyoireun mogi apeul geot gata.",
-   "en": "On Thursday I think I'll have a sore throat.",
-   "note": "목요일 and 목 “throat” start with the same sound.",
+   "speaker": "A",
+   "ko": "목요일이지. 무슨 소리 하는 거야?",
+   "rd": "mogyoiriji. museun sori haneun geoya?",
+   "en": "Thursday, of course. What are you talking about?",
+   "note": "무슨 소리 하는 거야? = “What are you talking about?” — said when someone makes no sense.",
    "tags": [],
    "new": [],
    "lemmas": [
@@ -240,46 +191,35 @@
      "mogyoil"
     ],
     [
-     "목",
-     "목",
-     "mok"
-    ],
-    [
-     "아플",
-     "아프다",
-     "apeuda"
+     "소리",
+     "소리",
+     "sori"
     ]
    ]
   },
   {
    "num": 9,
-   "speaker": "A",
-   "ko": "그럼 무슨 요일이 좋아?",
-   "rd": "geureom museun yoiri joa?",
-   "en": "Then which day is good?",
-   "note": "무슨 요일 = “which day of the week”.",
+   "speaker": "B",
+   "ko": "모레는?",
+   "rd": "moreneun?",
+   "en": "And the day after tomorrow?",
+   "note": "모레 = the day after tomorrow. In order: 그저께 – 어제 – 오늘 – 내일 – 모레.",
    "tags": [],
    "new": [],
    "lemmas": [
     [
-     "요일",
-     "요일",
-     "yoil"
-    ],
-    [
-     "좋",
-     "좋다",
-     "jota"
+     "모레",
+     "모레",
+     "more"
     ]
-   ],
-   "art": "scene/ko/tv_03/cut5"
+   ]
   },
   {
    "num": 10,
-   "speaker": "B",
-   "ko": "금요일이 좋아. 금요일에 만날 거야.",
-   "rd": "geumyoiri joa. geumyoire mannal geoya.",
-   "en": "Friday is good. I'll see him on Friday.",
+   "speaker": "A",
+   "ko": "금요일! 너 오늘 왜 그래?",
+   "rd": "geumyoil! neo oneul wae geurae?",
+   "en": "Friday! What's wrong with you today?",
    "note": "",
    "tags": [],
    "new": [],
@@ -290,61 +230,39 @@
      "geumyoil"
     ],
     [
-     "좋",
-     "좋다",
-     "jota"
+     "오늘",
+     "오늘",
+     "oneul"
     ],
     [
-     "금요일",
-     "금요일",
-     "geumyoil"
+     "왜",
+     "왜",
+     "wae"
     ],
     [
-     "만날",
-     "만나다",
-     "mannada"
+     "그래",
+     "그러다",
+     "geureoda"
     ]
    ]
   },
   {
    "num": 11,
-   "speaker": "A",
-   "ko": "금요일은 황금 같은 시간인데 괜찮아?",
-   "rd": "geumyoireun hwanggeum gateun siganinde gwaenchana?",
-   "en": "Friday night is golden time. Are you okay with that?",
-   "note": "금요일 and 황금 “gold” share 금. 황금 같은 시간 = precious, golden time.",
+   "speaker": "B",
+   "ko": "나한테는 월월월화수목금 같아서.",
+   "rd": "nahanteneun worworwolhwasumokgeum gataseo.",
+   "en": "Because to me it feels like Mon-Mon-Mon-Tue-Wed-Thu-Fri.",
+   "note": "Koreans shorten the days to 월화수목금토일. 월월월화수목금 = a week where Saturday and Sunday turned into Mondays. The usual joke is 월화수목금금금 — a week with no weekend.",
    "tags": [],
    "new": [],
-   "lemmas": [
-    [
-     "금요일",
-     "금요일",
-     "geumyoil"
-    ],
-    [
-     "황금",
-     "황금",
-     "hwanggeum"
-    ],
-    [
-     "시간",
-     "시간",
-     "sigan"
-    ],
-    [
-     "괜찮",
-     "괜찮다",
-     "gwaenchanta"
-    ]
-   ],
-   "art": "scene/ko/tv_03/cut6"
+   "lemmas": []
   },
   {
    "num": 12,
-   "speaker": "B",
-   "ko": "응. 토요일, 일요일은 주말이니까 푹 쉬어야지.",
-   "rd": "eung. toyoil, iryoireun jumarinikka puk swieoyaji.",
-   "en": "Yeah. Saturday and Sunday are the weekend, so I have to rest.",
+   "speaker": "A",
+   "ko": "월월월? 토요일, 일요일은 어디 갔어?",
+   "rd": "worworwol? toyoil, iryoireun eodi gasseo?",
+   "en": "Mon-Mon-Mon? Where did Saturday and Sunday go?",
    "note": "",
    "tags": [],
    "new": [],
@@ -360,79 +278,88 @@
      "iryoil"
     ],
     [
-     "주말",
-     "주말",
-     "jumal"
-    ],
-    [
-     "푹",
-     "푹",
-     "puk"
-    ],
-    [
-     "쉬",
-     "쉬다",
-     "swida"
+     "갔",
+     "가다",
+     "gada"
     ]
    ]
   },
   {
    "num": 13,
-   "speaker": "A",
-   "ko": "아, 그래서 금요일이구나. 그 남자 마음에 들어?",
-   "rd": "a, geuraeseo geumyoiriguna. geu namja maeume deureo?",
-   "en": "Ah, so that's why Friday. Do you like him?",
-   "note": "",
+   "speaker": "B",
+   "ko": "주말에도 계속 일했어. 토요일도 월요일, 일요일도 월요일.",
+   "rd": "jumaredo gyesok ilhaesseo. toyoildo woryoil, iryoildo woryoil.",
+   "en": "I kept working through the weekend too. Saturday was a Monday, Sunday was a Monday.",
+   "note": "주말 = weekend. 에도 = “even on / on … too”. 계속 = continuously, non-stop.",
    "tags": [],
    "new": [],
    "lemmas": [
     [
-     "금요일",
-     "금요일",
-     "geumyoil"
+     "주말",
+     "주말",
+     "jumal"
     ],
     [
-     "남자",
-     "남자",
-     "namja"
+     "계속",
+     "계속",
+     "gyesok"
     ],
     [
-     "마음",
-     "마음",
-     "maeum"
+     "일",
+     "일",
+     "il"
     ],
     [
-     "들",
-     "들다",
-     "deulda"
+     "토요일",
+     "토요일",
+     "toyoil"
+    ],
+    [
+     "월요일",
+     "월요일",
+     "woryoil"
+    ],
+    [
+     "일요일",
+     "일요일",
+     "iryoil"
+    ],
+    [
+     "월요일",
+     "월요일",
+     "woryoil"
     ]
-   ],
-   "art": "scene/ko/tv_03/cut7"
+   ]
   },
   {
    "num": 14,
-   "speaker": "B",
-   "ko": "응. 그래서 황금 같은 금요일을 주는 거야.",
-   "rd": "eung. geuraeseo hwanggeum gateun geumyoireul juneun geoya.",
-   "en": "Yeah. That's why I'm giving him my golden Friday.",
-   "note": "",
+   "speaker": "A",
+   "ko": "에고, 일하다가 정신이 나가 버렸구나.",
+   "rd": "ego, ilhadaga jeongsini naga beoryeotguna.",
+   "en": "Oh no, you've worked so much you've lost your mind.",
+   "note": "에고 = a sigh of pity, “oh dear”. 정신이 나가다 = to lose one’s mind, literally “the mind goes out”. 구나 shows you just realized something.",
    "tags": [],
    "new": [],
    "lemmas": [
     [
-     "황금",
-     "황금",
-     "hwanggeum"
+     "에고",
+     "에고",
+     "ego"
     ],
     [
-     "금요일",
-     "금요일",
-     "geumyoil"
+     "일",
+     "일",
+     "il"
     ],
     [
-     "주",
-     "주다",
-     "juda"
+     "정신",
+     "정신",
+     "jeongsin"
+    ],
+    [
+     "나가",
+     "나가다",
+     "nagada"
     ]
    ]
   }

@@ -1,0 +1,108 @@
+{
+ "id": "tv_03",
+ "level": "L1",
+ "title": "요일 필수 다이얼로그 · 금요일에 만나요",
+ "scene": "'나'가 친구 서연에게 소개팅한 남자를 언제 다시 만나는지 묻는다. 서연은 요일마다 핑계가 있다.",
+ "goal": "Must-know days of the week dialogue: 월화수목금토일",
+ "register": "casual",
+ "speakers": {
+  "A": "{name}",
+  "B": "서연"
+ },
+ "by": "claude 2026-12-13 (사용자와 함께 다듬음)",
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "서연아, 소개팅한 남자 언제 또 만나? 월요일?",
+   "en": "Seoyeon, when are you seeing that blind-date guy again? Monday?",
+   "note": "The days of the week: 월요일, 화요일, 수요일, 목요일, 금요일, 토요일, 일요일. 소개팅 is a blind date set up by a friend."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "월요일은 원래 바쁘거든.",
+   "en": "Mondays are always busy, you know."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "그럼 화요일은?",
+   "en": "Then Tuesday?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "화요일은 회사에서 화가 날 것 같아.",
+   "en": "On Tuesday I think I'll be angry at work.",
+   "note": "A pun to remember the day: 화요일 and 화 “anger” start with the same sound."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "수요일은?",
+   "en": "Wednesday?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "수요일은 수박 따러 친척 집에 가야 해.",
+   "en": "On Wednesday I have to go to my relatives' to pick watermelons.",
+   "note": "수요일 and 수박 “watermelon” start with the same sound."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "수박? …그럼 목요일은?",
+   "en": "Watermelons? …Then Thursday?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "목요일은 목이 아플 것 같아.",
+   "en": "On Thursday I think I'll have a sore throat.",
+   "note": "목요일 and 목 “throat” start with the same sound."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "그럼 무슨 요일이 좋아?",
+   "en": "Then which day is good?",
+   "note": "무슨 요일 = “which day of the week”."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "금요일이 좋아. 금요일에 만날 거야.",
+   "en": "Friday is good. I'll see him on Friday."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "금요일은 황금 같은 시간인데 괜찮아?",
+   "en": "Friday night is golden time. Are you okay with that?",
+   "note": "금요일 and 황금 “gold” share 금. 황금 같은 시간 = precious, golden time."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "응. 토요일, 일요일은 주말이니까 푹 쉬어야지.",
+   "en": "Yeah. Saturday and Sunday are the weekend, so I have to rest."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "아, 그래서 금요일이구나. 그 남자 마음에 들어?",
+   "en": "Ah, so that's why Friday. Do you like him?"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "응. 그래서 황금 같은 금요일을 주는 거야.",
+   "en": "Yeah. That's why I'm giving him my golden Friday."
+  }
+ ],
+ "replaced": "2026-12-14 새 요일 편(월월월화수목금)으로 바꿈"
+}
