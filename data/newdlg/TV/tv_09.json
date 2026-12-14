@@ -2,7 +2,7 @@
  "id": "tv_09",
  "level": "L2",
  "title": "시제 필수 다이얼로그 · 충전기는 꽂았어?",
- "scene": "'나'의 노트북이 안 켜진다. 친구 서연이 켜 봤냐, 고쳐 봤냐, 기다려 봤냐 차례로 묻고, '나'는 다 해 봤고 또 할 거라고 답한다. 마지막에 서연이 충전기를 묻는다.",
+ "scene": "'나'의 노트북이 안 켜진다. 친구 서연이 켜 봤냐, 기다려 봤냐, 고쳐 봤냐 차례로 묻고, '나'는 다 해 봤고 또 할 거라고 답한다. 마지막에 서연이 충전기를 묻는다.",
  "goal": "Must-know tense dialogue: three regular verbs (켜다 turn on, 고치다 fix, 기다리다 wait), each in three forms — 아/어 봤어 (have tried), 았/었어 (did), (으)ㄹ 거야 (will). The verb changes; the endings stay the same.",
  "register": "casual",
  "speakers": {
@@ -37,30 +37,30 @@
   {
    "num": 4,
    "speaker": "B",
-   "ko": "고쳐 봤어?",
-   "en": "Have you tried fixing it?",
-   "note": "고치다 = to fix. 고쳐 봤어 = 고쳐 + 보 + ㅆ. New verb, same ending."
+   "ko": "좀 기다려 봤어?",
+   "en": "Have you tried waiting a bit?",
+   "note": "기다리다 = to wait. 기다려 봤어 = 기다려 + 보 + ㅆ. New verb, same ending. 좀 = a bit."
   },
   {
    "num": 5,
    "speaker": "A",
-   "ko": "고쳐 봤어. 어제 고쳤어. 오늘 또 고칠 거야.",
-   "en": "I have. I fixed it yesterday. I'm going to fix it again today.",
-   "note": "고쳤어 = 고치 + 어 + ㅆ: fix → fixed. 고칠 거야 = 고치 + ㄹ 거야."
+   "ko": "기다려 봤어. 한 시간 기다렸어. 더 기다릴 거야.",
+   "en": "I have. I waited an hour. I'm going to wait longer.",
+   "note": "기다렸어 = 기다리 + 어 + ㅆ: wait → waited. 기다릴 거야 = 기다리 + ㄹ 거야."
   },
   {
    "num": 6,
    "speaker": "B",
-   "ko": "좀 기다려 봤어?",
-   "en": "Have you tried waiting a bit?",
-   "note": "기다리다 = to wait. 기다려 봤어 = 기다려 + 보 + ㅆ. 좀 = a bit."
+   "ko": "고쳐 봤어?",
+   "en": "Have you tried fixing it?",
+   "note": "고치다 = to fix. 고쳐 봤어 = 고쳐 + 보 + ㅆ."
   },
   {
    "num": 7,
    "speaker": "A",
-   "ko": "기다려 봤어. 한 시간 기다렸어. 더 기다릴 거야.",
-   "en": "I have. I waited an hour. I'm going to wait longer.",
-   "note": "기다렸어 = 기다리 + 어 + ㅆ: wait → waited. 기다릴 거야 = 기다리 + ㄹ 거야."
+   "ko": "고쳐 봤어. 어제 고쳤어. 오늘 또 고칠 거야.",
+   "en": "I have. I fixed it yesterday. I'm going to fix it again today.",
+   "note": "고쳤어 = 고치 + 어 + ㅆ: fix → fixed. 고칠 거야 = 고치 + ㄹ 거야."
   },
   {
    "num": 8,
@@ -72,9 +72,9 @@
   {
    "num": 9,
    "speaker": "A",
-   "ko": "…지금 꽂을 거야.",
-   "en": "…I'm going to plug it in now.",
-   "note": "꽂을 거야 = 꽂 + 으 + ㄹ 거야. Any verb, same pattern: ㅆ = did, ㄹ = will."
+   "ko": "아, 그건 왜 안 해 봤을까? 🤪",
+   "en": "Oh, why didn't I try that? 🤪",
+   "note": "해 봤 = the same “tried” pattern with 하다 (do). 을까? = “I wonder…”, asking yourself."
   }
  ]
 }
