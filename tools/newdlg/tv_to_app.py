@@ -6,8 +6,8 @@ import glob, json, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'tools')); import rd_ko
-ISL = {'tv_01': 'life', 'tv_02': 'friends', 'tv_03': 'friends', 'tv_04': 'survival', 'tv_05': 'life'}
-EMO = {'tv_01': '🔢', 'tv_02': '⏰', 'tv_03': '📅', 'tv_04': '💰', 'tv_05': '🏠'}
+ISL = {'tv_01': 'life', 'tv_02': 'friends', 'tv_03': 'friends', 'tv_04': 'survival', 'tv_05': 'life', 'tv_08': 'friends'}
+EMO = {'tv_01': '🔢', 'tv_02': '⏰', 'tv_03': '📅', 'tv_04': '💰', 'tv_05': '🏠', 'tv_08': '🎂'}
 n = 0
 for p in sorted(glob.glob(str(ROOT / 'data/newdlg/TV/tv_*.json'))):
     r = json.load(open(p, encoding='utf-8'))
