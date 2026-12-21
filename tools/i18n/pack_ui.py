@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 HAN = re.compile('[가-힣]+')
 PH = re.compile(r'\{\d+\}')
-CODES = ['en', 'ja', 'zh-Hant', 'vi', 'th', 'id', 'ms', 'fil', 'my', 'km', 'lo', 'hi', 'uz', 'kk', 'mn', 'es', 'pt', 'de', 'fr', 'it', 'nl']
+CODES = ['en', 'ja', 'zh-Hant', 'vi', 'th', 'id', 'ms', 'fil', 'my', 'km', 'lo', 'hi', 'uz', 'kk', 'mn', 'es', 'pt', 'de', 'fr', 'it', 'nl', 'zh-Hans', 'ru', 'tr', 'pl', 'hu', 'el', 'ar', 'fa']
 VI = Path.home() / 'talkverse/vi/assets/data/i18n'
 
 

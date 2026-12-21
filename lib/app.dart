@@ -36,7 +36,11 @@ class KUniverseApp extends StatelessWidget {
             data: mq.copyWith(
               textScaler: mq.textScaler.clamp(maxScaleFactor: 1.2),
             ),
-            child: Builder(builder: (c) => avoidDisplayFeatures(c, child ?? const SizedBox.shrink())), // 듀오 경첩·가림 비키기(core/platform.dart)
+            // 아랍어·페르시아어 화면은 오른쪽에서 왼쪽으로(12-13) — 대화상자·메뉴도 이 아래라 함께 바뀐다
+            child: Directionality(
+              textDirection: lang.rtl ? TextDirection.rtl : TextDirection.ltr,
+              child: Builder(builder: (c) => avoidDisplayFeatures(c, child ?? const SizedBox.shrink())), // 듀오 경첩·가림 비키기(core/platform.dart)
+            ),
           );
         },
       );
