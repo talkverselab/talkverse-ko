@@ -1,5 +1,5 @@
 {
- "build": 92,
+ "build": 102,
  "pages": [
   {
    "page": "ep/r0_culture_a1",
@@ -639,7 +639,7 @@
   {
    "page": "ep/tv_03",
    "tier": "free",
-   "title": "요일 필수 다이얼로그 · 금요일에 만나요"
+   "title": "요일 필수 다이얼로그 · 월월월화수목금"
   },
   {
    "page": "ep/n_l1_01",
@@ -762,9 +762,9 @@
    "title": "숫자 외우기 필수 다이얼로그 · 번호 좀 주세요"
   },
   {
-   "page": "ep/tv_05",
+   "page": "ep/tv_09",
    "tier": "free",
-   "title": "큰 숫자 필수 다이얼로그 · 이 억요?"
+   "title": "시제 필수 다이얼로그 · 충전기는 꽂았어?"
   },
   {
    "page": "ep/n_l1_17",
@@ -1277,6 +1277,16 @@
    "title": "첫 노래방 회식"
   },
   {
+   "page": "ep/tv_08",
+   "tier": "free",
+   "title": "나이 필수 다이얼로그 · 나이가 세 개예요?"
+  },
+  {
+   "page": "ep/tv_10",
+   "tier": "free",
+   "title": "시제 필수 다이얼로그 2 · 북한 보러? 아니, 너 보러"
+  },
+  {
    "page": "ep/r2_life_b1",
    "tier": "free",
    "title": "전세가 뭐야?"
@@ -1300,6 +1310,11 @@
    "page": "ep/r2_life_b5",
    "tier": "pro",
    "title": "전기 끊김"
+  },
+  {
+   "page": "ep/tv_05",
+   "tier": "free",
+   "title": "큰 숫자 필수 다이얼로그 · 이 억요?"
   },
   {
    "page": "ep/n_l2_01",
