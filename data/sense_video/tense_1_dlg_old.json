@@ -1,0 +1,109 @@
+{
+ "id": "tense_1",
+ "level": "L1",
+ "title": "시제 1 다이얼로그 · 오늘은 진짜 외울 거야",
+ "scene": "밤, 친구 도윤이 '나'에게 시험 단어를 다 외웠는지 묻는다. '나'는 어제도 그저께도 쉬고 미뤘지만 오늘은 진짜 외울 거라고 큰소리친다. 그런데 시험은 어제 끝났다.",
+ "goal": "Tense 1 dialogue: later = ㄹ (외울 거야, 쉴 거야, 미룰 거야, 끝낼 거야), before = ㅆ (외웠어, 쉬었어, 미뤘어, 끝났어). Every verb is regular in Korean and takes -ed in English.",
+ "register": "casual",
+ "speakers": {
+  "A": "{name}",
+  "B": "도윤"
+ },
+ "by": "claude 2026-12-14 (언어감각 시제 1편 짝 대화, 한국어·영어 모두 규칙인 동사로 새로 씀)",
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "ko": "단어 다 외웠어?",
+   "en": "Did you memorize all the words?",
+   "note": "외웠 = 외워 + ㅆ. The double ㅆ does the job of “-ed”: memorized. 외우다 = to memorize."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "ko": "아직 안 외웠어. 오늘 외울 거야.",
+   "en": "Not yet. I'll memorize them today.",
+   "note": "외울 = 외우 + ㄹ. Unfold the block and ㄹ shows up: it does the job of “will”. 안 = not."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "ko": "어제도 안 외웠어?",
+   "en": "You didn't memorize them yesterday either?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "ko": "응. 어제는 쉬었어. 그래서 오늘로 미뤘어.",
+   "en": "Nope. Yesterday I rested. So I pushed it to today.",
+   "note": "쉬었 = 쉬 + 어 + ㅆ. 미뤘 = 미뤄 + ㅆ. 쉬다 = to rest. 미루다 = to push back, to postpone."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "ko": "그저께는?",
+   "en": "And the day before yesterday?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "ko": "그저께도 쉬었어. 그래서 어제로 미뤘어.",
+   "en": "I rested then too. So I pushed it to yesterday."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "ko": "그럼 오늘도 내일로 미룰 거야?",
+   "en": "So will you push it to tomorrow again today?",
+   "note": "미룰 = 미루 + ㄹ. Compare 미뤘어 (ㅆ, pushed) and 미룰 거야 (ㄹ, will push)."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "ko": "안 미룰 거야! 오늘은 진짜 외울 거야. 먼저 십 분만 쉴 거야.",
+   "en": "I won't! Today I'll really memorize them. First I'll rest for just ten minutes.",
+   "note": "쉴 = 쉬 + ㄹ. Compare 쉬었어 (ㅆ, rested) and 쉴 거야 (ㄹ, will rest). 만 = only."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "ko": "하하, 또 쉴 거야?",
+   "en": "Haha, you'll rest again?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "ko": "십 분만. 그리고 시험 전에 꼭 끝낼 거야.",
+   "en": "Just ten minutes. And I'll definitely finish before the test.",
+   "note": "끝낼 = 끝내 + ㄹ. 끝내다 = to finish (something). 전에 = before. 꼭 = for sure."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "ko": "시험 전에?",
+   "en": "Before the test?"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "ko": "응. 왜?",
+   "en": "Yeah. Why?"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "ko": "시험은 어제 끝났어.",
+   "en": "The test ended yesterday.",
+   "note": "끝났 = 끝나 + ㅆ. 끝나다 = to end, to be over. 끝내다 is “to finish something”; 끝나다 is “something ends”."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "ko": "…그럼 푹 쉴 거야.",
+   "en": "…Then I'll rest properly.",
+   "note": "푹 = deeply, fully. 푹 쉬다 = to get a good rest."
+  }
+ ]
+}

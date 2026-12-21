@@ -1,0 +1,120 @@
+{
+ "id": "tv_04",
+ "level": "L1",
+ "title": "돈 세기 필수 다이얼로그 · 삼천 달러요?",
+ "scene": "길거리 분식 포장마차. 한국 돈이 낯선 '나'와 사장님.",
+ "goal": "Must-know money dialogue: 백 원, 천 원, 만 원",
+ "register": "polite",
+ "speakers": {
+  "A": "{name}",
+  "B": "분식집 사장님"
+ },
+ "by": "claude 2026-12-13 (사용자와 함께 다듬음)",
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "사장님, 떡볶이 얼마예요?",
+   "en": "Excuse me, how much is the tteokbokki?",
+   "note": "얼마예요? = “How much is it?”"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "삼천 원이에요.",
+   "en": "It's 3,000 won.",
+   "note": "Prices use Sino-Korean numbers + 원: 백 원 (100), 천 원 (1,000), 만 원 (10,000). For 1,000 and 10,000 say just 천 원, 만 원 — no 일."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "삼천…? 삼천 달러요? 너무 비싸요!",
+   "en": "Three thousand…? Three thousand dollars? That's too expensive!"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "하하, 달러가 아니에요. 삼천 원이에요. 이 달러쯤 돼요.",
+   "en": "Haha, not dollars. It's 3,000 won. That's about two dollars."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "이 달러요? 정말 싸네요! 그럼 이거는 얼마예요?",
+   "en": "Two dollars? That's really cheap! Then how much is this?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "어묵은 한 개에 천 원이에요.",
+   "en": "Fish cake is 1,000 won each."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "어묵? 이거 오뎅이라는 거 맞죠?",
+   "en": "Eomuk? This is what people call odeng, right?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "네, 맞아요. 어묵도 오뎅도 같은 거예요.",
+   "en": "Yes, that's right. Eomuk and odeng are the same thing.",
+   "note": "어묵 is the standard word for fish cake; 오뎅 is the everyday word you will hear at street stalls."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "그럼 튀김은요?",
+   "en": "And the fried snacks?"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "튀김은 오백 원이에요.",
+   "en": "Fried snacks are 500 won."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "오백 원? 와, 여기는 다 싸요. 오뎅 열 개 주세요!",
+   "en": "Five hundred won? Wow, everything here is cheap. Ten fish cakes, please!",
+   "note": "Counting items uses native Korean numbers: 하나, 열 개."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "열 개요? 열 개는 만 원이에요.",
+   "en": "Ten? Ten is 10,000 won.",
+   "note": "천 원 × 열 개 = 만 원 (10,000 won). Say 만 원, not 일만 원."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "만 원…? 만 원은 비싸요?",
+   "en": "Ten thousand won…? Is 10,000 won expensive?"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "음… 칠 달러쯤 돼요.",
+   "en": "Hmm… it's about seven dollars."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "칠 달러! 싸네요. 여기 오만 원이요.",
+   "en": "Seven dollars! That's cheap. Here's 50,000 won."
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "ko": "네, 거스름돈 사만 원이에요. 그런데 열 개를 혼자 다 먹어요?",
+   "en": "Okay, here's 40,000 won change. But are you eating all ten by yourself?",
+   "note": "거스름돈 = change. 오만 원 − 만 원 = 사만 원."
+  }
+ ],
+ "confirmed": "2026-12-13"
+}

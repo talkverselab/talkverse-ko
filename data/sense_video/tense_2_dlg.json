@@ -1,0 +1,112 @@
+{
+ "id": "tense_2",
+ "level": "L2",
+ "title": "시제 2 다이얼로그 · 십 년 동안 키워 왔어요",
+ "scene": "회사 옆자리 하은이 시든 화분을 들고 와 '나'에게 나무를 키워 봤는지 묻는다. 십 년 동안 키워 왔다는 말에 반가워하지만, 화분도 안 바꾸고 물도 필요 없다는 말에 고개를 갸웃한다. 그 나무는 플라스틱이다.",
+ "goal": "Tense 2 dialogue: verb + 보다 (see) + ㅆ = I've tried it (키워 봤어요, 바꿔 봤어요, 심어 봤어요, 닦아 봤어요) and verb + 오다 (come) + ㅆ = I've been doing it (키워 왔어요, 닦아 왔어요). Every main verb is regular in Korean and takes -ed in English.",
+ "register": "polite",
+ "speakers": {
+  "A": "{name}",
+  "B": "하은"
+ },
+ "by": "claude 2026-12-14 (언어감각 시제 2편 짝 대화, 한국어·영어 모두 규칙인 동사로 새로 씀)",
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "ko": "혹시 나무 키워 봤어요?",
+   "en": "Have you ever raised a tree, by any chance?",
+   "note": "키워 봤어요 = 키워 (raise) + 보 (see) + ㅆ. “I raised one and saw” → I've tried raising one. 키우다 = to raise (plants, pets, children)."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "ko": "네, 키워 봤어요. 십 년 동안 키워 왔어요.",
+   "en": "Yes, I have. I've been raising one for ten years.",
+   "note": "키워 왔어요 = 키워 (raise) + 오 (come) + ㅆ. You started back then and came all the way to now → I've been raising it. 동안 = for (a length of time)."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "ko": "십 년요? 와! 그럼 화분도 바꿔 봤어요?",
+   "en": "Ten years? Wow! Then have you tried changing the pot too?",
+   "note": "바꿔 봤어요 = 바꿔 (change) + 보 (see) + ㅆ. 화분 = flowerpot."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "ko": "아니요, 안 바꿔 봤어요. 십 년 동안 같은 화분에서 키워 왔어요.",
+   "en": "No, I've never changed it. I've been raising it in the same pot for ten years.",
+   "note": "안 + 바꿔 봤어요 = haven't tried changing it. 같은 = the same."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "ko": "정말요? 꽃씨는 심어 봤어요?",
+   "en": "Really? Have you tried planting flower seeds?",
+   "note": "심어 봤어요 = 심어 (plant) + 보 (see) + ㅆ. 꽃씨 = flower seed."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "ko": "아니요, 그것도 안 심어 봤어요.",
+   "en": "No, I've never planted those either."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "ko": "어… 그럼 잎은 닦아 봤어요?",
+   "en": "Um… then have you tried wiping the leaves?",
+   "note": "닦아 봤어요 = 닦아 (wipe) + 보 (see) + ㅆ. 잎 = leaf."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "ko": "네! 잎은 매주 닦아 왔어요. 먼지가 많이 쌓여요.",
+   "en": "Yes! I've been wiping the leaves every week. A lot of dust piles up.",
+   "note": "닦아 왔어요 = 닦아 (wipe) + 오 (come) + ㅆ. Same verb, different helper: 닦아 봤어요 (see: tried it) / 닦아 왔어요 (come: all the way to now). 먼지 = dust."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "ko": "물은요?",
+   "en": "What about water?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "ko": "물요? 물은 필요 없어요.",
+   "en": "Water? It doesn't need water.",
+   "note": "필요 없어요 = there's no need. 필요 = need."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "ko": "네? 십 년 동안 물 없이 키워 왔어요?",
+   "en": "Sorry? You've been raising it without water for ten years?",
+   "note": "없이 = without."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "ko": "네. 플라스틱 나무를 키워 왔어요.",
+   "en": "Yes. I've been raising a plastic tree."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "ko": "아… 그래서 잎만 닦아 왔어요?",
+   "en": "Oh… so that's why you've only been wiping the leaves?",
+   "note": "만 = only. 그래서 = so, that's why."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "ko": "네. 그래서 십 년 동안 한 번도 안 죽었어요.",
+   "en": "Yes. And that's why it hasn't died once in ten years.",
+   "note": "죽었 = 죽 + 어 + ㅆ. 죽다 = to die. 한 번도 안 = not even once."
+  }
+ ]
+}

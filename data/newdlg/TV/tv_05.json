@@ -1,0 +1,106 @@
+{
+ "id": "tv_05",
+ "level": "L2",
+ "title": "큰 숫자 필수 다이얼로그 · 이 억요?",
+ "scene": "부동산. 방을 구하러 온 '나'와 사장님.",
+ "goal": "Must-know big numbers dialogue: 만, 십만, 백만, 천만, 억",
+ "register": "polite",
+ "speakers": {
+  "A": "{name}",
+  "B": "부동산 사장님"
+ },
+ "by": "claude 2026-12-13 (사용자와 함께 다듬음)",
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "안녕하세요. 방을 구하고 있어요.",
+   "en": "Hello. I'm looking for a room."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "어서 오세요. 이 방 어때요? 월세가 오십만 원이에요.",
+   "en": "Welcome. How about this room? The rent is 500,000 won a month."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "오십만 원요? 좋아요! 관리비는요?",
+   "en": "500,000 won? Great! And the maintenance fee?"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "관리비는 한 달에 십오만 원이에요.",
+   "en": "The maintenance fee is 150,000 won a month."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "괜찮네요. 지금 계약할게요.",
+   "en": "That's fine. I'll sign now."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "네. 보증금은 천만 원이에요.",
+   "en": "Okay. The deposit is 10 million won.",
+   "note": "보증금 is the deposit you pay up front and get back when you move out."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "천… 만 원요? 저는 백만 원밖에 없어요.",
+   "en": "Ten… million won? I only have one million won."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "그럼 전세는 어때요? 월세가 없어요.",
+   "en": "Then how about jeonse? There's no monthly rent.",
+   "note": "전세 is a Korean rental system: instead of monthly rent you leave a very large deposit and get it back at the end."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "월세가 없어요? 공짜예요?",
+   "en": "No monthly rent? Is it free?"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "네, 이 억만 내면 돼요.",
+   "en": "Yes, you just pay 200 million."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "이… 억요? 일, 십, 백, 천, 만, 십만, 백만, 천만, 억…",
+   "en": "Two… hundred million? One, ten, hundred, thousand, ten thousand, hundred thousand, million, ten million, hundred million…",
+   "note": "Korean counts big numbers in units of 만 (10,000): 십만 = 100,000, 백만 = 1,000,000, 천만 = 10,000,000, 억 = 100,000,000."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "맞아요. 숫자를 잘 세네요.",
+   "en": "That's right. You count well."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "사장님, 혹시 오만 원짜리 방은 없어요?",
+   "en": "Sir, is there by any chance a 50,000-won room?"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "있어요. 찜질방이요.",
+   "en": "There is. A jjimjilbang.",
+   "note": "찜질방 is a Korean sauna where you can stay overnight cheaply — and the word ends in 방 “room”."
+  }
+ ],
+ "confirmed": "2026-12-13"
+}

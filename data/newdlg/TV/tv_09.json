@@ -1,0 +1,81 @@
+{
+ "id": "tv_09",
+ "level": "L1",
+ "title": "시제 필수 다이얼로그 · 충전기는 꽂았어?",
+ "scene": "'나'의 노트북이 안 켜진다. 친구 서연이 켜 봤냐, 기다려 봤냐, 고쳐 봤냐 차례로 묻고, '나'는 다 해 봤고 또 할 거라고 답한다. 마지막에 서연이 충전기를 묻는다.",
+ "goal": "Must-know tense dialogue: three regular verbs (켜다 turn on, 고치다 fix, 기다리다 wait), each in three forms — 아/어 봤어 (have tried), 았/었어 (did), (으)ㄹ 거야 (will). The verb changes; the endings stay the same.",
+ "register": "casual",
+ "speakers": {
+  "A": "{name}",
+  "B": "서연"
+ },
+ "by": "claude 2026-12-14 (규칙동사 셋 × 세 꼴, 고장 난 노트북 안: 켜다·고치다·기다리다)",
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "서연아, 내 노트북이 안 켜져.",
+   "en": "Seoyeon, my laptop won't turn on.",
+   "note": "켜다 = to turn on. 켜지다 = to come on. 안 켜져 = “it won't come on”."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "다시 켜 봤어?",
+   "en": "Have you tried turning it on again?",
+   "note": "켜 봤어 = 켜 + 보 + ㅆ: “turn on” + “see” + past = “have tried turning on”."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "켜 봤어. 열 번 켰어. 또 켤 거야.",
+   "en": "I have. I turned it on ten times. I'm going to turn it on again.",
+   "note": "켰어 = 켜 + ㅆ (ㅆ = -ed: turned on). 켤 거야 = 켜 + ㄹ 거야 (ㄹ = will)."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "좀 기다려 봤어?",
+   "en": "Have you tried waiting a bit?",
+   "note": "기다리다 = to wait. 기다려 봤어 = 기다려 + 보 + ㅆ. New verb, same ending. 좀 = a bit."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "기다려 봤어. 한 시간 기다렸어. 더 기다릴 거야.",
+   "en": "I have. I waited an hour. I'm going to wait longer.",
+   "note": "기다렸어 = 기다리 + 어 + ㅆ: wait → waited. 기다릴 거야 = 기다리 + ㄹ 거야."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "고쳐 봤어?",
+   "en": "Have you tried fixing it?",
+   "note": "고치다 = to fix. 고쳐 봤어 = 고쳐 + 보 + ㅆ."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "고쳐 봤어. 어제 고쳤어. 오늘 또 고칠 거야.",
+   "en": "I have. I fixed it yesterday. I'm going to fix it again today.",
+   "note": "고쳤어 = 고치 + 어 + ㅆ: fix → fixed. 고칠 거야 = 고치 + ㄹ 거야."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "충전기는 꽂았어?",
+   "en": "Did you plug in the charger?",
+   "note": "충전기 = charger. 꽂다 = to plug in. 꽂았어 = 꽂 + 아 + ㅆ: plug → plugged."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "아, 그건 왜 안 해 봤을까? 🤪",
+   "en": "Oh, why didn't I try that? 🤪",
+   "note": "해 봤 = the same “tried” pattern with 하다 (do). 을까? = “I wonder…”, asking yourself."
+  }
+ ],
+ "confirmed": "2026-12-14"
+}

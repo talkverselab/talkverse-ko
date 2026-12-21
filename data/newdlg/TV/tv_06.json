@@ -1,0 +1,106 @@
+{
+ "id": "tv_06",
+ "level": "L1",
+ "title": "이름과 가족 필수 다이얼로그 · 성이 다르네요?",
+ "scene": "'나'가 지호에게 한국 이름과 가족의 성에 대해 묻는다.",
+ "goal": "Must-know names and family dialogue: 성, 아버지, 어머니, 할아버지, 할머니",
+ "register": "polite",
+ "speakers": {
+  "A": "{name}",
+  "B": "지호"
+ },
+ "by": "claude 2026-12-13 (사용자와 함께 다듬음)",
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "지호 씨 이름은 김지호예요? 지호 김이에요?",
+   "en": "Jiho, is your name Kim Jiho? Or Jiho Kim?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "김지호예요. 한국에서는 성이 앞에 와요. 김이 성이에요.",
+   "en": "It's Kim Jiho. In Korea the family name comes first. Kim is my family name.",
+   "note": "성 = family name. Korean names put the family name first: 김 + 지호."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "아, 그럼 아버지와 어머니 모두 김으로 시작하겠네요.",
+   "en": "Ah, then your father's and mother's names must both start with Kim."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "아니요. 아버지는 김 씨, 어머니는 박 씨세요.",
+   "en": "No. My father is a Kim, and my mother is a Park.",
+   "note": "Family name + 씨 means “a member of the … family”: 김 씨, 박 씨. …세요 is the polite ending used when talking about older people such as parents."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "어? 어머니는 성이 다르네요?",
+   "en": "Oh? Your mother has a different family name?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "네, 한국에서는 결혼해도 성이 안 바뀌어요.",
+   "en": "Yes, in Korea your family name doesn't change when you marry.",
+   "note": "Korean women keep their own family name after marriage."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "그럼 할머니도 성이 달라요?",
+   "en": "Then is your grandmother's family name different, too?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "네, 할아버지는 김 씨, 할머니는 이 씨예요.",
+   "en": "Yes, my grandfather is a Kim and my grandmother is a Lee.",
+   "note": "Family words: 아버지, 어머니, 할아버지, 할머니."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "와, 가족인데 김, 박, 이… 다 다르네요.",
+   "en": "Wow, one family, but Kim, Park, Lee… all different."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "아이는 보통 아버지 성을 받아요. 그래서 저는 김지호예요.",
+   "en": "Children usually take their father's family name. That's why I'm Kim Jiho.",
+   "note": "Children usually take the father's family name."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "그럼 저도 한국 사람이랑 결혼하면 성이 그대로예요?",
+   "en": "So if I marry a Korean, my family name stays the same, too?"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "네, 그대로예요. …저랑 결혼해도요.",
+   "en": "Yes, it stays the same. …Even if you marry me."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "네? 지금 뭐라고 했어요?",
+   "en": "What? What did you just say?"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "아, 아니에요! 그냥… 예를 들면요.",
+   "en": "Oh, nothing! Just… for example."
+  }
+ ]
+}

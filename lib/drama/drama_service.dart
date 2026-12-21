@@ -95,10 +95,13 @@ class DramaEpisode {
 
   /// 이용권 없이 열리는 편(편 파일의 `free`, tools/set_free.py) — L1 절반·L2~L4 다섯 편씩. 서버 원고로 바꿀 수 있다(vi 12d7987).
   final bool free;
+  /// 묶음 이름(편 파일의 `series`) — 「토크버스 필수 회화」 편은 회화 목록 맨 위 줄에 뱃지와 함께 보인다.
+  final String series;
+  bool get essential => series.isNotEmpty;
   /// 화면 언어로 옮긴 편 제목(번역이 없으면 한국어 제목 그대로).
   String get titleShown => gl(title);
 
-  const DramaEpisode({required this.id, required this.region, required this.island, required this.kind, required this.title, required this.emoji, required this.scene, required this.register, required this.speakers, required this.twist, required this.kdrama, this.expressions = const [], required this.turns, this.free = false});
+  const DramaEpisode({required this.id, required this.region, required this.island, required this.kind, required this.title, required this.emoji, required this.scene, required this.register, required this.speakers, required this.twist, required this.kdrama, this.expressions = const [], required this.turns, this.free = false, this.series = ''});
   factory DramaEpisode.fromJson(Map<String, dynamic> j) => DramaEpisode(
         id: j['id'] as String,
         region: j['region'] as String? ?? 'R1',
@@ -114,6 +117,7 @@ class DramaEpisode {
         expressions: (j['expressions'] as List?)?.cast<String>() ?? const [],
         turns: ((j['turns'] as List?) ?? const []).map((t) => DramaTurn.fromJson(t as Map<String, dynamic>)).toList(),
         free: j['free'] == true,
+        series: j['series'] as String? ?? '',
       );
   bool get isChat => kind == 'chat';
 
@@ -260,6 +264,9 @@ class DramaService {
       ..sort((a, b) => a.orderKey.compareTo(b.orderKey));
     return out;
   }
+
+  /// 「토크버스 필수 회화」 편 — 레벨 안에서 편 번호 순.
+  List<DramaEpisode> essentials(Iterable<String> regions) => _byId.values.where((e) => e.essential && regions.contains(e.region)).toList()..sort((a, b) => a.id.compareTo(b.id));
 
   List<String> islandsOf(String region) {
     final has = _byId.values.where((e) => e.region == region).map((e) => e.island).toSet();

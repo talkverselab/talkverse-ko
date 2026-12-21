@@ -1,0 +1,121 @@
+{
+ "id": "hada",
+ "level": "L1",
+ "title": "명사 + 하다 다이얼로그 · \"사랑해요\"는 한국어로만",
+ "scene": "'나'가 전화를 끊으며 마지막 말만 한국어로 한다: 「사랑해요!」 옆에서 들은 친구 하윤은 '나'에게 애인이 생겼다고 생각하고 이것저것 캐묻는다. 알고 보니 전화 상대는 엄마다.",
+ "goal": "Noun + 하다 dialogue with the most common 하다 verbs: 말하다, 일하다, 잘하다, 못하다, 생각하다, 얘기하다, 전화하다, 사랑하다, 걱정하다, 시작하다, 약속하다, 미안하다. One verb, three shapes: 전화해요 / 전화했어요 / 전화할 거예요.",
+ "register": "polite",
+ "speakers": {
+  "A": "{name}",
+  "B": "하윤"
+ },
+ "by": "claude 2026-12-14 (언어감각 「명사 + 하다」 편 짝 대화 2안, 자주 쓰는 하다 동사로 새로 씀)",
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "사랑해요!",
+   "en": "I love you!",
+   "note": "사랑 + 하다 = love + do. Add 하다 to the noun 사랑 and you have a verb."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "어? 방금 \"사랑해요\"라고 말했어요? 누구예요?",
+   "en": "Huh? Did you just say “I love you”? Who is it?",
+   "note": "말 (words, speech) + 하다 = speak, say. 말했어요 = said: 했 = 해 + ㅆ. \"…\"라고 말하다 = to say “…”."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "아… 매일 전화해요. 매일 얘기해요.",
+   "en": "Oh… we call every day. We talk every day.",
+   "note": "얘기 (talk, story) + 하다 = talk, chat. 전화해요, 얘기해요 = the “now / usually” shape. 매일 = every day."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "매일요? 왜 저한테 얘기 안 했어요?",
+   "en": "Every day? Why didn't you tell me?",
+   "note": "For “not”, 안 slips in between the word and 하다: 얘기 안 했어요 = didn't tell."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "미안해요.",
+   "en": "I'm sorry.",
+   "note": "미안해요 = I'm sorry. Here 하다 is “be”, not “do”: a feeling, not an activity. The shapes change the same way."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "그분은 어디에서 일해요?",
+   "en": "Where does that person work?",
+   "note": "일 (work) + 하다 = work. 그분 = that person (polite)."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "병원에서 일해요. 요리도 아주 잘해요.",
+   "en": "At a hospital. And a really good cook, too.",
+   "note": "잘 (well) + 하다 = do well, be good at. 요리도 잘해요 = is good at cooking, too."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "와… 그분도 {name} 씨를 많이 생각해요?",
+   "en": "Wow… and does that person think about you a lot, too?",
+   "note": "생각 (thought) + 하다 = think + do. 많이 = a lot."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "네. 저를 너무 걱정해요. 매일 \"밥 먹었어?\"라고 말해요.",
+   "en": "Yes. Worries about me too much. Says “Have you eaten?” every day.",
+   "note": "걱정 (worry) + 하다 = worry. 말해요 is the “now” shape of 말했어요 in line 2. 밥 먹었어? is how Koreans show they care."
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "ko": "좋겠다… 언제 시작했어요?",
+   "en": "Lucky you… When did it start?",
+   "note": "시작 (start) + 하다 = start. 좋겠다 = “that must be nice”, said with a little envy."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "ko": "시작요? 음… 제가 아기 때요. 우리 엄마예요.",
+   "en": "Start? Um… when I was a baby. It's my mom.",
+   "note": "아기 때 = when (I was) a baby. 우리 엄마 = my mom; Koreans say 우리 (“our”) for family."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "ko": "엄마요?! 저는 애인이라고 생각했어요!",
+   "en": "Your mom?! I thought it was your sweetheart!",
+   "note": "생각했어요 = thought: the “before” shape of 생각해요 in line 8. 애인 = sweetheart, boyfriend or girlfriend."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "ko": "하하, 아니에요. 엄마랑 약속했어요. 어제도 전화했어요. 내일도 전화할 거예요.",
+   "en": "Haha, no. I promised my mom. I called yesterday too. I'll call tomorrow too.",
+   "note": "약속 (promise) + 하다 = promise. One word, three shapes: 전화해요 (line 3) / 전화했어요 / 전화할 거예요. 랑 = with."
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "ko": "그런데 엄마가 한국어를 잘해요?",
+   "en": "But is your mom good at Korean?"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "ko": "아니요, 하나도 못해요. 그래서 \"사랑해요\"는 한국어로만 말해요.",
+   "en": "No, not at all. That's why I only say “I love you” in Korean.",
+   "note": "못 (not able) + 하다 = be bad at, the opposite of 잘하다. 하나도 못해요 = can't do it at all. 한국어로만 = only in Korean."
+  }
+ ]
+}

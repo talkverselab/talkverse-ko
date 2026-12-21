@@ -1,0 +1,392 @@
+[
+ {
+  "noun": "말",
+  "verb": "말하다",
+  "en": "speak",
+  "origin": "우리말",
+  "rank": 54,
+  "cliff": "L0",
+  "kind": "do",
+  "forms": [
+   "말해요",
+   "말했어요",
+   "말할 거예요"
+  ]
+ },
+ {
+  "noun": "일",
+  "verb": "일하다",
+  "en": "work",
+  "origin": "우리말",
+  "rank": 63,
+  "cliff": "L0",
+  "kind": "do",
+  "forms": [
+   "일해요",
+   "일했어요",
+   "일할 거예요"
+  ]
+ },
+ {
+  "noun": "잘",
+  "verb": "잘하다",
+  "en": "do well",
+  "origin": "우리말",
+  "rank": 71,
+  "cliff": "L0",
+  "kind": "do",
+  "forms": [
+   "잘해요",
+   "잘했어요",
+   "잘할 거예요"
+  ]
+ },
+ {
+  "noun": "못",
+  "verb": "못하다",
+  "en": "do badly",
+  "origin": "우리말",
+  "rank": 83,
+  "cliff": "L0",
+  "kind": "do",
+  "forms": [
+   "못해요",
+   "못했어요",
+   "못할 거예요"
+  ]
+ },
+ {
+  "noun": "생각",
+  "verb": "생각하다",
+  "en": "think",
+  "origin": "우리말",
+  "rank": 103,
+  "cliff": "L0",
+  "kind": "do",
+  "forms": [
+   "생각해요",
+   "생각했어요",
+   "생각할 거예요"
+  ]
+ },
+ {
+  "noun": "얘기",
+  "verb": "얘기하다",
+  "en": "talk",
+  "origin": "우리말",
+  "rank": 112,
+  "cliff": "L1",
+  "kind": "do",
+  "forms": [
+   "얘기해요",
+   "얘기했어요",
+   "얘기할 거예요"
+  ]
+ },
+ {
+  "noun": "미안",
+  "verb": "미안하다",
+  "en": "sorry",
+  "origin": "未安",
+  "rank": 204,
+  "cliff": "L1",
+  "kind": "be",
+  "forms": [
+   "미안해요",
+   "미안했어요",
+   "미안할 거예요"
+  ]
+ },
+ {
+  "noun": "이상",
+  "verb": "이상하다",
+  "en": "strange",
+  "origin": "異常",
+  "rank": 229,
+  "cliff": "L2",
+  "kind": "be",
+  "forms": [
+   "이상해요",
+   "이상했어요",
+   "이상할 거예요"
+  ]
+ },
+ {
+  "noun": "전화",
+  "verb": "전화하다",
+  "en": "call",
+  "origin": "電話",
+  "rank": 231,
+  "cliff": "L2",
+  "kind": "do",
+  "forms": [
+   "전화해요",
+   "전화했어요",
+   "전화할 거예요"
+  ]
+ },
+ {
+  "noun": "안녕",
+  "verb": "안녕하다",
+  "en": "well (hello)",
+  "origin": "安寧",
+  "rank": 235,
+  "cliff": "L2",
+  "kind": "be",
+  "forms": [
+   "안녕하세요"
+  ]
+ },
+ {
+  "noun": "사랑",
+  "verb": "사랑하다",
+  "en": "love",
+  "origin": "우리말",
+  "rank": 238,
+  "cliff": "L2",
+  "kind": "do",
+  "forms": [
+   "사랑해요",
+   "사랑했어요",
+   "사랑할 거예요"
+  ]
+ },
+ {
+  "noun": "걱정",
+  "verb": "걱정하다",
+  "en": "worry",
+  "origin": "우리말",
+  "rank": 245,
+  "cliff": "L2",
+  "kind": "do",
+  "forms": [
+   "걱정해요",
+   "걱정했어요",
+   "걱정할 거예요"
+  ]
+ },
+ {
+  "noun": "감사",
+  "verb": "감사하다",
+  "en": "thank",
+  "origin": "感謝",
+  "rank": 246,
+  "cliff": "L2",
+  "kind": "do",
+  "forms": [
+   "감사해요",
+   "감사했어요",
+   "감사할 거예요"
+  ]
+ },
+ {
+  "noun": "계속",
+  "verb": "계속하다",
+  "en": "continue",
+  "origin": "繼續",
+  "rank": 273,
+  "cliff": "L2",
+  "kind": "do",
+  "forms": [
+   "계속해요",
+   "계속했어요",
+   "계속할 거예요"
+  ]
+ },
+ {
+  "noun": "필요",
+  "verb": "필요하다",
+  "en": "necessary",
+  "origin": "必要",
+  "rank": 281,
+  "cliff": "L2",
+  "kind": "be",
+  "forms": [
+   "필요해요",
+   "필요했어요",
+   "필요할 거예요"
+  ]
+ },
+ {
+  "noun": "기억",
+  "verb": "기억하다",
+  "en": "remember",
+  "origin": "記憶",
+  "rank": 301,
+  "cliff": "L2",
+  "kind": "do",
+  "forms": [
+   "기억해요",
+   "기억했어요",
+   "기억할 거예요"
+  ]
+ },
+ {
+  "noun": "연락",
+  "verb": "연락하다",
+  "en": "get in touch",
+  "origin": "連絡",
+  "rank": 320,
+  "cliff": "L2",
+  "kind": "do",
+  "forms": [
+   "연락해요",
+   "연락했어요",
+   "연락할 거예요"
+  ]
+ },
+ {
+  "noun": "잘못",
+  "verb": "잘못하다",
+  "en": "do wrong",
+  "origin": "우리말",
+  "rank": 321,
+  "cliff": "L2",
+  "kind": "do",
+  "forms": [
+   "잘못해요",
+   "잘못했어요",
+   "잘못할 거예요"
+  ]
+ },
+ {
+  "noun": "시작",
+  "verb": "시작하다",
+  "en": "start",
+  "origin": "始作",
+  "rank": 331,
+  "cliff": "L2",
+  "kind": "do",
+  "forms": [
+   "시작해요",
+   "시작했어요",
+   "시작할 거예요"
+  ]
+ },
+ {
+  "noun": "부탁",
+  "verb": "부탁하다",
+  "en": "ask a favor",
+  "origin": "付託",
+  "rank": 338,
+  "cliff": "L2",
+  "kind": "do",
+  "forms": [
+   "부탁해요",
+   "부탁했어요",
+   "부탁할 거예요"
+  ]
+ },
+ {
+  "noun": "준비",
+  "verb": "준비하다",
+  "en": "prepare",
+  "origin": "準備",
+  "rank": 340,
+  "cliff": "L2",
+  "kind": "do",
+  "forms": [
+   "준비해요",
+   "준비했어요",
+   "준비할 거예요"
+  ]
+ },
+ {
+  "noun": "확인",
+  "verb": "확인하다",
+  "en": "check",
+  "origin": "確認",
+  "rank": 362,
+  "cliff": "L2",
+  "kind": "do",
+  "forms": [
+   "확인해요",
+   "확인했어요",
+   "확인할 거예요"
+  ]
+ },
+ {
+  "noun": "결혼",
+  "verb": "결혼하다",
+  "en": "marry",
+  "origin": "結婚",
+  "rank": 377,
+  "cliff": "L2",
+  "kind": "do",
+  "forms": [
+   "결혼해요",
+   "결혼했어요",
+   "결혼할 거예요"
+  ]
+ },
+ {
+  "noun": "중요",
+  "verb": "중요하다",
+  "en": "important",
+  "origin": "重要",
+  "rank": 416,
+  "cliff": "L2",
+  "kind": "be",
+  "forms": [
+   "중요해요",
+   "중요했어요",
+   "중요할 거예요"
+  ]
+ },
+ {
+  "noun": "검사",
+  "verb": "검사하다",
+  "en": "inspect",
+  "origin": "檢査",
+  "rank": 423,
+  "cliff": "L2",
+  "kind": "do",
+  "forms": [
+   "검사해요",
+   "검사했어요",
+   "검사할 거예요"
+  ]
+ },
+ {
+  "noun": "약속",
+  "verb": "약속하다",
+  "en": "promise",
+  "origin": "約束",
+  "rank": 475,
+  "cliff": "L2",
+  "kind": "do",
+  "forms": [
+   "약속해요",
+   "약속했어요",
+   "약속할 거예요"
+  ]
+ },
+ {
+  "noun": "조심",
+  "verb": "조심하다",
+  "en": "be careful",
+  "origin": "操心",
+  "rank": 502,
+  "cliff": "L2",
+  "kind": "do",
+  "forms": [
+   "조심해요",
+   "조심했어요",
+   "조심할 거예요"
+  ]
+ },
+ {
+  "noun": "고생",
+  "verb": "고생하다",
+  "en": "have a hard time",
+  "origin": "苦生",
+  "rank": 507,
+  "cliff": "L2",
+  "kind": "do",
+  "forms": [
+   "고생해요",
+   "고생했어요",
+   "고생할 거예요"
+  ]
+ }
+]

@@ -1,0 +1,244 @@
+{
+ "id": "tv_09",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "draft": false,
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "시제 필수 다이얼로그 · 충전기는 꽂았어?",
+ "emoji": "🔌",
+ "scene": "'나'의 노트북이 안 켜진다. 친구 서연이 켜 봤냐, 기다려 봤냐, 고쳐 봤냐 차례로 묻고, '나'는 다 해 봤고 또 할 거라고 답한다. 마지막에 서연이 충전기를 묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "서연"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "mid",
+ "flags": [],
+ "kdrama": "",
+ "expressions": [],
+ "goal": "Must-know tense dialogue: three regular verbs (켜다 turn on, 고치다 fix, 기다리다 wait), each in three forms — 아/어 봤어 (have tried), 았/었어 (did), (으)ㄹ 거야 (will). The verb changes; the endings stay the same.",
+ "series": "토크버스 필수 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "ko": "서연아, 내 노트북이 안 켜져.",
+   "rd": "seoyeona, nae noteubugi an kyeojyeo.",
+   "en": "Seoyeon, my laptop won't turn on.",
+   "note": "켜다 = to turn on. 켜지다 = to come on. 안 켜져 = “it won't come on”.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "노트북",
+     "노트북",
+     "noteubuk"
+    ],
+    [
+     "켜",
+     "켜다",
+     "kyeoda"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "ko": "다시 켜 봤어?",
+   "rd": "dasi kyeo bwasseo?",
+   "en": "Have you tried turning it on again?",
+   "note": "켜 봤어 = 켜 + 보 + ㅆ: “turn on” + “see” + past = “have tried turning on”.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "다시",
+     "다시",
+     "dasi"
+    ],
+    [
+     "켜",
+     "켜다",
+     "kyeoda"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "ko": "켜 봤어. 열 번 켰어. 또 켤 거야.",
+   "rd": "kyeo bwasseo. yeol beon kyeosseo. tto kyeol geoya.",
+   "en": "I have. I turned it on ten times. I'm going to turn it on again.",
+   "note": "켰어 = 켜 + ㅆ (ㅆ = -ed: turned on). 켤 거야 = 켜 + ㄹ 거야 (ㄹ = will).",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "켜",
+     "켜다",
+     "kyeoda"
+    ],
+    [
+     "켰",
+     "켜다",
+     "kyeoda"
+    ],
+    [
+     "켤",
+     "켜다",
+     "kyeoda"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "ko": "좀 기다려 봤어?",
+   "rd": "jom gidaryeo bwasseo?",
+   "en": "Have you tried waiting a bit?",
+   "note": "기다리다 = to wait. 기다려 봤어 = 기다려 + 보 + ㅆ. New verb, same ending. 좀 = a bit.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "기다려",
+     "기다리다",
+     "gidarida"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "ko": "기다려 봤어. 한 시간 기다렸어. 더 기다릴 거야.",
+   "rd": "gidaryeo bwasseo. han sigan gidaryeosseo. deo gidaril geoya.",
+   "en": "I have. I waited an hour. I'm going to wait longer.",
+   "note": "기다렸어 = 기다리 + 어 + ㅆ: wait → waited. 기다릴 거야 = 기다리 + ㄹ 거야.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "기다려",
+     "기다리다",
+     "gidarida"
+    ],
+    [
+     "시간",
+     "시간",
+     "sigan"
+    ],
+    [
+     "기다렸",
+     "기다리다",
+     "gidarida"
+    ],
+    [
+     "기다릴",
+     "기다리다",
+     "gidarida"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "ko": "고쳐 봤어?",
+   "rd": "gochyeo bwasseo?",
+   "en": "Have you tried fixing it?",
+   "note": "고치다 = to fix. 고쳐 봤어 = 고쳐 + 보 + ㅆ.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "고쳐",
+     "고치다",
+     "gochida"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "ko": "고쳐 봤어. 어제 고쳤어. 오늘 또 고칠 거야.",
+   "rd": "gochyeo bwasseo. eoje gochyeosseo. oneul tto gochil geoya.",
+   "en": "I have. I fixed it yesterday. I'm going to fix it again today.",
+   "note": "고쳤어 = 고치 + 어 + ㅆ: fix → fixed. 고칠 거야 = 고치 + ㄹ 거야.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "고쳐",
+     "고치다",
+     "gochida"
+    ],
+    [
+     "어제",
+     "어제",
+     "eoje"
+    ],
+    [
+     "고쳤",
+     "고치다",
+     "gochida"
+    ],
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "고칠",
+     "고치다",
+     "gochida"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "ko": "충전기는 꽂았어?",
+   "rd": "chungjeongineun kkojasseo?",
+   "en": "Did you plug in the charger?",
+   "note": "충전기 = charger. 꽂다 = to plug in. 꽂았어 = 꽂 + 아 + ㅆ: plug → plugged.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "충전기",
+     "충전기",
+     "chungjeongi"
+    ],
+    [
+     "꽂",
+     "꽂다",
+     "kkotda"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "ko": "아, 그건 왜 안 해 봤을까? 🤪",
+   "rd": "a, geugeon wae an hae bwasseulkka? 🤪",
+   "en": "Oh, why didn't I try that? 🤪",
+   "note": "해 봤 = the same “tried” pattern with 하다 (do). 을까? = “I wonder…”, asking yourself.",
+   "tags": [],
+   "new": [],
+   "lemmas": [
+    [
+     "왜",
+     "왜",
+     "wae"
+    ]
+   ]
+  }
+ ],
+ "free": true
+}

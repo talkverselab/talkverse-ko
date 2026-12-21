@@ -1,0 +1,99 @@
+{
+ "id": "tv_09",
+ "level": "L2",
+ "title": "시제 필수 다이얼로그 · 내년에 씻을 거야",
+ "scene": "같이 사는 서연이 싱크대에 쌓인 그릇을 보고 '나'에게 하나씩 묻는다. 라면도 비빔밥도 어제 했고 오늘도 할 거라고 자신 있게 답하던 '나'는, 세 번째 질문 「그릇은 씻어 봤어?」에서 말이 꼬인다.",
+ "goal": "Must-know tense dialogue: three regular verbs (끓이다 boil, 비비다 mix, 씻다 wash), each in three forms — 아/어 봤어 (have tried), 았/었어 (did), (으)ㄹ 거야 (will). The verb changes; the endings stay the same.",
+ "register": "casual",
+ "speakers": {
+  "A": "{name}",
+  "B": "서연"
+ },
+ "by": "claude 2026-12-14 (규칙동사 셋 × 세 꼴로 다시 씀: 끓이다·비비다·씻다)",
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "ko": "너 라면 끓여 봤어?",
+   "en": "Have you ever boiled ramyeon?",
+   "note": "끓이다 = to boil. 끓여 봤어 = 끓여 + 보 + ㅆ: “boil” + “see” + past = “have tried boiling”."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "ko": "끓여 봤어. 어제도 끓였어.",
+   "en": "I have. I boiled some yesterday too.",
+   "note": "끓였어 = 끓이 + 어 + ㅆ. ㅆ does the job of -ed: boil → boiled."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "ko": "오늘도 끓일 거야?",
+   "en": "Are you going to boil some today too?",
+   "note": "끓일 거야 = 끓이 + ㄹ 거야. ㄹ does the job of “will”."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "ko": "응, 오늘도 끓일 거야.",
+   "en": "Yep, I'll boil some today too."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "ko": "비빔밥은? 비벼 봤어?",
+   "en": "What about bibimbap? Have you ever mixed one?",
+   "note": "비비다 = to mix (rice with toppings). 비빔밥 = “mixed rice”. 비벼 봤어 = 비벼 + 보 + ㅆ. New verb, same ending."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "ko": "비벼 봤어. 어제도 비볐어.",
+   "en": "I have. I mixed one yesterday too.",
+   "note": "비볐어 = 비비 + 어 + ㅆ: mix → mixed."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "ko": "오늘도 비빌 거야?",
+   "en": "Are you going to mix one today too?",
+   "note": "비빌 거야 = 비비 + ㄹ 거야."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "ko": "응, 오늘도 비빌 거야.",
+   "en": "Yep, I'll mix one today too."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "ko": "그릇은? 씻어 봤어?",
+   "en": "And the dishes? Have you ever washed them?",
+   "note": "그릇 = bowl, dish. 씻다 = to wash. 씻어 봤어 = 씻어 + 보 + ㅆ."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "ko": "…씻어 봤어. 작년에 씻었어.",
+   "en": "…I have. I washed them last year.",
+   "note": "씻었어 = 씻 + 어 + ㅆ: wash → washed. 작년 = last year."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "ko": "오늘은 씻을 거야?",
+   "en": "Are you going to wash them today?",
+   "note": "씻을 거야 = 씻 + 으 + ㄹ 거야."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "ko": "씻을 거야. 내년에.",
+   "en": "I will. Next year.",
+   "note": "내년 = next year. Three verbs, one pattern: 봤어 = have tried, ㅆ어 = did, ㄹ 거야 = will."
+  }
+ ]
+}
