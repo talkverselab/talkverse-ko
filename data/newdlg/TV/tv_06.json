@@ -29,8 +29,8 @@
   {
    "num": 3,
    "speaker": "A",
-   "ko": "아, 그럼 아버지와 어머니 모두 김으로 시작하겠네요.",
-   "en": "Ah, then your father's and mother's names must both start with Kim."
+   "ko": "아, 그럼 아버지와 어머니 모두 김 씨겠네요.",
+   "en": "Ah, then your father and your mother must both be Kims."
   },
   {
    "num": 4,
@@ -61,7 +61,7 @@
   {
    "num": 8,
    "speaker": "B",
-   "ko": "네, 할아버지는 김 씨, 할머니는 이 씨예요.",
+   "ko": "네, 할아버지는 김 씨, 할머니는 이 씨세요.",
    "en": "Yes, my grandfather is a Kim and my grandmother is a Lee.",
    "note": "Family words: 아버지, 어머니, 할아버지, 할머니."
   },
@@ -74,7 +74,7 @@
   {
    "num": 10,
    "speaker": "B",
-   "ko": "아이는 보통 아버지 성을 받아요. 그래서 저는 김지호예요.",
+   "ko": "아이는 보통 아버지 성을 따라요. 그래서 저는 김지호예요.",
    "en": "Children usually take their father's family name. That's why I'm Kim Jiho.",
    "note": "Children usually take the father's family name."
   },
