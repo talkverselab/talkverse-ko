@@ -9,13 +9,13 @@
 {
 "ch": "江",
 "hun": "강 강",
-"en": "Creek, Inlet",
+"en": "River",
 "edu": "중"
 },
 {
 "ch": "功",
 "hun": "공 공",
-"en": "Achievement, Merits",
+"en": "Merit, Achievement",
 "edu": "중"
 },
 {
@@ -45,13 +45,13 @@
 {
 "ch": "貢",
 "hun": "바칠 공",
-"en": "Tribute, Support",
+"en": "Offer, Tribute",
 "edu": "고"
 },
 {
 "ch": "項",
 "hun": "항목 항",
-"en": "Paragraph, Nape Of Neck",
+"en": "Item, Nape of the neck",
 "edu": "고"
 }
 ]
@@ -59,7 +59,7 @@
 {
 "root": "尙",
 "hun": "오히려 상",
-"en": "Esteem",
+"en": "Still, Rather",
 "members": [
 {
 "ch": "賞",
@@ -88,19 +88,19 @@
 {
 "ch": "嘗",
 "hun": "맛볼 상",
-"en": "Once, Before",
+"en": "Taste",
 "edu": "고"
 },
 {
 "ch": "掌",
 "hun": "손바닥 장",
-"en": "Manipulate, Rule",
+"en": "Palm of the hand",
 "edu": "고"
 },
 {
 "ch": "黨",
 "hun": "무리 당",
-"en": "Party, Faction",
+"en": "Party, Group",
 "edu": "고"
 }
 ]
@@ -108,18 +108,18 @@
 {
 "root": "古",
 "hun": "예 고",
-"en": "Old",
+"en": "Old, Ancient",
 "members": [
 {
 "ch": "固",
 "hun": "굳을 고",
-"en": "Harden, Set",
+"en": "Hard, Firm",
 "edu": "중"
 },
 {
 "ch": "故",
 "hun": "연고 고",
-"en": "Happenstance, Especially",
+"en": "Reason, Cause",
 "edu": "중"
 },
 {
@@ -131,19 +131,19 @@
 {
 "ch": "苦",
 "hun": "쓸 고",
-"en": "Suffering, Trial",
+"en": "Bitter",
 "edu": "중"
 },
 {
 "ch": "胡",
 "hun": "되 호",
-"en": "Northern Peoples (old), Foreign",
+"en": "Northern Peoples (old)",
 "edu": "고"
 },
 {
 "ch": "姑",
 "hun": "시어미 고",
-"en": "Mother-in-law",
+"en": "Husband's mother",
 "edu": "고"
 },
 {
@@ -168,13 +168,13 @@
 {
 "ch": "等",
 "hun": "무리 등",
-"en": "Etc., And So Forth",
+"en": "Group, Etc.",
 "edu": "중"
 },
 {
 "ch": "待",
 "hun": "기다릴 대",
-"en": "Wait, Depend On",
+"en": "Wait",
 "edu": "중"
 },
 {
@@ -200,12 +200,12 @@
 {
 "root": "方",
 "hun": "모 방",
-"en": "Direction",
+"en": "Direction, Square",
 "members": [
 {
 "ch": "房",
 "hun": "방 방",
-"en": "Tassel, Tuft",
+"en": "Room",
 "edu": "중"
 },
 {
@@ -217,7 +217,7 @@
 {
 "ch": "訪",
 "hun": "찾을 방",
-"en": "Call On, Visit",
+"en": "Visit",
 "edu": "중"
 },
 {
@@ -248,13 +248,13 @@
 {
 "ch": "恨",
 "hun": "한 한",
-"en": "Regret, Bear A Grudge",
+"en": "Resentment",
 "edu": "중"
 },
 {
 "ch": "眼",
 "hun": "눈 안",
-"en": "Eyeball",
+"en": "Eye",
 "edu": "중"
 },
 {
@@ -266,7 +266,7 @@
 {
 "ch": "根",
 "hun": "뿌리 근",
-"en": "Root, Radical",
+"en": "Root",
 "edu": "중"
 },
 {
@@ -297,19 +297,19 @@
 {
 "ch": "脫",
 "hun": "벗을 탈",
-"en": "Undress, Removing",
+"en": "Take off",
 "edu": "중"
 },
 {
 "ch": "稅",
 "hun": "세금 세",
-"en": "Tax, Duty",
+"en": "Tax",
 "edu": "중"
 },
 {
 "ch": "說",
 "hun": "말씀 설, 달랠 세",
-"en": "Opinion, Theory",
+"en": "Speak, Explain",
 "edu": "중"
 },
 {
@@ -329,12 +329,12 @@
 {
 "root": "丁",
 "hun": "고무래·장정 정",
-"en": "Street",
+"en": "Able-bodied man",
 "members": [
 {
 "ch": "頂",
 "hun": "정수리 정",
-"en": "Place On The Head, Receive",
+"en": "Top, Summit",
 "edu": "중"
 },
 {
@@ -352,7 +352,7 @@
 {
 "ch": "寧",
 "hun": "편안 녕",
-"en": "Rather, Preferably",
+"en": "Peaceful",
 "edu": "고"
 },
 {
@@ -366,7 +366,7 @@
 {
 "root": "韋",
 "hun": "가죽 위",
-"en": "Tanned Leather Radical (no. 178)",
+"en": "Leather",
 "members": [
 {
 "ch": "偉",
@@ -377,7 +377,7 @@
 {
 "ch": "緯",
 "hun": "씨 위",
-"en": "Horizontal, Woof",
+"en": "Woof, Latitude",
 "edu": "고"
 },
 {
@@ -432,7 +432,7 @@
 {
 "ch": "組",
 "hun": "짤 조",
-"en": "Association, Braid",
+"en": "Weave, Group",
 "edu": "고"
 }
 ]
@@ -440,36 +440,36 @@
 {
 "root": "才",
 "hun": "재주 재",
-"en": "Genius",
+"en": "Talent",
 "members": [
 {
 "ch": "財",
 "hun": "재물 재",
-"en": "Property, Money",
+"en": "Property, Wealth",
 "edu": "중"
 },
 {
 "ch": "材",
 "hun": "재목 재",
-"en": "Lumber, Log",
+"en": "Timber, Material",
 "edu": "중"
 },
 {
 "ch": "存",
 "hun": "있을 존",
-"en": "Exist, Suppose",
+"en": "Exist",
 "edu": "중"
 },
 {
 "ch": "在",
 "hun": "있을 재",
-"en": "Exist, Outskirts",
+"en": "To Be (at a place)",
 "edu": "중"
 },
 {
 "ch": "裁",
 "hun": "옷마를 재",
-"en": "Tailor, Judge",
+"en": "Cut cloth, Judge",
 "edu": "고"
 }
 ]
@@ -514,7 +514,7 @@
 {
 "root": "蜀",
 "hun": "나라이름 촉",
-"en": "Green Caterpillar",
+"en": "Shu (old country name)",
 "members": [
 {
 "ch": "獨",
@@ -525,13 +525,13 @@
 {
 "ch": "燭",
 "hun": "촛불 촉",
-"en": "Light, Candlepower",
+"en": "Candle",
 "edu": "고"
 },
 {
 "ch": "濁",
 "hun": "흐릴 탁",
-"en": "Voiced, Uncleanness",
+"en": "Muddy, Unclear",
 "edu": "고"
 },
 {
@@ -551,7 +551,7 @@
 {
 "root": "皮",
 "hun": "가죽 피",
-"en": "Pelt",
+"en": "Skin, Leather",
 "members": [
 {
 "ch": "波",
@@ -562,13 +562,13 @@
 {
 "ch": "彼",
 "hun": "저 피",
-"en": "He, That",
+"en": "That, He",
 "edu": "중"
 },
 {
 "ch": "破",
 "hun": "깨뜨릴 파",
-"en": "Rend, Rip",
+"en": "Break",
 "edu": "중"
 },
 {
@@ -580,7 +580,7 @@
 {
 "ch": "被",
 "hun": "입을 피",
-"en": "Incur, Cover",
+"en": "Undergo, Suffer",
 "edu": "고"
 }
 ]
@@ -599,25 +599,25 @@
 {
 "ch": "記",
 "hun": "기록할 기",
-"en": "Scribe, Account",
+"en": "Record, Write down",
 "edu": "중"
 },
 {
 "ch": "起",
 "hun": "일어날 기",
-"en": "Rouse, Wake Up",
+"en": "Rise, Get up",
 "edu": "중"
 },
 {
 "ch": "忌",
 "hun": "꺼릴 기",
-"en": "Mourning, Abhor",
+"en": "Avoid, Shun",
 "edu": "고"
 },
 {
 "ch": "紀",
 "hun": "벼리 기",
-"en": "Chronicle, Account",
+"en": "Chronicle, Era",
 "edu": "고"
 }
 ]
@@ -630,7 +630,7 @@
 {
 "ch": "請",
 "hun": "청할 청",
-"en": "Solicit, Invite",
+"en": "Request, Ask",
 "edu": "중"
 },
 {
@@ -642,7 +642,7 @@
 {
 "ch": "精",
 "hun": "정할 정",
-"en": "Refined, Ghost",
+"en": "Refined, Spirit",
 "edu": "중"
 },
 {
@@ -654,7 +654,7 @@
 {
 "ch": "晴",
 "hun": "갤 청",
-"en": "Clear Up",
+"en": "Clear (weather)",
 "edu": "중"
 }
 ]
@@ -662,7 +662,7 @@
 {
 "root": "反",
 "hun": "돌이킬·돌아올 반",
-"en": "Anti-",
+"en": "Opposite, Return",
 "members": [
 {
 "ch": "飯",
@@ -673,7 +673,7 @@
 {
 "ch": "販",
 "hun": "팔 판",
-"en": "Marketing, Sell",
+"en": "Sell",
 "edu": "고"
 },
 {
@@ -704,7 +704,7 @@
 {
 "ch": "儉",
 "hun": "검소할 검",
-"en": "Frugal, Economy",
+"en": "Frugal, Thrifty",
 "edu": "고"
 },
 {
@@ -716,19 +716,19 @@
 {
 "ch": "檢",
 "hun": "검사할 검",
-"en": "Examination, Investigate",
+"en": "Examine, Inspect",
 "edu": "고"
 },
 {
 "ch": "險",
 "hun": "험할 험",
-"en": "Precipitous, Inaccessible Place",
+"en": "Steep, Dangerous",
 "edu": "고"
 },
 {
 "ch": "驗",
 "hun": "시험 험",
-"en": "Verification, Effect",
+"en": "Test, Examine",
 "edu": "고"
 }
 ]
@@ -747,13 +747,13 @@
 {
 "ch": "伯",
 "hun": "맏 백",
-"en": "Chief, Count",
+"en": "Eldest",
 "edu": "고"
 },
 {
 "ch": "迫",
 "hun": "핍박할 박",
-"en": "Urge, Force",
+"en": "Press, Urge",
 "edu": "고"
 },
 {
@@ -767,7 +767,7 @@
 {
 "root": "主",
 "hun": "임금·주인 주",
-"en": "Lord",
+"en": "Master, Owner",
 "members": [
 {
 "ch": "註",
@@ -798,12 +798,12 @@
 {
 "root": "弗",
 "hun": "아닐·말 불",
-"en": "Dollar",
+"en": "Not",
 "members": [
 {
 "ch": "彿",
 "hun": "비슷할 불",
-"en": "Dimly",
+"en": "Resemble",
 "edu": "중"
 },
 {
@@ -815,7 +815,7 @@
 {
 "ch": "拂",
 "hun": "떨칠 불",
-"en": "Pay, Clear Out",
+"en": "Shake off",
 "edu": "고"
 },
 {
@@ -846,13 +846,13 @@
 {
 "ch": "籍",
 "hun": "문서 적",
-"en": "Enroll, Domiciliary Register",
+"en": "Register, Document",
 "edu": "고"
 },
 {
 "ch": "錯",
 "hun": "어긋날 착",
-"en": "Confused, Mix",
+"en": "Mistaken",
 "edu": "고"
 }
 ]
@@ -860,30 +860,30 @@
 {
 "root": "扁",
 "hun": "작을 편",
-"en": "Flat",
+"en": "Flat, Small",
 "members": [
 {
 "ch": "篇",
 "hun": "책 편",
-"en": "Volume, Chapter",
+"en": "Book, Chapter",
 "edu": "중"
 },
 {
 "ch": "偏",
 "hun": "치우칠 편",
-"en": "Partial, Side",
+"en": "Lean to one side",
 "edu": "고"
 },
 {
 "ch": "編",
 "hun": "엮을 편",
-"en": "Compilation, Knit",
+"en": "Weave, Compile",
 "edu": "고"
 },
 {
 "ch": "遍",
 "hun": "두루 편",
-"en": "Everywhere, Times",
+"en": "Everywhere",
 "edu": "고"
 }
 ]
@@ -908,13 +908,13 @@
 {
 "ch": "幅",
 "hun": "폭 폭",
-"en": "Hanging Scroll, Width",
+"en": "Width",
 "edu": "고"
 },
 {
 "ch": "副",
 "hun": "버금 부",
-"en": "Vice-, Assistant",
+"en": "Secondary, Vice-",
 "edu": "고"
 }
 ]
@@ -922,18 +922,18 @@
 {
 "root": "甬",
 "hun": "종꼭지 용",
-"en": "Road With Walls On Both Sides",
+"en": "Bell loop",
 "members": [
 {
 "ch": "勇",
 "hun": "날랠 용",
-"en": "Courage, Cheer Up",
+"en": "Brave",
 "edu": "중"
 },
 {
 "ch": "通",
 "hun": "통할 통",
-"en": "Traffic, Pass Through",
+"en": "Pass through",
 "edu": "중"
 },
 {
@@ -984,12 +984,12 @@
 {
 "root": "亡",
 "hun": "망할 망",
-"en": "Deceased",
+"en": "Perish",
 "members": [
 {
 "ch": "望",
 "hun": "바랄 망",
-"en": "Ambition, Full Moon",
+"en": "Hope, Look far",
 "edu": "중"
 },
 {
@@ -1007,7 +1007,7 @@
 {
 "ch": "妄",
 "hun": "망령될 망",
-"en": "Delusion, Unnecessarily",
+"en": "Absurd, Reckless",
 "edu": "고"
 }
 ]
@@ -1015,18 +1015,18 @@
 {
 "root": "台",
 "hun": "별 태",
-"en": "Pedestal",
+"en": "Star; Platform",
 "members": [
 {
 "ch": "治",
 "hun": "다스릴 치",
-"en": "Reign, Be At Peace",
+"en": "Govern",
 "edu": "중"
 },
 {
 "ch": "始",
 "hun": "비로소 시",
-"en": "Commence, Begin",
+"en": "Begin",
 "edu": "중"
 },
 {
@@ -1057,13 +1057,13 @@
 {
 "ch": "閣",
 "hun": "집 각",
-"en": "Tower, Tall Building",
+"en": "Pavilion, Tower",
 "edu": "고"
 },
 {
 "ch": "絡",
 "hun": "이을·얽을 락",
-"en": "Entwine, Coil Around",
+"en": "Connect, Entwine",
 "edu": "고"
 },
 {
@@ -1082,7 +1082,7 @@
 {
 "ch": "暮",
 "hun": "저물 모",
-"en": "Evening, Twilight",
+"en": "Dusk",
 "edu": "중"
 },
 {
@@ -1094,7 +1094,7 @@
 {
 "ch": "漠",
 "hun": "넓을 막",
-"en": "Vague, Obscure",
+"en": "Desert, Vast",
 "edu": "고"
 },
 {
@@ -1131,7 +1131,7 @@
 {
 "ch": "梅",
 "hun": "매화 매",
-"en": "Plum",
+"en": "Plum tree",
 "edu": "고"
 }
 ]
@@ -1156,7 +1156,7 @@
 {
 "ch": "照",
 "hun": "비칠 조",
-"en": "Illuminate, Shine",
+"en": "Shine on",
 "edu": "고"
 },
 {
@@ -1181,13 +1181,13 @@
 {
 "ch": "適",
 "hun": "맞을 적",
-"en": "Suitable, Occasional",
+"en": "Suitable",
 "edu": "중"
 },
 {
 "ch": "摘",
 "hun": "딸 적",
-"en": "Pinch, Pick",
+"en": "Pick, Pluck",
 "edu": "고"
 },
 {
@@ -1201,30 +1201,30 @@
 {
 "root": "交",
 "hun": "사귈 교",
-"en": "Mingle",
+"en": "Associate with, Exchange",
 "members": [
 {
 "ch": "效",
 "hun": "본받을 효",
-"en": "Merit, Efficacy",
+"en": "Imitate, Effect",
 "edu": "중"
 },
 {
 "ch": "校",
 "hun": "학교 교",
-"en": "Exam, School",
+"en": "School",
 "edu": "중"
 },
 {
 "ch": "郊",
 "hun": "들 교",
-"en": "Outskirts, Suburbs",
+"en": "Suburbs",
 "edu": "고"
 },
 {
 "ch": "較",
 "hun": "견줄·비교할 교",
-"en": "Contrast, Compare",
+"en": "Compare",
 "edu": "고"
 }
 ]
@@ -1243,7 +1243,7 @@
 {
 "ch": "翁",
 "hun": "늙은이 옹",
-"en": "Venerable Old Man",
+"en": "Old man",
 "edu": "고"
 },
 {
@@ -1255,7 +1255,7 @@
 {
 "ch": "頌",
 "hun": "기릴·칭송할 송",
-"en": "Eulogy",
+"en": "Praise",
 "edu": "고"
 }
 ]
@@ -1280,13 +1280,13 @@
 {
 "ch": "詳",
 "hun": "자세할 상",
-"en": "Detailed, Full",
+"en": "Detailed",
 "edu": "고"
 },
 {
 "ch": "樣",
 "hun": "모양 양",
-"en": "Esq., Way",
+"en": "Shape, Appearance",
 "edu": "고"
 }
 ]
@@ -1294,18 +1294,18 @@
 {
 "root": "干",
 "hun": "방패 간",
-"en": "Dry",
+"en": "Shield",
 "members": [
 {
 "ch": "肝",
 "hun": "간 간",
-"en": "Liver, Pluck",
+"en": "Liver",
 "edu": "고"
 },
 {
 "ch": "岸",
 "hun": "언덕 안",
-"en": "Beach",
+"en": "Shore, Hill",
 "edu": "고"
 },
 {
@@ -1325,18 +1325,18 @@
 {
 "root": "甫",
 "hun": "클 보",
-"en": "For The First Time",
+"en": "Great, Big",
 "members": [
 {
 "ch": "浦",
 "hun": "개 포",
-"en": "Bay, Creek",
+"en": "Inlet, Harbor",
 "edu": "고"
 },
 {
 "ch": "博",
 "hun": "넓을 박",
-"en": "Dr., Command",
+"en": "Wide, Broad",
 "edu": "고"
 },
 {
@@ -1348,7 +1348,7 @@
 {
 "ch": "補",
 "hun": "기울 보",
-"en": "Supplement, Supply",
+"en": "Mend, Supplement",
 "edu": "고"
 }
 ]
@@ -1356,7 +1356,7 @@
 {
 "root": "兆",
 "hun": "억조 조",
-"en": "Portent",
+"en": "Trillion, Omen",
 "members": [
 {
 "ch": "桃",
@@ -1367,7 +1367,7 @@
 {
 "ch": "挑",
 "hun": "돋울 도",
-"en": "Challenge, Contend For",
+"en": "Provoke, Stir up",
 "edu": "고"
 },
 {
@@ -1387,7 +1387,7 @@
 {
 "root": "也",
 "hun": "이끼·어조사 야",
-"en": "To Be (classical)",
+"en": "To Be (classical ending)",
 "members": [
 {
 "ch": "他",
@@ -1423,13 +1423,13 @@
 {
 "ch": "叛",
 "hun": "배반할 반",
-"en": "Disobey, Defy",
+"en": "Betray",
 "edu": "고"
 },
 {
 "ch": "伴",
 "hun": "짝 반",
-"en": "Consort, Accompany",
+"en": "Companion",
 "edu": "고"
 }
 ]
@@ -1437,18 +1437,18 @@
 {
 "root": "氐",
 "hun": "근본 저",
-"en": "Name Of An Ancient Tribe",
+"en": "Root, Base",
 "members": [
 {
 "ch": "低",
 "hun": "낮을 저",
-"en": "Lower, Short",
+"en": "Low",
 "edu": "중"
 },
 {
 "ch": "抵",
 "hun": "막을 저",
-"en": "Resist, Reach",
+"en": "Resist, Block",
 "edu": "고"
 },
 {
@@ -1462,7 +1462,7 @@
 {
 "root": "圭",
 "hun": "서옥(瑞玉)·쌍토 규",
-"en": "Square Jewel",
+"en": "Jade tablet",
 "members": [
 {
 "ch": "佳",
@@ -1479,7 +1479,7 @@
 {
 "ch": "桂",
 "hun": "계수나무 계",
-"en": "Japanese Judas-tree, Cinnamon Tree",
+"en": "Cinnamon tree",
 "edu": "고"
 }
 ]
@@ -1487,7 +1487,7 @@
 {
 "root": "列",
 "hun": "벌릴 렬",
-"en": "File",
+"en": "Line up, Row",
 "members": [
 {
 "ch": "烈",
@@ -1498,7 +1498,7 @@
 {
 "ch": "例",
 "hun": "법식 례",
-"en": "Example, Custom",
+"en": "Example, Rule",
 "edu": "중"
 },
 {
@@ -1512,12 +1512,12 @@
 {
 "root": "直",
 "hun": "곧을 직",
-"en": "Straightaway",
+"en": "Straight",
 "members": [
 {
 "ch": "植",
 "hun": "심을 식",
-"en": "Plant",
+"en": "Plant (a tree)",
 "edu": "중"
 },
 {
@@ -1537,24 +1537,24 @@
 {
 "root": "令",
 "hun": "하여금 령",
-"en": "Orders",
+"en": "Order, Command",
 "members": [
 {
 "ch": "領",
 "hun": "거느릴 령",
-"en": "Jurisdiction, Dominion",
+"en": "Lead, Govern",
 "edu": "중"
 },
 {
 "ch": "冷",
 "hun": "찰 랭",
-"en": "Cool, Cold (beer",
+"en": "Cold",
 "edu": "중"
 },
 {
 "ch": "零",
 "hun": "떨어질·영 령",
-"en": "Zero, Spill",
+"en": "Zero, Fall",
 "edu": "고"
 }
 ]
@@ -1579,7 +1579,7 @@
 {
 "ch": "衝",
 "hun": "찌를 충",
-"en": "Collide, Brunt",
+"en": "Thrust, Collide",
 "edu": "고"
 }
 ]
@@ -1592,19 +1592,19 @@
 {
 "ch": "念",
 "hun": "생각 념",
-"en": "Wish, Sense",
+"en": "Think, Thought",
 "edu": "중"
 },
 {
 "ch": "琴",
 "hun": "거문고 금",
-"en": "Zither, Harp",
+"en": "Geomungo (Korean zither)",
 "edu": "고"
 },
 {
 "ch": "含",
 "hun": "머금을 함",
-"en": "Contain, Include",
+"en": "Hold in the mouth, Contain",
 "edu": "고"
 }
 ]
@@ -1612,7 +1612,7 @@
 {
 "root": "及",
 "hun": "미칠 급",
-"en": "Reach Out",
+"en": "Reach",
 "members": [
 {
 "ch": "急",
@@ -1629,7 +1629,7 @@
 {
 "ch": "吸",
 "hun": "마실 흡",
-"en": "Suck, Imbibe",
+"en": "Inhale, Drink in",
 "edu": "고"
 }
 ]
@@ -1654,7 +1654,7 @@
 {
 "ch": "聞",
 "hun": "들을 문",
-"en": "Hear, Ask",
+"en": "Hear",
 "edu": "중"
 }
 ]
@@ -1662,24 +1662,24 @@
 {
 "root": "成",
 "hun": "이룰 성",
-"en": "Turn Into",
+"en": "Achieve, Become",
 "members": [
 {
 "ch": "盛",
 "hun": "성할 성",
-"en": "Boom, Prosper",
+"en": "Flourishing",
 "edu": "중"
 },
 {
 "ch": "誠",
 "hun": "정성 성",
-"en": "Sincerity, Admonish",
+"en": "Sincerity",
 "edu": "중"
 },
 {
 "ch": "城",
 "hun": "재 성",
-"en": "Castle",
+"en": "Castle, Fortress",
 "edu": "중"
 }
 ]
@@ -1692,13 +1692,13 @@
 {
 "ch": "基",
 "hun": "터 기",
-"en": "Fundamentals, Radical (chem)",
+"en": "Foundation",
 "edu": "중"
 },
 {
 "ch": "期",
 "hun": "기약할 기",
-"en": "Period, Time",
+"en": "Period, Appointed time",
 "edu": "중"
 },
 {
@@ -1712,18 +1712,18 @@
 {
 "root": "襄",
 "hun": "도울 양",
-"en": "Rise",
+"en": "Help, Assist",
 "members": [
 {
 "ch": "讓",
 "hun": "사양할 양",
-"en": "Defer, Turnover",
+"en": "Yield, Decline politely",
 "edu": "중"
 },
 {
 "ch": "壤",
 "hun": "흙덩이 양",
-"en": "Lot, Earth",
+"en": "Soil",
 "edu": "고"
 },
 {
@@ -1737,12 +1737,12 @@
 {
 "root": "生",
 "hun": "날 생",
-"en": "Life",
+"en": "Be born, Life",
 "members": [
 {
 "ch": "星",
 "hun": "별 성",
-"en": "Star, Spot",
+"en": "Star",
 "edu": "중"
 },
 {
@@ -1754,7 +1754,7 @@
 {
 "ch": "性",
 "hun": "성품 성",
-"en": "Sex, Gender",
+"en": "Nature, Character",
 "edu": "중"
 }
 ]
@@ -1762,12 +1762,12 @@
 {
 "root": "至",
 "hun": "이를 지",
-"en": "Climax",
+"en": "Arrive, Reach",
 "members": [
 {
 "ch": "致",
 "hun": "이를 치",
-"en": "Doth, Do",
+"en": "Bring about, Send",
 "edu": "중"
 },
 {
@@ -1779,7 +1779,7 @@
 {
 "ch": "姪",
 "hun": "조카 질",
-"en": "Niece",
+"en": "Nephew, Niece",
 "edu": "고"
 }
 ]
@@ -1792,13 +1792,13 @@
 {
 "ch": "郞",
 "hun": "사내 랑",
-"en": "Son, Counter For Sons",
+"en": "Man, Young man",
 "edu": "중"
 },
 {
 "ch": "浪",
 "hun": "물결 랑",
-"en": "Wandering, Waves",
+"en": "Wave",
 "edu": "중"
 },
 {
@@ -1812,7 +1812,7 @@
 {
 "root": "單",
 "hun": "홑 단",
-"en": "Simple",
+"en": "Single",
 "members": [
 {
 "ch": "戰",
@@ -1823,13 +1823,13 @@
 {
 "ch": "禪",
 "hun": "선 선",
-"en": "Zen, Silent Meditation",
+"en": "Zen",
 "edu": "고"
 },
 {
 "ch": "彈",
 "hun": "탄알 탄",
-"en": "Bullet, Twang",
+"en": "Bullet",
 "edu": "고"
 }
 ]
@@ -1848,13 +1848,13 @@
 {
 "ch": "經",
 "hun": "지날·글 경",
-"en": "Sutra, Longitude",
+"en": "Pass through, Scripture",
 "edu": "중"
 },
 {
 "ch": "徑",
 "hun": "지름길·길 경",
-"en": "Diameter, Path",
+"en": "Path, Shortcut",
 "edu": "고"
 }
 ]
@@ -1862,24 +1862,24 @@
 {
 "root": "非",
 "hun": "아닐 비",
-"en": "Un-",
+"en": "Not",
 "members": [
 {
 "ch": "悲",
 "hun": "슬플 비",
-"en": "Grieve, Sad",
+"en": "Sad",
 "edu": "중"
 },
 {
 "ch": "輩",
 "hun": "무리 배",
-"en": "Comrade, Fellow",
+"en": "Group, Fellow",
 "edu": "고"
 },
 {
 "ch": "排",
 "hun": "밀칠 배",
-"en": "Repudiate, Exclude",
+"en": "Push away",
 "edu": "고"
 }
 ]
@@ -1923,13 +1923,13 @@
 {
 "ch": "胞",
 "hun": "세포 포",
-"en": "Placenta, Sac",
+"en": "Cell, Womb",
 "edu": "고"
 },
 {
 "ch": "飽",
 "hun": "배부를 포",
-"en": "Sated, Tired Of",
+"en": "Full (after eating)",
 "edu": "고"
 }
 ]
@@ -1937,7 +1937,7 @@
 {
 "root": "由",
 "hun": "말미암을 유",
-"en": "Wherefore",
+"en": "Cause, From",
 "members": [
 {
 "ch": "油",
@@ -1948,13 +1948,13 @@
 {
 "ch": "抽",
 "hun": "뽑을 추",
-"en": "Pluck, Pull",
+"en": "Pull out",
 "edu": "고"
 },
 {
 "ch": "郵",
 "hun": "우편 우",
-"en": "Mail, Stagecoach Stop",
+"en": "Mail, Post",
 "edu": "고"
 }
 ]
@@ -1962,24 +1962,24 @@
 {
 "root": "合",
 "hun": "합할 합",
-"en": "Fit",
+"en": "Combine, Join",
 "members": [
 {
 "ch": "拾",
 "hun": "주울 습, 열 십",
-"en": "Pick Up, Gather",
+"en": "Pick up; Ten",
 "edu": "중"
 },
 {
 "ch": "給",
 "hun": "줄 급",
-"en": "Salary, Wage",
+"en": "Give, Supply",
 "edu": "중"
 },
 {
 "ch": "答",
 "hun": "대답 답",
-"en": "Solution, Answer",
+"en": "Answer",
 "edu": "중"
 }
 ]
@@ -1992,7 +1992,7 @@
 {
 "ch": "英",
 "hun": "꽃부리 영",
-"en": "England, English",
+"en": "Petal, Hero; England",
 "edu": "중"
 },
 {
@@ -2004,7 +2004,7 @@
 {
 "ch": "映",
 "hun": "비칠 영",
-"en": "Reflect, Reflection",
+"en": "Shine, Reflect",
 "edu": "고"
 }
 ]
@@ -2012,24 +2012,24 @@
 {
 "root": "里",
 "hun": "마을 리",
-"en": "Ri",
+"en": "Village",
 "members": [
 {
 "ch": "裡",
 "hun": "속 리",
-"en": "Reverse, Inside",
+"en": "Inside",
 "edu": "중"
 },
 {
 "ch": "理",
 "hun": "다스릴 리",
-"en": "Logic, Arrangement",
+"en": "Reason, Manage",
 "edu": "중"
 },
 {
 "ch": "裏",
 "hun": "속 리",
-"en": "Back, Amidst",
+"en": "Inside",
 "edu": "고"
 }
 ]
@@ -2037,7 +2037,7 @@
 {
 "root": "分",
 "hun": "나눌 분",
-"en": "Part",
+"en": "Divide",
 "members": [
 {
 "ch": "貧",
@@ -2048,7 +2048,7 @@
 {
 "ch": "紛",
 "hun": "어지러울 분",
-"en": "Distract, Be Mistaken For",
+"en": "Confused, Tangled",
 "edu": "고"
 },
 {
@@ -2067,13 +2067,13 @@
 {
 "ch": "識",
 "hun": "알 식",
-"en": "Discriminating, Know",
+"en": "Know",
 "edu": "중"
 },
 {
 "ch": "織",
 "hun": "짤 직",
-"en": "Weave, Fabric",
+"en": "Weave",
 "edu": "고"
 },
 {
@@ -2087,12 +2087,12 @@
 {
 "root": "化",
 "hun": "될 화",
-"en": "Change",
+"en": "Become, Change",
 "members": [
 {
 "ch": "華",
 "hun": "빛날 화",
-"en": "Splendor, Flower",
+"en": "Brilliant, Splendid",
 "edu": "중"
 },
 {
@@ -2112,18 +2112,18 @@
 {
 "root": "亥",
 "hun": "돼지 해",
-"en": "Sign Of The Hog",
+"en": "Pig (zodiac sign)",
 "members": [
 {
 "ch": "核",
 "hun": "씨 핵",
-"en": "Nucleus, Core",
+"en": "Seed, Nucleus",
 "edu": "고"
 },
 {
 "ch": "該",
 "hun": "갖출·마땅 해",
-"en": "Above-stated, The Said",
+"en": "The said, Relevant",
 "edu": "고"
 },
 {
@@ -2137,12 +2137,12 @@
 {
 "root": "岡",
 "hun": "산등성이 강",
-"en": "Mount",
+"en": "Mountain ridge",
 "members": [
 {
 "ch": "綱",
 "hun": "벼리 강",
-"en": "Hawser, Class (genus)",
+"en": "Main rope, Outline",
 "edu": "고"
 },
 {
@@ -2162,7 +2162,7 @@
 {
 "root": "付",
 "hun": "부칠 부",
-"en": "Adhere",
+"en": "Give, Entrust",
 "members": [
 {
 "ch": "附",
@@ -2173,13 +2173,13 @@
 {
 "ch": "府",
 "hun": "마을 부",
-"en": "Borough, Urban Prefecture",
+"en": "Government office",
 "edu": "고"
 },
 {
 "ch": "符",
 "hun": "부호 부",
-"en": "Token, Sign",
+"en": "Sign, Mark",
 "edu": "고"
 }
 ]
@@ -2204,7 +2204,7 @@
 {
 "ch": "漸",
 "hun": "점점 점",
-"en": "Steadily, Gradually Advancing",
+"en": "Gradually",
 "edu": "고"
 }
 ]
@@ -2217,7 +2217,7 @@
 {
 "ch": "抄",
 "hun": "뽑을 초",
-"en": "Extract, Selection",
+"en": "Copy out, Extract",
 "edu": "고"
 },
 {
@@ -2242,7 +2242,7 @@
 {
 "ch": "苟",
 "hun": "진실로·구차할 구",
-"en": "Any, At All",
+"en": "Truly; Shabby",
 "edu": "고"
 },
 {
@@ -2254,7 +2254,7 @@
 {
 "ch": "狗",
 "hun": "개 구",
-"en": "Puppy, Dog",
+"en": "Dog",
 "edu": "고"
 }
 ]
@@ -2262,12 +2262,12 @@
 {
 "root": "辰",
 "hun": "별 진, 때 신",
-"en": "Sign Of The Dragon",
+"en": "Star; Dragon (zodiac sign)",
 "members": [
 {
 "ch": "振",
 "hun": "떨칠 진",
-"en": "Shake, Wave",
+"en": "Shake, Stir",
 "edu": "고"
 },
 {
@@ -2287,12 +2287,12 @@
 {
 "root": "朱",
 "hun": "붉을 주",
-"en": "Vermilion",
+"en": "Red",
 "members": [
 {
 "ch": "株",
 "hun": "그루 주",
-"en": "Stocks, Stump",
+"en": "Tree stump; Stock",
 "edu": "고"
 },
 {
@@ -2304,7 +2304,7 @@
 {
 "ch": "殊",
 "hun": "다를 수",
-"en": "Particularly, Especially",
+"en": "Different, Special",
 "edu": "고"
 }
 ]
@@ -2312,18 +2312,18 @@
 {
 "root": "高",
 "hun": "높을 고",
-"en": "Tall",
+"en": "High",
 "members": [
 {
 "ch": "毫",
 "hun": "터럭 호",
-"en": "Fine Hair, Brush",
+"en": "Fine hair",
 "edu": "고"
 },
 {
 "ch": "豪",
 "hun": "호걸 호",
-"en": "Overpowering, Great",
+"en": "Hero, Outstanding",
 "edu": "고"
 },
 {
@@ -2337,7 +2337,7 @@
 {
 "root": "監",
 "hun": "볼 감",
-"en": "Oversee",
+"en": "Watch over",
 "members": [
 {
 "ch": "濫",
@@ -2354,7 +2354,7 @@
 {
 "ch": "鑑",
 "hun": "거울 감",
-"en": "Specimen, Take Warning From",
+"en": "Mirror",
 "edu": "고"
 }
 ]
@@ -2367,7 +2367,7 @@
 {
 "ch": "覆",
 "hun": "덮을 부, 다시 복",
-"en": "Capsize, Cover",
+"en": "Cover; Again",
 "edu": "고"
 },
 {

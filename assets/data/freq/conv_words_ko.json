@@ -292,7 +292,7 @@
 {
 "word": "계란",
 "rd": "gyeran",
-"en": "egg",
+"en": "hen's egg",
 "n": 4
 },
 {
@@ -322,7 +322,7 @@
 {
 "word": "흔들다",
 "rd": "heundeulda",
-"en": "shake",
+"en": "to shake (something)",
 "n": 4
 },
 {
@@ -682,7 +682,7 @@
 {
 "word": "출석",
 "rd": "chulseok",
-"en": "attendance",
+"en": "attendance (class)",
 "n": 2
 },
 {
@@ -898,7 +898,7 @@
 {
 "word": "소나기",
 "rd": "sonagi",
-"en": "shower",
+"en": "sudden rain shower",
 "n": 2
 },
 {
@@ -1042,7 +1042,7 @@
 {
 "word": "단체",
 "rd": "danche",
-"en": "organization",
+"en": "group, association",
 "n": 2
 },
 {
@@ -1054,7 +1054,7 @@
 {
 "word": "어묵",
 "rd": "eomuk",
-"en": "fish cake",
+"en": "Korean fish cake (boiled fish paste)",
 "n": 2
 },
 {
@@ -1210,7 +1210,7 @@
 {
 "word": "추억",
 "rd": "chueok",
-"en": "memory",
+"en": "memories (fond)",
 "n": 2
 },
 {
@@ -1258,7 +1258,7 @@
 {
 "word": "묵",
 "rd": "muk",
-"en": "acorn jelly",
+"en": "acorn or bean jelly",
 "n": 2
 },
 {
@@ -1288,7 +1288,7 @@
 {
 "word": "일정표",
 "rd": "iljeongpyo",
-"en": "schedule",
+"en": "timetable",
 "n": 2
 },
 {
@@ -1312,7 +1312,7 @@
 {
 "word": "계약서",
 "rd": "gyeyakseo",
-"en": "contract",
+"en": "written contract",
 "n": 2
 },
 {
@@ -1474,7 +1474,7 @@
 {
 "word": "고리",
 "rd": "gori",
-"en": "ring, loop",
+"en": "ring, loop (for hooking)",
 "n": 1
 },
 {
@@ -2134,7 +2134,7 @@
 {
 "word": "불어나다",
 "rd": "bureonada",
-"en": "to swell",
+"en": "to increase, grow in amount",
 "n": 1
 },
 {
@@ -2170,7 +2170,7 @@
 {
 "word": "보고서",
 "rd": "bogoseo",
-"en": "report",
+"en": "written report",
 "n": 1
 },
 {
@@ -2224,7 +2224,7 @@
 {
 "word": "센스",
 "rd": "senseu",
-"en": "sense",
+"en": "good sense, tact",
 "n": 1
 },
 {
@@ -2272,7 +2272,7 @@
 {
 "word": "사이드",
 "rd": "saideu",
-"en": "side dish",
+"en": "side dish (extra order)",
 "n": 1
 },
 {
@@ -2290,7 +2290,7 @@
 {
 "word": "숫자",
 "rd": "sutja",
-"en": "number",
+"en": "number, digit",
 "n": 1
 },
 {
@@ -2380,7 +2380,7 @@
 {
 "word": "걸어가다",
 "rd": "georeogada",
-"en": "to walk",
+"en": "to go on foot",
 "n": 1
 },
 {
@@ -2464,7 +2464,7 @@
 {
 "word": "칼칼하다",
 "rd": "kalkalhada",
-"en": "spicy and crisp",
+"en": "pleasantly spicy, sharp",
 "n": 1
 },
 {
@@ -2482,7 +2482,7 @@
 {
 "word": "밴드",
 "rd": "baendeu",
-"en": "band",
+"en": "band (music); adhesive bandage",
 "n": 1
 },
 {
@@ -3448,7 +3448,7 @@
 {
 "word": "오전",
 "rd": "ojeon",
-"en": "morning",
+"en": "a.m., before noon",
 "n": 1
 },
 {

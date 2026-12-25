@@ -76,7 +76,7 @@ class _VocabularyScreenState extends State<VocabularyScreen> {
       for (final v in rows)
         if (v.rank <= maxRank && !BasicWords.skip.contains(v.word) && !out.contains(v.word))
           if (v.pos != 'grammar' || v.word == '하다')
-            _Word(v.rank, v.word, roman[v.word] ?? '', gl(v.glossEn ?? ''), regionOf(v.rank))
+            _Word(v.rank, v.word, roman[v.word] ?? '', v.glossEn ?? '', regionOf(v.rank)) // 번역은 _Word.en 에서 한 번만 — 두 번 찾으면 번역이 다른 영어 뜻과 겹친다(fr main → principal)
           else if (roots[v.word] case final r?)
             _Word(v.rank, '${r['word']}', '${r['rd'] ?? ''}', '${r['en'] ?? ''}', regionOf(v.rank)),
     ];

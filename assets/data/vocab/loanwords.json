@@ -144,7 +144,8 @@
      "ko": "클래스",
      "rd": "keullaeseu",
      "en": "class",
-     "st": 2
+     "st": 2,
+     "meaning": "class (grade, level)"
     },
     {
      "ko": "스타",
@@ -188,7 +189,8 @@
      "ko": "스트라이크",
      "rd": "seuteuraikeu",
      "en": "strike",
-     "st": 3
+     "st": 3,
+     "meaning": "strike (bowling, baseball)"
     },
     {
      "ko": "디스크",
@@ -616,7 +618,8 @@
      "rd": "alkool",
      "en": "alcohol",
      "note": "Standard spelling; 알콜 is common in speech",
-     "st": 3
+     "st": 3,
+     "meaning": "alcohol (substance)"
     },
     {
      "ko": "칼로리",
@@ -708,7 +711,8 @@
      "rd": "syawo",
      "en": "shower",
      "note": "sh → 샤",
-     "st": 1
+     "st": 1,
+     "meaning": "shower (washing)"
     },
     {
      "ko": "오렌지",
@@ -800,7 +804,8 @@
      "ko": "터치",
      "rd": "teochi",
      "en": "touch",
-     "st": 2
+     "st": 2,
+     "meaning": "touch (screen, tap)"
     },
     {
      "ko": "헬멧",
@@ -1041,7 +1046,8 @@
      "rd": "keobeo",
      "en": "cover",
      "note": "u (as in cover) → 어",
-     "st": 3
+     "st": 3,
+     "meaning": "cover (lid, case)"
     },
     {
      "ko": "스캐너",

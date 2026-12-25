@@ -319,7 +319,7 @@
   "word": "것",
   "freq": 0.00468061,
   "cum_pct": 42.534,
-  "gloss_en": "thing / one",
+  "gloss_en": "thing; the one (that…)",
   "pos": "noun",
   "region": "R1"
  },
@@ -850,7 +850,7 @@
   "word": "때",
   "freq": 0.00156725,
   "cum_pct": 58.7028,
-  "gloss_en": "time / when",
+  "gloss_en": "time, moment (when)",
   "pos": "noun",
   "region": "R2"
  },
@@ -1183,7 +1183,7 @@
   "word": "너무",
   "freq": 0.00113758,
   "cum_pct": 63.521,
-  "gloss_en": "too, very",
+  "gloss_en": "too; so (very)",
   "pos": "adverb",
   "region": "R3"
  },
@@ -2569,7 +2569,7 @@
   "word": "막",
   "freq": 0.00041774,
   "cum_pct": 73.5474,
-  "gloss_en": "just now; roughly",
+  "gloss_en": "just now; carelessly",
   "pos": "adverb",
   "region": "R4"
  },
@@ -2650,7 +2650,7 @@
   "word": "딱",
   "freq": 0.00040698,
   "cum_pct": 73.919,
-  "gloss_en": "exactly",
+  "gloss_en": "exactly, just right",
   "pos": "adverb",
   "region": "R4"
  },
@@ -2668,7 +2668,7 @@
   "word": "얼마나",
   "freq": 0.00040495,
   "cum_pct": 74.0001,
-  "gloss_en": "how much",
+  "gloss_en": "how (much), to what degree",
   "pos": "adverb",
   "region": "R4"
  },
@@ -2902,7 +2902,7 @@
   "word": "술",
   "freq": 0.00036394,
   "cum_pct": 74.9929,
-  "gloss_en": "alcohol",
+  "gloss_en": "alcoholic drink",
   "pos": "noun",
   "region": "R4"
  },
@@ -2983,7 +2983,7 @@
   "word": "회장",
   "freq": 0.00034999,
   "cum_pct": 75.3103,
-  "gloss_en": "chairman",
+  "gloss_en": "chairman (company)",
   "pos": "noun",
   "region": "R4"
  },
@@ -3793,7 +3793,7 @@
   "word": "얼마",
   "freq": 0.00024187,
   "cum_pct": 77.8973,
-  "gloss_en": "how much",
+  "gloss_en": "how much (price)",
   "pos": "noun",
   "region": "R4"
  },
@@ -3811,7 +3811,7 @@
   "word": "전하",
   "freq": 0.00024045,
   "cum_pct": 77.9454,
-  "gloss_en": "Your Majesty",
+  "gloss_en": "Your Highness (to a king)",
   "pos": "noun",
   "region": "R4"
  },
@@ -4054,7 +4054,7 @@
   "word": "저거",
   "freq": 0.00022304,
   "cum_pct": 78.5728,
-  "gloss_en": "that thing",
+  "gloss_en": "that thing over there",
   "pos": "pronoun",
   "region": "R4"
  },
@@ -4360,7 +4360,7 @@
   "word": "대체",
   "freq": 0.00020676,
   "cum_pct": 79.3048,
-  "gloss_en": "substitute; on earth",
+  "gloss_en": "replacement; what on earth",
   "pos": "adverb",
   "region": "R4"
  },
@@ -4495,7 +4495,7 @@
   "word": "빼다",
   "freq": 0.00019772,
   "cum_pct": 79.6083,
-  "gloss_en": "take out",
+  "gloss_en": "to take out, remove",
   "pos": "verb",
   "region": "R4"
  },
@@ -4504,7 +4504,7 @@
   "word": "기분",
   "freq": 0.00019759,
   "cum_pct": 79.6281,
-  "gloss_en": "feeling",
+  "gloss_en": "mood",
   "pos": "noun",
   "region": "R4"
  },
@@ -4522,7 +4522,7 @@
   "word": "잠시",
   "freq": 0.00019707,
   "cum_pct": 79.6675,
-  "gloss_en": "for a while",
+  "gloss_en": "for a moment",
   "pos": "adverb",
   "region": "R4"
  },
@@ -4594,7 +4594,7 @@
   "word": "아침",
   "freq": 0.00019393,
   "cum_pct": 79.824,
-  "gloss_en": "morning",
+  "gloss_en": "morning; breakfast",
   "pos": "noun",
   "region": "R4"
  },
@@ -4648,7 +4648,7 @@
   "word": "별",
   "freq": 0.00019113,
   "cum_pct": 79.9394,
-  "gloss_en": "star",
+  "gloss_en": "star (in the sky)",
   "pos": "noun",
   "region": "R4"
  },
@@ -4657,7 +4657,7 @@
   "word": "어리다",
   "freq": 0.00019091,
   "cum_pct": 79.9585,
-  "gloss_en": "young",
+  "gloss_en": "young (a child)",
   "pos": "adjective",
   "region": "R4"
  },
@@ -5233,7 +5233,7 @@
   "word": "마마",
   "freq": 0.00016597,
   "cum_pct": 81.0958,
-  "gloss_en": "Your Majesty",
+  "gloss_en": "Your Majesty (royal family)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -5287,7 +5287,7 @@
   "word": "사",
   "freq": 0.00016442,
   "cum_pct": 81.195,
-  "gloss_en": "four",
+  "gloss_en": "four (number)",
   "pos": "numeral",
   "region": "R4+"
  },
@@ -5314,7 +5314,7 @@
   "word": "기자",
   "freq": 0.00016343,
   "cum_pct": 81.2442,
-  "gloss_en": "reporter",
+  "gloss_en": "reporter, journalist",
   "pos": "noun",
   "region": "R4+"
  },
@@ -5692,7 +5692,7 @@
   "word": "알아보다",
   "freq": 0.00014908,
   "cum_pct": 81.902,
-  "gloss_en": "find out; recognize",
+  "gloss_en": "to look into; to recognize",
   "pos": "verb",
   "region": "R4+"
  },
@@ -5782,7 +5782,7 @@
   "word": "다행",
   "freq": 0.00014495,
   "cum_pct": 82.0489,
-  "gloss_en": "fortunate",
+  "gloss_en": "a relief, lucky thing",
   "pos": "noun",
   "region": "R4+"
  },
@@ -5818,7 +5818,7 @@
   "word": "등",
   "freq": 0.00014374,
   "cum_pct": 82.1065,
-  "gloss_en": "etc. / rank / back",
+  "gloss_en": "back (body); etc.; rank",
   "pos": "noun",
   "region": "R4+"
  },
@@ -5845,7 +5845,7 @@
   "word": "어차피",
   "freq": 0.00014353,
   "cum_pct": 82.1496,
-  "gloss_en": "anyway",
+  "gloss_en": "anyway, in any case (no matter what)",
   "pos": "adverb",
   "region": "R4+"
  },
@@ -5854,7 +5854,7 @@
   "word": "도대체",
   "freq": 0.00014348,
   "cum_pct": 82.164,
-  "gloss_en": "on earth",
+  "gloss_en": "what on earth, how on earth",
   "pos": "adverb",
   "region": "R4+"
  },
@@ -5872,7 +5872,7 @@
   "word": "수사",
   "freq": 0.00014284,
   "cum_pct": 82.1926,
-  "gloss_en": "investigation",
+  "gloss_en": "criminal investigation",
   "pos": "noun",
   "region": "R4+"
  },
@@ -5908,7 +5908,7 @@
   "word": "조사",
   "freq": 0.00014198,
   "cum_pct": 82.2496,
-  "gloss_en": "investigation",
+  "gloss_en": "investigation, survey",
   "pos": "noun",
   "region": "R4+"
  },
@@ -6052,7 +6052,7 @@
   "word": "금방",
   "freq": 0.00013745,
   "cum_pct": 82.4727,
-  "gloss_en": "soon",
+  "gloss_en": "in a moment, soon",
   "pos": "adverb",
   "region": "R4+"
  },
@@ -6241,7 +6241,7 @@
   "word": "대답",
   "freq": 0.00013224,
   "cum_pct": 82.7552,
-  "gloss_en": "answer",
+  "gloss_en": "answer (spoken), reply",
   "pos": "noun",
   "region": "R4+"
  },
@@ -6763,7 +6763,7 @@
   "word": "복",
   "freq": 0.00011665,
   "cum_pct": 83.4776,
-  "gloss_en": "luck",
+  "gloss_en": "good fortune, blessing",
   "pos": "noun",
   "region": "R4+"
  },
@@ -6988,7 +6988,7 @@
   "word": "번호",
   "freq": 0.00011269,
   "cum_pct": 83.7651,
-  "gloss_en": "number",
+  "gloss_en": "number (phone, room)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -7033,7 +7033,7 @@
   "word": "잡히다",
   "freq": 0.00011178,
   "cum_pct": 83.8212,
-  "gloss_en": "get caught",
+  "gloss_en": "to get caught, be captured",
   "pos": "verb",
   "region": "R4+"
  },
@@ -7096,7 +7096,7 @@
   "word": "목숨",
   "freq": 0.00010997,
   "cum_pct": 83.8985,
-  "gloss_en": "life",
+  "gloss_en": "life (being alive)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -7339,7 +7339,7 @@
   "word": "처리",
   "freq": 0.00010489,
   "cum_pct": 84.1881,
-  "gloss_en": "handling",
+  "gloss_en": "dealing with, processing",
   "pos": "noun",
   "region": "R4+"
  },
@@ -7528,7 +7528,7 @@
   "word": "아무래도",
   "freq": 0.00010149,
   "cum_pct": 84.4047,
-  "gloss_en": "probably",
+  "gloss_en": "it seems likely, probably",
   "pos": "adverb",
   "region": "R4+"
  },
@@ -7753,7 +7753,7 @@
   "word": "삼",
   "freq": 9.8e-05,
   "cum_pct": 84.6534,
-  "gloss_en": "three",
+  "gloss_en": "three (number)",
   "pos": "numeral",
   "region": "R4+"
  },
@@ -7825,7 +7825,7 @@
   "word": "느낌",
   "freq": 9.705e-05,
   "cum_pct": 84.7315,
-  "gloss_en": "feeling",
+  "gloss_en": "feeling, impression",
   "pos": "noun",
   "region": "R4+"
  },
@@ -7942,7 +7942,7 @@
   "word": "멈추다",
   "freq": 9.606e-05,
   "cum_pct": 84.8569,
-  "gloss_en": "to stop",
+  "gloss_en": "to come to a stop",
   "pos": "verb",
   "region": "R4+"
  },
@@ -8131,7 +8131,7 @@
   "word": "깨다",
   "freq": 9.356e-05,
   "cum_pct": 85.0565,
-  "gloss_en": "to wake up; to break",
+  "gloss_en": "to wake up; to break (something)",
   "pos": "verb",
   "region": "R4+"
  },
@@ -8257,7 +8257,7 @@
   "word": "밝히다",
   "freq": 9.21e-05,
   "cum_pct": 85.1863,
-  "gloss_en": "reveal",
+  "gloss_en": "to reveal, make known",
   "pos": "verb",
   "region": "R4+"
  },
@@ -8329,7 +8329,7 @@
   "word": "가져가다",
   "freq": 9.136e-05,
   "cum_pct": 85.2596,
-  "gloss_en": "take away",
+  "gloss_en": "to take along, carry away",
   "pos": "verb",
   "region": "R4+"
  },
@@ -8428,7 +8428,7 @@
   "word": "원장",
   "freq": 8.886e-05,
   "cum_pct": 85.3583,
-  "gloss_en": "director",
+  "gloss_en": "director (clinic, academy)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -8716,7 +8716,7 @@
   "word": "꺼지다",
   "freq": 8.503e-05,
   "cum_pct": 85.6363,
-  "gloss_en": "go out; get lost",
+  "gloss_en": "to go out (light, fire); get lost!",
   "pos": "verb",
   "region": "R4+"
  },
@@ -8815,7 +8815,7 @@
   "word": "사모",
   "freq": 8.417e-05,
   "cum_pct": 85.7293,
-  "gloss_en": "madam",
+  "gloss_en": "madam (wife of a teacher or boss)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -9076,7 +9076,7 @@
   "word": "저런",
   "freq": 8.12e-05,
   "cum_pct": 85.9688,
-  "gloss_en": "that kind of",
+  "gloss_en": "that kind of (over there)",
   "pos": "determiner",
   "region": "R4+"
  },
@@ -9139,7 +9139,7 @@
   "word": "저것",
   "freq": 7.999e-05,
   "cum_pct": 86.0252,
-  "gloss_en": "that thing",
+  "gloss_en": "that thing over there",
   "pos": "pronoun",
   "region": "R4+"
  },
@@ -9373,7 +9373,7 @@
   "word": "자료",
   "freq": 7.672e-05,
   "cum_pct": 86.2291,
-  "gloss_en": "documents",
+  "gloss_en": "materials, data",
   "pos": "noun",
   "region": "R4+"
  },
@@ -9661,7 +9661,7 @@
   "word": "기대",
   "freq": 7.306e-05,
   "cum_pct": 86.4694,
-  "gloss_en": "expectation",
+  "gloss_en": "expectation, hope",
   "pos": "noun",
   "region": "R4+"
  },
@@ -9715,7 +9715,7 @@
   "word": "사업",
   "freq": 7.271e-05,
   "cum_pct": 86.5131,
-  "gloss_en": "business",
+  "gloss_en": "business, enterprise",
   "pos": "noun",
   "region": "R4+"
  },
@@ -9823,7 +9823,7 @@
   "word": "꺼내다",
   "freq": 7.215e-05,
   "cum_pct": 86.6,
-  "gloss_en": "take out",
+  "gloss_en": "to take out (from inside)",
   "pos": "verb",
   "region": "R4+"
  },
@@ -9949,7 +9949,7 @@
   "word": "고르다",
   "freq": 7.086e-05,
   "cum_pct": 86.7001,
-  "gloss_en": "choose",
+  "gloss_en": "to choose",
   "pos": "verb",
   "region": "R4+"
  },
@@ -10048,7 +10048,7 @@
   "word": "고민",
   "freq": 6.983e-05,
   "cum_pct": 86.7773,
-  "gloss_en": "worry",
+  "gloss_en": "worry, dilemma",
   "pos": "noun",
   "region": "R4+"
  },
@@ -10138,7 +10138,7 @@
   "word": "문자",
   "freq": 6.888e-05,
   "cum_pct": 86.8465,
-  "gloss_en": "text message; letter",
+  "gloss_en": "text message; written character",
   "pos": "noun",
   "region": "R4+"
  },
@@ -10228,7 +10228,7 @@
   "word": "젊다",
   "freq": 6.806e-05,
   "cum_pct": 86.9148,
-  "gloss_en": "young",
+  "gloss_en": "young (an adult)",
   "pos": "adjective",
   "region": "R4+"
  },
@@ -10363,7 +10363,7 @@
   "word": "국장",
   "freq": 6.591e-05,
   "cum_pct": 87.0152,
-  "gloss_en": "director",
+  "gloss_en": "bureau chief",
   "pos": "noun",
   "region": "R4+"
  },
@@ -10399,7 +10399,7 @@
   "word": "차라리",
   "freq": 6.543e-05,
   "cum_pct": 87.0414,
-  "gloss_en": "rather",
+  "gloss_en": "would rather",
   "pos": "adverb",
   "region": "R4+"
  },
@@ -10939,7 +10939,7 @@
   "word": "만지다",
   "freq": 6.043e-05,
   "cum_pct": 87.418,
-  "gloss_en": "touch",
+  "gloss_en": "to touch (with the hand)",
   "pos": "verb",
   "region": "R4+"
  },
@@ -10984,7 +10984,7 @@
   "word": "새로",
   "freq": 6.018e-05,
   "cum_pct": 87.4481,
-  "gloss_en": "newly",
+  "gloss_en": "newly, anew",
   "pos": "adverb",
   "region": "R4+"
  },
@@ -11209,7 +11209,7 @@
   "word": "곁",
   "freq": 5.858e-05,
   "cum_pct": 87.5964,
-  "gloss_en": "side",
+  "gloss_en": "side (next to someone)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -11290,7 +11290,7 @@
   "word": "표",
   "freq": 5.824e-05,
   "cum_pct": 87.6489,
-  "gloss_en": "ticket; table",
+  "gloss_en": "ticket; chart",
   "pos": "noun",
   "region": "R4+"
  },
@@ -11425,7 +11425,7 @@
   "word": "들키다",
   "freq": 5.686e-05,
   "cum_pct": 87.7352,
-  "gloss_en": "get caught",
+  "gloss_en": "to be found out",
   "pos": "verb",
   "region": "R4+"
  },
@@ -11452,7 +11452,7 @@
   "word": "장사",
   "freq": 5.673e-05,
   "cum_pct": 87.7523,
-  "gloss_en": "business",
+  "gloss_en": "selling, trade",
   "pos": "noun",
   "region": "R4+"
  },
@@ -11677,7 +11677,7 @@
   "word": "최선",
   "freq": 5.544e-05,
   "cum_pct": 87.8927,
-  "gloss_en": "the best",
+  "gloss_en": "one's best",
   "pos": "noun",
   "region": "R4+"
  },
@@ -11866,7 +11866,7 @@
   "word": "쓰러지다",
   "freq": 5.44e-05,
   "cum_pct": 88.0077,
-  "gloss_en": "collapse",
+  "gloss_en": "to collapse, fall over",
   "pos": "verb",
   "region": "R4+"
  },
@@ -11884,7 +11884,7 @@
   "word": "당분간",
   "freq": 5.427e-05,
   "cum_pct": 88.0186,
-  "gloss_en": "for a while",
+  "gloss_en": "for the time being",
   "pos": "adverb",
   "region": "R4+"
  },
@@ -11938,7 +11938,7 @@
   "word": "티",
   "freq": 5.384e-05,
   "cum_pct": 88.051,
-  "gloss_en": "T-shirt; hint",
+  "gloss_en": "T-shirt; trace, sign",
   "pos": "noun",
   "region": "R4+"
  },
@@ -11983,7 +11983,7 @@
   "word": "바닥",
   "freq": 5.346e-05,
   "cum_pct": 88.0778,
-  "gloss_en": "bottom",
+  "gloss_en": "floor, bottom surface",
   "pos": "noun",
   "region": "R4+"
  },
@@ -12001,7 +12001,7 @@
   "word": "증인",
   "freq": 5.341e-05,
   "cum_pct": 88.0885,
-  "gloss_en": "witness",
+  "gloss_en": "witness (in court)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -12028,7 +12028,7 @@
   "word": "수업",
   "freq": 5.32e-05,
   "cum_pct": 88.1045,
-  "gloss_en": "class",
+  "gloss_en": "class, lesson",
   "pos": "noun",
   "region": "R4+"
  },
@@ -12199,7 +12199,7 @@
   "word": "하필",
   "freq": 5.178e-05,
   "cum_pct": 88.2043,
-  "gloss_en": "of all things",
+  "gloss_en": "why, of all things",
   "pos": "adverb",
   "region": "R4+"
  },
@@ -12586,7 +12586,7 @@
   "word": "여사",
   "freq": 4.924e-05,
   "cum_pct": 88.4219,
-  "gloss_en": "madam",
+  "gloss_en": "madam, Mrs. (respectful)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -13378,7 +13378,7 @@
   "word": "저리",
   "freq": 4.527e-05,
   "cum_pct": 88.8375,
-  "gloss_en": "that way",
+  "gloss_en": "that way, over there",
   "pos": "adverb",
   "region": "R4+"
  },
@@ -13711,7 +13711,7 @@
   "word": "예상",
   "freq": 4.364e-05,
   "cum_pct": 89.0019,
-  "gloss_en": "expectation",
+  "gloss_en": "expectation, prediction",
   "pos": "noun",
   "region": "R4+"
  },
@@ -14170,7 +14170,7 @@
   "word": "덮다",
   "freq": 4.157e-05,
   "cum_pct": 89.2191,
-  "gloss_en": "cover",
+  "gloss_en": "to cover",
   "pos": "verb",
   "region": "R4+"
  },
@@ -14224,7 +14224,7 @@
   "word": "뺏다",
   "freq": 4.14e-05,
   "cum_pct": 89.244,
-  "gloss_en": "take away",
+  "gloss_en": "to snatch, take by force",
   "pos": "verb",
   "region": "R4+"
  },
@@ -14251,7 +14251,7 @@
   "word": "오히려",
   "freq": 4.127e-05,
   "cum_pct": 89.2564,
-  "gloss_en": "rather",
+  "gloss_en": "on the contrary",
   "pos": "adverb",
   "region": "R4+"
  },
@@ -14566,7 +14566,7 @@
   "word": "감",
   "freq": 4.01e-05,
   "cum_pct": 89.399,
-  "gloss_en": "persimmon; feeling",
+  "gloss_en": "persimmon; sense, feel",
   "pos": "noun",
   "region": "R4+"
  },
@@ -14620,7 +14620,7 @@
   "word": "서류",
   "freq": 3.98e-05,
   "cum_pct": 89.4229,
-  "gloss_en": "documents",
+  "gloss_en": "papers, documents",
   "pos": "noun",
   "region": "R4+"
  },
@@ -14683,7 +14683,7 @@
   "word": "예정",
   "freq": 3.954e-05,
   "cum_pct": 89.4507,
-  "gloss_en": "schedule",
+  "gloss_en": "plan (what is due to happen)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -14710,7 +14710,7 @@
   "word": "대기",
   "freq": 3.941e-05,
   "cum_pct": 89.4626,
-  "gloss_en": "waiting; atmosphere",
+  "gloss_en": "waiting; air around the earth",
   "pos": "noun",
   "region": "R4+"
  },
@@ -14989,7 +14989,7 @@
   "word": "재미",
   "freq": 3.847e-05,
   "cum_pct": 89.5833,
-  "gloss_en": "fun",
+  "gloss_en": "fun, enjoyment",
   "pos": "noun",
   "region": "R4+"
  },
@@ -15403,7 +15403,7 @@
   "word": "생명",
   "freq": 3.709e-05,
   "cum_pct": 89.7568,
-  "gloss_en": "life",
+  "gloss_en": "life (living thing)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -15529,7 +15529,7 @@
   "word": "목격자",
   "freq": 3.653e-05,
   "cum_pct": 89.8083,
-  "gloss_en": "witness",
+  "gloss_en": "eyewitness",
   "pos": "noun",
   "region": "R4+"
  },
@@ -15619,7 +15619,7 @@
   "word": "별거",
   "freq": 3.618e-05,
   "cum_pct": 89.8446,
-  "gloss_en": "big deal",
+  "gloss_en": "something special",
   "pos": "noun",
   "region": "R4+"
  },
@@ -15817,7 +15817,7 @@
   "word": "측",
   "freq": 3.554e-05,
   "cum_pct": 89.9236,
-  "gloss_en": "side",
+  "gloss_en": "side, party (in a matter)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -15826,7 +15826,7 @@
   "word": "대장",
   "freq": 3.545e-05,
   "cum_pct": 89.9271,
-  "gloss_en": "leader; colon",
+  "gloss_en": "leader, chief; large intestine",
   "pos": "noun",
   "region": "R4+"
  },
@@ -16276,7 +16276,7 @@
   "word": "무너지다",
   "freq": 3.394e-05,
   "cum_pct": 90.1007,
-  "gloss_en": "collapse",
+  "gloss_en": "to collapse (building), crumble",
   "pos": "verb",
   "region": "R4+"
  },
@@ -16780,7 +16780,7 @@
   "word": "합의",
   "freq": 3.256e-05,
   "cum_pct": 90.2865,
-  "gloss_en": "agreement",
+  "gloss_en": "agreement (reached by both sides)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -17581,7 +17581,7 @@
   "word": "수학",
   "freq": 3.076e-05,
   "cum_pct": 90.5684,
-  "gloss_en": "math",
+  "gloss_en": "mathematics",
   "pos": "noun",
   "region": "R4+"
  },
@@ -17707,7 +17707,7 @@
   "word": "감당",
   "freq": 3.05e-05,
   "cum_pct": 90.6112,
-  "gloss_en": "handle",
+  "gloss_en": "coping with, being able to bear",
   "pos": "noun",
   "region": "R4+"
  },
@@ -17806,7 +17806,7 @@
   "word": "경험",
   "freq": 3.041e-05,
   "cum_pct": 90.6447,
-  "gloss_en": "experience",
+  "gloss_en": "experience (noun)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -18346,7 +18346,7 @@
   "word": "이사장",
   "freq": 2.929e-05,
   "cum_pct": 90.8233,
-  "gloss_en": "chairman",
+  "gloss_en": "chairman of the board",
   "pos": "noun",
   "region": "R4+"
  },
@@ -18769,7 +18769,7 @@
   "word": "형수",
   "freq": 2.826e-05,
   "cum_pct": 90.9584,
-  "gloss_en": "sister-in-law",
+  "gloss_en": "older brother's wife (said by a man)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -18949,7 +18949,7 @@
   "word": "흔들리다",
   "freq": 2.8e-05,
   "cum_pct": 91.0146,
-  "gloss_en": "shake",
+  "gloss_en": "to shake, sway",
   "pos": "verb",
   "region": "R4+"
  },
@@ -19426,7 +19426,7 @@
   "word": "오전",
   "freq": 2.697e-05,
   "cum_pct": 91.1601,
-  "gloss_en": "morning",
+  "gloss_en": "a.m., before noon",
   "pos": "noun",
   "region": "R4+"
  },
@@ -19678,7 +19678,7 @@
   "word": "숫자",
   "freq": 2.649e-05,
   "cum_pct": 91.2348,
-  "gloss_en": "number",
+  "gloss_en": "number, digit",
   "pos": "noun",
   "region": "R4+"
  },
@@ -19696,7 +19696,7 @@
   "word": "취급",
   "freq": 2.645e-05,
   "cum_pct": 91.2401,
-  "gloss_en": "handling",
+  "gloss_en": "handling, treatment",
   "pos": "noun",
   "region": "R4+"
  },
@@ -19750,7 +19750,7 @@
   "word": "알",
   "freq": 2.641e-05,
   "cum_pct": 91.256,
-  "gloss_en": "egg",
+  "gloss_en": "egg (of any animal)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -19768,7 +19768,7 @@
   "word": "동의",
   "freq": 2.641e-05,
   "cum_pct": 91.2612,
-  "gloss_en": "agreement",
+  "gloss_en": "consent, agreement",
   "pos": "noun",
   "region": "R4+"
  },
@@ -20164,7 +20164,7 @@
   "word": "계약서",
   "freq": 2.572e-05,
   "cum_pct": 91.3758,
-  "gloss_en": "contract",
+  "gloss_en": "written contract",
   "pos": "noun",
   "region": "R4+"
  },
@@ -20281,7 +20281,7 @@
   "word": "단체",
   "freq": 2.546e-05,
   "cum_pct": 91.4091,
-  "gloss_en": "organization",
+  "gloss_en": "group, association",
   "pos": "noun",
   "region": "R4+"
  },
@@ -20533,7 +20533,7 @@
   "word": "마담",
   "freq": 2.498e-05,
   "cum_pct": 91.4798,
-  "gloss_en": "madam",
+  "gloss_en": "madam (bar owner)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -20767,7 +20767,7 @@
   "word": "추억",
   "freq": 2.455e-05,
   "cum_pct": 91.544,
-  "gloss_en": "memory",
+  "gloss_en": "memories (fond)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -20803,7 +20803,7 @@
   "word": "쌓다",
   "freq": 2.451e-05,
   "cum_pct": 91.5538,
-  "gloss_en": "pile up",
+  "gloss_en": "to pile up (things)",
   "pos": "verb",
   "region": "R4+"
  },
@@ -20956,7 +20956,7 @@
   "word": "흔들다",
   "freq": 2.417e-05,
   "cum_pct": 91.5952,
-  "gloss_en": "shake",
+  "gloss_en": "to shake (something)",
   "pos": "verb",
   "region": "R4+"
  },
@@ -21046,7 +21046,7 @@
   "word": "조만간",
   "freq": 2.408e-05,
   "cum_pct": 91.6193,
-  "gloss_en": "soon",
+  "gloss_en": "sooner or later, soon",
   "pos": "adverb",
   "region": "R4+"
  },
@@ -21289,7 +21289,7 @@
   "word": "출동",
   "freq": 2.369e-05,
   "cum_pct": 91.6838,
-  "gloss_en": "dispatch",
+  "gloss_en": "going out on a call (police, fire)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -21433,7 +21433,7 @@
   "word": "참석",
   "freq": 2.348e-05,
   "cum_pct": 91.7216,
-  "gloss_en": "attendance",
+  "gloss_en": "attending (an event)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -21937,7 +21937,7 @@
   "word": "밴드",
   "freq": 2.283e-05,
   "cum_pct": 91.8511,
-  "gloss_en": "band",
+  "gloss_en": "band (music); adhesive bandage",
   "pos": "noun",
   "region": "R4+"
  },
@@ -22234,7 +22234,7 @@
   "word": "계란",
   "freq": 2.236e-05,
   "cum_pct": 91.9257,
-  "gloss_en": "egg",
+  "gloss_en": "hen's egg",
   "pos": "noun",
   "region": "R4+"
  },
@@ -22288,7 +22288,7 @@
   "word": "여친",
   "freq": 2.231e-05,
   "cum_pct": 91.9391,
-  "gloss_en": "girlfriend",
+  "gloss_en": "girlfriend (short form)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -22351,7 +22351,7 @@
   "word": "아무런",
   "freq": 2.223e-05,
   "cum_pct": 91.9547,
-  "gloss_en": "any",
+  "gloss_en": "any (at all)",
   "pos": "determiner",
   "region": "R4+"
  },
@@ -23494,7 +23494,7 @@
   "word": "출석",
   "freq": null,
   "cum_pct": null,
-  "gloss_en": "attendance",
+  "gloss_en": "attendance (class)",
   "gloss_ko": "수업에 나옴",
   "pos": "n",
   "region": "Conv"
@@ -23744,7 +23744,7 @@
   "word": "소나기",
   "freq": null,
   "cum_pct": null,
-  "gloss_en": "shower",
+  "gloss_en": "sudden rain shower",
   "gloss_ko": "갑자기 쏟는 비",
   "pos": "n",
   "region": "Conv"
@@ -24034,7 +24034,7 @@
   "word": "어묵",
   "freq": null,
   "cum_pct": null,
-  "gloss_en": "fish cake",
+  "gloss_en": "Korean fish cake (boiled fish paste)",
   "gloss_ko": "생선살 음식",
   "pos": "n",
   "region": "Conv"
@@ -24344,7 +24344,7 @@
   "word": "일정표",
   "freq": null,
   "cum_pct": null,
-  "gloss_en": "schedule",
+  "gloss_en": "timetable",
   "gloss_ko": "계획 적은 표",
   "pos": "n",
   "region": "Conv"
@@ -24504,7 +24504,7 @@
   "word": "묵",
   "freq": null,
   "cum_pct": null,
-  "gloss_en": "acorn jelly",
+  "gloss_en": "acorn or bean jelly",
   "gloss_ko": "도토리 음식",
   "pos": "n",
   "region": "Conv"
@@ -24784,7 +24784,7 @@
   "word": "고리",
   "freq": null,
   "cum_pct": null,
-  "gloss_en": "ring, loop",
+  "gloss_en": "ring, loop (for hooking)",
   "gloss_ko": "둥근 걸이",
   "pos": "n",
   "region": "Conv"
@@ -25224,7 +25224,7 @@
   "word": "사이드",
   "freq": null,
   "cum_pct": null,
-  "gloss_en": "side dish",
+  "gloss_en": "side dish (extra order)",
   "gloss_ko": "곁들여 나오는 음식",
   "pos": "n",
   "region": "Conv"
@@ -25414,7 +25414,7 @@
   "word": "불어나다",
   "freq": null,
   "cum_pct": null,
-  "gloss_en": "to swell",
+  "gloss_en": "to increase, grow in amount",
   "gloss_ko": "양이 늘어나다",
   "pos": "v",
   "region": "Conv"
@@ -26024,7 +26024,7 @@
   "word": "걸어가다",
   "freq": null,
   "cum_pct": null,
-  "gloss_en": "to walk",
+  "gloss_en": "to go on foot",
   "gloss_ko": "걸어서 가다",
   "pos": "v",
   "region": "Conv"
@@ -26034,7 +26034,7 @@
   "word": "칼칼하다",
   "freq": null,
   "cum_pct": null,
-  "gloss_en": "spicy and crisp",
+  "gloss_en": "pleasantly spicy, sharp",
   "gloss_ko": "맵고 시원하다",
   "pos": "adj",
   "region": "Conv"
@@ -26274,7 +26274,7 @@
   "word": "센스",
   "freq": null,
   "cum_pct": null,
-  "gloss_en": "sense",
+  "gloss_en": "good sense, tact",
   "gloss_ko": "감각, 눈치",
   "pos": "n",
   "region": "Conv"
@@ -26284,7 +26284,7 @@
   "word": "보고서",
   "freq": null,
   "cum_pct": null,
-  "gloss_en": "report",
+  "gloss_en": "written report",
   "gloss_ko": "조사 결과를 적은 글",
   "pos": "n",
   "region": "Conv"
