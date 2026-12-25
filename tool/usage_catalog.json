@@ -1,5 +1,5 @@
 {
- "build": 102,
+ "build": 103,
  "pages": [
   {
    "page": "ep/r0_culture_a1",
@@ -642,6 +642,16 @@
    "title": "요일 필수 다이얼로그 · 월월월화수목금"
   },
   {
+   "page": "ep/tv_06",
+   "tier": "free",
+   "title": "이름과 가족 필수 다이얼로그 · 성이 다르네요?"
+  },
+  {
+   "page": "ep/tv_07",
+   "tier": "free",
+   "title": "호칭 필수 다이얼로그 · 오빠라고 불러요"
+  },
+  {
    "page": "ep/n_l1_01",
    "tier": "pro",
    "title": "아빠 연락"
@@ -765,6 +775,11 @@
    "page": "ep/tv_09",
    "tier": "free",
    "title": "시제 필수 다이얼로그 · 충전기는 꽂았어?"
+  },
+  {
+   "page": "ep/tv_11",
+   "tier": "free",
+   "title": "명사 + 하다 필수 다이얼로그 · \"사랑해요\"는 한국어로만"
   },
   {
    "page": "ep/n_l1_17",

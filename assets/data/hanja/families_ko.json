@@ -137,7 +137,7 @@
 {
 "ch": "胡",
 "hun": "되 호",
-"en": "Barbarian, Foreign",
+"en": "Northern Peoples (old), Foreign",
 "edu": "고"
 },
 {
@@ -192,7 +192,7 @@
 {
 "ch": "侍",
 "hun": "모실 시",
-"en": "Waiter, Samurai",
+"en": "Serve, Attend",
 "edu": "고"
 }
 ]
@@ -809,7 +809,7 @@
 {
 "ch": "佛",
 "hun": "부처 불",
-"en": "Buddha, The Dead",
+"en": "Buddha",
 "edu": "중"
 },
 {
@@ -1139,7 +1139,7 @@
 {
 "root": "召",
 "hun": "부를 소",
-"en": "Seduce",
+"en": "Call, Summon",
 "members": [
 {
 "ch": "招",
@@ -1598,7 +1598,7 @@
 {
 "ch": "琴",
 "hun": "거문고 금",
-"en": "Harp, Koto",
+"en": "Zither, Harp",
 "edu": "고"
 },
 {

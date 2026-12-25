@@ -14,7 +14,7 @@
  },
  "by": "claude 2026-12-13 (사용자와 함께 다듬음)",
  "series": "토크버스 필수 회화",
- "draft": true,
+ "draft": false,
  "turns": [
   {
    "num": 1,
@@ -78,39 +78,34 @@
   {
    "num": 10,
    "speaker": "A",
-   "ko": "동생은 이름만 불러요? 그건 쉽네요.",
-   "en": "You just use the name for a younger one? That's easy."
+   "ko": "동생은 이름만 불러요? 그건 쉽네요. 그럼 하나 씨는 지호 씨를 뭐라고 불러요?",
+   "en": "You just use the name for a younger one? That's easy. Then what does Hana call Jiho?"
   },
   {
    "num": 11,
-   "speaker": "A",
-   "ko": "그럼 하나 씨는 지호 씨를 뭐라고 불러요?",
-   "en": "Then what does Hana call Jiho?"
-  },
-  {
-   "num": 12,
    "speaker": "E",
    "ko": "…지호 오빠요.",
    "en": "…Jiho oppa.",
    "note": "Being called 오빠 for the first time can feel special — that is why Jiho blushes."
   },
   {
-   "num": 13,
+   "num": 12,
    "speaker": "C",
    "ko": "어… 한 번만 더 불러 줘.",
    "en": "Uh… say that one more time."
   },
   {
-   "num": 14,
+   "num": 13,
    "speaker": "E",
    "ko": "싫어요, 지호 씨.",
    "en": "No, Jiho-ssi."
   },
   {
-   "num": 15,
+   "num": 14,
    "speaker": "B",
    "ko": "하하, 지호 얼굴이 빨개졌어요!",
    "en": "Haha, Jiho's face has turned red!"
   }
- ]
+ ],
+ "confirmed": "2026-12-25"
 }

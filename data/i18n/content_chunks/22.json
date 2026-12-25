@@ -1,0 +1,304 @@
+{
+"1": {
+"en": "이름과 가족 필수 다이얼로그 · 성이 다르네요?",
+"ko": "이름과 가족 필수 다이얼로그 · 성이 다르네요?",
+"hint": "Must-know names and family dialogue: 성, 아버지, 어머니, 할아버지, 할머니"
+},
+"2": {
+"en": "Must-know names and family dialogue: 성, 아버지, 어머니, 할아버지, 할머니"
+},
+"3": {
+"en": "'나'가 지호에게 한국 이름과 가족의 성에 대해 묻는다.",
+"ko": "'나'가 지호에게 한국 이름과 가족의 성에 대해 묻는다."
+},
+"4": {
+"en": "Jiho, is your name Kim Jiho? Or Jiho Kim?",
+"ko": "지호 씨 이름은 김지호예요? 지호 김이에요?"
+},
+"5": {
+"en": "It's Kim Jiho. In Korea the family name comes first. Kim is my family name.",
+"ko": "김지호예요. 한국에서는 성이 앞에 와요. 김이 성이에요."
+},
+"6": {
+"en": "성 = family name. Korean names put the family name first: 김 + 지호.",
+"ko": "김지호예요. 한국에서는 성이 앞에 와요. 김이 성이에요."
+},
+"7": {
+"en": "Ah, then your father's and mother's names must both start with Kim.",
+"ko": "아, 그럼 아버지와 어머니 모두 김으로 시작하겠네요."
+},
+"8": {
+"en": "No. My father is a Kim, and my mother is a Park.",
+"ko": "아니요. 아버지는 김 씨, 어머니는 박 씨세요."
+},
+"9": {
+"en": "Family name + 씨 means “a member of the … family”: 김 씨, 박 씨. …세요 is the polite ending used when talking about older people such as parents.",
+"ko": "아니요. 아버지는 김 씨, 어머니는 박 씨세요."
+},
+"10": {
+"en": "Oh? Your mother has a different family name?",
+"ko": "어? 어머니는 성이 다르네요?"
+},
+"11": {
+"en": "Yes, in Korea your family name doesn't change when you marry.",
+"ko": "네, 한국에서는 결혼해도 성이 안 바뀌어요."
+},
+"12": {
+"en": "Korean women keep their own family name after marriage.",
+"ko": "네, 한국에서는 결혼해도 성이 안 바뀌어요."
+},
+"13": {
+"en": "Then is your grandmother's family name different, too?",
+"ko": "그럼 할머니도 성이 달라요?"
+},
+"14": {
+"en": "Yes, my grandfather is a Kim and my grandmother is a Lee.",
+"ko": "네, 할아버지는 김 씨, 할머니는 이 씨예요."
+},
+"15": {
+"en": "Family words: 아버지, 어머니, 할아버지, 할머니.",
+"ko": "네, 할아버지는 김 씨, 할머니는 이 씨예요."
+},
+"16": {
+"en": "Wow, one family, but Kim, Park, Lee… all different.",
+"ko": "와, 가족인데 김, 박, 이… 다 다르네요."
+},
+"17": {
+"en": "Children usually take their father's family name. That's why I'm Kim Jiho.",
+"ko": "아이는 보통 아버지 성을 받아요. 그래서 저는 김지호예요."
+},
+"18": {
+"en": "Children usually take the father's family name.",
+"ko": "아이는 보통 아버지 성을 받아요. 그래서 저는 김지호예요."
+},
+"19": {
+"en": "So if I marry a Korean, my family name stays the same, too?",
+"ko": "그럼 저도 한국 사람이랑 결혼하면 성이 그대로예요?"
+},
+"20": {
+"en": "Yes, it stays the same. …Even if you marry me.",
+"ko": "네, 그대로예요. …저랑 결혼해도요."
+},
+"21": {
+"en": "What? What did you just say?",
+"ko": "네? 지금 뭐라고 했어요?"
+},
+"22": {
+"en": "Oh, nothing! Just… for example.",
+"ko": "아, 아니에요! 그냥… 예를 들면요."
+},
+"23": {
+"en": "호칭 필수 다이얼로그 · 오빠라고 불러요",
+"ko": "호칭 필수 다이얼로그 · 오빠라고 불러요",
+"hint": "Must-know titles dialogue: 오빠, 형, 누나, 언니, 동생"
+},
+"24": {
+"en": "Must-know titles dialogue: 오빠, 형, 누나, 언니, 동생"
+},
+"25": {
+"en": "친구들 모임에 처음 온 '나'. 서로 부르는 말이 다 달라서 놀란다. 민준이 제일 나이가 많고, 수아, 지호, 하나 순서다.",
+"ko": "친구들 모임에 처음 온 '나'. 서로 부르는 말이 다 달라서 놀란다. 민준이 제일 나이가 많고, 수아, 지호, 하나 순서다."
+},
+"26": {
+"en": "Minjun oppa, over here!",
+"ko": "민준 오빠, 여기예요!"
+},
+"27": {
+"en": "오빠 = what a woman calls an older brother or an older male friend.",
+"ko": "민준 오빠, 여기예요!"
+},
+"28": {
+"en": "Minjun hyeong, hello!",
+"ko": "민준이 형, 안녕하세요!"
+},
+"29": {
+"en": "형 = what a man calls an older brother or an older male friend.",
+"ko": "민준이 형, 안녕하세요!"
+},
+"30": {
+"en": "Huh? Sua says oppa, Jiho says hyeong? Does Minjun have two names?",
+"ko": "어? 수아 씨는 오빠, 지호 씨는 형? 민준 씨는 이름이 두 개예요?"
+},
+"31": {
+"en": "Haha, no. Women call me oppa. Men call me hyeong.",
+"ko": "하하, 아니에요. 여자는 오빠라고 불러요. 남자는 형이라고 불러요."
+},
+"32": {
+"en": "Then what do you call Sua?",
+"ko": "그럼 수아 씨는 뭐라고 불러요?"
+},
+"33": {
+"en": "I call her Sua nuna. She's older than me.",
+"ko": "저는 수아 누나라고 불러요. 누나가 저보다 나이가 많아요."
+},
+"34": {
+"en": "누나 = what a man calls an older sister or an older female friend.",
+"ko": "저는 수아 누나라고 불러요. 누나가 저보다 나이가 많아요."
+},
+"35": {
+"en": "I call her Sua eonni. Because I'm a woman.",
+"ko": "저는 수아 언니라고 불러요. 저는 여자니까요."
+},
+"36": {
+"en": "언니 = what a woman calls an older sister or an older female friend.",
+"ko": "저는 수아 언니라고 불러요. 저는 여자니까요."
+},
+"37": {
+"en": "Oppa, hyeong, nuna, eonni… that's hard! Then what about Hana?",
+"ko": "오빠, 형, 누나, 언니… 어려워요! 그럼 하나 씨는요?"
+},
+"38": {
+"en": "Hana is our dongsaeng. She's the youngest. We just call her “Hana-ya”.",
+"ko": "하나는 우리 동생이에요. 제일 어려요. 그냥 “하나야” 하고 불러요."
+},
+"39": {
+"en": "동생 = a younger sibling or younger friend. You just call them by name, often with 아/야.",
+"ko": "하나는 우리 동생이에요. 제일 어려요. 그냥 “하나야” 하고 불러요."
+},
+"40": {
+"en": "You just use the name for a younger one? That's easy. Then what does Hana call Jiho?",
+"ko": "동생은 이름만 불러요? 그건 쉽네요. 그럼 하나 씨는 지호 씨를 뭐라고 불러요?"
+},
+"41": {
+"en": "…Jiho oppa.",
+"ko": "…지호 오빠요."
+},
+"42": {
+"en": "Being called 오빠 for the first time can feel special — that is why Jiho blushes.",
+"ko": "…지호 오빠요."
+},
+"43": {
+"en": "Uh… say that one more time.",
+"ko": "어… 한 번만 더 불러 줘."
+},
+"44": {
+"en": "No, Jiho-ssi.",
+"ko": "싫어요, 지호 씨."
+},
+"45": {
+"en": "Haha, Jiho's face has turned red!",
+"ko": "하하, 지호 얼굴이 빨개졌어요!"
+},
+"46": {
+"en": "하나",
+"ko": "하나",
+"hint": "Korean personal name"
+},
+"47": {
+"en": "명사 + 하다 필수 다이얼로그 · \"사랑해요\"는 한국어로만",
+"ko": "명사 + 하다 필수 다이얼로그 · \"사랑해요\"는 한국어로만",
+"hint": "Noun + 하다 dialogue with the most common 하다 verbs: 말하다, 일하다, 잘하다, 못하다, 생각하다, 얘기하다, 전화하다, 사랑하다, 걱정하다, 시작하다, 약속하다. One verb, three shapes: 전화해요 / 전화했어요 / 전화할 거예요."
+},
+"48": {
+"en": "Noun + 하다 dialogue with the most common 하다 verbs: 말하다, 일하다, 잘하다, 못하다, 생각하다, 얘기하다, 전화하다, 사랑하다, 걱정하다, 시작하다, 약속하다. One verb, three shapes: 전화해요 / 전화했어요 / 전화할 거예요."
+},
+"49": {
+"en": "'나'가 전화를 끊으며 마지막 말만 한국어로 한다: 「사랑해요!」 옆에서 들은 친구 하윤은 '나'에게 애인이 생겼다고 생각하고 이것저것 캐묻는다. 알고 보니 전화 상대는 엄마다.",
+"ko": "'나'가 전화를 끊으며 마지막 말만 한국어로 한다: 「사랑해요!」 옆에서 들은 친구 하윤은 '나'에게 애인이 생겼다고 생각하고 이것저것 캐묻는다. 알고 보니 전화 상대는 엄마다."
+},
+"50": {
+"en": "I love you!",
+"ko": "사랑해요!"
+},
+"51": {
+"en": "사랑 + 하다 = love + do. Add 하다 to the noun 사랑 and you have a verb.",
+"ko": "사랑해요!"
+},
+"52": {
+"en": "Huh? Did you just say “I love you”? Who is it?",
+"ko": "어? 방금 \"사랑해요\"라고 말했어요? 누구예요?"
+},
+"53": {
+"en": "말 (words, speech) + 하다 = speak, say. 말했어요 = said: 했 = 해 + ㅆ. \"…\"라고 말하다 = to say “…”.",
+"ko": "어? 방금 \"사랑해요\"라고 말했어요? 누구예요?"
+},
+"54": {
+"en": "Oh… we call every day. We talk every day.",
+"ko": "아… 매일 전화해요. 매일 얘기해요."
+},
+"55": {
+"en": "얘기 (talk, story) + 하다 = talk, chat. 전화해요, 얘기해요 = the “now / usually” shape. 매일 = every day.",
+"ko": "아… 매일 전화해요. 매일 얘기해요."
+},
+"56": {
+"en": "Where does that person work?",
+"ko": "그분은 어디에서 일해요?"
+},
+"57": {
+"en": "일 (work) + 하다 = work. 그분 = that person (polite).",
+"ko": "그분은 어디에서 일해요?"
+},
+"58": {
+"en": "At a hospital. And a really good cook, too.",
+"ko": "병원에서 일해요. 요리도 아주 잘해요."
+},
+"59": {
+"en": "잘 (well) + 하다 = do well, be good at. 요리도 잘해요 = is good at cooking, too.",
+"ko": "병원에서 일해요. 요리도 아주 잘해요."
+},
+"60": {
+"en": "Wow… and does that person think about you a lot, too, {name}?",
+"ko": "와… 그분도 {name} 씨를 많이 생각해요?"
+},
+"61": {
+"en": "생각 (thought) + 하다 = think + do. 많이 = a lot.",
+"ko": "와… 그분도 {name} 씨를 많이 생각해요?"
+},
+"62": {
+"en": "Yes. Worries about me too much. Says “Have you eaten?” every day.",
+"ko": "네. 저를 너무 걱정해요. 매일 \"밥 먹었어?\"라고 말해요."
+},
+"63": {
+"en": "걱정 (worry) + 하다 = worry. 말해요 is the “now” shape of 말했어요 in line 2. 밥 먹었어? is how Koreans show they care.",
+"ko": "네. 저를 너무 걱정해요. 매일 \"밥 먹었어?\"라고 말해요."
+},
+"64": {
+"en": "Lucky you… When did it start?",
+"ko": "좋겠다… 언제 시작했어요?"
+},
+"65": {
+"en": "시작 (start) + 하다 = start. 좋겠다 = “that must be nice”, said with a little envy.",
+"ko": "좋겠다… 언제 시작했어요?"
+},
+"66": {
+"en": "Start? Um… when I was a baby. It's my mom.",
+"ko": "시작요? 음… 제가 아기 때요. 우리 엄마예요."
+},
+"67": {
+"en": "아기 때 = when (I was) a baby. 우리 엄마 = my mom; Koreans say 우리 (“our”) for family.",
+"ko": "시작요? 음… 제가 아기 때요. 우리 엄마예요."
+},
+"68": {
+"en": "Your mom?! I thought it was your sweetheart!",
+"ko": "엄마요?! 저는 애인이라고 생각했어요!"
+},
+"69": {
+"en": "생각했어요 = thought: the “before” shape of 생각해요 in line 6. 애인 = sweetheart, boyfriend or girlfriend.",
+"ko": "엄마요?! 저는 애인이라고 생각했어요!"
+},
+"70": {
+"en": "Haha, no. I promised my mom. I called yesterday too. I'll call tomorrow too.",
+"ko": "하하, 아니에요. 엄마랑 약속했어요. 어제도 전화했어요. 내일도 전화할 거예요."
+},
+"71": {
+"en": "약속 (promise) + 하다 = promise. One word, three shapes: 전화해요 (line 3) / 전화했어요 / 전화할 거예요. 랑 = with.",
+"ko": "하하, 아니에요. 엄마랑 약속했어요. 어제도 전화했어요. 내일도 전화할 거예요."
+},
+"72": {
+"en": "But is your mom good at Korean?",
+"ko": "그런데 엄마가 한국어를 잘해요?"
+},
+"73": {
+"en": "No, not at all. That's why I only say “I love you” in Korean.",
+"ko": "아니요, 하나도 못해요. 그래서 \"사랑해요\"는 한국어로만 말해요."
+},
+"74": {
+"en": "못 (not able) + 하다 = be bad at, the opposite of 잘하다. 하나도 못해요 = can't do it at all. 한국어로만 = only in Korean.",
+"ko": "아니요, 하나도 못해요. 그래서 \"사랑해요\"는 한국어로만 말해요."
+},
+"75": {
+"en": "하윤",
+"ko": "하윤",
+"hint": "Korean personal name"
+}
+}
