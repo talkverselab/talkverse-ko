@@ -118,8 +118,9 @@ class SeedLoader {
   Future<void> _seedVocab() async {
     final raw = await rootBundle.loadString(assetPath('assets/seed/vocab.json'));
     final list = (json.decode(raw) as List).cast<Map<String, dynamic>>();
-    for (final m in list) {
-      await db.into(db.vocab).insert(
+    // 3천 개를 하나씩 넣으면 첫 실행이 늦다 — 한 묶음으로
+    await db.batch((b) => b.insertAll(db.vocab, [
+          for (final m in list)
             VocabCompanion.insert(
               word: m['word'] as String,
               rank: m['rank'] as int,
@@ -128,8 +129,7 @@ class SeedLoader {
               glossEn: Value(m['gloss_en'] as String?),
               pos: Value(m['pos'] as String?),
             ),
-          );
-    }
+        ]));
   }
 
   Future<void> _seedParticles() async {

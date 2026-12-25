@@ -24,7 +24,9 @@ import 'state/app_state.dart';
 /// 임베드 약속(talkverse-uk docs/talkverse-app/DESIGN.md, 2026-11-09) — 단독 앱 main() 과 통합 앱이 같은 두 함수를 쓴다.
 /// 통합 앱: `await embedInit(embedded: true); … embedApp(onSwitchLanguage: …)`. 단독: main.dart.
 late AppDatabase _db;
-bool _syncFirst = false;
+
+/// 켤 때 할 일(낱말 채우기·서버 원고·그림 목록)의 결과 — null 이면 아직 하는 중(시작 화면), 끝나면 내려받기 화면을 띄울지.
+ValueNotifier<bool?> _startup = ValueNotifier(null);
 
 /// 가격표 = ~/talkverse/PRICING.md(사용자 확정 2026-11-09, 언어 1개 평생 인상 2026-11-28) — 앱 할인가(30%)·앱 정가. 스토어 등록 목록 docs/STORE_PRODUCTS.md
 const plans = [
@@ -46,22 +48,10 @@ Future<void> embedInit({bool embedded = false}) async {
   ReviewService.keyPrefix = '${Embed.code}_';
   await migrateStorage();
   _db = AppDatabase();
-  await SeedLoader(_db).ensureSeeded();
   await AppLangPrefs.load();
   await LearnerPrefs.load();
   await ReviewService.instance.load(file: File('${(await getApplicationDocumentsDirectory()).path}/${pk('review_items.json')}'));
   ReviewText.en = !AppLangPrefs.isKo;
-  // 회화 원고는 켤 때마다 무조건 서버 판을 확인해 받는다 — 그림·음성 내려받기와 따로(일본어앱 빌드 114, 사용자 지시 2026-11-17).
-  // 느린 망에서는 startupWait 까지만 기다리고 앱을 연다(받기는 뒤에서 이어지고, 끝나면 회화 목록을 다시 읽는다).
-  try {
-    await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait);
-  } catch (_) {}
-  // 그림 기기 내려받기 — 매니페스트가 바뀌었으면 시작 때 로딩 화면, 오프라인이면 바로 홈.
-  final view = WidgetsBinding.instance.platformDispatcher.views.first;
-  final shortest = view.physicalSize.shortestSide / view.devicePixelRatio;
-  try {
-    _syncFirst = await ContentSync.instance.init(large: shortest >= 600, female: LearnerPrefs.isFemale).timeout(const Duration(seconds: 10));
-  } catch (_) {}
   // 화면 열람 기록(환불 규정의 열람률, uk 2026-11-28) — 실패해도 앱 동작에 영향 없음. 뒤로 갈 때 모아 둔 기록을 보낸다.
   int? build;
   try {
@@ -71,6 +61,41 @@ Future<void> embedInit({bool embedded = false}) async {
   WidgetsBinding.instance.addObserver(_UsageFlush());
   Account.load(); // 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음) — Talkverse ID
   Purchase.configure(Embed.code, plans);
+  final startup = _startup = ValueNotifier<bool?>(null);
+  _startupWork(_db).then((v) => startup.value = v); // 기다리지 않는다 — 첫 화면을 먼저 그린다(12-25)
+}
+
+/// 시간이 걸리는 시작 일 — 화면을 그린 뒤 셋을 함께 한다. 하나가 실패해도 앱은 열린다.
+Future<bool> _startupWork(AppDatabase db) async {
+  Future<void> seed() async {
+    try {
+      await SeedLoader(db).ensureSeeded();
+    } catch (e) {
+      debugPrint('SeedLoader: $e');
+    }
+  }
+
+  // 회화 원고는 켤 때마다 무조건 서버 판을 확인해 받는다 — 그림·음성 내려받기와 따로(일본어앱 빌드 114, 사용자 지시 2026-11-17).
+  // 느린 망에서는 startupWait 까지만 기다리고 앱을 연다(받기는 뒤에서 이어지고, 끝나면 회화 목록을 다시 읽는다).
+  Future<void> script() async {
+    try {
+      if (await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait)) await AppLangPrefs.reload(); // 새 대사의 번역도 이번 실행부터
+    } catch (_) {}
+  }
+
+  // 그림 기기 내려받기 — 매니페스트가 바뀌었으면 시작 때 로딩 화면, 오프라인이면 바로 홈.
+  Future<bool> art() async {
+    final view = WidgetsBinding.instance.platformDispatcher.views.first;
+    final shortest = view.physicalSize.shortestSide / view.devicePixelRatio;
+    try {
+      return await ContentSync.instance.init(large: shortest >= 600, female: LearnerPrefs.isFemale).timeout(const Duration(seconds: 10));
+    } catch (_) {
+      return false;
+    }
+  }
+
+  final (_, _, syncFirst) = await (seed(), script(), art()).wait;
+  return syncFirst;
 }
 
 class _UsageFlush with WidgetsBindingObserver {
@@ -88,7 +113,7 @@ Widget embedApp({VoidCallback? onSwitchLanguage}) {
       Provider<AppDatabase>.value(value: _db),
       ChangeNotifierProvider(create: (_) => AppState()),
     ],
-    child: KUniverseApp(syncFirst: _syncFirst),
+    child: KUniverseApp(startup: _startup),
   );
 }
 

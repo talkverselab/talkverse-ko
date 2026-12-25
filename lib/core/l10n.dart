@@ -80,6 +80,9 @@ class AppLangPrefs {
     lang.value = l;
   }
 
+  /// 서버 원고를 새로 받은 뒤 번역 묶음을 다시 읽는다.
+  static Future<void> reload() => _loadBundle(lang.value.code);
+
   static Future<void> set(AppLang l) async {
     chosen = true;
     await _loadBundle(l.code);
