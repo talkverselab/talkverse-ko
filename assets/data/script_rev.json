@@ -398,7 +398,7 @@
 "i18n/vi.json": "f1b505276cf5",
 "i18n/zh-Hant.json": "5169c8b0c1dd",
 "i18n_content/de.json": "5039dabcad92",
-"i18n_content/en.json": "482dbb4f5cd8",
+"i18n_content/en.json": "8929928b9a4f",
 "i18n_content/es.json": "f38136c89cdd",
 "i18n_content/fil.json": "97a3776b13f5",
 "i18n_content/fr.json": "e1abdedb2b6a",
@@ -424,5 +424,5 @@
 "topik/practice_ko.json": "beb2c828687f",
 "vocab/loanwords.json": "2745d4052618"
 },
-"rev": 46
+"rev": 47
 }
