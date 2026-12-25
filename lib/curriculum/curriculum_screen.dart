@@ -17,7 +17,7 @@ class CurriculumScreen extends StatefulWidget {
   State<CurriculumScreen> createState() => _CurriculumScreenState();
 }
 
-class _CurriculumScreenState extends State<CurriculumScreen> {
+class _CurriculumScreenState extends State<CurriculumScreen> with DramaRefresh {
   final _svc = CurriculumService.instance;
   bool _loading = true;
   bool _picking = false; // 다이얼로그 고르는 중
@@ -690,7 +690,7 @@ class CurriculumHomeCard extends StatefulWidget {
   State<CurriculumHomeCard> createState() => _CurriculumHomeCardState();
 }
 
-class _CurriculumHomeCardState extends State<CurriculumHomeCard> {
+class _CurriculumHomeCardState extends State<CurriculumHomeCard> with DramaRefresh {
   final _svc = CurriculumService.instance;
   bool _ready = false;
 

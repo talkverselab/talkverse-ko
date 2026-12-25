@@ -76,16 +76,20 @@ class AppLangPrefs {
     if (v == 'zh') v = 'zh-Hant'; // 옛 「中文」(간체) → 번체(대만 표기)
     chosen = v != null;
     final l = v == null ? guess() : AppLang.of(v);
-    await _loadBundle(l.code);
+    await _loadBundle(_want = l.code);
     lang.value = l;
   }
 
   /// 서버 원고를 새로 받은 뒤 번역 묶음을 다시 읽는다.
-  static Future<void> reload() => _loadBundle(lang.value.code);
+  static Future<void> reload() => _loadBundle(_want ?? lang.value.code);
+
+  /// 지금 쓰려는 언어 — 읽는 사이 언어가 바뀌었으면 읽은 것을 버린다.
+  static String? _want;
 
   static Future<void> set(AppLang l) async {
     chosen = true;
-    await _loadBundle(l.code);
+    await _loadBundle(_want = l.code);
+    if (_want != l.code) return; // 그사이 다른 언어를 골랐다
     lang.value = l;
     final p = await SharedPreferences.getInstance();
     await p.setString(_key, l.code);
@@ -94,23 +98,25 @@ class AppLangPrefs {
   /// 번역 묶음 `i18n/<코드>.json` = {"s": {한국어: 번역}} — 앱 안 + 서버 원고(빌드 없이 고침).
   static Map<String, String> _bundle = const {};
   static Future<void> _loadBundle(String code) async {
-    _bundle = const {};
-    _gloss = const {};
-    if (code == 'ko') return;
-    {
+    // 다 읽은 다음 한꺼번에 바꾼다 — 먼저 비우면 화면이 잠깐 한국어·영어로 비친다
+    var bundle = const <String, String>{}, gloss = const <String, String>{};
+    if (code != 'ko') {
       // 영어도 받는다 — 회화 편 제목은 한국어가 원문이라 영어 화면용 번역이 이 묶음에 들어 있다(12-08)
       try {
         final g = json.decode(await ScriptSync.instance.load('i18n_content/$code.json')) as Map<String, dynamic>; // 서버 원고 — 끝난 언어부터 빌드 없이 올린다
-        _gloss = (g['s'] as Map<String, dynamic>).cast<String, String>();
+        gloss = (g['s'] as Map<String, dynamic>).cast<String, String>();
       } catch (_) {/* 뜻풀이 묶음이 없는 언어는 영어 */}
+      try {
+        final j = json.decode(await ScriptSync.instance.load('i18n/$code.json')) as Map<String, dynamic>;
+        bundle = {
+          for (final e in (j['s'] as Map<String, dynamic>? ?? const {}).entries)
+            if (e.value is String && (e.value as String).isNotEmpty) e.key: e.value as String,
+        };
+      } catch (_) {/* 묶음이 없으면 앱 안 사전 → 영어 */}
     }
-    try {
-      final j = json.decode(await ScriptSync.instance.load('i18n/$code.json')) as Map<String, dynamic>;
-      _bundle = {
-        for (final e in (j['s'] as Map<String, dynamic>? ?? const {}).entries)
-          if (e.value is String && (e.value as String).isNotEmpty) e.key: e.value as String,
-      };
-    } catch (_) {/* 묶음이 없으면 앱 안 사전 → 영어 */}
+    if (_want != null && _want != code) return;
+    _bundle = bundle;
+    _gloss = gloss;
   }
 
   /// 뜻풀이 묶음 `i18n_content/<코드>.json` = {"s": {영어: 번역}} — 회화 뜻·메모, 낱말 뜻.

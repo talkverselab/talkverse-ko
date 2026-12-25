@@ -33,14 +33,14 @@ class ScriptSync {
 
   static const root = 'https://auth.talkverse.uk/art/script/ko';
   static const _kBaseline = 'assets/data/script_rev.json';
-  static const startupWait = Duration(seconds: 15);
+  static const startupWait = Duration(seconds: 3);
 
   Directory? _testDir;
   Map<String, dynamic>? _testBaseline;
   Future<String?> Function(String url)? _fetch;
 
   Directory? _dir;
-  bool _ready = false;
+  Future<void>? _init;
   int baseRev = 0;
   Map<String, String> _base = {};
 
@@ -60,9 +60,9 @@ class ScriptSync {
   Iterable<String> get added => _over.keys.where((p) => !_base.containsKey(p));
 
   /// 기기 상태만 읽는다(네트워크 없음). 여러 번 불러도 한 번만.
-  Future<void> init() async {
-    if (_ready) return;
-    _ready = true;
+  /// 읽는 중에 또 부르면 그것이 끝나기를 함께 기다린다(바로 돌아가면 서버 확인이 건너뛰어진다).
+  Future<void> init() => _init ??= _load();
+  Future<void> _load() async {
     try {
       final b = _testBaseline ?? json.decode(utf8.decode((await rootBundle.load(assetPath(_kBaseline))).buffer.asUint8List())) as Map<String, dynamic>;
       baseRev = (b['rev'] as int?) ?? 0;
@@ -109,6 +109,15 @@ class ScriptSync {
   Future<bool>? _running;
 
   Future<bool> _refresh() async {
+    try {
+      return await _refreshNow();
+    } finally {
+      _client?.close(force: true);
+      _client = null;
+    }
+  }
+
+  Future<bool> _refreshNow() async {
     await init();
     if (_dir == null) return false;
     try {
@@ -169,16 +178,17 @@ class ScriptSync {
     }
   }
 
+  /// 한 번 확인하는 동안 연결을 이어 쓴다(파일마다 새로 연결하지 않게).
+  HttpClient? _client;
   Future<String?> _get(String url) async {
-    final client = HttpClient()..connectionTimeout = const Duration(seconds: 8);
-    try {
-      final req = await client.getUrl(Uri.parse(url));
-      req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-ko/0.1');
-      final res = await req.close().timeout(const Duration(seconds: 12));
-      if (res.statusCode != 200) return null;
-      return await res.transform(utf8.decoder).join();
-    } finally {
-      client.close(force: true);
+    final client = _client ??= HttpClient()..connectionTimeout = const Duration(seconds: 8);
+    final req = await client.getUrl(Uri.parse(url));
+    req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-ko/0.1');
+    final res = await req.close().timeout(const Duration(seconds: 12));
+    if (res.statusCode != 200) {
+      await res.drain<void>();
+      return null;
     }
+    return await res.transform(utf8.decoder).join();
   }
 }

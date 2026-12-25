@@ -295,7 +295,7 @@ class LearnTab extends StatefulWidget {
   State<LearnTab> createState() => _LearnTabState();
 }
 
-class _LearnTabState extends State<LearnTab> {
+class _LearnTabState extends State<LearnTab> with DramaRefresh {
   bool _ready = false;
 
   @override

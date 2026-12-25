@@ -3,6 +3,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 
+import '../../core/embed_env.dart';
 import '../../core/l10n.dart';
 import '../../drama/drama_theme.dart';
 import '../../services/script_sync.dart';
@@ -46,7 +47,7 @@ class L0PlaceMap extends StatelessWidget {
             final pin = (c.maxWidth / 10).clamp(32.0, 58.0);
             return Stack(children: [
               Positioned.fill(
-                child: Image.asset('assets/images/map/l0_town.jpg', fit: BoxFit.cover, errorBuilder: (_, _, _) => const CustomPaint(painter: _TownPainter())),
+                child: Image.asset(assetPath('assets/images/map/l0_town.jpg'), fit: BoxFit.cover, errorBuilder: (_, _, _) => const CustomPaint(painter: _TownPainter())),
               ),
               for (final p in places)
                 Positioned(

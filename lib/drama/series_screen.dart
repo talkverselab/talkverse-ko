@@ -16,7 +16,7 @@ class SeriesScreen extends StatefulWidget {
   State<SeriesScreen> createState() => _SeriesScreenState();
 }
 
-class _SeriesScreenState extends State<SeriesScreen> {
+class _SeriesScreenState extends State<SeriesScreen> with DramaRefresh {
   String _level = 'R1';
   bool _ready = false;
 

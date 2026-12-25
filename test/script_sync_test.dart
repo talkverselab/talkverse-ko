@@ -78,6 +78,18 @@ void main() {
     expect(File('${dir.path}/state.json').existsSync(), isFalse);
   });
 
+  test('기기 상태를 읽는 중에 나란히 불러도 서버 확인이 건너뛰어지지 않는다', () async {
+    final s = ScriptSync.forTest(
+      dir: dir,
+      fetch: (u) async => u.endsWith('/index.json') ? json.encode({'rev': 3, 'files': {a: sha(newA), b: 'same-b'}}) : newA,
+      baseline: base(2),
+    );
+    final reading = s.load(a).catchError((_) => ''); // 먼저 읽기 시작
+    expect(await s.refresh(), isTrue);
+    await reading;
+    expect(await s.load(a), newA);
+  });
+
   test('서버 rev 가 앱 안 rev 이하면 받지 않는다', () async {
     final s = ScriptSync.forTest(dir: dir, fetch: (u) async => json.encode({'rev': 2, 'files': {a: 'x'}}), baseline: base(2));
     expect(await s.refresh(), isFalse);

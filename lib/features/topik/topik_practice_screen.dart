@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../core/embed_env.dart';
 import '../../core/l10n.dart';
 import '../../data/entitlement.dart';
 import '../../data/usage_pages.dart';
@@ -277,7 +278,7 @@ class _TopikPracticeScreenState extends State<TopikPracticeScreen> {
                       color: DramaColors.jadeSoft,
                       child: images[i].startsWith('http')
                           ? Image.network(images[i], fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox())
-                          : Image.asset(images[i], fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox()),
+                          : Image.asset(assetPath(images[i]), fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox()),
                     ),
                   ),
                 ),

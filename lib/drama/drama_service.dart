@@ -3,6 +3,7 @@ import 'dart:convert';
 
 import 'package:flutter/foundation.dart' show ValueNotifier;
 import 'package:flutter/services.dart' show AssetManifest, rootBundle;
+import 'package:flutter/widgets.dart' show State, StatefulWidget;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../data/account.dart';
@@ -194,16 +195,21 @@ class DramaService {
   String? lastOpened;
   final Set<String> watched = {};
 
-  Future<void> ensureLoaded() async {
-    if (_loaded) return;
+  Future<void> ensureLoaded() => _loaded ? Future.value() : (_loading ??= _load().whenComplete(() => _loading = null));
+  Future<void>? _loading;
+
+  Future<void> _load() async {
     final prefs = await SharedPreferences.getInstance();
     lastOpened = prefs.getString(pk('drama_last'));
     watched.addAll(prefs.getStringList(pk('drama_watched')) ?? const []);
+    await ScriptSync.instance.init();
+    final read = ScriptSync.instance.rev;
     await _readAll();
     _loaded = true;
-    // 서버에 더 새 원고가 있으면 뒤에서 받아 다시 읽는다(없거나 실패하면 그대로) — 일본어앱 빌드 113
+    // 서버에 더 새 원고가 있으면 뒤에서 받아 다시 읽는다(없거나 실패하면 그대로) — 일본어앱 빌드 113. 읽는 사이에 받기가 끝난 때는 판 번호로 안다.
     ScriptSync.instance.refresh().then((changed) async {
-      if (!changed) return;
+      if (!changed && ScriptSync.instance.rev == read) return;
+      await AppLangPrefs.reload();
       await _readAll();
       _romanOf = null;
       revision.value++;
@@ -298,4 +304,23 @@ class DramaService {
 
   /// 편 안에서의 회차 번호(EP.n) — 같은 레벨·주제 안의 순서.
   int epNumber(DramaEpisode e) => list(e.region, island: e.island).indexWhere((x) => x.id == e.id) + 1;
+}
+
+/// 회화 목록을 보이는 화면에 붙인다 — 서버 원고가 뒤늦게 와도 열려 있는 목록을 다시 그린다([DramaService.revision]).
+mixin DramaRefresh<T extends StatefulWidget> on State<T> {
+  void _onScripts() {
+    if (mounted) setState(() {});
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    DramaService.instance.revision.addListener(_onScripts);
+  }
+
+  @override
+  void dispose() {
+    DramaService.instance.revision.removeListener(_onScripts);
+    super.dispose();
+  }
 }

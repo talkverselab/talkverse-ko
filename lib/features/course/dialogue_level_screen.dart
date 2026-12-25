@@ -39,7 +39,7 @@ class DialogueLevelScreen extends StatefulWidget {
   State<DialogueLevelScreen> createState() => _DialogueLevelScreenState();
 }
 
-class _DialogueLevelScreenState extends State<DialogueLevelScreen> {
+class _DialogueLevelScreenState extends State<DialogueLevelScreen> with DramaRefresh {
   bool _ready = false;
 
   @override
