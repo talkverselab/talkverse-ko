@@ -489,7 +489,7 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
     final svc = CurriculumService.instance;
     final qs = buildQuestions(d, limit: 10, pool: svc.poolFor(d), seed: DateTime.now().millisecondsSinceEpoch);
     if (!mounted) return;
-    final res = await openFull<QuizResult>(context, (_) => CurriculumQuizScreen(title: d.title, questions: qs, mode: QuizMode.practice));
+    final res = await openFull<QuizResult>(context, (_) => CurriculumQuizScreen(title: d.titleShown, questions: qs, mode: QuizMode.practice));
     if (res == null || !mounted) return;
     svc.state.markPracticed(d.id, d.turns.map((t) => t.num), svc.today);
     await svc.save();
@@ -659,14 +659,14 @@ class _CurriculumQuizScreenState extends State<CurriculumQuizScreen> {
       Text(q.kind == 'blank' ? tr('빈칸에 들어갈 말은?') : tr('뜻으로 맞는 것을 고르세요.'), style: const TextStyle(fontSize: 13, color: DramaColors.body, fontWeight: FontWeight.w600)),
       const SizedBox(height: 8),
       Text(q.prompt, style: const TextStyle(fontSize: 20, color: DramaColors.ink, height: 1.4, fontWeight: FontWeight.w600)),
-      if (q.hint.isNotEmpty) ...[const SizedBox(height: 4), Text(q.hint, style: const TextStyle(fontSize: 13, color: DramaColors.muted))],
+      if (q.hint.isNotEmpty) ...[const SizedBox(height: 4), Text(DramaEpisode.fillLatin(q.hint), style: const TextStyle(fontSize: 13, color: DramaColors.muted))],
       const SizedBox(height: 16),
       for (var k = 0; k < q.choices.length; k++)
         _card(
           onTap: _chosen == null ? () => _choose(k) : null,
           selected: _chosen != null && (k == q.answer || k == _chosen),
           child: Row(children: [
-            Expanded(child: Text(q.choices[k], style: const TextStyle(fontSize: 15, color: DramaColors.ink))),
+            Expanded(child: Text(DramaEpisode.fillLatin(q.choices[k]), style: const TextStyle(fontSize: 15, color: DramaColors.ink))),
             if (_chosen != null && k == q.answer) const Icon(Icons.check_circle, color: DramaColors.jade),
             if (_chosen != null && k == _chosen && k != q.answer) const Icon(Icons.cancel, color: Color(0xFFD9534F)),
           ]),

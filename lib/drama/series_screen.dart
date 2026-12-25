@@ -88,7 +88,7 @@ class _SeriesScreenState extends State<SeriesScreen> with DramaRefresh {
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(tr('이어서 보기'), style: const TextStyle(fontSize: 12, color: DramaColors.jade, fontWeight: FontWeight.w800)),
-                Text(last.title, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: DramaColors.ink)),
+                Text(last.titleShown, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: DramaColors.ink)),
               ]),
             ),
             const Padding(padding: EdgeInsets.only(right: 12), child: Icon(Icons.play_circle_fill_rounded, color: DramaColors.jade, size: 34)),

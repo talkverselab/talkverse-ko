@@ -298,7 +298,7 @@ class SpeakingTestScreen extends StatefulWidget {
   final String title, keyId;
   final List<SpeakLine>? fixed;
   final int stage;
-  SpeakingTestScreen({super.key, required DramaEpisode this.ep, required this.stage}) : title = ep.title, keyId = ep.id, fixed = null;
+  SpeakingTestScreen({super.key, required DramaEpisode this.ep, required this.stage}) : title = ep.titleShown, keyId = ep.id, fixed = null;
   const SpeakingTestScreen.lines({super.key, required this.title, required this.keyId, required List<SpeakLine> lines, required this.stage}) : ep = null, fixed = lines;
 
   @override
