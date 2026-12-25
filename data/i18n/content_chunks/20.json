@@ -1,0 +1,858 @@
+{
+"1": {
+"en": "시간 읽기 필수 다이얼로그 · 오 분만!",
+"ko": "시간 읽기 필수 다이얼로그 · 오 분만!",
+"hint": "Must-know time dialogue: 세 시 십 분 — hours and minutes"
+},
+"2": {
+"en": "Must-know time dialogue: 세 시 십 분 — hours and minutes"
+},
+"3": {
+"en": "Jiu, what time are we meeting this evening?",
+"ko": "지우야, 우리 저녁 몇 시에 만나?"
+},
+"4": {
+"en": "Let's meet at six. In front of the café.",
+"ko": "여섯 시에 만나자. 카페 앞에서."
+},
+"5": {
+"en": "Hours use native Korean numbers in their short form: 한 시, 두 시, 세 시, 네 시, then 다섯 시 … 열한 시, 열두 시.",
+"ko": "여섯 시에 만나자. 카페 앞에서."
+},
+"6": {
+"en": "I'm here. It's ten to six now. Where are you?",
+"ko": "나 도착했어. 지금 여섯 시 십 분 전이야. 어디야?"
+},
+"7": {
+"en": "전 means “before”: 여섯 시 십 분 전 = ten minutes before six (5:50).",
+"ko": "나 도착했어. 지금 여섯 시 십 분 전이야. 어디야?"
+},
+"8": {
+"en": "Sorry! I'll be there by 6:10.",
+"ko": "미안! 여섯 시 십 분까지 갈게."
+},
+"9": {
+"en": "Minutes use Sino-Korean numbers: 오 분, 십 분, 십오 분. So 6:10 is 여섯 시 십 분 — two number systems in one phrase. 까지 = “by”.",
+"ko": "미안! 여섯 시 십 분까지 갈게."
+},
+"10": {
+"en": "It's 6:15 now.",
+"ko": "지금 여섯 시 십오 분이야."
+},
+"11": {
+"en": "I'm really sorry. I'll definitely be there by half past six.",
+"ko": "진짜 미안. 여섯 시 반까지는 꼭 갈게."
+},
+"12": {
+"en": "반 means “half”: 여섯 시 반 = 여섯 시 삼십 분 = 6:30.",
+"ko": "진짜 미안. 여섯 시 반까지는 꼭 갈게."
+},
+"13": {
+"en": "It's seven o'clock now. I've waited an hour.",
+"ko": "지금 일곱 시야. 한 시간 기다렸어."
+},
+"14": {
+"en": "시 is the clock hour (일곱 시 = 7 o'clock); 시간 is a length of time (한 시간 = one hour).",
+"ko": "지금 일곱 시야. 한 시간 기다렸어."
+},
+"15": {
+"en": "I'm almost there. Eight o'clock! Nine at the latest.",
+"ko": "거의 다 왔어. 여덟 시! 늦어도 아홉 시까지는 갈게."
+},
+"16": {
+"en": "Nine o'clock, ten o'clock, eleven o'clock… it's almost twelve!",
+"ko": "아홉 시, 열 시, 열한 시… 곧 열두 시야!"
+},
+"17": {
+"en": "Just five minutes! Really, wait just five more minutes.",
+"ko": "오 분만! 진짜 오 분만 기다려 줘."
+},
+"18": {
+"en": "The café closed at ten. Be honest. Where are you right now?",
+"ko": "카페는 열 시에 문 닫았어. 솔직히 말해. 지금 어디야?"
+},
+"19": {
+"en": "…Actually, I'm still at home.",
+"ko": "…사실 나 아직도 집이야."
+},
+"20": {
+"en": "What? Then what time can you come tomorrow?",
+"ko": "뭐? 그럼 내일 몇 시에 올 수 있어?"
+},
+"21": {
+"en": "Hmm… tomorrow one, two, three, four, five o'clock are all fine!",
+"ko": "음… 내일은 한 시, 두 시, 세 시, 네 시, 다섯 시 다 괜찮아!"
+},
+"22": {
+"en": "You're really too much.",
+"ko": "너 진짜 너무한다."
+},
+"23": {
+"en": "요일 필수 다이얼로그 · 월월월화수목금",
+"ko": "요일 필수 다이얼로그 · 월월월화수목금",
+"hint": "Must-know days of the week dialogue: 그저께·어제·오늘·내일·모레, 무슨 요일이야?, 월화수목금토일"
+},
+"24": {
+"en": "Must-know days of the week dialogue: 그저께·어제·오늘·내일·모레, 무슨 요일이야?, 월화수목금토일"
+},
+"25": {
+"en": "What day is it today?",
+"ko": "오늘 무슨 요일이야?"
+},
+"26": {
+"en": "무슨 요일이야? = “What day of the week is it?” The seven days: 월요일, 화요일, 수요일, 목요일, 금요일, 토요일, 일요일.",
+"ko": "오늘 무슨 요일이야?"
+},
+"27": {
+"en": "Today? It's Wednesday.",
+"ko": "오늘? 수요일이야."
+},
+"28": {
+"en": "Then what day was it yesterday?",
+"ko": "그럼 어제는 무슨 요일이었어?"
+},
+"29": {
+"en": "어제 = yesterday. 이었어 is the past of 이야: 무슨 요일이었어? = “What day was it?”",
+"ko": "그럼 어제는 무슨 요일이었어?"
+},
+"30": {
+"en": "Yesterday was Tuesday, obviously.",
+"ko": "어제는 화요일이었지."
+},
+"31": {
+"en": "The ending 지 adds “of course, as you should know”.",
+"ko": "어제는 화요일이었지."
+},
+"32": {
+"en": "And the day before yesterday?",
+"ko": "그저께는?"
+},
+"33": {
+"en": "그저께 = the day before yesterday. Often shortened to 그제.",
+"ko": "그저께는?"
+},
+"34": {
+"en": "Monday. Are you dumb?",
+"ko": "월요일. 너 바보니?"
+},
+"35": {
+"en": "바보 = fool, dummy. 너 바보니? is playful teasing between close friends only.",
+"ko": "월요일. 너 바보니?"
+},
+"36": {
+"en": "Then what day is it tomorrow?",
+"ko": "그럼 내일은 무슨 요일이야?"
+},
+"37": {
+"en": "내일 = tomorrow.",
+"ko": "그럼 내일은 무슨 요일이야?"
+},
+"38": {
+"en": "Thursday, of course. What are you talking about?",
+"ko": "목요일이지. 무슨 소리 하는 거야?"
+},
+"39": {
+"en": "무슨 소리 하는 거야? = “What are you talking about?” — said when someone makes no sense.",
+"ko": "목요일이지. 무슨 소리 하는 거야?"
+},
+"40": {
+"en": "And the day after tomorrow?",
+"ko": "모레는?"
+},
+"41": {
+"en": "모레 = the day after tomorrow. In order: 그저께 – 어제 – 오늘 – 내일 – 모레.",
+"ko": "모레는?"
+},
+"42": {
+"en": "Friday! What's wrong with you today?",
+"ko": "금요일! 너 오늘 왜 그래?"
+},
+"43": {
+"en": "Because to me it feels like Mon-Mon-Mon-Tue-Wed-Thu-Fri.",
+"ko": "나한테는 월월월화수목금 같아서."
+},
+"44": {
+"en": "Koreans shorten the days to 월화수목금토일. 월월월화수목금 = a week where Saturday and Sunday turned into Mondays. The usual joke is 월화수목금금금 — a week with no weekend.",
+"ko": "나한테는 월월월화수목금 같아서."
+},
+"45": {
+"en": "Mon-Mon-Mon? Where did Saturday and Sunday go?",
+"ko": "월월월? 토요일, 일요일은 어디 갔어?"
+},
+"46": {
+"en": "I kept working through the weekend too. Saturday was a Monday, Sunday was a Monday.",
+"ko": "주말에도 계속 일했어. 토요일도 월요일, 일요일도 월요일."
+},
+"47": {
+"en": "주말 = weekend. 에도 = “even on / on … too”. 계속 = continuously, non-stop.",
+"ko": "주말에도 계속 일했어. 토요일도 월요일, 일요일도 월요일."
+},
+"48": {
+"en": "Oh no, you've worked so much you've lost your mind.",
+"ko": "에고, 일하다가 정신이 나가 버렸구나."
+},
+"49": {
+"en": "에고 = a sigh of pity, “oh dear”. 정신이 나가다 = to lose one’s mind, literally “the mind goes out”. 구나 shows you just realized something.",
+"ko": "에고, 일하다가 정신이 나가 버렸구나."
+},
+"50": {
+"en": "숫자 외우기 필수 다이얼로그 · 번호 좀 주세요",
+"ko": "숫자 외우기 필수 다이얼로그 · 번호 좀 주세요",
+"hint": "Must-know numbers dialogue: 하나 둘 셋 and 일 이 삼"
+},
+"51": {
+"en": "Must-know numbers dialogue: 하나 둘 셋 and 일 이 삼"
+},
+"52": {
+"en": "One americano, please. And one phone number, too.",
+"ko": "아메리카노 하나 주세요. 그리고 전화번호도 하나 주세요."
+},
+"53": {
+"en": "Sure, it's 8282-119. Next customer!",
+"ko": "네, 팔이팔이 일일구예요. 다음 손님!"
+},
+"54": {
+"en": "팔이팔이(8282) sounds like 빨리빨리 “hurry, hurry”; 일일구(119) is the fire and ambulance number in Korea — she is turning him down with a joke.",
+"ko": "네, 팔이팔이 일일구예요. 다음 손님!"
+},
+"55": {
+"en": "Two lattes. I'd like a real number, please.",
+"ko": "라떼 둘이요. 저는 진짜 번호를 받고 싶어요."
+},
+"56": {
+"en": "Sure, your number is number three.",
+"ko": "네, 손님 번호는 삼 번이에요."
+},
+"57": {
+"en": "Sino-Korean numbers (일, 이, 삼…) are used for numbered things: 삼 번 = number 3.",
+"ko": "네, 손님 번호는 삼 번이에요."
+},
+"58": {
+"en": "Number three? Isn't that too short?",
+"ko": "삼 번요? 너무 짧은데요?"
+},
+"59": {
+"en": "It's your buzzer number. Customer number three, please wait over there.",
+"ko": "진동벨 번호예요. 삼 번 손님, 저쪽에서 기다리세요."
+},
+"60": {
+"en": "Hello. I've collected all the stamps on my card.",
+"ko": "안녕하세요. 쿠폰 도장을 다 모았어요."
+},
+"61": {
+"en": "Let me see. One, two, three, four, five, six, seven, eight, nine, ten! That's ten. One drink is free.",
+"ko": "볼게요. 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열! 열 개네요. 한 잔은 무료예요."
+},
+"62": {
+"en": "Native Korean numbers (하나, 둘, 셋…) are used for counting things one by one.",
+"ko": "볼게요. 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열! 열 개네요. 한 잔은 무료예요."
+},
+"63": {
+"en": "Wow, thank you. Then a strawberry juice, please.",
+"ko": "와, 감사합니다. 그럼 딸기 주스 주세요."
+},
+"64": {
+"en": "I'll add your points. Could you tell me your phone number?",
+"ko": "적립해 드릴게요. 전화번호 좀 불러 주세요."
+},
+"65": {
+"en": "It's 010-2345-6789.",
+"ko": "공일공, 이삼사오, 육칠팔구예요."
+},
+"66": {
+"en": "Phone numbers are read digit by digit with Sino-Korean numbers; 0 is 공.",
+"ko": "공일공, 이삼사오, 육칠팔구예요."
+},
+"67": {
+"en": "Got it. I'll put my number in for you, too. 9876-5432.",
+"ko": "알았어요. 제 번호도 찍어 드릴게요. 구팔칠육, 오사삼이."
+},
+"68": {
+"en": "What? Really?",
+"ko": "네? 정말요?"
+},
+"69": {
+"en": "Yes. I get off in ten minutes.",
+"ko": "네. 저 십 분 뒤에 끝나요."
+},
+"70": {
+"en": "Minutes use Sino-Korean numbers: 십 분 = ten minutes.",
+"ko": "네. 저 십 분 뒤에 끝나요."
+},
+"71": {
+"en": "시제 필수 다이얼로그 · 충전기는 꽂았어?",
+"ko": "시제 필수 다이얼로그 · 충전기는 꽂았어?",
+"hint": "Must-know tense dialogue: three regular verbs (켜다 turn on, 고치다 fix, 기다리다 wait), each in three forms — 아/어 봤어 (have tried), 았/었어 (did), (으)ㄹ 거야 (will). The verb changes; the endings stay the same."
+},
+"72": {
+"en": "Must-know tense dialogue: three regular verbs (켜다 turn on, 고치다 fix, 기다리다 wait), each in three forms — 아/어 봤어 (have tried), 았/었어 (did), (으)ㄹ 거야 (will). The verb changes; the endings stay the same."
+},
+"73": {
+"en": "Seoyeon, my laptop won't turn on.",
+"ko": "서연아, 내 노트북이 안 켜져."
+},
+"74": {
+"en": "켜다 = to turn on. 켜지다 = to come on. 안 켜져 = “it won't come on”.",
+"ko": "서연아, 내 노트북이 안 켜져."
+},
+"75": {
+"en": "Have you tried turning it on again?",
+"ko": "다시 켜 봤어?"
+},
+"76": {
+"en": "켜 봤어 = 켜 + 보 + ㅆ: “turn on” + “see” + past = “have tried turning on”.",
+"ko": "다시 켜 봤어?"
+},
+"77": {
+"en": "I have. I turned it on ten times. I'm going to turn it on again.",
+"ko": "켜 봤어. 열 번 켰어. 또 켤 거야."
+},
+"78": {
+"en": "켰어 = 켜 + ㅆ (ㅆ = -ed: turned on). 켤 거야 = 켜 + ㄹ 거야 (ㄹ = will).",
+"ko": "켜 봤어. 열 번 켰어. 또 켤 거야."
+},
+"79": {
+"en": "Have you tried waiting a bit?",
+"ko": "좀 기다려 봤어?"
+},
+"80": {
+"en": "기다리다 = to wait. 기다려 봤어 = 기다려 + 보 + ㅆ. New verb, same ending. 좀 = a bit.",
+"ko": "좀 기다려 봤어?"
+},
+"81": {
+"en": "I have. I waited an hour. I'm going to wait longer.",
+"ko": "기다려 봤어. 한 시간 기다렸어. 더 기다릴 거야."
+},
+"82": {
+"en": "기다렸어 = 기다리 + 어 + ㅆ: wait → waited. 기다릴 거야 = 기다리 + ㄹ 거야.",
+"ko": "기다려 봤어. 한 시간 기다렸어. 더 기다릴 거야."
+},
+"83": {
+"en": "Have you tried fixing it?",
+"ko": "고쳐 봤어?"
+},
+"84": {
+"en": "고치다 = to fix. 고쳐 봤어 = 고쳐 + 보 + ㅆ.",
+"ko": "고쳐 봤어?"
+},
+"85": {
+"en": "I have. I fixed it yesterday. I'm going to fix it again today.",
+"ko": "고쳐 봤어. 어제 고쳤어. 오늘 또 고칠 거야."
+},
+"86": {
+"en": "고쳤어 = 고치 + 어 + ㅆ: fix → fixed. 고칠 거야 = 고치 + ㄹ 거야.",
+"ko": "고쳐 봤어. 어제 고쳤어. 오늘 또 고칠 거야."
+},
+"87": {
+"en": "Did you plug in the charger?",
+"ko": "충전기는 꽂았어?"
+},
+"88": {
+"en": "충전기 = charger. 꽂다 = to plug in. 꽂았어 = 꽂 + 아 + ㅆ: plug → plugged.",
+"ko": "충전기는 꽂았어?"
+},
+"89": {
+"en": "Oh, why didn't I try that? 🤪",
+"ko": "아, 그건 왜 안 해 봤을까? 🤪"
+},
+"90": {
+"en": "해 봤 = the same “tried” pattern with 하다 (do). 을까? = “I wonder…”, asking yourself.",
+"ko": "아, 그건 왜 안 해 봤을까? 🤪"
+},
+"91": {
+"en": "돈 세기 필수 다이얼로그 · 삼천 달러요?",
+"ko": "돈 세기 필수 다이얼로그 · 삼천 달러요?",
+"hint": "Must-know money dialogue: 백 원, 천 원, 만 원"
+},
+"92": {
+"en": "Must-know money dialogue: 백 원, 천 원, 만 원"
+},
+"93": {
+"en": "Excuse me, how much is the tteokbokki?",
+"ko": "사장님, 떡볶이 얼마예요?"
+},
+"94": {
+"en": "얼마예요? = “How much is it?”",
+"ko": "사장님, 떡볶이 얼마예요?"
+},
+"95": {
+"en": "It's 3,000 won.",
+"ko": "삼천 원이에요."
+},
+"96": {
+"en": "Prices use Sino-Korean numbers + 원: 백 원 (100), 천 원 (1,000), 만 원 (10,000). For 1,000 and 10,000 say just 천 원, 만 원 — no 일.",
+"ko": "삼천 원이에요."
+},
+"97": {
+"en": "Three thousand…? Three thousand dollars? That's too expensive!",
+"ko": "삼천…? 삼천 달러요? 너무 비싸요!"
+},
+"98": {
+"en": "Haha, not dollars. It's 3,000 won. That's about two dollars.",
+"ko": "하하, 달러가 아니에요. 삼천 원이에요. 이 달러쯤 돼요."
+},
+"99": {
+"en": "Two dollars? That's really cheap! Then how much is this?",
+"ko": "이 달러요? 정말 싸네요! 그럼 이거는 얼마예요?"
+},
+"100": {
+"en": "Fish cake is 1,000 won each.",
+"ko": "어묵은 한 개에 천 원이에요."
+},
+"101": {
+"en": "Eomuk? This is what people call odeng, right?",
+"ko": "어묵? 이거 오뎅이라는 거 맞죠?"
+},
+"102": {
+"en": "Yes, that's right. Eomuk and odeng are the same thing.",
+"ko": "네, 맞아요. 어묵도 오뎅도 같은 거예요."
+},
+"103": {
+"en": "어묵 is the standard word for fish cake; 오뎅 is the everyday word you will hear at street stalls.",
+"ko": "네, 맞아요. 어묵도 오뎅도 같은 거예요."
+},
+"104": {
+"en": "And the fried snacks?",
+"ko": "그럼 튀김은요?"
+},
+"105": {
+"en": "Fried snacks are 500 won.",
+"ko": "튀김은 오백 원이에요."
+},
+"106": {
+"en": "Five hundred won? Wow, everything here is cheap. Ten fish cakes, please!",
+"ko": "오백 원? 와, 여기는 다 싸요. 오뎅 열 개 주세요!"
+},
+"107": {
+"en": "Counting items uses native Korean numbers: 하나, 열 개.",
+"ko": "오백 원? 와, 여기는 다 싸요. 오뎅 열 개 주세요!"
+},
+"108": {
+"en": "Ten? Ten is 10,000 won.",
+"ko": "열 개요? 열 개는 만 원이에요."
+},
+"109": {
+"en": "천 원 × 열 개 = 만 원 (10,000 won). Say 만 원, not 일만 원.",
+"ko": "열 개요? 열 개는 만 원이에요."
+},
+"110": {
+"en": "Ten thousand won…? Is 10,000 won expensive?",
+"ko": "만 원…? 만 원은 비싸요?"
+},
+"111": {
+"en": "Hmm… it's about seven dollars.",
+"ko": "음… 칠 달러쯤 돼요."
+},
+"112": {
+"en": "Seven dollars! That's cheap. Here's 50,000 won.",
+"ko": "칠 달러! 싸네요. 여기 오만 원이요."
+},
+"113": {
+"en": "Okay, here's 40,000 won change. But are you eating all ten by yourself?",
+"ko": "네, 거스름돈 사만 원이에요. 그런데 열 개를 혼자 다 먹어요?"
+},
+"114": {
+"en": "거스름돈 = change. 오만 원 − 만 원 = 사만 원.",
+"ko": "네, 거스름돈 사만 원이에요. 그런데 열 개를 혼자 다 먹어요?"
+},
+"115": {
+"en": "나이 필수 다이얼로그 · 나이가 세 개예요?",
+"ko": "나이 필수 다이얼로그 · 나이가 세 개예요?",
+"hint": "Must-know age dialogue: 나이 묻기, 스물·서른 native numbers + 살, 한국 나이(세는나이)·만 나이·연 나이, 동갑, 몇 년생"
+},
+"116": {
+"en": "Must-know age dialogue: 나이 묻기, 스물·서른 native numbers + 살, 한국 나이(세는나이)·만 나이·연 나이, 동갑, 몇 년생"
+},
+"117": {
+"en": "Excuse me, but may I ask how old you are?",
+"ko": "실례지만 나이가 어떻게 되세요?"
+},
+"118": {
+"en": "나이가 어떻게 되세요? is the polite way to ask someone's age. Koreans often ask early, to know how to speak to each other.",
+"ko": "실례지만 나이가 어떻게 되세요?"
+},
+"119": {
+"en": "I'm twenty-five. And you, Minjun?",
+"ko": "스물다섯 살이에요. 민준 씨는요?"
+},
+"120": {
+"en": "Ages use native Korean numbers + 살: 스물 (20), 서른 (30). 스물다섯 살 = 25 years old.",
+"ko": "스물다섯 살이에요. 민준 씨는요?"
+},
+"121": {
+"en": "I'm twenty-seven.",
+"ko": "저는 스물일곱 살이에요."
+},
+"122": {
+"en": "Oh, you're two years older than me.",
+"ko": "아, 저보다 두 살 많으시네요."
+},
+"123": {
+"en": "보다 = than. 두 살 많다 = to be two years older.",
+"ko": "아, 저보다 두 살 많으시네요."
+},
+"124": {
+"en": "Wait. That's your international age, right? Has your birthday passed this year?",
+"ko": "잠깐만요. 그거 만 나이죠? 올해 생일 지났어요?"
+},
+"125": {
+"en": "만 나이 = age counted from your birthday, the international way. Since June 2023 it is the standard in Korean law and paperwork.",
+"ko": "잠깐만요. 그거 만 나이죠? 올해 생일 지났어요?"
+},
+"126": {
+"en": "No, not yet.",
+"ko": "아니요, 아직 안 지났어요."
+},
+"127": {
+"en": "Then in Korean age you're twenty-seven. We're the same age!",
+"ko": "그럼 한국 나이로는 스물일곱 살이에요. 우리 동갑이에요!"
+},
+"128": {
+"en": "한국 나이 (formally 세는나이) is the traditional count. Birthday not passed yet: 만 나이 + 2. 동갑 = people born in the same year.",
+"ko": "그럼 한국 나이로는 스물일곱 살이에요. 우리 동갑이에요!"
+},
+"129": {
+"en": "What? Did I just get two years older?",
+"ko": "네? 방금 두 살이나 더 먹었어요?"
+},
+"130": {
+"en": "나이를 먹다 = to get older, literally 'to eat age'. 이나 after a number shows surprise at the amount.",
+"ko": "네? 방금 두 살이나 더 먹었어요?"
+},
+"131": {
+"en": "Yes. You're one when you're born, and one more every New Year.",
+"ko": "네. 태어나면 한 살, 새해마다 한 살 더 먹어요."
+},
+"132": {
+"en": "마다 = every. In 한국 나이 everyone gets older together on January 1st, not on their birthday.",
+"ko": "네. 태어나면 한 살, 새해마다 한 살 더 먹어요."
+},
+"133": {
+"en": "Then is your international age twenty-five too?",
+"ko": "그럼 민준 씨도 만 나이는 스물다섯 살이에요?"
+},
+"134": {
+"en": "No. My birthday has passed, so I'm twenty-six in international age.",
+"ko": "아니요. 저는 생일이 지나서 만 스물여섯 살이에요."
+},
+"135": {
+"en": "만 + age: 만 스물여섯 살. His birthday has passed, so 한국 나이 − 1.",
+"ko": "아니요. 저는 생일이 지나서 만 스물여섯 살이에요."
+},
+"136": {
+"en": "Twenty-five, twenty-six, twenty-seven… we're the same age, but they're all different!",
+"ko": "스물다섯, 스물여섯, 스물일곱… 동갑인데 다 달라요!"
+},
+"137": {
+"en": "There's one more. In year age we're both twenty-six.",
+"ko": "하나 더 있어요. 연 나이로는 우리 둘 다 스물여섯 살이에요."
+},
+"138": {
+"en": "연 나이 = this year − the year you were born. Some laws use it, such as military service and youth protection. Same birth year, same 연 나이.",
+"ko": "하나 더 있어요. 연 나이로는 우리 둘 다 스물여섯 살이에요."
+},
+"139": {
+"en": "Three ages? Don't Koreans get confused?",
+"ko": "나이가 세 개예요? 한국 사람들은 안 헷갈려요?"
+},
+"140": {
+"en": "헷갈리다 = to get confused, mix things up.",
+"ko": "나이가 세 개예요? 한국 사람들은 안 헷갈려요?"
+},
+"141": {
+"en": "We do. So we just ask, \"What year were you born?\"",
+"ko": "헷갈려요. 그래서 그냥 \"몇 년생이에요?\" 하고 물어봐요."
+},
+"142": {
+"en": "몇 년생이에요? = What year were you born? The birth year never changes, so many Koreans really do ask this instead.",
+"ko": "헷갈려요. 그래서 그냥 \"몇 년생이에요?\" 하고 물어봐요."
+},
+"143": {
+"en": "시제 필수 다이얼로그 2 · 북한 보러? 아니, 너 보러",
+"ko": "시제 필수 다이얼로그 2 · 북한 보러? 아니, 너 보러",
+"hint": "Tense 2 dialogue with all four shapes: 가 봤어 (have been), 가 봤었어 (had been), 기다려 왔었어 (had been waiting, it stopped), 기다려 왔어 (have been waiting, still going on). One more ㅆ turns have into had."
+},
+"144": {
+"en": "Tense 2 dialogue with all four shapes: 가 봤어 (have been), 가 봤었어 (had been), 기다려 왔었어 (had been waiting, it stopped), 기다려 왔어 (have been waiting, still going on). One more ㅆ turns have into had."
+},
+"145": {
+"en": "Sua, have you ever been to the DMZ?",
+"ko": "수아야, 너 DMZ 가 봤어?"
+},
+"146": {
+"en": "가 봤어 = 가 (go) + 보 (see) + ㅆ. One ㅆ → “have been”. Most DMZ tours start from 임진각, a park in 파주, about an hour north of Seoul.",
+"ko": "수아야, 너 DMZ 가 봤어?"
+},
+"147": {
+"en": "Yeah, I have. Last year I had been there ten whole times.",
+"ko": "응, 가 봤어. 작년에는 열 번이나 가 봤었어."
+},
+"148": {
+"en": "가 봤었어 = 가 + 봤 + 었: count the ㅆ, there are two. One more ㅆ turns “have been” into “had been”: that was back then, and things are different now. 이나 after a number = “as many as”.",
+"ko": "응, 가 봤어. 작년에는 열 번이나 가 봤었어."
+},
+"149": {
+"en": "Ten times? To see North Korea?",
+"ko": "열 번? 북한 보러?"
+},
+"150": {
+"en": "북한 = North Korea. 보러 = in order to see. Visitors look across the border from the observatories.",
+"ko": "열 번? 북한 보러?"
+},
+"151": {
+"en": "…No. To see my boyfriend. He was a soldier at a base near there.",
+"ko": "…아니. 남자 친구 보러. 그 근처 부대에 군인으로 있었어."
+},
+"152": {
+"en": "부대 = a military unit, an army base. 군인 = soldier. 근처 = nearby. Most young Korean men serve in the military; army service is 18 months.",
+"ko": "…아니. 남자 친구 보러. 그 근처 부대에 군인으로 있었어."
+},
+"153": {
+"en": "Oh! Did you wait long?",
+"ko": "아! 오래 기다렸어?"
+},
+"154": {
+"en": "기다렸 = 기다려 + ㅆ: plain “waited”.",
+"ko": "아! 오래 기다렸어?"
+},
+"155": {
+"en": "Yeah. Until we parted ways, I had been waiting for a year.",
+"ko": "응. 헤어지기 전까지 일 년 동안 기다려 왔었어."
+},
+"156": {
+"en": "기다려 왔었어 = 기다려 (wait) + 왔 + 었: two ㅆ → “had been waiting”. The waiting went on until they parted, then stopped. 헤어지다 = to part ways. 동안 = for.",
+"ko": "응. 헤어지기 전까지 일 년 동안 기다려 왔었어."
+},
+"157": {
+"en": "You parted ways? But you still go these days?",
+"ko": "헤어졌어? 그런데 요즘도 가?"
+},
+"158": {
+"en": "요즘도 = even these days.",
+"ko": "헤어졌어? 그런데 요즘도 가?"
+},
+"159": {
+"en": "Yeah. I still miss him. He comes to mind, so I go there once in a while.",
+"ko": "응. 아직도 그리워하고 있어. 그 사람이 생각나서 한 번씩 가 보고 있어."
+},
+"160": {
+"en": "그리워하다 = to miss (someone). 고 있어 = “am …ing” right now. 생각나다 = to come to mind. 한 번씩 = once in a while. 아직도 = still.",
+"ko": "응. 아직도 그리워하고 있어. 그 사람이 생각나서 한 번씩 가 보고 있어."
+},
+"161": {
+"en": "Alone? Go with me next time. I've never been there.",
+"ko": "혼자? 다음에는 나랑 가. 나는 한 번도 안 가 봤어."
+},
+"162": {
+"en": "안 가 봤어 = have never been. 한 번도 = not even once. 나랑 = with me.",
+"ko": "혼자? 다음에는 나랑 가. 나는 한 번도 안 가 봤어."
+},
+"163": {
+"en": "You too, to see North Korea?",
+"ko": "너도 북한 보러?"
+},
+"164": {
+"en": "…No. To see you.",
+"ko": "…아니. 너 보러."
+},
+"165": {
+"en": "The same answer as line 4, turned around.",
+"ko": "…아니. 너 보러."
+},
+"166": {
+"en": "Me? Why?",
+"ko": "나? 왜?"
+},
+"167": {
+"en": "I've been waiting for you all this time, too.",
+"ko": "나도 계속 너를 기다려 왔어."
+},
+"168": {
+"en": "기다려 왔어 = 기다려 (wait) + 오 (come) + ㅆ: one ㅆ, still going on now → have been waiting. Compare 기다려 왔었어 in line 6: one more ㅆ, and it is over → had been waiting.",
+"ko": "나도 계속 너를 기다려 왔어."
+},
+"169": {
+"en": "…Are you going to the DMZ this weekend?",
+"ko": "…이번 주말에 DMZ 갈 거야?"
+},
+"170": {
+"en": "갈 거야 = 가 + ㄹ 거야 (ㄹ = will). 이번 주말 = this weekend.",
+"ko": "…이번 주말에 DMZ 갈 거야?"
+},
+"171": {
+"en": "큰 숫자 필수 다이얼로그 · 이 억요?",
+"ko": "큰 숫자 필수 다이얼로그 · 이 억요?",
+"hint": "Must-know big numbers dialogue: 만, 십만, 백만, 천만, 억"
+},
+"172": {
+"en": "Must-know big numbers dialogue: 만, 십만, 백만, 천만, 억"
+},
+"173": {
+"en": "Hello. I'm looking for a room.",
+"ko": "안녕하세요. 방을 구하고 있어요."
+},
+"174": {
+"en": "Welcome. How about this room? The rent is 500,000 won a month.",
+"ko": "어서 오세요. 이 방 어때요? 월세가 오십만 원이에요."
+},
+"175": {
+"en": "500,000 won? Great! And the maintenance fee?",
+"ko": "오십만 원요? 좋아요! 관리비는요?"
+},
+"176": {
+"en": "The maintenance fee is 150,000 won a month.",
+"ko": "관리비는 한 달에 십오만 원이에요."
+},
+"177": {
+"en": "That's fine. I'll sign now.",
+"ko": "괜찮네요. 지금 계약할게요."
+},
+"178": {
+"en": "Okay. The deposit is 10 million won.",
+"ko": "네. 보증금은 천만 원이에요."
+},
+"179": {
+"en": "보증금 is the deposit you pay up front and get back when you move out.",
+"ko": "네. 보증금은 천만 원이에요."
+},
+"180": {
+"en": "Ten… million won? I only have one million won.",
+"ko": "천… 만 원요? 저는 백만 원밖에 없어요."
+},
+"181": {
+"en": "Then how about jeonse? There's no monthly rent.",
+"ko": "그럼 전세는 어때요? 월세가 없어요."
+},
+"182": {
+"en": "전세 is a Korean rental system: instead of monthly rent you leave a very large deposit and get it back at the end.",
+"ko": "그럼 전세는 어때요? 월세가 없어요."
+},
+"183": {
+"en": "No monthly rent? Is it free?",
+"ko": "월세가 없어요? 공짜예요?"
+},
+"184": {
+"en": "Yes, you just pay 200 million.",
+"ko": "네, 이 억만 내면 돼요."
+},
+"185": {
+"en": "Two… hundred million? One, ten, hundred, thousand, ten thousand, hundred thousand, million, ten million, hundred million…",
+"ko": "이… 억요? 일, 십, 백, 천, 만, 십만, 백만, 천만, 억…"
+},
+"186": {
+"en": "Korean counts big numbers in units of 만 (10,000): 십만 = 100,000, 백만 = 1,000,000, 천만 = 10,000,000, 억 = 100,000,000.",
+"ko": "이… 억요? 일, 십, 백, 천, 만, 십만, 백만, 천만, 억…"
+},
+"187": {
+"en": "That's right. You count well.",
+"ko": "맞아요. 숫자를 잘 세네요."
+},
+"188": {
+"en": "Sir, is there by any chance a 50,000-won room?",
+"ko": "사장님, 혹시 오만 원짜리 방은 없어요?"
+},
+"189": {
+"en": "There is. A jjimjilbang.",
+"ko": "있어요. 찜질방이요."
+},
+"190": {
+"en": "찜질방 is a Korean sauna where you can stay overnight cheaply — and the word ends in 방 “room”.",
+"ko": "있어요. 찜질방이요."
+},
+"191": {
+"en": "to be sorry (polite)",
+"ko": "죄송하다"
+},
+"192": {
+"en": "to be curious",
+"ko": "궁금하다"
+},
+"193": {
+"en": "to be certain",
+"ko": "확실하다"
+},
+"194": {
+"en": "to be natural · obvious",
+"ko": "당연하다"
+},
+"195": {
+"en": "to be pitiful",
+"ko": "불쌍하다"
+},
+"196": {
+"en": "to feel wronged",
+"ko": "억울하다"
+},
+"197": {
+"en": "to be great · amazing",
+"ko": "대단하다"
+},
+"198": {
+"en": "to be fine · intact",
+"ko": "멀쩡하다"
+},
+"199": {
+"en": "to be honest · frank",
+"ko": "솔직하다"
+},
+"200": {
+"en": "to feel stuffy · frustrated",
+"ko": "답답하다"
+},
+"201": {
+"en": "to be warm",
+"ko": "따뜻하다"
+},
+"202": {
+"en": "to be cool · refreshing",
+"ko": "시원하다"
+},
+"203": {
+"en": "to be suspicious",
+"ko": "수상하다"
+},
+"204": {
+"en": "to be precious",
+"ko": "소중하다"
+},
+"205": {
+"en": "to be detailed",
+"ko": "자세하다"
+},
+"206": {
+"en": "to be quiet",
+"ko": "조용하다"
+},
+"207": {
+"en": "to be similar",
+"ko": "비슷하다"
+},
+"208": {
+"en": "to be excellent",
+"ko": "훌륭하다"
+},
+"209": {
+"en": "to be smart",
+"ko": "똑똑하다"
+},
+"210": {
+"en": "to be complicated · crowded",
+"ko": "복잡하다"
+},
+"211": {
+"en": "to be amazing · curious",
+"ko": "신기하다"
+},
+"212": {
+"en": "to be ordinary",
+"ko": "평범하다"
+},
+"213": {
+"en": "to be neat · clean",
+"ko": "깔끔하다"
+},
+"214": {
+"en": "to be terrible · awful",
+"ko": "끔찍하다"
+}
+}
