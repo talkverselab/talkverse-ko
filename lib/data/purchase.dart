@@ -6,6 +6,8 @@ import 'dart:io' show Platform;
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 import 'package:in_app_purchase/in_app_purchase.dart';
+import 'package:in_app_purchase_android/billing_client_wrappers.dart' show PurchaseStateWrapper;
+import 'package:in_app_purchase_android/in_app_purchase_android.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'account.dart';
@@ -116,6 +118,35 @@ class Purchase {
   /// 스토어 표시 가격(예 ₩3,900). 상품을 못 받았으면 null.
   static String? price(String id) => products.value[id]?.price;
 
+  /// 이 언어의 자동 갱신 구독인가(프로·프로+TOPIK 의 1m·3m·1y). 평생·종합은 아니다.
+  static bool isLangSub(String id) => id.startsWith('lang_${lang}_') && !id.endsWith('_life');
+
+  /// 안드로이드: [id] 를 살 때 Play 에 「이 구독을 바꾸는 것」이라고 넘길 지금 구독. 없으면 null(새로 사기).
+  /// [active] = Play 가 지금 살아 있다고 알려 준 구매 — 구매 시각은 갱신돼도 처음 산 때 그대로라 기한을 셈하지 않는다.
+  @visibleForTesting
+  static GooglePlayPurchaseDetails? subToReplace(String id, List<GooglePlayPurchaseDetails> active) {
+    if (!isLangSub(id)) return null;
+    final subs = [
+      for (final p in active)
+        if (isLangSub(p.productID) && p.productID != id && p.billingClientPurchase.purchaseState == PurchaseStateWrapper.purchased) p
+    ]..sort((a, b) => b.billingClientPurchase.purchaseTime.compareTo(a.billingClientPurchase.purchaseTime));
+    return subs.firstOrNull;
+  }
+
+  /// 살 때 넘길 값. 안드로이드에서 다른 기간·종류의 구독을 쓰는 중이면 그 구독을 바꾸는 것으로 산다 — 두 구독이 겹쳐 결제되지 않게.
+  /// 지금 구독을 확인하지 못하면 예외를 던진다(모른 채 사면 겹칠 수 있으므로 사지 않고 'error').
+  static Future<PurchaseParam> _param(String id, ProductDetails d) async {
+    if (!Platform.isAndroid || !isLangSub(id)) return PurchaseParam(productDetails: d);
+    final r = await InAppPurchase.instance
+        .getPlatformAddition<InAppPurchaseAndroidPlatformAddition>()
+        .queryPastPurchases()
+        .timeout(const Duration(seconds: 10));
+    if (r.error != null) throw r.error!;
+    final old = subToReplace(id, r.pastPurchases);
+    if (old == null) return PurchaseParam(productDetails: d);
+    return GooglePlayPurchaseParam(productDetails: d, changeSubscriptionParam: ChangeSubscriptionParam(oldPurchaseDetails: old));
+  }
+
   static Future<bool> buy(String id) async {
     final d = products.value[id];
     if (d == null) {
@@ -125,7 +156,7 @@ class Purchase {
     status.value = 'pending';
     // 자동 갱신 구독도 이 호출로 산다(in_app_purchase 는 구독·비소모성을 같은 경로로 처리).
     try {
-      final ok = await InAppPurchase.instance.buyNonConsumable(purchaseParam: PurchaseParam(productDetails: d));
+      final ok = await InAppPurchase.instance.buyNonConsumable(purchaseParam: await _param(id, d));
       if (!ok) status.value = 'error';
       return ok;
     } catch (_) {
