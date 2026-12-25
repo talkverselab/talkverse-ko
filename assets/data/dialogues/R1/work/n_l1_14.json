@@ -170,10 +170,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "ko": "회장님은 하얀 꽃을 좋아하세요.",
-   "rd": "hoejangnimeun hayan kkocheul joahaseyo.",
-   "en": "The chairman likes white flowers.",
-   "note": "",
+   "ko": "회장님은 분홍 꽃을 좋아하세요.",
+   "rd": "hoejangnimeun bunhong kkocheul joahaseyo.",
+   "en": "The chairman likes pink flowers.",
+   "note": "분홍 = pink",
    "tags": [],
    "new": [],
    "lemmas": [
@@ -181,6 +181,11 @@
      "회장",
      "회장",
      "hoejang"
+    ],
+    [
+     "분홍",
+     "분홍",
+     "bunhong"
     ],
     [
      "꽃",

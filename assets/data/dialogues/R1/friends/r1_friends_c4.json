@@ -146,10 +146,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "ko": "학과 단톡에 이미 올렸는데 지금 난리 남",
-   "rd": "hakgwa dantoge imi ollyeonneunde jigeum nalli nam",
-   "en": "Already posted it in the dept chat and it's going crazy right now",
-   "note": "Kick: chaos",
+   "ko": "지웠어 지웠어. 근데 오늘 발표 때 그 표정 또 나오면 어떡해",
+   "rd": "jiwosseo jiwosseo. geunde oneul balpyo ttae geu pyojeong tto naomyeon eotteokae",
+   "en": "Deleted, deleted. But what if you make that face again during today's presentation?",
+   "note": "발표 = presentation",
    "tags": [],
    "new": [],
    "ui": "bubble",
@@ -157,63 +157,83 @@
    "art": "scene/ko/r1_friends_c4/cut3",
    "lemmas": [
     [
-     "학과",
-     "학과",
-     "hakgwa"
+     "지웠",
+     "지우다",
+     "jiuda"
     ],
     [
-     "단톡",
-     "단톡",
-     "dantok"
+     "지웠",
+     "지우다",
+     "jiuda"
     ],
     [
-     "이미",
-     "이미",
-     "imi"
+     "오늘",
+     "오늘",
+     "oneul"
     ],
     [
-     "올렸",
-     "올리다",
-     "ollida"
+     "발표",
+     "발표",
+     "balpyo"
     ],
     [
-     "지금",
-     "지금",
-     "jigeum"
+     "때",
+     "때",
+     "ttae"
     ],
     [
-     "난리",
-     "난리",
-     "nalli"
+     "표정",
+     "표정",
+     "pyojeong"
     ],
     [
-     "남",
-     "나다",
-     "nada"
+     "나오",
+     "나오다",
+     "naoda"
+    ],
+    [
+     "어떡해",
+     "어떡하다",
+     "eotteokada"
     ]
    ]
   },
   {
    "num": 6,
    "speaker": "D",
-   "ko": "(학과 단톡) 누구야 ㅋㅋ 이거 완전 웃기네 😄",
-   "rd": "(hakgwa dantok) nuguya ㅋㅋ igeo wanjeon utgine",
-   "en": "(dept chat) Who is this lol this is so funny",
-   "note": "spreading",
+   "ko": "ㅋㅋ 나 오늘 맨 앞자리 앉는다. 직접 봐야지 😄",
+   "rd": "ㅋㅋ na oneul maen apjari anneunda. jikjeop bwayaji",
+   "en": "Lol I'm sitting in the front row today. Gotta see it live",
+   "note": "맨 앞자리 = front-row seat",
    "tags": [],
    "new": [],
    "ui": "bubble",
    "at": "20:02",
    "lemmas": [
     [
-     "완전",
-     "완전",
-     "wanjeon"
+     "오늘",
+     "오늘",
+     "oneul"
     ],
     [
-     "웃기",
-     "웃기다",
-     "utgida"
+     "앞자리",
+     "앞자리",
+     "apjari"
+    ],
+    [
+     "앉",
+     "앉다",
+     "anda"
+    ],
+    [
+     "직접",
+     "직접",
+     "jikjeop"
+    ],
+    [
+     "봐",
+     "보다",
+     "boda"
     ]
    ]
   },
@@ -265,34 +285,24 @@
   {
    "num": 8,
    "speaker": "C",
-   "ko": "근데 좋아요 500개 넘고 다른 과에도 퍼지고 있어 ㅋㅋ",
-   "rd": "geunde joayo 500gae neomgo dareun gwaedo peojigo isseo ㅋㅋ",
-   "en": "But it has over 500 likes and it's spreading to other departments lol",
-   "note": "",
+   "ko": "근데 오늘 발표 네가 1번이야 ㅋㅋ",
+   "rd": "geunde oneul balpyo nega 1beoniya ㅋㅋ",
+   "en": "But you're up first for today's presentation lol",
+   "note": "1번 = first up",
    "tags": [],
    "new": [],
    "ui": "bubble",
    "at": "20:03",
    "lemmas": [
     [
-     "좋",
-     "좋다",
-     "jota"
+     "오늘",
+     "오늘",
+     "oneul"
     ],
     [
-     "넘",
-     "넘다",
-     "neomda"
-    ],
-    [
-     "과",
-     "과",
-     "gwa"
-    ],
-    [
-     "퍼지",
-     "퍼지다",
-     "peojida"
+     "발표",
+     "발표",
+     "balpyo"
     ]
    ]
   }

@@ -158,10 +158,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "ko": "ㅋㅋㅋ 하트도 아니고 뭐야 이거. 폭탄처럼 생겼어.",
-   "rd": "ㅋㅋㅋ hateudo anigo mwoya igeo. poktancheoreom saenggyeosseo.",
-   "en": "Lolol not even a heart, what is this. Looks like a bomb.",
-   "note": "Kick: chaos",
+   "ko": "ㅋㅋㅋ 하트도 아니고 뭐야 이거. 만두처럼 생겼어.",
+   "rd": "ㅋㅋㅋ hateudo anigo mwoya igeo. manducheoreom saenggyeosseo.",
+   "en": "Lolol not even a heart, what is this. Looks like a dumpling.",
+   "note": "만두 = dumpling",
    "tags": [],
    "new": [],
    "art": "scene/ko/r1_culture_a6/cut3",
@@ -172,9 +172,9 @@
      "hateu"
     ],
     [
-     "폭탄",
-     "폭탄",
-     "poktan"
+     "만두",
+     "만두",
+     "mandu"
     ],
     [
      "생겼",
@@ -186,10 +186,10 @@
   {
    "num": 6,
    "speaker": "C",
-   "ko": "예쁘게 빚어야 예쁜 딸 낳는대. 근데 이거 다 이상해.",
-   "rd": "yeppeuge bijeoya yeppeun ttal nanneundae. geunde igeo da isanghae.",
-   "en": "They say pretty ones mean a pretty daughter. But all of these are weird.",
-   "note": "tradition",
+   "ko": "예쁘게 빚어야 복이 온대. 근데 이거 다 이상해.",
+   "rd": "yeppeuge bijeoya bogi ondae. geunde igeo da isanghae.",
+   "en": "They say pretty ones bring good luck. But all of these are weird.",
+   "note": "복 = good luck",
    "tags": [],
    "new": [],
    "lemmas": [
@@ -204,19 +204,14 @@
      "bitda"
     ],
     [
-     "예쁜",
-     "예쁘다",
-     "yeppeuda"
+     "복",
+     "복",
+     "bok"
     ],
     [
-     "딸",
-     "딸",
-     "ttal"
-    ],
-    [
-     "낳",
-     "낳다",
-     "nata"
+     "온",
+     "오다",
+     "oda"
     ],
     [
      "이상",
@@ -228,28 +223,38 @@
   {
    "num": 7,
    "speaker": "A",
-   "ko": "그럼 저는 별이랑 폭탄 낳아요? 할머니 더 주세요.",
-   "rd": "geureom jeoneun byeorirang poktan naayo? halmeoni deo juseyo.",
-   "en": "Then I'm having a star and a bomb? Grandma give me more.",
-   "note": "Kick",
+   "ko": "그럼 제 복은 별이랑 만두 모양이에요? 할머니 더 주세요.",
+   "rd": "geureom je bogeun byeorirang mandu moyangieyo? halmeoni deo juseyo.",
+   "en": "So my luck comes shaped like a star and a dumpling? Grandma, give me more.",
+   "note": "모양 = shape",
    "tags": [],
    "new": [],
    "art": "scene/ko/r1_culture_a6/cut4",
    "lemmas": [
+    [
+     "복",
+     "복",
+     "bok"
+    ],
     [
      "별",
      "별",
      "byeol"
     ],
     [
-     "폭탄",
-     "폭탄",
-     "poktan"
+     "만두",
+     "만두",
+     "mandu"
     ],
     [
-     "낳",
-     "낳다",
-     "nata"
+     "모양",
+     "모양",
+     "moyang"
+    ],
+    [
+     "할머니",
+     "할머니",
+     "halmeoni"
     ],
     [
      "주",

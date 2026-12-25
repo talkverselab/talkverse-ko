@@ -81,15 +81,16 @@
   {
    "num": 11,
    "speaker": "A",
-   "ko": "공일공, 이삼사오, 육칠팔구예요.",
-   "en": "It's 010-2345-6789.",
-   "note": "Phone numbers are read digit by digit with Sino-Korean numbers; 0 is 공."
+   "ko": "공일공, 이삼사오, 육칠… 아, 뒤에 사람이 많네요. 나머지는 제가 찍을게요.",
+   "en": "It's 010-2345-67… oh, there are a lot of people behind me. I'll type the rest myself.",
+   "note": "Phone numbers are read digit by digit with Sino-Korean numbers; 0 is 공. 찍다 here means to type or key in a number."
   },
   {
    "num": 12,
    "speaker": "B",
-   "ko": "알았어요. 제 번호도 찍어 드릴게요. 구팔칠육, 오사삼이.",
-   "en": "Got it. I'll put my number in for you, too. 9876-5432."
+   "ko": "알았어요. 제 번호도 알려 드릴게요. 구팔칠육, 오사… 나머지는 이따 문자로 보낼게요.",
+   "en": "Got it. I'll give you my number, too. 9876-54… I'll text you the rest later.",
+   "note": "이따 = a little later; 문자 = a text message. By promising to text the rest, she is saying she will contact him first."
   },
   {
    "num": 13,

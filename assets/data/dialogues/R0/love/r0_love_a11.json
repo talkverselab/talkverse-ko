@@ -117,27 +117,32 @@
   {
    "num": 5,
    "speaker": "B",
-   "ko": "…거짓말이야. 그냥.",
-   "rd": "…geojinmariya. geunyang.",
-   "en": "…It was a lie. Just.",
-   "note": "",
+   "ko": "…사실 아까부터 있었어.",
+   "rd": "…sasil akkabuteo isseosseo.",
+   "en": "…Actually, it's been there for a while.",
+   "note": "아까 = a while ago",
    "tags": [],
    "new": [],
    "art": "scene/ko/r0_love_a11/cut3",
    "lemmas": [
     [
-     "거짓말",
-     "거짓말",
-     "geojinmal"
+     "사실",
+     "사실",
+     "sasil"
+    ],
+    [
+     "아까",
+     "아까",
+     "akka"
     ]
    ]
   },
   {
    "num": 6,
    "speaker": "A",
-   "ko": "헐. 왜 그랬어?",
-   "rd": "heol. wae geuraesseo?",
-   "en": "Whoa. Why’d you do that?",
+   "ko": "헐. 왜 말 안 했어?",
+   "rd": "heol. wae mal an haesseo?",
+   "en": "Whoa. Why didn't you tell me?",
    "note": "왜 = why",
    "tags": [],
    "new": [],
@@ -146,41 +151,46 @@
      "왜",
      "왜",
      "wae"
+    ],
+    [
+     "말",
+     "말",
+     "mal"
     ]
    ]
   },
   {
    "num": 7,
    "speaker": "B",
-   "ko": "그냥… 만지고 싶어서.",
-   "rd": "geunyang… manjigo sipeoseo.",
-   "en": "Just… wanted to touch it.",
-   "note": "",
+   "ko": "그냥… 귀여워서. 떼 줄까?",
+   "rd": "geunyang… gwiyeowoseo. tte julkka?",
+   "en": "Just… it was cute. Want me to get it?",
+   "note": "떼다 = to take off",
    "tags": [],
    "new": [],
    "art": "scene/ko/r0_love_a11/cut4",
    "lemmas": [
     [
-     "만지",
-     "만지다",
-     "manjida"
+     "떼",
+     "떼다",
+     "tteda"
     ]
    ]
   },
   {
    "num": 8,
    "speaker": "A",
-   "ko": "…또 그랬으면 좋겠어.",
-   "rd": "…tto geuraesseumyeon jokesseo.",
-   "en": "…Wish you’d do that again.",
+   "ko": "…응. 떼 줘.",
+   "rd": "…eung. tte jwo.",
+   "en": "…Yeah. Get it for me.",
    "note": "",
    "tags": [],
    "new": [],
    "lemmas": [
     [
-     "좋",
-     "좋다",
-     "jota"
+     "떼",
+     "떼다",
+     "tteda"
     ]
    ]
   }

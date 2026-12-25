@@ -311,22 +311,48 @@
   {
    "num": 11,
    "speaker": "A",
-   "ko": "공일공, 이삼사오, 육칠팔구예요.",
-   "rd": "gongilgong, isamsao, yukchilpalguyeyo.",
-   "en": "It's 010-2345-6789.",
-   "note": "Phone numbers are read digit by digit with Sino-Korean numbers; 0 is 공.",
+   "ko": "공일공, 이삼사오, 육칠… 아, 뒤에 사람이 많네요. 나머지는 제가 찍을게요.",
+   "rd": "gongilgong, isamsao, yukchil… a, dwie sarami manneyo. nameojineun jega jjigeulgeyo.",
+   "en": "It's 010-2345-67… oh, there are a lot of people behind me. I'll type the rest myself.",
+   "note": "Phone numbers are read digit by digit with Sino-Korean numbers; 0 is 공. 찍다 here means to type or key in a number.",
    "tags": [],
    "new": [],
-   "lemmas": [],
+   "lemmas": [
+    [
+     "뒤",
+     "뒤",
+     "dwi"
+    ],
+    [
+     "사람",
+     "사람",
+     "saram"
+    ],
+    [
+     "많",
+     "많다",
+     "manta"
+    ],
+    [
+     "나머지",
+     "나머지",
+     "nameoji"
+    ],
+    [
+     "찍",
+     "찍다",
+     "jjikda"
+    ]
+   ],
    "art": "scene/ko/tv_01/cut6"
   },
   {
    "num": 12,
    "speaker": "B",
-   "ko": "알았어요. 제 번호도 찍어 드릴게요. 구팔칠육, 오사삼이.",
-   "rd": "arasseoyo. je beonhodo jjigeo deurilgeyo. gupalchiryuk, osasami.",
-   "en": "Got it. I'll put my number in for you, too. 9876-5432.",
-   "note": "",
+   "ko": "알았어요. 제 번호도 알려 드릴게요. 구팔칠육, 오사… 나머지는 이따 문자로 보낼게요.",
+   "rd": "arasseoyo. je beonhodo allyeo deurilgeyo. gupalchiryuk, osa… nameojineun itta munjaro bonaelgeyo.",
+   "en": "Got it. I'll give you my number, too. 9876-54… I'll text you the rest later.",
+   "note": "이따 = a little later; 문자 = a text message. By promising to text the rest, she is saying she will contact him first.",
    "tags": [],
    "new": [],
    "lemmas": [
@@ -341,9 +367,29 @@
      "beonho"
     ],
     [
-     "찍",
-     "찍다",
-     "jjikda"
+     "알려",
+     "알리다",
+     "allida"
+    ],
+    [
+     "나머지",
+     "나머지",
+     "nameoji"
+    ],
+    [
+     "이따",
+     "이따",
+     "itta"
+    ],
+    [
+     "문자",
+     "문자",
+     "munja"
+    ],
+    [
+     "보낼",
+     "보내다",
+     "bonaeda"
     ]
    ]
   },

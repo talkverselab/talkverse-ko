@@ -269,10 +269,10 @@
   {
    "num": 10,
    "speaker": "C",
-   "ko": "다음 곡 예약 이번엔 듀엣이다 {name} 씨랑!",
-   "rd": "daeum gok yeyak ibeonen dyuesida {name} ssirang!",
-   "en": "Next song reserved, a duet this time with {name}!",
-   "note": "듀엣 = duet",
+   "ko": "다음 곡 예약 이번엔 단체곡이다 다 같이!",
+   "rd": "daeum gok yeyak ibeonen danchegogida da gachi!",
+   "en": "Next song's queued, a group number this time, everybody!",
+   "note": "단체곡 = group song",
    "tags": [],
    "new": [],
    "lemmas": [
@@ -297,9 +297,19 @@
      "ibeon"
     ],
     [
-     "듀엣이다",
-     "듀엣이다",
-     "dyuesida"
+     "단체",
+     "단체",
+     "danche"
+    ],
+    [
+     "곡",
+     "곡",
+     "gok"
+    ],
+    [
+     "같이",
+     "같이",
+     "gachi"
     ]
    ]
   },

@@ -221,22 +221,32 @@
   {
    "num": 8,
    "speaker": "B",
-   "ko": "네… 그래서 일부러 기댄 거예요.",
-   "rd": "ne… geuraeseo ilbureo gidaen geoyeyo.",
-   "en": "Yeah… that’s why I leaned on purpose.",
-   "note": "",
+   "ko": "네… 매일 인사하고 싶었는데, 오늘은 졸아 버렸네요.",
+   "rd": "ne… maeil insahago sipeonneunde, oneureun jora beoryeonneyo.",
+   "en": "Yeah… I've wanted to say hi every day, and today I went and dozed off instead.",
+   "note": "인사하다 = to say hi",
    "tags": [],
    "new": [],
    "lemmas": [
     [
-     "일부러",
-     "일부러",
-     "ilbureo"
+     "매일",
+     "매일",
+     "maeil"
     ],
     [
-     "기댄",
-     "기대다",
-     "gidaeda"
+     "인사",
+     "인사",
+     "insa"
+    ],
+    [
+     "오늘",
+     "오늘",
+     "oneul"
+    ],
+    [
+     "졸",
+     "졸다",
+     "jolda"
     ]
    ]
   }
