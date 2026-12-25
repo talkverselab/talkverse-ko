@@ -58,7 +58,7 @@
 {
 "word": "봉투",
 "rd": "bongtu",
-"en": "envelope",
+"en": "envelope; bag (plastic, paper)",
 "n": 7
 },
 {
@@ -208,7 +208,7 @@
 {
 "word": "포장",
 "rd": "pojang",
-"en": "packaging",
+"en": "packaging; takeout",
 "n": 5
 },
 {
@@ -460,7 +460,7 @@
 {
 "word": "심심",
 "rd": "simsim",
-"en": "(suffix)",
+"en": "bored",
 "n": 3
 },
 {
@@ -586,7 +586,7 @@
 {
 "word": "밀리다",
 "rd": "millida",
-"en": "be pushed",
+"en": "to be pushed; to be delayed, backed up",
 "n": 3
 },
 {
@@ -832,7 +832,7 @@
 {
 "word": "체",
 "rd": "che",
-"en": "pretending",
+"en": "pretending; style (of speech)",
 "n": 2
 },
 {
@@ -934,7 +934,7 @@
 {
 "word": "충분",
 "rd": "chungbun",
-"en": "(suffix)",
+"en": "enough",
 "n": 2
 },
 {
@@ -1714,7 +1714,7 @@
 {
 "word": "서비스",
 "rd": "seobiseu",
-"en": "service",
+"en": "service; freebie, on the house",
 "n": 1
 },
 {
@@ -2152,7 +2152,7 @@
 {
 "word": "호수",
 "rd": "hosu",
-"en": "lake",
+"en": "lake; unit number (apartment)",
 "n": 1
 },
 {
@@ -2596,7 +2596,7 @@
 {
 "word": "부치다",
 "rd": "buchida",
-"en": "send by mail",
+"en": "to send by mail; to pan-fry",
 "n": 1
 },
 {
@@ -2866,7 +2866,7 @@
 {
 "word": "흐리다",
 "rd": "heurida",
-"en": "cloudy",
+"en": "cloudy; blurry",
 "n": 1
 },
 {
@@ -3280,7 +3280,7 @@
 {
 "word": "어색",
 "rd": "eosaek",
-"en": "(suffix)",
+"en": "awkward",
 "n": 1
 },
 {

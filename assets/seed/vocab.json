@@ -256,8 +256,8 @@
   "word": "어서",
   "freq": 0.00571532,
   "cum_pct": 38.8846,
-  "gloss_en": "(ending)",
-  "pos": "grammar",
+  "gloss_en": "quickly, please (go ahead)",
+  "pos": "adverb",
   "region": "R1"
  },
  {
@@ -562,7 +562,7 @@
   "word": "일",
   "freq": 0.00257104,
   "cum_pct": 52.1023,
-  "gloss_en": "day / work / one",
+  "gloss_en": "work; matter, thing; day; one",
   "pos": "noun",
   "region": "R1"
  },
@@ -652,7 +652,7 @@
   "word": "말다",
   "freq": 0.0023713,
   "cum_pct": 54.5604,
-  "gloss_en": "to stop doing; don't",
+  "gloss_en": "to stop doing; don't; to roll up",
   "pos": "verb",
   "region": "R1"
  },
@@ -1255,7 +1255,7 @@
   "word": "적",
   "freq": 0.00104789,
   "cum_pct": 64.3887,
-  "gloss_en": "-ic / -al (suffix)",
+  "gloss_en": "experience (have ever done); -ic, -al",
   "pos": "noun",
   "region": "R3"
  },
@@ -1354,8 +1354,8 @@
   "word": "어라",
   "freq": 0.0008892,
   "cum_pct": 65.4344,
-  "gloss_en": "(ending)",
-  "pos": "grammar",
+  "gloss_en": "huh?, oh (surprise)",
+  "pos": "interjection",
   "region": "R3"
  },
  {
@@ -1372,8 +1372,8 @@
   "word": "같이",
   "freq": 0.00088158,
   "cum_pct": 65.6114,
-  "gloss_en": "(particle)",
-  "pos": "grammar",
+  "gloss_en": "together; like (same as)",
+  "pos": "adverb",
   "region": "R3"
  },
  {
@@ -1408,7 +1408,7 @@
   "word": "쓰다",
   "freq": 0.00084462,
   "cum_pct": 65.9532,
-  "gloss_en": "to use; to write; bitter",
+  "gloss_en": "to use; to write; to wear (hat, glasses); bitter",
   "pos": "verb",
   "region": "R3"
  },
@@ -1507,7 +1507,7 @@
   "word": "시간",
   "freq": 0.00076691,
   "cum_pct": 66.8406,
-  "gloss_en": "time",
+  "gloss_en": "time; hour",
   "pos": "noun",
   "region": "R3"
  },
@@ -1543,7 +1543,7 @@
   "word": "보이다",
   "freq": 0.00074822,
   "cum_pct": 67.1442,
-  "gloss_en": "to be seen; to show",
+  "gloss_en": "to be seen; to show; to look, seem",
   "pos": "verb",
   "region": "R3"
  },
@@ -1633,7 +1633,7 @@
   "word": "소리",
   "freq": 0.00071716,
   "cum_pct": 67.8728,
-  "gloss_en": "sound",
+  "gloss_en": "sound; talk, remark",
   "pos": "noun",
   "region": "R3"
  },
@@ -1669,7 +1669,7 @@
   "word": "줄",
   "freq": 0.00070441,
   "cum_pct": 68.1564,
-  "gloss_en": "way, how to (do)",
+  "gloss_en": "way, how to (do); line, row",
   "pos": "noun",
   "region": "R3"
  },
@@ -1723,7 +1723,7 @@
   "word": "저기",
   "freq": 0.0006846,
   "cum_pct": 68.572,
-  "gloss_en": "over there",
+  "gloss_en": "over there; excuse me",
   "pos": "interjection",
   "region": "R3"
  },
@@ -1822,7 +1822,7 @@
   "word": "내다",
   "freq": 0.00065035,
   "cum_pct": 69.3023,
-  "gloss_en": "to pay; to put out",
+  "gloss_en": "to pay; to put out; to hand in",
   "pos": "verb",
   "region": "R3"
  },
@@ -2191,8 +2191,8 @@
   "word": "시키다",
   "freq": 0.00050678,
   "cum_pct": 71.6358,
-  "gloss_en": "(suffix)",
-  "pos": "grammar",
+  "gloss_en": "to order (food); to make (someone do)",
+  "pos": "verb",
   "region": "R4"
  },
  {
@@ -2425,7 +2425,7 @@
   "word": "눈",
   "freq": 0.00044169,
   "cum_pct": 72.8646,
-  "gloss_en": "eye(s)",
+  "gloss_en": "eye; snow",
   "pos": "noun",
   "region": "R4"
  },
@@ -2461,7 +2461,7 @@
   "word": "생기다",
   "freq": 0.00043002,
   "cum_pct": 73.0388,
-  "gloss_en": "arise",
+  "gloss_en": "to arise; to look (like)",
   "pos": "verb",
   "region": "R4"
  },
@@ -2470,7 +2470,7 @@
   "word": "죄송",
   "freq": 0.00042968,
   "cum_pct": 73.0818,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be sorry (polite)",
   "pos": "grammar",
   "region": "R4"
  },
@@ -2686,7 +2686,7 @@
   "word": "어쩌다",
   "freq": 0.00040306,
   "cum_pct": 74.0809,
-  "gloss_en": "by chance; how come",
+  "gloss_en": "by chance; how come; to do what",
   "pos": "verb",
   "region": "R4"
  },
@@ -2695,7 +2695,7 @@
   "word": "처음",
   "freq": 0.00040267,
   "cum_pct": 74.1212,
-  "gloss_en": "beginning",
+  "gloss_en": "first time; beginning",
   "pos": "noun",
   "region": "R4"
  },
@@ -2839,7 +2839,7 @@
   "word": "부르다",
   "freq": 0.00037088,
   "cum_pct": 74.7356,
-  "gloss_en": "to call; to sing",
+  "gloss_en": "to call; to sing; full (stomach)",
   "pos": "verb",
   "region": "R4"
  },
@@ -3163,7 +3163,7 @@
   "word": "사장",
   "freq": 0.00031531,
   "cum_pct": 75.9709,
-  "gloss_en": "president of a company",
+  "gloss_en": "company president; shop owner",
   "pos": "noun",
   "region": "R4"
  },
@@ -3262,8 +3262,8 @@
   "word": "성",
   "freq": 0.00030183,
   "cum_pct": 76.3113,
-  "gloss_en": "(suffix)",
-  "pos": "grammar",
+  "gloss_en": "surname; castle",
+  "pos": "noun",
   "region": "R4"
  },
  {
@@ -3343,7 +3343,7 @@
   "word": "자리",
   "freq": 0.0002899,
   "cum_pct": 76.5761,
-  "gloss_en": "seat",
+  "gloss_en": "seat; spot, place",
   "pos": "noun",
   "region": "R4"
  },
@@ -3505,8 +3505,8 @@
   "word": "라면",
   "freq": 0.00027271,
   "cum_pct": 77.0813,
-  "gloss_en": "(ending)",
-  "pos": "grammar",
+  "gloss_en": "ramyeon, instant noodles",
+  "pos": "noun",
   "region": "R4"
  },
  {
@@ -3514,7 +3514,7 @@
   "word": "찍다",
   "freq": 0.00027219,
   "cum_pct": 77.1085,
-  "gloss_en": "take (photo); stamp",
+  "gloss_en": "to take (a photo); to stamp; to tap (a card)",
   "pos": "verb",
   "region": "R4"
  },
@@ -3694,8 +3694,8 @@
   "word": "당하다",
   "freq": 0.00025018,
   "cum_pct": 77.6273,
-  "gloss_en": "(suffix)",
-  "pos": "grammar",
+  "gloss_en": "to suffer, fall victim to",
+  "pos": "verb",
   "region": "R4"
  },
  {
@@ -3703,7 +3703,7 @@
   "word": "배",
   "freq": 0.00024837,
   "cum_pct": 77.6521,
-  "gloss_en": "belly",
+  "gloss_en": "belly; boat; pear; times (as much)",
   "pos": "noun",
   "region": "R4"
  },
@@ -3748,7 +3748,7 @@
   "word": "딸",
   "freq": 0.00024523,
   "cum_pct": 77.7757,
-  "gloss_en": "daughter (humble)",
+  "gloss_en": "daughter",
   "pos": "noun",
   "region": "R4"
  },
@@ -3856,7 +3856,7 @@
   "word": "머리",
   "freq": 0.00023799,
   "cum_pct": 78.0647,
-  "gloss_en": "head",
+  "gloss_en": "head; hair",
   "pos": "noun",
   "region": "R4"
  },
@@ -3937,7 +3937,7 @@
   "word": "뒤",
   "freq": 0.00023226,
   "cum_pct": 78.2762,
-  "gloss_en": "back side",
+  "gloss_en": "back, behind; after, later",
   "pos": "noun",
   "region": "R4"
  },
@@ -4198,7 +4198,7 @@
   "word": "쉬다",
   "freq": 0.00021585,
   "cum_pct": 78.9243,
-  "gloss_en": "to rest",
+  "gloss_en": "to rest; to breathe",
   "pos": "verb",
   "region": "R4"
  },
@@ -4243,7 +4243,7 @@
   "word": "구하다",
   "freq": 0.00021305,
   "cum_pct": 79.0315,
-  "gloss_en": "to rescue",
+  "gloss_en": "to rescue; to look for, get",
   "pos": "verb",
   "region": "R4"
  },
@@ -4252,7 +4252,7 @@
   "word": "불",
   "freq": 0.00021288,
   "cum_pct": 79.0527,
-  "gloss_en": "fire",
+  "gloss_en": "fire; light",
   "pos": "noun",
   "region": "R4"
  },
@@ -4270,7 +4270,7 @@
   "word": "약속",
   "freq": 0.00021223,
   "cum_pct": 79.0952,
-  "gloss_en": "promise",
+  "gloss_en": "promise; appointment, plans",
   "pos": "noun",
   "region": "R4"
  },
@@ -4576,7 +4576,7 @@
   "word": "빠지다",
   "freq": 0.00019539,
   "cum_pct": 79.7852,
-  "gloss_en": "to fall into",
+  "gloss_en": "to fall into; to come out; to be missing",
   "pos": "verb",
   "region": "R4"
  },
@@ -4693,7 +4693,7 @@
   "word": "차리다",
   "freq": 0.00018953,
   "cum_pct": 80.0344,
-  "gloss_en": "prepare (a meal)",
+  "gloss_en": "to prepare (a meal); to open (a shop)",
   "pos": "verb",
   "region": "R4+"
  },
@@ -4702,7 +4702,7 @@
   "word": "마",
   "freq": 0.00018893,
   "cum_pct": 80.0532,
-  "gloss_en": "hey (dialect)",
+  "gloss_en": "don't (do it); hey (dialect)",
   "pos": "adverb",
   "region": "R4+"
  },
@@ -4711,7 +4711,7 @@
   "word": "따르다",
   "freq": 0.00018884,
   "cum_pct": 80.0721,
-  "gloss_en": "follow",
+  "gloss_en": "to follow; to pour",
   "pos": "verb",
   "region": "R4+"
  },
@@ -5098,7 +5098,7 @@
   "word": "챙기다",
   "freq": 0.00017135,
   "cum_pct": 80.8438,
-  "gloss_en": "take care of",
+  "gloss_en": "to take care of; to pack, bring along",
   "pos": "verb",
   "region": "R4+"
  },
@@ -5359,7 +5359,7 @@
   "word": "뜨다",
   "freq": 0.00016278,
   "cum_pct": 81.3257,
-  "gloss_en": "to float, rise; to open (eyes)",
+  "gloss_en": "to float, rise; to open (eyes); to appear (on screen)",
   "pos": "verb",
   "region": "R4+"
  },
@@ -5629,7 +5629,7 @@
   "word": "붙다",
   "freq": 0.00015201,
   "cum_pct": 81.7966,
-  "gloss_en": "to stick",
+  "gloss_en": "to stick; to pass (a test)",
   "pos": "verb",
   "region": "R4+"
  },
@@ -5647,7 +5647,7 @@
   "word": "법",
   "freq": 0.00015167,
   "cum_pct": 81.8269,
-  "gloss_en": "law",
+  "gloss_en": "law; way, method",
   "pos": "noun",
   "region": "R4+"
  },
@@ -5890,7 +5890,7 @@
   "word": "병",
   "freq": 0.00014249,
   "cum_pct": 82.2211,
-  "gloss_en": "illness",
+  "gloss_en": "illness; bottle",
   "pos": "noun",
   "region": "R4+"
  },
@@ -6088,7 +6088,7 @@
   "word": "뛰다",
   "freq": 0.00013694,
   "cum_pct": 82.5275,
-  "gloss_en": "to run",
+  "gloss_en": "to run; to jump; to beat (heart)",
   "pos": "verb",
   "region": "R4+"
  },
@@ -6160,7 +6160,7 @@
   "word": "저녁",
   "freq": 0.00013414,
   "cum_pct": 82.6355,
-  "gloss_en": "evening",
+  "gloss_en": "evening; dinner",
   "pos": "noun",
   "region": "R4+"
  },
@@ -6286,7 +6286,7 @@
   "word": "궁금",
   "freq": 0.00013121,
   "cum_pct": 82.8211,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be curious",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -6475,7 +6475,7 @@
   "word": "기사",
   "freq": 0.00012513,
   "cum_pct": 83.091,
-  "gloss_en": "article",
+  "gloss_en": "article (news); driver",
   "pos": "noun",
   "region": "R4+"
  },
@@ -6493,7 +6493,7 @@
   "word": "돌다",
   "freq": 0.00012444,
   "cum_pct": 83.1159,
-  "gloss_en": "to turn",
+  "gloss_en": "to turn; to go around",
   "pos": "verb",
   "region": "R4+"
  },
@@ -6583,7 +6583,7 @@
   "word": "쏘다",
   "freq": 0.00012156,
   "cum_pct": 83.2386,
-  "gloss_en": "to shoot",
+  "gloss_en": "to shoot; to treat (pay for others)",
   "pos": "verb",
   "region": "R4+"
  },
@@ -6844,7 +6844,7 @@
   "word": "확실",
   "freq": 0.00011574,
   "cum_pct": 83.5821,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be certain",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -6997,7 +6997,7 @@
   "word": "키우다",
   "freq": 0.00011256,
   "cum_pct": 83.7763,
-  "gloss_en": "to raise",
+  "gloss_en": "to raise; to make bigger",
   "pos": "verb",
   "region": "R4+"
  },
@@ -7276,7 +7276,7 @@
   "word": "목",
   "freq": 0.00010588,
   "cum_pct": 84.1144,
-  "gloss_en": "neck",
+  "gloss_en": "neck; throat",
   "pos": "noun",
   "region": "R4+"
  },
@@ -7555,7 +7555,7 @@
   "word": "맞추다",
   "freq": 0.00010114,
   "cum_pct": 84.4351,
-  "gloss_en": "to match",
+  "gloss_en": "to match; to set (an alarm)",
   "pos": "verb",
   "region": "R4+"
  },
@@ -7582,7 +7582,7 @@
   "word": "초",
   "freq": 0.00010045,
   "cum_pct": 84.4653,
-  "gloss_en": "second (time)",
+  "gloss_en": "second (time); candle",
   "pos": "noun",
   "region": "R4+"
  },
@@ -7798,7 +7798,7 @@
   "word": "포기",
   "freq": 9.765e-05,
   "cum_pct": 84.7023,
-  "gloss_en": "giving up",
+  "gloss_en": "giving up; head (of cabbage)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -8203,7 +8203,7 @@
   "word": "맡다",
   "freq": 9.261e-05,
   "cum_pct": 85.1309,
-  "gloss_en": "to take charge of; to smell",
+  "gloss_en": "to take charge of; to smell; to save (a seat)",
   "pos": "verb",
   "region": "R4+"
  },
@@ -8473,7 +8473,7 @@
   "word": "당연",
   "freq": 8.826e-05,
   "cum_pct": 85.4026,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be natural · obvious",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -8617,7 +8617,7 @@
   "word": "보통",
   "freq": 8.645e-05,
   "cum_pct": 85.542,
-  "gloss_en": "ordinary",
+  "gloss_en": "usually; ordinary",
   "pos": "adverb",
   "region": "R4+"
  },
@@ -9472,7 +9472,7 @@
   "word": "달리다",
   "freq": 7.547e-05,
   "cum_pct": 86.3127,
-  "gloss_en": "to run",
+  "gloss_en": "to run; to hang, be attached",
   "pos": "verb",
   "region": "R4+"
  },
@@ -9652,7 +9652,7 @@
   "word": "불쌍",
   "freq": 7.31e-05,
   "cum_pct": 86.4621,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be pitiful",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -9886,7 +9886,7 @@
   "word": "억울",
   "freq": 7.168e-05,
   "cum_pct": 86.6503,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to feel wronged",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -10291,7 +10291,7 @@
   "word": "입장",
   "freq": 6.664e-05,
   "cum_pct": 86.9621,
-  "gloss_en": "position",
+  "gloss_en": "position, stance; entrance, admission",
   "pos": "noun",
   "region": "R4+"
  },
@@ -10948,7 +10948,7 @@
   "word": "대단",
   "freq": 6.035e-05,
   "cum_pct": 87.424,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be great · amazing",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -11110,7 +11110,7 @@
   "word": "쭉",
   "freq": 5.91e-05,
   "cum_pct": 87.5316,
-  "gloss_en": "straight",
+  "gloss_en": "straight; all along",
   "pos": "adverb",
   "region": "R4+"
  },
@@ -11227,7 +11227,7 @@
   "word": "멀쩡",
   "freq": 5.845e-05,
   "cum_pct": 87.6081,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be fine · intact",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -11398,7 +11398,7 @@
   "word": "지원",
   "freq": 5.725e-05,
   "cum_pct": 87.7181,
-  "gloss_en": "support",
+  "gloss_en": "support; application (for a job)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -11560,7 +11560,7 @@
   "word": "쓰이다",
   "freq": 5.621e-05,
   "cum_pct": 87.8201,
-  "gloss_en": "be used",
+  "gloss_en": "to be used; to be written",
   "pos": "verb",
   "region": "R4+"
  },
@@ -12010,7 +12010,7 @@
   "word": "풀리다",
   "freq": 5.337e-05,
   "cum_pct": 88.0938,
-  "gloss_en": "be solved",
+  "gloss_en": "to be solved; to ease, be soothed",
   "pos": "verb",
   "region": "R4+"
  },
@@ -12127,7 +12127,7 @@
   "word": "튀다",
   "freq": 5.264e-05,
   "cum_pct": 88.1626,
-  "gloss_en": "to bounce; to stand out",
+  "gloss_en": "to bounce; to stand out; to splash",
   "pos": "verb",
   "region": "R4+"
  },
@@ -12595,7 +12595,7 @@
   "word": "계산",
   "freq": 4.919e-05,
   "cum_pct": 88.4268,
-  "gloss_en": "calculation",
+  "gloss_en": "calculation; paying the bill",
   "pos": "noun",
   "region": "R4+"
  },
@@ -12649,7 +12649,7 @@
   "word": "솔직",
   "freq": 4.885e-05,
   "cum_pct": 88.4562,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be honest · frank",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -12685,7 +12685,7 @@
   "word": "답답",
   "freq": 4.876e-05,
   "cum_pct": 88.4757,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to feel stuffy · frustrated",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -13234,7 +13234,7 @@
   "word": "따뜻",
   "freq": 4.6e-05,
   "cum_pct": 88.7646,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be warm",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -13414,7 +13414,7 @@
   "word": "콜",
   "freq": 4.514e-05,
   "cum_pct": 88.8556,
-  "gloss_en": "call",
+  "gloss_en": "call; deal!, I'm in",
   "pos": "noun",
   "region": "R4+"
  },
@@ -13612,7 +13612,7 @@
   "word": "거리",
   "freq": 4.415e-05,
   "cum_pct": 88.9537,
-  "gloss_en": "street",
+  "gloss_en": "street; distance",
   "pos": "noun",
   "region": "R4+"
  },
@@ -13783,7 +13783,7 @@
   "word": "시원",
   "freq": 4.338e-05,
   "cum_pct": 89.0367,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be cool · refreshing",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -14611,7 +14611,7 @@
   "word": "절",
   "freq": 3.989e-05,
   "cum_pct": 89.4189,
-  "gloss_en": "temple",
+  "gloss_en": "temple; deep bow; verse (of a song)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -14809,7 +14809,7 @@
   "word": "수상",
   "freq": 3.911e-05,
   "cum_pct": 89.5057,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be suspicious",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -14980,7 +14980,7 @@
   "word": "소중",
   "freq": 3.851e-05,
   "cum_pct": 89.5794,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be precious",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -15277,7 +15277,7 @@
   "word": "자세",
   "freq": 3.748e-05,
   "cum_pct": 89.7046,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be detailed",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -15547,7 +15547,7 @@
   "word": "조용",
   "freq": 3.648e-05,
   "cum_pct": 89.8156,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be quiet",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -15709,7 +15709,7 @@
   "word": "비슷",
   "freq": 3.592e-05,
   "cum_pct": 89.8807,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be similar",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -16087,7 +16087,7 @@
   "word": "마저",
   "freq": 3.459e-05,
   "cum_pct": 90.0287,
-  "gloss_en": "even",
+  "gloss_en": "even; the rest",
   "pos": "adverb",
   "region": "R4+"
  },
@@ -16159,7 +16159,7 @@
   "word": "훌륭",
   "freq": 3.429e-05,
   "cum_pct": 90.0563,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be excellent",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -16195,7 +16195,7 @@
   "word": "똑똑",
   "freq": 3.42e-05,
   "cum_pct": 90.07,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be smart",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -16699,7 +16699,7 @@
   "word": "복잡",
   "freq": 3.269e-05,
   "cum_pct": 90.2571,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be complicated · crowded",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -16789,7 +16789,7 @@
   "word": "신기",
   "freq": 3.252e-05,
   "cum_pct": 90.2897,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be amazing · curious",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -17293,7 +17293,7 @@
   "word": "평범",
   "freq": 3.149e-05,
   "cum_pct": 90.469,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be ordinary",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -17419,7 +17419,7 @@
   "word": "깔끔",
   "freq": 3.11e-05,
   "cum_pct": 90.5128,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be neat · clean",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -17761,7 +17761,7 @@
   "word": "끔찍",
   "freq": 3.045e-05,
   "cum_pct": 90.6295,
-  "gloss_en": "(suffix)",
+  "gloss_en": "to be terrible · awful",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -18031,7 +18031,7 @@
   "word": "서비스",
   "freq": 2.985e-05,
   "cum_pct": 90.7199,
-  "gloss_en": "service",
+  "gloss_en": "service; freebie, on the house",
   "pos": "noun",
   "region": "R4+"
  },
@@ -18679,7 +18679,7 @@
   "word": "전원",
   "freq": 2.847e-05,
   "cum_pct": 90.9301,
-  "gloss_en": "all members",
+  "gloss_en": "all members; power (electricity)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -18796,7 +18796,7 @@
   "word": "심각",
   "freq": 2.821e-05,
   "cum_pct": 90.9669,
-  "gloss_en": "(suffix)",
+  "gloss_en": "serious",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -19156,7 +19156,7 @@
   "word": "미팅",
   "freq": 2.753e-05,
   "cum_pct": 91.0784,
-  "gloss_en": "group blind date",
+  "gloss_en": "group blind date; business meeting",
   "pos": "noun",
   "region": "R4+"
  },
@@ -19309,7 +19309,7 @@
   "word": "호수",
   "freq": 2.718e-05,
   "cum_pct": 91.1249,
-  "gloss_en": "lake",
+  "gloss_en": "lake; unit number (apartment)",
   "pos": "noun",
   "region": "R4+"
  },
@@ -19786,7 +19786,7 @@
   "word": "치사",
   "freq": 2.632e-05,
   "cum_pct": 91.2665,
-  "gloss_en": "(suffix)",
+  "gloss_en": "petty, mean",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -20011,7 +20011,7 @@
   "word": "심심",
   "freq": 2.602e-05,
   "cum_pct": 91.332,
-  "gloss_en": "(suffix)",
+  "gloss_en": "bored",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -20497,7 +20497,7 @@
   "word": "밀리다",
   "freq": 2.507e-05,
   "cum_pct": 91.4697,
-  "gloss_en": "be pushed",
+  "gloss_en": "to be pushed; to be delayed, backed up",
   "pos": "verb",
   "region": "R4+"
  },
@@ -20740,7 +20740,7 @@
   "word": "깨끗",
   "freq": 2.455e-05,
   "cum_pct": 91.5367,
-  "gloss_en": "(suffix)",
+  "gloss_en": "clean",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -20884,7 +20884,7 @@
   "word": "만만",
   "freq": 2.434e-05,
   "cum_pct": 91.5758,
-  "gloss_en": "(suffix)",
+  "gloss_en": "easy to deal with",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -21055,7 +21055,7 @@
   "word": "어색",
   "freq": 2.408e-05,
   "cum_pct": 91.6217,
-  "gloss_en": "(suffix)",
+  "gloss_en": "awkward",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -21469,7 +21469,7 @@
   "word": "송구",
   "freq": 2.343e-05,
   "cum_pct": 91.7309,
-  "gloss_en": "(suffix)",
+  "gloss_en": "deeply sorry (formal)",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -21784,7 +21784,7 @@
   "word": "충분",
   "freq": 2.3e-05,
   "cum_pct": 91.8121,
-  "gloss_en": "(suffix)",
+  "gloss_en": "enough",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -21856,7 +21856,7 @@
   "word": "유치",
   "freq": 2.296e-05,
   "cum_pct": 91.8305,
-  "gloss_en": "(suffix)",
+  "gloss_en": "childish",
   "pos": "grammar",
   "region": "R4+"
  },
@@ -22564,7 +22564,7 @@
   "word": "봉투",
   "freq": null,
   "cum_pct": null,
-  "gloss_en": "envelope",
+  "gloss_en": "envelope; bag (plastic, paper)",
   "gloss_ko": "종이로 만든 주머니",
   "pos": "n",
   "region": "Conv"
@@ -22734,7 +22734,7 @@
   "word": "포장",
   "freq": null,
   "cum_pct": null,
-  "gloss_en": "packaging",
+  "gloss_en": "packaging; takeout",
   "gloss_ko": "물건을 싸는 일",
   "pos": "n",
   "region": "Conv"
@@ -23944,7 +23944,7 @@
   "word": "체",
   "freq": null,
   "cum_pct": null,
-  "gloss_en": "pretending",
+  "gloss_en": "pretending; style (of speech)",
   "gloss_ko": "척 하는 모양",
   "pos": "n",
   "region": "Conv"
@@ -25034,7 +25034,7 @@
   "word": "부치다",
   "freq": null,
   "cum_pct": null,
-  "gloss_en": "send by mail",
+  "gloss_en": "to send by mail; to pan-fry",
   "gloss_ko": "보내다",
   "pos": "v",
   "region": "Conv"
@@ -27324,7 +27324,7 @@
   "word": "흐리다",
   "freq": null,
   "cum_pct": null,
-  "gloss_en": "cloudy",
+  "gloss_en": "cloudy; blurry",
   "gloss_ko": "구름이 끼다",
   "pos": "adj",
   "region": "Conv"

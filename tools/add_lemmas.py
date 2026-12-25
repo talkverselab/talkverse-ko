@@ -17,6 +17,8 @@ CAST = {'유진', '하늘', '태오', '서아', '민준', '도윤', '지호', '�
 for f in glob.glob(str(ROOT / 'assets/data/dialogues/R*/*/*.json')):
     CAST |= {re.sub(r'\s*\d+$', '', v) for v in json.load(open(f, encoding='utf-8')).get('speakers', {}).values() if not v.startswith('{')}
 vocab = {e['word'] for e in json.load(open(ROOT / 'assets/seed/vocab.json', encoding='utf-8'))}
+# 사람이 문장을 보고 고친 칩(12-26) — 형태소 분석이 자주 틀리는 문장은 이것을 그대로 쓴다
+FIX = {x['ko']: x['lemmas'] for x in json.load(open(ROOT / 'data/lemma_fix.json', encoding='utf-8'))}
 miss = Counter(); ex = {}; tot = hit = 0
 for f in sorted(glob.glob(str(ROOT / 'assets/data/dialogues/R*/*/*.json'))):
     d = json.load(open(f, encoding='utf-8')); ch = False
@@ -30,6 +32,7 @@ for f in sorted(glob.glob(str(ROOT / 'assets/data/dialogues/R*/*/*.json'))):
             out.append([surf, base, rd_ko.to_rd(base)]); tot += 1
             if base in vocab: hit += 1
             else: miss[base] += 1; ex.setdefault(base, t['ko'])
+        out = FIX.get(t['ko'], out)
         if t.get('lemmas') != out: t['lemmas'] = out; ch = True
     if ch: json.dump(d, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 with open(ROOT / 'data/review/write/missing_lemmas.csv', 'w', encoding='utf-8', newline='') as fo:

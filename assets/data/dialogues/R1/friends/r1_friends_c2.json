@@ -44,11 +44,6 @@
    "art": "scene/ko/r1_friends_c2/cut1",
    "lemmas": [
     [
-     "서",
-     "서",
-     "seo"
-    ],
-    [
      "생일",
      "생일",
      "saengil"
@@ -176,9 +171,9 @@
    "at": "00:03",
    "lemmas": [
     [
-     "축",
-     "축",
-     "chuk"
+     "생축",
+     "생축",
+     "saengchuk"
     ],
     [
      "대박",
@@ -206,9 +201,9 @@
    "art": "scene/ko/r1_friends_c2/cut4",
    "lemmas": [
     [
-     "축",
-     "축",
-     "chuk"
+     "생축",
+     "생축",
+     "saengchuk"
     ],
     [
      "알",

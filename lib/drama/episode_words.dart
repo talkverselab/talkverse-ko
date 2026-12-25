@@ -104,8 +104,23 @@ class KnownWords {
   /// 어간 뒤에 올 수 있는 어미의 첫 글자 — 이름 같은 말(알렉스 → 알다)을 잘못 맞추지 않게.
   static const _endStart = {'아', '어', '았', '었', '고', '지', '는', '은', '을', '게', '네', '니', '다', '요', '면', '서', '세', '시', '셨', '던', '겠', '자', '죠', '냐', '거', '잖', '기', '음', '나', '대', '래', '든'};
 
-  /// 한 마디 [w] 의 앞에서 맞는 낱말과 줄을 그을 글자 수. 없으면 null.
-  ({int len, VocabEntry v})? match(String w) {
+  static bool endsHangul(String s) => RegExp(r'[가-힣]$').hasMatch(s);
+  static bool startsHangul(String s) => RegExp(r'^[가-힣]').hasMatch(s);
+
+  /// 글자는 맞아도 다른 말인 꼴(2026-12-26 회화 전체 확인): 나이요 = 나이, 하나요 = 하다, 내죠 = 내다, 지은 = 짓다, 나아요 = 낫다, 그래도·그러면 = 접속 부사,
+  /// 들은·들었어 = 듣다(들다와 꼴이 같다), 없어지다, 묻은 = 묻다(얼룩), 개 = 세는 말.
+  static final _notIt = RegExp(r'^(나이요|하나요|내죠|지은|나아요|그래도|그러면|그러네요|그런가|묻은|개|개야|없어[지져].*|들[은을어었].*)$');
+
+  /// 한 마디 [w] 의 앞에서 맞는 낱말과 줄을 그을 글자 수. 없으면 null. [before] = 문장에서 그 앞 글자들.
+  ({int len, VocabEntry v})? match(String w, {String before = ''}) {
+    if (_notIt.hasMatch(w)) return exact[w] == null || w == '개' ? null : (len: w.length, v: exact[w]!);
+    if (w == '주는' && stems['주'] != null) return (len: w.length, v: stems['주']!); // 주(week)+는 이 아니라 주다
+    if (w == '줄') {
+      // 「-ㄴ/-ㄹ 줄 (알다)」만 줄(방법)이고, 「해 줄·있어 줄」은 주다다.
+      final p = before.trimRight();
+      final f = p.isEmpty ? 0 : (p.codeUnitAt(p.length - 1) - 0xAC00) % 28;
+      if (!endsHangul(p) || (f != 4 && f != 8)) return null;
+    }
     final e = exact[w];
     if (e != null) return (len: w.length, v: e);
     for (final j in _josa) {

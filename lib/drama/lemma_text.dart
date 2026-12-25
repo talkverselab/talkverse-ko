@@ -85,7 +85,7 @@ class _LemmaTextState extends State<LemmaText> {
       if (l.surface.isEmpty) continue;
       final i = text.indexOf(l.surface, pos);
       if (i < 0) continue;
-      if (i > pos) _gap(text.substring(pos, i), spans, known);
+      if (i > pos) _gap(text.substring(pos, i), spans, known, before: text.substring(0, pos), after: text.substring(i));
       final v = _found[l.base];
       if (v == null) {
         spans.add(TextSpan(text: l.surface));
@@ -100,21 +100,24 @@ class _LemmaTextState extends State<LemmaText> {
       }
       pos = i + l.surface.length;
     }
-    if (pos < text.length) _gap(text.substring(pos), spans, known);
+    if (pos < text.length) _gap(text.substring(pos), spans, known, before: text.substring(0, pos));
     return Text.rich(TextSpan(children: spans, style: widget.style));
   }
 
   static final _word = RegExp(r'[가-힣]+');
 
   /// 레마가 아닌 자리 — 「누적 단어 포함」이 켜져 있으면 앞 구간 낱말에 노란 줄 + 누르면 단어창.
-  void _gap(String part, List<InlineSpan> spans, KnownWords? known) {
+  /// [before]·[after] = 이 자리 바로 앞·뒤 글자들. 낱말 가운데서 잘린 조각(왔**나**·먹**자**)은 다른 말이라 맞추지 않는다.
+  void _gap(String part, List<InlineSpan> spans, KnownWords? known, {String before = '', String after = ''}) {
     if (known == null) {
       spans.add(TextSpan(text: part));
       return;
     }
     var at = 0;
     for (final m in _word.allMatches(part)) {
-      final hit = known.match(m.group(0)!);
+      final prev = before + part.substring(0, m.start), next = part.substring(m.end) + after;
+      if (KnownWords.endsHangul(prev) || KnownWords.startsHangul(next)) continue;
+      final hit = known.match(m.group(0)!, before: prev);
       if (hit == null) continue;
       if (m.start > at) spans.add(TextSpan(text: part.substring(at, m.start)));
       final v = hit.v;
