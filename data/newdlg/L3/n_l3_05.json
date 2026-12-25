@@ -6,8 +6,8 @@
  "goal": "Reporting a lost card",
  "register": "polite",
  "speakers": {
-  "A": "상담원",
-  "B": "손님"
+  "A": "전희수",
+  "B": "김지수"
  },
  "by": "claude 2026-12-03",
  "turns": [

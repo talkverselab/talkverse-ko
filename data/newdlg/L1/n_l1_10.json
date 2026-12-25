@@ -6,8 +6,8 @@
  "goal": "Asking a stranger for a photo",
  "register": "polite",
  "speakers": {
-  "A": "여행자",
-  "B": "지나가는 사람"
+  "A": "수민",
+  "B": "정민"
  },
  "by": "claude 2026-12-03",
  "turns": [

@@ -6,8 +6,8 @@
  "goal": "Recovering a lost camera",
  "register": "polite",
  "speakers": {
-  "A": "여행객",
-  "B": "직원"
+  "A": "안지민",
+  "B": "곽현서"
  },
  "by": "claude 2026-12-03",
  "turns": [

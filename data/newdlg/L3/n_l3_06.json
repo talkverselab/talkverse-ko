@@ -6,8 +6,8 @@
  "goal": "Viewing an apartment",
  "register": "polite",
  "speakers": {
-  "A": "중개사",
-  "B": "손님"
+  "A": "배경민",
+  "B": "노은재"
  },
  "by": "claude 2026-12-03",
  "turns": [

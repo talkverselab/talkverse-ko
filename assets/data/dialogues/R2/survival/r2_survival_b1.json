@@ -15,7 +15,7 @@
  "scene": "출입국 사무소. 서류 하나가 빠져서 번호표를 세 번 뽑는다",
  "speakers": {
   "A": "{name}",
-  "B": "출입국 직원"
+  "B": "강은수"
  },
  "register": "polite",
  "twist": 9,

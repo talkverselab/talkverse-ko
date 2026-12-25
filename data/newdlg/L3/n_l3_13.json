@@ -6,8 +6,8 @@
  "goal": "Talking to the upstairs neighbor about noise",
  "register": "polite",
  "speakers": {
-  "A": "아랫집",
-  "B": "윗집"
+  "A": "엄현진",
+  "B": "성지현"
  },
  "by": "claude 2026-12-03",
  "turns": [

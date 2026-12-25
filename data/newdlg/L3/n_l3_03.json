@@ -6,8 +6,8 @@
  "goal": "Finding out about a cavity",
  "register": "polite",
  "speakers": {
-  "A": "치과 의사",
-  "B": "환자"
+  "A": "안성은",
+  "B": "유현서"
  },
  "by": "claude 2026-12-03",
  "turns": [

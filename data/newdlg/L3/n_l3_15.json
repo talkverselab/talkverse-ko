@@ -6,8 +6,8 @@
  "goal": "Dropping off a suit at the dry cleaner",
  "register": "polite",
  "speakers": {
-  "A": "손님",
-  "B": "세탁소 사장"
+  "A": "김시현",
+  "B": "장종희"
  },
  "by": "claude 2026-12-03",
  "turns": [

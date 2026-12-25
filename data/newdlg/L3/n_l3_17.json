@@ -6,8 +6,8 @@
  "goal": "A repairman checks the boiler",
  "register": "polite",
  "speakers": {
-  "A": "수리 기사",
-  "B": "집에 사는 사람"
+  "A": "조경민",
+  "B": "최영서"
  },
  "by": "claude 2026-12-03",
  "turns": [

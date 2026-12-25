@@ -6,8 +6,8 @@
  "goal": "Rushing to the train station",
  "register": "polite",
  "speakers": {
-  "A": "택시 기사",
-  "B": "승객"
+  "A": "공영진",
+  "B": "류서진"
  },
  "by": "claude 2026-12-03",
  "turns": [

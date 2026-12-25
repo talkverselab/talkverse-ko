@@ -15,7 +15,7 @@
  "scene": "선생님이 학습자를 칠판 앞으로 부른다",
  "speakers": {
   "A": "{name}",
-  "B": "선생님"
+  "B": "김영진"
  },
  "register": "polite",
  "twist": 4,

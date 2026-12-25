@@ -14,8 +14,8 @@
  "emoji": "🆘",
  "scene": "지갑을 잃어버린 학생과 경찰의 대화",
  "speakers": {
-  "A": "학생",
-  "B": "경찰"
+  "A": "지원",
+  "B": "김현진"
  },
  "register": "polite",
  "twist": 4,

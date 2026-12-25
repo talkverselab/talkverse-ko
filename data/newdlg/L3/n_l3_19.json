@@ -6,8 +6,8 @@
  "goal": "Taking a cat to the vet",
  "register": "polite",
  "speakers": {
-  "A": "수의사",
-  "B": "보호자"
+  "A": "정세진",
+  "B": "오하진"
  },
  "by": "claude 2026-12-03",
  "turns": [

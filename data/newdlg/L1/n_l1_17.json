@@ -6,8 +6,8 @@
  "goal": "\"Who were you with yesterday?\"",
  "register": "casual",
  "speakers": {
-  "A": "여자 친구",
-  "B": "남자 친구"
+  "A": "보미",
+  "B": "영재"
  },
  "by": "claude 2026-12-03",
  "turns": [

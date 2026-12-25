@@ -6,8 +6,8 @@
  "goal": "Asking about a housing loan",
  "register": "polite",
  "speakers": {
-  "A": "은행 직원",
-  "B": "손님"
+  "A": "임수현",
+  "B": "권도현"
  },
  "by": "claude 2026-12-03",
  "turns": [

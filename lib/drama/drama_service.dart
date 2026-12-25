@@ -149,6 +149,14 @@ class DramaEpisode {
     return raw.contains('{name}') ? learnerName() : raw.replaceAll(RegExp(r'[{}]'), '');
   }
 
+  /// 화면에 보일 이름표 — 화면 언어 글자로(사용자 지시 2026-12-25: 다른 언어 화면에 한글 이름표가 남지 않게).
+  /// 번역은 뜻풀이 묶음의 「한국어 이름: 화면 언어 이름」(data/i18n/content_chunks/21), 없으면 한글 그대로.
+  String speakerShown(String sp) {
+    if (AppLangPrefs.lang.value == AppLang.ko) return speakerName(sp);
+    final raw = speakers[sp] ?? sp;
+    return raw.contains('{name}') ? fillLatin('{name}') : gl(speakerName(sp));
+  }
+
   /// 화면에 보일 장면 설명 — 원고의 「A」(학습자)를 이름(없으면 알렉스·스텔라)으로(일본어앱 2026-11-17 사용자 지시와 같게).
   String get sceneShown => scene.replaceAllMapped(RegExp(r'(?<![A-Za-z])A(?![A-Za-z]) ?(?=[가-힣])'), (_) => speakerName('A'));
 

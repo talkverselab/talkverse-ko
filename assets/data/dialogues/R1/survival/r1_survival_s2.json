@@ -15,7 +15,7 @@
  "scene": "카페 주문. 메뉴판 그림을 가리키며 이름을 묻는다",
  "speakers": {
   "A": "{name}",
-  "B": "직원"
+  "B": "정수민"
  },
  "register": "polite",
  "twist": 5,

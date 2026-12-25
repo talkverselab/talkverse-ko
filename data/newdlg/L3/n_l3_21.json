@@ -6,8 +6,8 @@
  "goal": "Getting through a job interview",
  "register": "polite",
  "speakers": {
-  "A": "면접관",
-  "B": "지원자"
+  "A": "서영진",
+  "B": "김지호"
  },
  "by": "claude 2026-12-03",
  "turns": [

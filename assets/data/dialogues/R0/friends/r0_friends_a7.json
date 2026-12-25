@@ -15,7 +15,7 @@
  "scene": "처음 만난 서아 친구가 이름보다 MBTI 를 먼저 묻는다",
  "speakers": {
   "A": "{name}",
-  "B": "서아 친구",
+  "B": "지효",
   "C": "서아"
  },
  "register": "casual",

@@ -6,8 +6,8 @@
  "goal": "Changing a missed train ticket",
  "register": "polite",
  "speakers": {
-  "A": "역무원",
-  "B": "승객"
+  "A": "변정민",
+  "B": "진은성"
  },
  "by": "claude 2026-12-03",
  "turns": [

@@ -180,7 +180,7 @@ class _CardText extends StatelessWidget {
   Widget build(BuildContext context) => ValueListenableBuilder<bool>(valueListenable: LearnerPrefs.roman, builder: (context, _, _) => _build(context));
 
   Widget _build(BuildContext context) {
-    final name = ep.speakerName(t.speaker);
+    final name = ep.speakerShown(t.speaker);
     return Container(
       width: double.infinity,
       padding: const EdgeInsets.all(18),

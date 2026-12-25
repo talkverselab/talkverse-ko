@@ -6,8 +6,8 @@
  "goal": "Complaining about a wrong order",
  "register": "polite",
  "speakers": {
-  "A": "손님",
-  "B": "직원"
+  "A": "백수민",
+  "B": "심주영"
  },
  "by": "claude 2026-12-03",
  "turns": [

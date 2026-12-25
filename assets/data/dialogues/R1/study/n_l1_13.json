@@ -14,8 +14,8 @@
  "emoji": "🎓",
  "scene": "학생이 교수님께 보내는 짧은 메시지",
  "speakers": {
-  "A": "학생",
-  "B": "교수"
+  "A": "하늘",
+  "B": "최진영"
  },
  "register": "polite",
  "twist": 4,

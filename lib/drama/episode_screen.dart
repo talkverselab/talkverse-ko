@@ -276,7 +276,7 @@ class _Script extends StatelessWidget {
                     const SizedBox(width: 10),
                     Expanded(
                       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                        Text(ep.speakerName(t.speaker), style: const TextStyle(fontSize: 11, color: DramaColors.muted, fontWeight: FontWeight.w700)),
+                        Text(ep.speakerShown(t.speaker), style: const TextStyle(fontSize: 11, color: DramaColors.muted, fontWeight: FontWeight.w700)),
                         if (ko) LemmaText(text: DramaEpisode.fill(t.ko), turn: t, region: ep.region, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: DramaColors.ink, height: 1.35)),
                         if (rd) Text(DramaEpisode.fillLatin(t.rd), style: const TextStyle(fontSize: 12.5, color: DramaColors.jade, height: 1.3)),
                         if (en) Text(DramaEpisode.fillLatin(t.en), style: const TextStyle(fontSize: 13, color: DramaColors.body, height: 1.3)),

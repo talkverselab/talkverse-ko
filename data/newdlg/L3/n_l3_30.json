@@ -6,8 +6,8 @@
  "goal": "Overweight luggage at the airport",
  "register": "polite",
  "speakers": {
-  "A": "직원",
-  "B": "승객"
+  "A": "황인영",
+  "B": "송효진"
  },
  "by": "claude 2026-12-03",
  "turns": [

@@ -6,8 +6,8 @@
  "goal": "Police came last night?",
  "register": "polite",
  "speakers": {
-  "A": "이웃1",
-  "B": "이웃2"
+  "A": "김영주",
+  "B": "이진희"
  },
  "by": "claude 2026-12-03",
  "turns": [

@@ -6,8 +6,8 @@
  "goal": "Booking a surprise dinner",
  "register": "polite",
  "speakers": {
-  "A": "식당 직원",
-  "B": "손님"
+  "A": "우세현",
+  "B": "나지원"
  },
  "by": "claude 2026-12-03",
  "turns": [

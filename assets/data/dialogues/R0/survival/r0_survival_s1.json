@@ -15,7 +15,7 @@
  "scene": "식당. 물을 달라고 했더니 사장님이 벽을 가리킨다",
  "speakers": {
   "A": "{name}",
-  "B": "사장님"
+  "B": "강문영"
  },
  "register": "polite",
  "twist": 4,

@@ -6,8 +6,8 @@
  "goal": "Checking in with a wrong booking",
  "register": "polite",
  "speakers": {
-  "A": "손님",
-  "B": "직원"
+  "A": "이서연",
+  "B": "고은우"
  },
  "by": "claude 2026-12-03",
  "turns": [

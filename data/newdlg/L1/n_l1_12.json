@@ -6,8 +6,8 @@
  "goal": "Reporting a lost wallet",
  "register": "polite",
  "speakers": {
-  "A": "학생",
-  "B": "경찰"
+  "A": "지원",
+  "B": "김현진"
  },
  "by": "claude 2026-12-03",
  "turns": [

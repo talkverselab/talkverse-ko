@@ -6,8 +6,8 @@
  "goal": "Getting ointment for a burn",
  "register": "polite",
  "speakers": {
-  "A": "손님",
-  "B": "약사"
+  "A": "윤미라",
+  "B": "홍은수"
  },
  "by": "claude 2026-12-03",
  "turns": [

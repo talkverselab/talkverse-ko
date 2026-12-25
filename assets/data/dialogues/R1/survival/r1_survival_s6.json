@@ -15,7 +15,7 @@
  "scene": "약국. 감기약을 사러 왔는데 증상을 설명하기 어렵다",
  "speakers": {
   "A": "{name}",
-  "B": "약사"
+  "B": "홍지원"
  },
  "register": "polite",
  "twist": 5,

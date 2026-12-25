@@ -6,8 +6,8 @@
  "goal": "A message to the professor",
  "register": "polite",
  "speakers": {
-  "A": "학생",
-  "B": "교수"
+  "A": "하늘",
+  "B": "최진영"
  },
  "by": "claude 2026-12-03",
  "turns": [

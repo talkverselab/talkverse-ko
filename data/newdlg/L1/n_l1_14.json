@@ -6,8 +6,8 @@
  "goal": "Planning the chairman's birthday",
  "register": "polite",
  "speakers": {
-  "A": "비서1",
-  "B": "비서2"
+  "A": "정원",
+  "B": "시현"
  },
  "by": "claude 2026-12-03",
  "turns": [

@@ -6,8 +6,8 @@
  "goal": "Finding each other at the station",
  "register": "casual",
  "speakers": {
-  "A": "친구1",
-  "B": "친구2"
+  "A": "지원",
+  "B": "수민"
  },
  "by": "claude 2026-12-03",
  "turns": [

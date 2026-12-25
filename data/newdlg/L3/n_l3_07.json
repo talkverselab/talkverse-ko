@@ -6,8 +6,8 @@
  "goal": "Reporting a leak to the landlord",
  "register": "polite",
  "speakers": {
-  "A": "세입자",
-  "B": "집주인"
+  "A": "하정원",
+  "B": "양승희"
  },
  "by": "claude 2026-12-03",
  "turns": [

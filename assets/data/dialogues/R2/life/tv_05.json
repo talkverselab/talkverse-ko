@@ -15,7 +15,7 @@
  "scene": "부동산. 방을 구하러 온 '나'와 사장님.",
  "speakers": {
   "A": "{name}",
-  "B": "부동산 사장님"
+  "B": "박상철"
  },
  "register": "polite",
  "twist": 7,

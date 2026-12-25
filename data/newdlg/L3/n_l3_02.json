@@ -6,8 +6,8 @@
  "goal": "Seeing a doctor about a cough",
  "register": "polite",
  "speakers": {
-  "A": "의사",
-  "B": "환자"
+  "A": "신영주",
+  "B": "남정민"
  },
  "by": "claude 2026-12-03",
  "turns": [

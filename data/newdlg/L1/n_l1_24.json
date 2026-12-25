@@ -6,8 +6,8 @@
  "goal": "Can I come over to your place?",
  "register": "casual",
  "speakers": {
-  "A": "친구1",
-  "B": "친구2"
+  "A": "주원",
+  "B": "하람"
  },
  "by": "claude 2026-12-03",
  "turns": [
