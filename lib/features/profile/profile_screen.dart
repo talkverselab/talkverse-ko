@@ -5,6 +5,7 @@ import 'package:package_info_plus/package_info_plus.dart';
 import '../../core/embed_env.dart';
 import '../../core/pane.dart';
 import '../../screens/about_screen.dart';
+import '../../screens/sync_screen.dart';
 import '../../screens/ui_lang_select_screen.dart';
 import 'package:k_universe/ui/colors.dart';
 import 'package:k_universe/ui/spacing.dart';
@@ -51,6 +52,16 @@ class ProfileScreen extends StatelessWidget {
             subtitle: tr('기본 미표시 · 회화·카드·단어에 함께 적용'),
             trailing: Switch.adaptive(value: on, onChanged: (_) => RomanToggleAction.toggle(context)),
           ),
+        ),
+      ),
+      InkWell(
+        onTap: () => openPane(context, (_) => const SyncScreen()),
+        child: _SettingRow(
+          emoji: '⬇️',
+          tile: KColors.tileMint,
+          title: tr('그림과 소리 내려받기'),
+          subtitle: tr('아직 받지 않은 것을 이어 받아요'),
+          trailing: Icon(Icons.arrow_forward_rounded, size: 18, color: KColors.inkFaint),
         ),
       ),
       if (Embed.onSwitchLanguage != null)
