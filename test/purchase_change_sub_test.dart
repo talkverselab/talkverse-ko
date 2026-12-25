@@ -28,4 +28,12 @@ void main() {
     expect(old('lang_ko_1y', [buy('lang_ko_life', 1), buy('all_1y', 2), buy('lang_id_1m', 3)]), isNull);
     expect(old('lang_ko_1y', [buy('lang_ko_1m', 1, state: PurchaseStateWrapper.pending)]), isNull);
   });
+
+  test('갱신된 안드로이드 구독은 처음 산 지 오래여도 지금부터 3일 열린다', () {
+    final now = DateTime(2026, 12, 25);
+    int exp(String id, DateTime bought) => Purchase.expiry(id, buy(id, bought.millisecondsSinceEpoch), now: now);
+    expect(exp('lang_ko_1m', DateTime(2026, 8, 1)), DateTime(2026, 12, 28).millisecondsSinceEpoch);
+    expect(exp('lang_ko_1m', DateTime(2026, 12, 20)), DateTime(2027, 1, 23).millisecondsSinceEpoch);
+    expect(exp('lang_ko_life', DateTime(2026, 8, 1)), 0);
+  });
 }
