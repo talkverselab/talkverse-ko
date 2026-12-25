@@ -940,7 +940,7 @@
   "word": "엄마",
   "freq": 0.00143044,
   "cum_pct": 60.1823,
-  "gloss_en": "(my) mother",
+  "gloss_en": "mother, mom",
   "pos": "noun",
   "region": "R3"
  },
@@ -9382,7 +9382,7 @@
   "word": "키",
   "freq": 7.646e-05,
   "cum_pct": 86.2368,
-  "gloss_en": "(one's) height",
+  "gloss_en": "height (of a person)",
   "pos": "noun",
   "region": "R4+"
  },

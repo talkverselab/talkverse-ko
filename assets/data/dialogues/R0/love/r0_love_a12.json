@@ -59,7 +59,7 @@
    "ko": "괜찮아요. 그쪽이 가져가세요.",
    "rd": "gwaenchanayo. geujjogi gajyeogaseyo.",
    "en": "It’s fine. You take it.",
-   "note": "먼저 = first",
+   "note": "그쪽 = you (polite)",
    "tags": [],
    "new": [],
    "lemmas": [
@@ -81,7 +81,7 @@
    "ko": "아니에요, 먼저 하세요.",
    "rd": "anieyo, meonjeo haseyo.",
    "en": "No, you go first.",
-   "note": "그쪽 = you (polite)",
+   "note": "",
    "tags": [],
    "new": [],
    "art": "scene/ko/r0_love_a12/cut2",

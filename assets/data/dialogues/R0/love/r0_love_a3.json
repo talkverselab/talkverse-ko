@@ -36,7 +36,7 @@
    "ko": "저기요, 이 자리 괜찮아요?",
    "rd": "jeogiyo, i jari gwaenchanayo?",
    "en": "Excuse me, is this seat okay?",
-   "note": "자리 있어요? = is this seat taken? (lit. is there a seat?)",
+   "note": "",
    "tags": [],
    "new": [],
    "art": "scene/ko/r0_love_a3/cut1",
@@ -64,7 +64,7 @@
    "ko": "네, 비어 있어요.",
    "rd": "ne, bieo isseoyo.",
    "en": "Yeah, it’s free.",
-   "note": "없어요 = there isn't (anyone)",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": [
@@ -149,7 +149,7 @@
    "ko": "어, 지금은 둘이잖아요. 😏",
    "rd": "eo, jigeumeun durijanayo.",
    "en": "Oh, now there’s two of us though.",
-   "note": "-는데요 = (soft) well, actually…",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": [

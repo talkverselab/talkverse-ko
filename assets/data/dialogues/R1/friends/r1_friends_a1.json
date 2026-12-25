@@ -35,7 +35,7 @@
    "ko": "안녕하세요 {name} 씨 몇 년생이세요?",
    "rd": "annyeonghaseyo {name} ssi myeot nyeonsaengiseyo?",
    "en": "Hi {name}, what year were you born?",
-   "note": "나이가 어떻게 되세요? = how old are you? (polite)",
+   "note": "",
    "tags": [],
    "new": [],
    "art": "scene/ko/r1_friends_a1/cut1",
@@ -58,7 +58,7 @@
    "ko": "어… 만나자마자 나이요?",
    "rd": "eo… mannajamaja naiyo?",
    "en": "Uh… age right after meeting?",
-   "note": "처음 = first (time)",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": [
@@ -200,7 +200,7 @@
    "ko": "어… 한 살에 밥 사요…",
    "rd": "eo… han sare bap sayo…",
    "en": "Uh… buying a meal over one year…",
-   "note": "차이 = difference",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": [

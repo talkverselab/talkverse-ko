@@ -97,7 +97,7 @@
    "ko": "다음 주 화요일 2시야. 아 기대돼서 잠 안 올 것 같아",
    "rd": "daeum ju hwayoil 2siya. a gidaedwaeseo jam an ol geot gata",
    "en": "Next Tuesday at 2. I'm so hyped I don't think I can sleep",
-   "note": "날짜 = date",
+   "note": "",
    "tags": [],
    "new": [],
    "art": "scene/ko/r2_culture_b5/cut2",
@@ -195,7 +195,7 @@
    "ko": "1시부터 3시까지야.",
    "rd": "1sibuteo 3sikkajiya.",
    "en": "From 1 to 3.",
-   "note": "시간 = time",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

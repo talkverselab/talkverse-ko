@@ -36,7 +36,7 @@
    "ko": "여권이랑 사진, 신청서, 재학증명서 다 가지고 오셨어요?",
    "rd": "yeogwonirang sajin, sincheongseo, jaehakjeungmyeongseo da gajigo osyeosseoyo?",
    "en": "Passport, photo, application, and enrollment certificate—all ready?",
-   "note": "서류 = documents",
+   "note": "",
    "tags": [],
    "new": [],
    "art": "scene/ko/r2_survival_b1/cut1",
@@ -84,7 +84,7 @@
    "ko": "네, 여기 있어요.",
    "rd": "ne, yeogi isseoyo.",
    "en": "Yes, here they are.",
-   "note": "여기요 = here (polite)",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

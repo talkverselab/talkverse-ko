@@ -100,6 +100,14 @@ void showWordSheet(BuildContext context, VocabEntry v, String rd) {
 /// 기본형 목록 → 단어장 항목(캐시). 문장 레마 글(LemmaText)과 칩이 같이 쓴다.
 Future<Map<String, VocabEntry>> lookupLemmas(AppDatabase db, List<String> bases) => LemmaChips._lookupImpl(db, bases);
 
+/// 칩에 넣는 짧은 뜻 — **이미 옮긴 뜻**에서 괄호 풀이를 빼고 첫 뜻만. 일본어·중국어의 전각 구분(；、，)도 자르고,
+/// 괄호로 시작하는 뜻(「(मेरी) माँ」)도 비지 않게 한다.
+String shortGloss(String shown) => shown
+    .replaceAll(RegExp(r'[(（][^)）]*[)）]'), ' ')
+    .split(RegExp(r'[,;·/，；、]'))
+    .map((x) => x.trim())
+    .firstWhere((x) => x.isNotEmpty, orElse: () => '');
+
 class _Chip extends StatelessWidget {
   final String label;
   final String? gloss;
@@ -109,7 +117,7 @@ class _Chip extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final on = onTap != null;
-    final g = (gloss ?? '').split(RegExp(r'[,;·/(]')).first.trim();
+    final g = shortGloss(gloss ?? '');
     return InkWell(
       onTap: onTap,
       borderRadius: BorderRadius.circular(10),

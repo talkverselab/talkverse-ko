@@ -65,7 +65,7 @@
    "ko": "네, 여기 있어요.",
    "rd": "ne, yeogi isseoyo.",
    "en": "Yeah, here you go.",
-   "note": "여기요 = here you go",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -161,7 +161,7 @@
    "ko": "펜이 아니라 이름이요.",
    "rd": "peni anira ireumiyo.",
    "en": "Not the pen. Your name.",
-   "note": "말고 = not (this), but…",
+   "note": "",
    "tags": [],
    "new": [],
    "art": "scene/ko/r0_love_a4/cut4",
@@ -184,7 +184,7 @@
    "ko": "아… {name}이에요. 펜은 그냥 쓰세요.",
    "rd": "a… {name}ieyo. peneun geunyang sseuseyo.",
    "en": "Oh… {name}. Just keep the pen.",
-   "note": "가지세요 = keep it",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": [

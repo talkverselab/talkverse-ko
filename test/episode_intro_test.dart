@@ -8,6 +8,7 @@ import 'package:k_universe/drama/drama_service.dart';
 import 'package:k_universe/drama/episode_grammar_intro.dart';
 import 'package:k_universe/drama/episode_word_intro.dart';
 import 'package:k_universe/drama/episode_words.dart';
+import 'package:k_universe/drama/lemma_chips.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 DramaEpisode _ep(String path) => DramaEpisode.fromJson(jsonDecode(File(path).readAsStringSync()) as Map<String, dynamic>);
@@ -62,6 +63,14 @@ void main() {
     for (final f in Directory('lib').listSync(recursive: true).whereType<File>().where((f) => f.path.endsWith('.dart'))) {
       expect(RegExp(r'\btrf?\([^)\n]*glossEn').hasMatch(f.readAsStringSync()), isFalse, reason: f.path);
     }
+  });
+
+  test('칩의 짧은 뜻: 옮긴 뜻의 첫 뜻만, 괄호로 시작해도 비지 않는다', () {
+    expect(shortGloss('働く；こと、用事'), '働く');
+    expect(shortGloss('(मेरी) माँ'), 'माँ');
+    expect(shortGloss('（〜する）な；おい（方言）'), 'な');
+    expect(shortGloss('to use; to write'), 'to use');
+    expect(shortGloss('(ending)'), '');
   });
 
   test('회화 낱말 칩은 모두 그 문장에 있는 말이다', () {

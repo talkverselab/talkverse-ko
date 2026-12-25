@@ -58,7 +58,7 @@
    "ko": "네, 안녕하세요. 좋은 아침이에요.",
    "rd": "ne, annyeonghaseyo. joeun achimieyo.",
    "en": "Yes, hello. Good morning.",
-   "note": "인사 = greeting",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": [
@@ -85,7 +85,7 @@
    "ko": "요즘 많이 바쁘죠? 🙂",
    "rd": "yojeum mani bappeujyo?",
    "en": "You’ve been busy lately, right?",
-   "note": "힘들다 = hard",
+   "note": "",
    "tags": [],
    "new": [],
    "art": "scene/ko/r1_work_a4/cut2",
