@@ -22,7 +22,7 @@
 {
 "word": "하트",
 "rd": "hateu",
-"en": "heart",
+"en": "heart (shape)",
 "n": 11
 },
 {
@@ -400,7 +400,7 @@
 {
 "word": "상실",
 "rd": "sangsil",
-"en": "loss",
+"en": "loss (of something dear)",
 "n": 4
 },
 {
@@ -712,7 +712,7 @@
 {
 "word": "쌓이다",
 "rd": "ssaida",
-"en": "pile up",
+"en": "to be piled up",
 "n": 2
 },
 {
@@ -1132,7 +1132,7 @@
 {
 "word": "라이트",
 "rd": "raiteu",
-"en": "light",
+"en": "light, lamp",
 "n": 2
 },
 {
@@ -1252,7 +1252,7 @@
 {
 "word": "대사",
 "rd": "daesa",
-"en": "line",
+"en": "line (in a script)",
 "n": 2
 },
 {
@@ -1264,7 +1264,7 @@
 {
 "word": "컷",
 "rd": "keot",
-"en": "cut",
+"en": "cut (film)",
 "n": 2
 },
 {
@@ -1408,7 +1408,7 @@
 {
 "word": "턴",
 "rd": "teon",
-"en": "turn",
+"en": "turn (in dance)",
 "n": 2
 },
 {
@@ -1492,13 +1492,13 @@
 {
 "word": "그치다",
 "rd": "geuchida",
-"en": "stop",
+"en": "to stop (rain, crying)",
 "n": 1
 },
 {
 "word": "맛보다",
 "rd": "matboda",
-"en": "taste",
+"en": "to taste",
 "n": 1
 },
 {
@@ -1750,7 +1750,7 @@
 {
 "word": "반납",
 "rd": "bannap",
-"en": "return",
+"en": "returning (an item)",
 "n": 1
 },
 {
@@ -1972,7 +1972,7 @@
 {
 "word": "오른쪽",
 "rd": "oreunjjok",
-"en": "right",
+"en": "right side",
 "n": 1
 },
 {
@@ -2296,7 +2296,7 @@
 {
 "word": "페이퍼",
 "rd": "peipeo",
-"en": "paper",
+"en": "paper (report)",
 "n": 1
 },
 {
@@ -2374,7 +2374,7 @@
 {
 "word": "정거장",
 "rd": "jeonggeojang",
-"en": "stop",
+"en": "stop, station",
 "n": 1
 },
 {
@@ -2560,7 +2560,7 @@
 {
 "word": "해치우다",
 "rd": "haechiuda",
-"en": "knock out",
+"en": "to finish off",
 "n": 1
 },
 {
@@ -2626,7 +2626,7 @@
 {
 "word": "순서",
 "rd": "sunseo",
-"en": "order",
+"en": "order, sequence",
 "n": 1
 },
 {
@@ -2806,7 +2806,7 @@
 {
 "word": "이용권",
 "rd": "iyonggwon",
-"en": "pass",
+"en": "pass, ticket",
 "n": 1
 },
 {
@@ -3016,7 +3016,7 @@
 {
 "word": "승진",
 "rd": "seungjin",
-"en": "promotion",
+"en": "promotion (at work)",
 "n": 1
 },
 {
@@ -3052,7 +3052,7 @@
 {
 "word": "날짜",
 "rd": "naljja",
-"en": "date",
+"en": "date (calendar)",
 "n": 1
 },
 {
@@ -3148,7 +3148,7 @@
 {
 "word": "순대",
 "rd": "sundae",
-"en": "sundae",
+"en": "Korean blood sausage",
 "n": 1
 },
 {
@@ -3430,7 +3430,7 @@
 {
 "word": "차례",
 "rd": "charye",
-"en": "turn",
+"en": "turn, order",
 "n": 1
 },
 {

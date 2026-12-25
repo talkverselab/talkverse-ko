@@ -1,4 +1,5 @@
 import '../core/embed_env.dart';
+import 'dart:async' show unawaited;
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart' show ValueNotifier;
@@ -203,6 +204,7 @@ class DramaService {
     lastOpened = prefs.getString(pk('drama_last'));
     watched.addAll(prefs.getStringList(pk('drama_watched')) ?? const []);
     await ScriptSync.instance.init();
+    unawaited(_loadReadings()); // 원고 읽기보다 훨씬 짧다 — 늦으면 다 읽은 뒤 읽기 표를 다시 만든다
     final read = ScriptSync.instance.rev;
     await _readAll();
     _loaded = true;
@@ -258,7 +260,16 @@ class DramaService {
   DramaEpisode? byId(String id) => _byId[id];
   List<DramaEpisode> get all => _byId.values.toList();
 
-  /// 단어(기본형) → 로마자. 회화 레마에서 모은다 — 복습 카드·단어 시트의 읽기.
+  /// 회화에 안 나오는 낱말의 읽기(assets/seed/readings.json).
+  Map<String, String> _readings = const {};
+  Future<void> _loadReadings() async {
+    try {
+      _readings = (json.decode(await rootBundle.loadString(assetPath('assets/seed/readings.json'))) as Map).cast<String, String>();
+      _romanOf = null;
+    } catch (_) {}
+  }
+
+  /// 단어(기본형) → 로마자. 회화 레마에서 모으고, 회화에 없는 낱말은 [_readings] — 복습 카드·단어 시트의 읽기.
   Map<String, String>? _romanOf;
   Map<String, String> get romanOf => _romanOf ??= () {
     final m = <String, String>{};
@@ -269,6 +280,7 @@ class DramaService {
         }
       }
     }
+    _readings.forEach((w, rd) => m.putIfAbsent(w, () => rd));
     return m;
   }();
   int get total => _byId.length;

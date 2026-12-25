@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 import 'dart:ui' as ui;
 
@@ -51,6 +52,18 @@ void main() {
         await (FontLoader(fam.isEmpty ? 'sans' : fam)..addFont(Future.value(ByteData.sublistView(bytes)))).load();
       }
     }
+  });
+
+  test('단어장 뜻·읽기 — 다른 낱말 뜻이 붙지 않고, 회화에 없는 낱말도 읽기가 있다', () {
+    final en = {for (final w in jsonDecode(File('assets/seed/vocab.json').readAsStringSync()) as List) w['word'] as String: w['gloss_en'] as String};
+    for (final (w, g) in [('강', 'river'), ('달', 'moon'), ('배우', 'actor'), ('삶', 'life'), ('시험', 'exam'), ('길', 'road'), ('비', 'rain')]) {
+      expect(en[w], startsWith(g), reason: w);
+    }
+    final rd = (jsonDecode(File('assets/seed/readings.json').readAsStringSync()) as Map).cast<String, String>();
+    expect(rd['강'], 'gang');
+    expect(rd['못하다'], 'motada');
+    expect(rd.keys.every(en.containsKey), isTrue);
+    expect(rd.values.every((r) => RegExp(r'^[a-z]+$').hasMatch(r)), isTrue);
   });
 
   test('기초 어휘 — L0·L1 내용어만(어미·조사·거친 말 없음), 순위 215위 안', () {

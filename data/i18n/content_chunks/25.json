@@ -1,0 +1,432 @@
+{
+"1": {
+"en": "yes; pardon?; your",
+"ko": "네",
+"hint": "word meaning"
+},
+"2": {
+"en": "to be how",
+"ko": "어떻다",
+"hint": "word meaning"
+},
+"3": {
+"en": "you (between spouses; in writing)",
+"ko": "당신",
+"hint": "word meaning"
+},
+"4": {
+"en": "front; before",
+"ko": "앞",
+"hint": "word meaning"
+},
+"5": {
+"en": "or more; something wrong",
+"ko": "이상",
+"hint": "word meaning"
+},
+"6": {
+"en": "day",
+"ko": "날",
+"hint": "word meaning"
+},
+"7": {
+"en": "continuously",
+"ko": "계속",
+"hint": "word meaning"
+},
+"8": {
+"en": "act, behavior",
+"ko": "짓",
+"hint": "word meaning"
+},
+"9": {
+"en": "other people",
+"ko": "남",
+"hint": "word meaning"
+},
+"10": {
+"en": "week",
+"ko": "주",
+"hint": "word meaning"
+},
+"11": {
+"en": "road, way",
+"ko": "길",
+"hint": "word meaning"
+},
+"12": {
+"en": "shoe; god",
+"ko": "신",
+"hint": "word meaning"
+},
+"13": {
+"en": "door, gate",
+"ko": "문",
+"hint": "word meaning"
+},
+"14": {
+"en": "mouth",
+"ko": "입",
+"hint": "word meaning"
+},
+"15": {
+"en": "affection",
+"ko": "정",
+"hint": "word meaning"
+},
+"16": {
+"en": "river",
+"ko": "강",
+"hint": "word meaning"
+},
+"17": {
+"en": "moon; month",
+"ko": "달",
+"hint": "word meaning"
+},
+"18": {
+"en": "flesh; years old (counter)",
+"ko": "살",
+"hint": "word meaning"
+},
+"19": {
+"en": "rain",
+"ko": "비",
+"hint": "word meaning"
+},
+"20": {
+"en": "danger",
+"ko": "위험",
+"hint": "word meaning"
+},
+"21": {
+"en": "to float, rise; to open (eyes)",
+"ko": "뜨다",
+"hint": "word meaning"
+},
+"22": {
+"en": "ten; fever",
+"ko": "열",
+"hint": "word meaning"
+},
+"23": {
+"en": "tiger",
+"ko": "범",
+"hint": "word meaning"
+},
+"24": {
+"en": "apple; apology",
+"ko": "사과",
+"hint": "word meaning"
+},
+"25": {
+"en": "small clinic; lawmaker",
+"ko": "의원",
+"hint": "word meaning"
+},
+"26": {
+"en": "arm; eight",
+"ko": "팔",
+"hint": "word meaning"
+},
+"27": {
+"en": "doubt, suspicion",
+"ko": "의심",
+"hint": "word meaning"
+},
+"28": {
+"en": "so, that way",
+"ko": "그리",
+"hint": "word meaning"
+},
+"29": {
+"en": "to take charge of; to smell",
+"ko": "맡다",
+"hint": "word meaning"
+},
+"30": {
+"en": "a certain (unnamed)",
+"ko": "모",
+"hint": "word meaning"
+},
+"31": {
+"en": "thing (that one does); bar",
+"ko": "바",
+"hint": "word meaning"
+},
+"32": {
+"en": "to take off, detach; to let go",
+"ko": "떼다",
+"hint": "word meaning"
+},
+"33": {
+"en": "to act (stubborn, greedy); to put to work",
+"ko": "부리다",
+"hint": "word meaning"
+},
+"34": {
+"en": "bee; punishment",
+"ko": "벌",
+"hint": "word meaning"
+},
+"35": {
+"en": "request; blue (in compounds)",
+"ko": "청",
+"hint": "word meaning"
+},
+"36": {
+"en": "exam, test",
+"ko": "시험",
+"hint": "word meaning"
+},
+"37": {
+"en": "kite; per year",
+"ko": "연",
+"hint": "word meaning"
+},
+"38": {
+"en": "to be empty",
+"ko": "비다",
+"hint": "word meaning"
+},
+"39": {
+"en": "now, at this point",
+"ko": "이만",
+"hint": "word meaning"
+},
+"40": {
+"en": "few; to write down",
+"ko": "적다",
+"hint": "word meaning"
+},
+"41": {
+"en": "boasting; pride",
+"ko": "자랑",
+"hint": "word meaning"
+},
+"42": {
+"en": "to cover, hide",
+"ko": "가리다",
+"hint": "word meaning"
+},
+"43": {
+"en": "actor, actress",
+"ko": "배우",
+"hint": "word meaning"
+},
+"44": {
+"en": "private cram school",
+"ko": "학원",
+"hint": "word meaning"
+},
+"45": {
+"en": "glass (material)",
+"ko": "유리",
+"hint": "word meaning"
+},
+"46": {
+"en": "stone; first birthday",
+"ko": "돌",
+"hint": "word meaning"
+},
+"47": {
+"en": "she",
+"ko": "그녀",
+"hint": "word meaning"
+},
+"48": {
+"en": "early; to tell on; to reach",
+"ko": "이르다",
+"hint": "word meaning"
+},
+"49": {
+"en": "gradually, more and more",
+"ko": "점점",
+"hint": "word meaning"
+},
+"50": {
+"en": "scent; incense",
+"ko": "향",
+"hint": "word meaning"
+},
+"51": {
+"en": "mouse, rat",
+"ko": "쥐",
+"hint": "word meaning"
+},
+"52": {
+"en": "to be fooled",
+"ko": "속다",
+"hint": "word meaning"
+},
+"53": {
+"en": "porridge",
+"ko": "죽",
+"hint": "word meaning"
+},
+"54": {
+"en": "invitation",
+"ko": "초대",
+"hint": "word meaning"
+},
+"55": {
+"en": "sword",
+"ko": "검",
+"hint": "word meaning"
+},
+"56": {
+"en": "empty, vacant",
+"ko": "빈",
+"hint": "word meaning"
+},
+"57": {
+"en": "how (lovely); maybe",
+"ko": "어쩜",
+"hint": "word meaning"
+},
+"58": {
+"en": "to ask; to bury",
+"ko": "묻다",
+"hint": "word meaning"
+},
+"59": {
+"en": "tea; car",
+"ko": "차",
+"hint": "word meaning"
+},
+"60": {
+"en": "sun; year",
+"ko": "해",
+"hint": "word meaning"
+},
+"61": {
+"en": "bridge; leg",
+"ko": "다리",
+"hint": "word meaning"
+},
+"62": {
+"en": "examination; prosecutor",
+"ko": "검사",
+"hint": "word meaning"
+},
+"63": {
+"en": "salty; to squeeze",
+"ko": "짜다",
+"hint": "word meaning"
+},
+"64": {
+"en": "between; relationship",
+"ko": "사이",
+"hint": "word meaning"
+},
+"65": {
+"en": "top, above",
+"ko": "위",
+"hint": "word meaning"
+},
+"66": {
+"en": "crime, sin",
+"ko": "죄",
+"hint": "word meaning"
+},
+"67": {
+"en": "thanks to; virtue",
+"ko": "덕",
+"hint": "word meaning"
+},
+"68": {
+"en": "start, beginning",
+"ko": "시작",
+"hint": "word meaning"
+},
+"69": {
+"en": "request, favor",
+"ko": "부탁",
+"hint": "word meaning"
+},
+"70": {
+"en": "moving house",
+"ko": "이사",
+"hint": "word meaning"
+},
+"71": {
+"en": "tidying up, organizing",
+"ko": "정리",
+"hint": "word meaning"
+},
+"72": {
+"en": "arrival",
+"ko": "도착",
+"hint": "word meaning"
+},
+"73": {
+"en": "giving up",
+"ko": "포기",
+"hint": "word meaning"
+},
+"74": {
+"en": "progress",
+"ko": "진행",
+"hint": "word meaning"
+},
+"75": {
+"en": "will; reliance",
+"ko": "의지",
+"hint": "word meaning"
+},
+"76": {
+"en": "stability",
+"ko": "안정",
+"hint": "word meaning"
+},
+"77": {
+"en": "need",
+"ko": "필요",
+"hint": "word meaning"
+},
+"78": {
+"en": "opposite; opposition",
+"ko": "반대",
+"hint": "word meaning"
+},
+"79": {
+"en": "structure; rescue",
+"ko": "구조",
+"hint": "word meaning"
+},
+"80": {
+"en": "to search, rummage",
+"ko": "뒤지다",
+"hint": "word meaning"
+},
+"81": {
+"en": "to get better; better",
+"ko": "낫다",
+"hint": "word meaning"
+},
+"82": {
+"en": "incident, case",
+"ko": "사건",
+"hint": "word meaning"
+},
+"83": {
+"en": "Korean blood sausage",
+"ko": "순대",
+"hint": "word meaning"
+},
+"84": {
+"en": "to finish off",
+"ko": "해치우다",
+"hint": "word meaning"
+},
+"85": {
+"en": "time, round; sliced raw fish",
+"ko": "회",
+"hint": "word meaning"
+},
+"86": {
+"en": "before / front; savory pancake",
+"ko": "전",
+"hint": "word meaning"
+}
+}
