@@ -10,7 +10,9 @@ import '../services/learner_prefs.dart';
 /// [next] 가 있으면 켤 때 화면(끝나면 next 로), 없으면 설정에서 연 화면(끝나면 닫는다).
 class SyncScreen extends StatefulWidget {
   final Widget? next;
-  const SyncScreen({super.key, this.next});
+  @visibleForTesting
+  final bool startAsking; // 시험용 — 설정 화면이 목록 확인을 건너뛴다
+  const SyncScreen({super.key, this.next, this.startAsking = false});
 
   /// 이번 실행에서 이 화면을 지났는지 — 화면 언어를 고르면 앱이 처음부터 다시 그려지는데, 그때 이 화면을 또 띄우지 않으려고.
   static bool passed = false;
@@ -23,18 +25,18 @@ enum _Step { checking, offline, ask, loading, failed, done }
 
 class _SyncScreenState extends State<SyncScreen> {
   bool _left = false;
-  late _Step _step = _fromSettings ? _Step.checking : _Step.ask;
+  late _Step _step = _fromSettings && !widget.startAsking ? _Step.checking : _Step.ask;
   bool get _fromSettings => widget.next == null;
 
   @override
   void initState() {
     super.initState();
-    if (_fromSettings) _check();
+    if (_step == _Step.checking) _check();
   }
 
   @override
   void dispose() {
-    ContentSync.instance.cancel(); // 뒤로 가기로 나가도 뒤에서 몰래 받지 않는다
+    if (_step == _Step.loading) ContentSync.instance.cancel(); // 뒤로 가기로 나가도 뒤에서 몰래 받지 않는다
     super.dispose();
   }
 
@@ -46,10 +48,13 @@ class _SyncScreenState extends State<SyncScreen> {
     setState(() => _step = !ok ? _Step.offline : r.pics + r.sounds == 0 ? _Step.done : _Step.ask);
   }
 
+  int _run = 0; // 몇 번째 받기인지 — 멈춘 앞 받기가 늦게 끝나며 지금 화면을 바꾸지 않게
+
   Future<void> _start() async {
+    final run = ++_run;
     setState(() => _step = _Step.loading);
     await ContentSync.instance.download();
-    if (!mounted || _left || _step != _Step.loading) return;
+    if (!mounted || _left || run != _run || _step != _Step.loading) return;
     final r = ContentSync.instance.remaining;
     if (r.pics + r.sounds > 0) {
       setState(() => _step = _Step.failed);

@@ -55,6 +55,7 @@ class ContentSync {
   Directory? _dir;
   final Map<String, String> _index = {}; // 키(?v 뺀 것) → v
   final Map<String, String> _wanted = {}; // 키 → v (이번 버전 목록)
+  final Map<String, String> _otherVoice = {}; // 다른 성별 판 음성(받지는 않고 버전 계산에만)
   String _base = 'https://auth.talkverse.uk/art';
   String? _wantedVersion;
   bool _large = false;
@@ -125,6 +126,7 @@ class ContentSync {
       final (w, s) = await (_get(wordsManifestUrl), _get(sceneManifestUrl)).wait;
       if (w == null || s == null) return false;
       _wanted.clear();
+      _otherVoice.clear();
       final wj = json.decode(w) as Map<String, dynamic>;
       _base = (wj['base'] as String? ?? _base).replaceAll(RegExp(r'/$'), '');
       _applyWords(w);
@@ -142,13 +144,27 @@ class ContentSync {
       } catch (e) {
         debugPrint('ContentSync: 음성 매니페스트 없음 $e');
       }
-      final keys = _wanted.entries.map((e) => '${e.key}@${e.value}').toList()..sort();
-      _wantedVersion = sha1.convert(utf8.encode(keys.join('\n'))).toString().substring(0, 16);
+      _wantedVersion = _versionOf();
       return true;
     } catch (e) {
       debugPrint('ContentSync: 매니페스트 실패 $e');
       return false;
     }
+  }
+
+  /// 그림·소리 버전 — 두 성별 음성을 모두 넣어 계산한다. 「나」의 성별을 바꿔도 버전이 같아 켤 때 다시 묻지 않는다.
+  String _versionOf() {
+    final keys = {..._otherVoice, ..._wanted}.entries.map((e) => '${e.key}@${e.value}').toList()..sort();
+    return sha1.convert(utf8.encode(keys.join('\n'))).toString().substring(0, 16);
+  }
+
+  @visibleForTesting
+  (String, int) versionForTest(String audioManifest, {required bool female}) {
+    _female = female;
+    _wanted.clear();
+    _otherVoice.clear();
+    _applyAudio(audioManifest);
+    return (_versionOf(), _wanted.length);
   }
 
   void _applyWords(String body) {
@@ -187,7 +203,7 @@ class ContentSync {
         if (ep == null || k == null || voice == null || turn is! int) continue;
         String s(String f) => m[f] is String ? m[f] as String : '';
         idx.putIfAbsent(ep, () => {}).putIfAbsent(turn, () => {})[voice] = AudioLine(k, (m['ms'] as num?)?.toInt() ?? 0, s('text'), s('rd'));
-        if (voice == mine) _put(k);
+        _put(k, voice == mine ? _wanted : _otherVoice);
       }
       audioIndex = idx;
       return true;
@@ -217,18 +233,22 @@ class ContentSync {
     }
   }
 
-  void _put(String keyWithV) {
+  void _put(String keyWithV, [Map<String, String>? into]) {
     final i = keyWithV.indexOf('?v=');
     final key = i < 0 ? keyWithV : keyWithV.substring(0, i);
     final v = i < 0 ? '0' : keyWithV.substring(i + 3);
-    _wanted[key] = v;
+    (into ?? _wanted)[key] = v;
   }
 
   /// 모자란 파일을 내려받는다(여러 번 불러도 한 번만 돈다). 끝나면 버전을 저장.
   Future<void>? _running;
   Future<void> download() {
     final r = _running;
-    if (r != null && _cancel) return r.then((_) => download()); // 멈추는 중이면 다 멈춘 다음 새로 시작
+    if (r != null && _cancel) {
+      // 멈추는 중이면 다 멈춘 다음 새로 시작 — 기다리는 사이 또 멈췄으면 시작하지 않는다
+      final n = _stops;
+      return r.then((_) => n == _stops ? download() : null);
+    }
     return _running ??= _download().whenComplete(() => _running = null);
   }
 
@@ -265,6 +285,7 @@ class ContentSync {
 
   /// 받기를 멈춘다 — 받던 연결도 바로 끊는다.
   void cancel() {
+    _stops++;
     if (_running == null) return;
     _cancel = true;
     for (final c in _active.toList()) {
@@ -272,12 +293,14 @@ class ContentSync {
     }
   }
 
+  int _stops = 0; // 멈춘 횟수
   final Set<HttpClient> _active = {};
 
   Future<bool> _fetchFile(String key, String v) async {
     try {
       final f = File('${_dir!.path}/$key');
       await f.parent.create(recursive: true);
+      if (_cancel) return false;
       final client = HttpClient()..connectionTimeout = const Duration(seconds: 10);
       _active.add(client);
       try {
@@ -350,7 +373,7 @@ class ContentSync {
         words++;
       }
     }
-    final kb = cuts * (_large ? 116 : 35) + words * 21 + sounds * 29;
+    final kb = cuts * (_large ? 108 : 35) + words * 21 + sounds * 29;
     return (pics: cuts + words, sounds: sounds, mb: kb == 0 ? 0 : (kb / 1024).ceil());
   }
 
