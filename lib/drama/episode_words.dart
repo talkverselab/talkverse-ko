@@ -3,6 +3,7 @@ import 'package:flutter/foundation.dart' show ValueNotifier;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../core/embed_env.dart';
+import '../data/basic_words.dart';
 import '../db/database.dart';
 import 'drama_service.dart';
 import 'lemma_chips.dart' show lookupLemmas;
@@ -51,7 +52,7 @@ class EpisodeWords {
   /// 순위 [maxRank] 안의 낱말(문법 형태 빼고).
   static Future<KnownWords> known(AppDatabase db, int maxRank) => _known[maxRank] ??= () async {
         final rows = await (db.select(db.vocab)..where((v) => v.rank.isSmallerOrEqualValue(maxRank))).get();
-        return KnownWords([for (final r in rows) if (!_grammar(r.pos)) r]);
+        return KnownWords([for (final r in rows) if (!_grammar(r.pos) && !BasicWords.profane.contains(r.word)) r]);
       }();
 
   /// 「누적 단어 포함」 — 켜면 회화 글에서 앞 구간 낱말에도 노란 줄(베트남어앱과 같이 기본은 끔).

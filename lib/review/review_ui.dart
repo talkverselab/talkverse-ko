@@ -40,7 +40,9 @@ class ReviewTodayCard extends StatelessWidget {
   Widget build(BuildContext context) => ValueListenableBuilder<int>(
         valueListenable: ReviewService.instance.changes,
         builder: (context, _, __) {
-          final plan = ReviewService.instance.plan(candidates);
+          final p = ReviewService.instance.plan(candidates);
+          // 카드로 낼 수 없는 것(단어장에서 뺀 낱말의 옛 기록)은 수에 넣지 않는다 — 세션도 건너뛴다
+          final plan = TodayPlan([for (final id in p.review) if (resolve(id) != null) id], p.fresh);
           final cs = Theme.of(context).colorScheme;
           return Card(
             margin: EdgeInsets.zero,
@@ -170,7 +172,7 @@ class _ReviewSessionScreenState extends State<ReviewSessionScreen> {
 
   Widget _summary(ColorScheme cs) {
     final tomorrow = svc.engine.addDays(1);
-    final dueTomorrow = svc.items.values.where((i) => !i.isNew && i.due.compareTo(tomorrow) <= 0).length;
+    final dueTomorrow = svc.items.values.where((i) => !i.isNew && i.due.compareTo(tomorrow) <= 0 && widget.resolve(i.id) != null).length;
     return Center(
       child: Padding(
         padding: const EdgeInsets.all(24),

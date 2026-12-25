@@ -84,7 +84,7 @@ class _VocabularyScreenState extends State<VocabularyScreen> {
     // 회화 단어 목록은 따로 — 늦게 와도 절벽 단어 화면은 먼저 뜬다
     try {
       final j = json.decode(await ScriptSync.instance.load('freq/conv_words_ko.json')) as Map<String, dynamic>;
-      final conv = [for (final w in (j['words'] as List? ?? const [])) _Word(0, '${w['word']}', '${w['rd'] ?? ''}', '${w['en'] ?? ''}', '회화')];
+      final conv = [for (final w in (j['words'] as List? ?? const [])) if (!BasicWords.profane.contains(w['word'])) _Word(0, '${w['word']}', '${w['rd'] ?? ''}', '${w['en'] ?? ''}', '회화')];
       if (mounted) setState(() => _conv = conv);
     } catch (_) {}
   }

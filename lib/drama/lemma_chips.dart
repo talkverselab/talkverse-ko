@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../core/l10n.dart';
+import '../data/basic_words.dart';
 import '../db/database.dart';
 import '../services/content_sync.dart';
 import '../services/tts_service.dart';
@@ -27,7 +28,7 @@ class LemmaChips extends StatelessWidget {
         _cache[b] = null;
       }
       for (final r in rows) {
-        _cache[r.word] = r;
+        if (!BasicWords.profane.contains(r.word)) _cache[r.word] = r; // 욕설은 단어 카드로 열지 않는다(글자만)
       }
     }
     return {for (final b in bases) if (_cache[b] != null) b: _cache[b]!};

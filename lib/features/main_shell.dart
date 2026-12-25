@@ -5,6 +5,7 @@ import 'package:provider/provider.dart';
 import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
+import '../data/basic_words.dart';
 import '../db/database.dart';
 import '../curriculum/curriculum_screen.dart';
 import '../curriculum/custom_script_screen.dart';
@@ -502,6 +503,7 @@ class _TodayReviewState extends State<_TodayReview> {
     for (final v in rows) {
       if ((v.glossEn ?? '').isEmpty || v.glossEn!.startsWith('(')) continue; // (ending) 같은 문법 조각은 카드로 안 낸다
       if (art.isNotEmpty && !art.containsKey(v.word)) continue;
+      if (BasicWords.profane.contains(v.word)) continue;
       _words['word:${v.word}'] = v;
       cands.add(ReviewCandidate('word:${v.word}'));
     }

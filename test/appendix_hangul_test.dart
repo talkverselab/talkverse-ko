@@ -5,7 +5,12 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:drift/drift.dart' show Value;
+import 'package:drift/native.dart';
 import 'package:k_universe/data/basic_words.dart';
+import 'package:k_universe/db/database.dart';
+import 'package:k_universe/drama/episode_words.dart';
+import 'package:k_universe/drama/lemma_chips.dart';
 import 'package:k_universe/features/appendix/appendix_screen.dart';
 import 'package:k_universe/features/appendix/keyboard_practice_screen.dart';
 import 'package:k_universe/features/hangul/hangul_chart_screen.dart';
@@ -54,6 +59,20 @@ void main() {
     expect(b.every((w) => w.rank <= 215 && w.pos != 'grammar' && !w.en.startsWith('(')), isTrue);
     expect(b.any((w) => BasicWords.skip.contains(w.word)), isFalse);
     expect(b.map((w) => w.word), containsAll(['가다', '먹다', '친구']));
+  });
+
+  test('욕설은 단어 목록에도, 회화 낱말 칩·새 단어에도 나오지 않는다(12-26)', () async {
+    expect(BasicWords.profane, containsAll(['씨발', '지랄']));
+    expect(BasicWords.skip, containsAll(BasicWords.profane));
+    expect(BasicWords.profane.intersection({'새끼', '꺼지다', '놈'}), isEmpty); // 보통 뜻이 있는 말은 그대로
+    expect(words.any((w) => BasicWords.profane.contains(w.word)), isFalse);
+    final db = AppDatabase(NativeDatabase.memory());
+    addTearDown(db.close);
+    await db.batch((b) => b.insertAll(db.vocab, [
+          for (final (i, w) in ['씨발', '지랄', '사랑'].indexed) VocabCompanion.insert(rank: i + 1, word: w, glossEn: const Value('x')),
+        ]));
+    expect((await lookupLemmas(db, ['씨발', '지랄', '사랑'])).keys, ['사랑']);
+    expect((await EpisodeWords.known(db, 104)).exact.keys, ['사랑']);
   });
 
   test('한글 단계 — 모음 21·자음 19·받침 7이 빠짐없이 한 번씩', () {
