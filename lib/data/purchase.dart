@@ -202,6 +202,11 @@ class Purchase {
     _sub = null;
   }
 
+  /// 화면에 알리지 않을 복원인가 — 사용자가 「구매 복원」을 누른 것이 아니고, 시작 때 조용한 조회이거나 통합 앱이 켤 때마다 묻는 조회.
+  @visibleForTesting
+  static bool quietRestore(PurchaseStatus s, {required bool restoring, required bool silent, required bool embedded}) =>
+      s == PurchaseStatus.restored && !restoring && (silent || embedded);
+
   static Future<void> _onUpdates(List<PurchaseDetails> list) async {
     for (final pd in list) {
       final id = _known(pd.productID);
@@ -224,7 +229,7 @@ class Purchase {
               continue;
             }
             _restoredAny = true;
-            if (!(_silent && pd.status == PurchaseStatus.restored)) status.value = pd.status == PurchaseStatus.restored ? 'restored' : 'done';
+            if (!quietRestore(pd.status, restoring: _restoring, silent: _silent, embedded: Embed.embedded)) status.value = pd.status == PurchaseStatus.restored ? 'restored' : 'done';
             if (_restoring) _restoring = false;
           }
       }

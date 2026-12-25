@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:in_app_purchase_android/billing_client_wrappers.dart';
 import 'package:in_app_purchase_android/in_app_purchase_android.dart';
+import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:k_universe/data/purchase.dart';
 
 /// 안드로이드 구독 바꾸기 — 월→연으로 바꿀 때 지금 구독을 넘겨 이중 구독을 막는다.
@@ -35,5 +36,15 @@ void main() {
     expect(exp('lang_ko_1m', DateTime(2026, 8, 1)), DateTime(2026, 12, 28).millisecondsSinceEpoch);
     expect(exp('lang_ko_1m', DateTime(2026, 12, 20)), DateTime(2027, 1, 23).millisecondsSinceEpoch);
     expect(exp('lang_ko_life', DateTime(2026, 8, 1)), 0);
+  });
+
+  test('누르지 않은 복원은 알리지 않고, 누른 복원과 새 구매는 알린다', () {
+    bool q(PurchaseStatus s, {bool restoring = false, bool silent = false, bool embedded = false}) =>
+        Purchase.quietRestore(s, restoring: restoring, silent: silent, embedded: embedded);
+    expect(q(PurchaseStatus.restored, embedded: true), isTrue);
+    expect(q(PurchaseStatus.restored, silent: true), isTrue);
+    expect(q(PurchaseStatus.restored, embedded: true, restoring: true), isFalse);
+    expect(q(PurchaseStatus.purchased, embedded: true), isFalse);
+    expect(q(PurchaseStatus.restored), isFalse);
   });
 }
