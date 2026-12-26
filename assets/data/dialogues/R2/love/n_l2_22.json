@@ -33,7 +33,7 @@
    "num": 1,
    "speaker": "A",
    "ko": "자, 천천히 출발해 봐. 브레이크 밟고 있지?",
-   "rd": "ja, cheoncheonhi chulbalhae bwa. beureikeu balgo itji?",
+   "rd": "ja, cheoncheonhi chulbalhae bwa. beureikeu bapgo itji?",
    "en": "Okay, pull out slowly. Your foot's on the brake, right?",
    "note": "",
    "tags": [],
@@ -57,7 +57,7 @@
     [
      "밟",
      "밟다",
-     "balda"
+     "bapda"
     ]
    ],
    "art": "scene/ko/n_l2_22/cut1"

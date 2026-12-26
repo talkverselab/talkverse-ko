@@ -98,7 +98,7 @@
    "num": 3,
    "speaker": "A",
    "ko": "거기 어떤 사람이 있는데, 자꾸 눈에 밟혀.",
-   "rd": "geogi eotteon sarami inneunde, jakku nune balhyeo.",
+   "rd": "geogi eotteon sarami inneunde, jakku nune balpyeo.",
    "en": "There's this guy there, and I can't stop thinking about him.",
    "note": "",
    "tags": [],
@@ -122,7 +122,7 @@
     [
      "밟혀",
      "밟히다",
-     "balhida"
+     "balpida"
     ]
    ],
    "art": "scene/ko/n_l2_21/cut2"

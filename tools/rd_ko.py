@@ -66,6 +66,10 @@ def _word(word):
             if nxt == 'ㄴ' and f == 'ㅎ':
                 a[2] = 'ㄴ'; continue
         r = REP.get(f, '')
+        if f == 'ㄼ' and nxt == 'ㅎ':  # 밟히다·넓히다 → balpida·neolpida
+            a[2] = 'ㄹ'; b[0] = 'ㅍ'; continue
+        if f == 'ㄼ' and a[0] == 'ㅂ' and a[1] == 0:  # 「밟-」만 자음 앞에서 [밥](표준 발음법 10항): 밟다 → bapda, 밟는 → bamneun
+            a[2] = f = 'ㅂ'; r = 'P'
         if nxt == 'ㅎ' and r in ('K', 'T', 'P') and f not in ('ㅅ', 'ㅆ'):  # 받침 ㄱㄷㅂㅈ + ㅎ → 격음
             b[0] = {'K': 'ㅋ', 'T': 'ㅌ', 'P': 'ㅍ'}[r]; a[2] = SPLIT.get(f, (f, ''))[0] if f in SPLIT and SPLIT[f][0] else ''
             if f == 'ㅈ': b[0] = 'ㅊ'

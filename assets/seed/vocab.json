@@ -17680,8 +17680,8 @@
   "word": "암",
   "freq": 3.054e-05,
   "cum_pct": 90.6021,
-  "gloss_en": "cancer; rock",
-  "pos": "interjection",
+  "gloss_en": "cancer",
+  "pos": "noun",
   "region": "R4+"
  },
  {
@@ -17789,7 +17789,7 @@
   "freq": 3.041e-05,
   "cum_pct": 90.6386,
   "gloss_en": "road",
-  "pos": "adverb",
+  "pos": "noun",
   "region": "R4+"
  },
  {
@@ -17825,7 +17825,7 @@
   "freq": 3.033e-05,
   "cum_pct": 90.6508,
   "gloss_en": "but",
-  "pos": "noun",
+  "pos": "adverb",
   "region": "R4+"
  },
  {

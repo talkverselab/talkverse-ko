@@ -33,7 +33,7 @@
    "num": 1,
    "speaker": "A",
    "ko": "나 큰일 났어. 동아리 선배가 자꾸 눈에 밟혀.",
-   "rd": "na keunil nasseo. dongari seonbaega jakku nune balhyeo.",
+   "rd": "na keunil nasseo. dongari seonbaega jakku nune balpyeo.",
    "en": "I'm in trouble. I can't stop thinking about this senior from my club.",
    "note": "",
    "tags": [],
@@ -67,7 +67,7 @@
     [
      "밟혀",
      "밟히다",
-     "balhida"
+     "balpida"
     ]
    ],
    "art": "scene/ko/n_l2_06/cut1"
