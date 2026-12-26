@@ -19,7 +19,7 @@ def ph_key(x):
 
 def why(r, tr):
     if not isinstance(tr, str) or not tr.strip(): return 'empty'
-    if r['en'] == r.get('ko'): return 'hangul' if HAN.search(tr) else ''  # 편 제목(15번 묶음): 한국어 제목을 옮긴 것 — 한글이 남으면 안 된다
+    if r['en'] == r.get('ko'): return 'hangul' if HAN.search(tr) else 'placeholder' if '{' in tr else ''  # 편 제목(15번)·장면 설명(22·30번): 한국어를 옮긴 것 — 한글이 남으면 안 된다
     org = r['en'] + ' ' + r.get('ko', '')
     if any(h not in org for h in HAN.findall(PH.sub('', tr))): return 'hangul'
     if sorted(map(ph_key, PH.findall(r['en']))) != sorted(map(ph_key, PH.findall(tr))): return 'placeholder'
@@ -43,7 +43,7 @@ def main():
             f = d / f'{n}.json'
             tr = json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}
             for k, r in rows.items():
-                if d.name == 'en' and r['en'] != r.get('ko'): continue  # 영어 묶음은 편 제목만(나머지는 원문이 영어)
+                if d.name == 'en' and r['en'] != r.get('ko'): continue  # 영어 묶음은 편 제목·장면 설명만(나머지는 원문이 영어)
                 w = why(r, tr.get(k))
                 if w: bad.append((n, k, w))
                 else: s[r['en']] = tr[k]

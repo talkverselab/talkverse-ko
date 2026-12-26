@@ -203,7 +203,7 @@ class _SpeakingPracticeScreenState extends State<SpeakingPracticeScreen> {
                         await Navigator.push(
                           context,
                           MaterialPageRoute(
-                            builder: (_) => SpeakingTestScreen.lines(title: tr('예시 10문장'), keyId: 'sample', lines: _samples, stage: _stage),
+                            builder: (_) => SpeakingTestScreen.lines(title: tr('예시 10문장'), keyId: 'sample', lines: [for (final s in _samples) SpeakLine(s.num, s.ko, s.rd, gl(s.en))], stage: _stage),
                           ),
                         );
                         _load();

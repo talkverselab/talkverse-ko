@@ -159,8 +159,14 @@ class DramaEpisode {
     return raw.contains('{name}') ? fillLatin('{name}') : gl(speakerName(sp));
   }
 
-  /// 화면에 보일 장면 설명 — 원고의 「A」(학습자)를 이름(없으면 알렉스·스텔라)으로(일본어앱 2026-11-17 사용자 지시와 같게).
-  String get sceneShown => scene.replaceAllMapped(RegExp(r'(?<![A-Za-z])A(?![A-Za-z]) ?(?=[가-힣])'), (_) => speakerName('A'));
+  /// 화면에 보일 장면 설명 — 화면 언어 번역이 있으면 그것(원문 그대로 찾는다), 없으면 한국어.
+  /// 번역에서는 학습자를 「당신」으로 옮겨 두어 이름을 끼우지 않는다 — 옮긴 글의 「A」는 관사·전치사라 바꾸면 안 된다.
+  /// 한국어 원문의 「A」(학습자)만 이름(없으면 알렉스·스텔라)으로 바꾼다. 뒤가 조사일 때만 띄어쓰기를 붙인다.
+  String get sceneShown {
+    final t = gl(scene);
+    if (t != scene) return t;
+    return scene.replaceAllMapped(RegExp(r'(?<![A-Za-z])A(?![A-Za-z])(?: (?=(?:는|가|의|를|와|도|에게)(?:\s|$))|(?=\s*[가-힣]))'), (_) => speakerName('A'));
+  }
 
   /// 화면에 보일 문장 — 변수 채우기.
   static String fill(String s) => s.replaceAll('{name}', learnerName()).replaceAll(RegExp(r'\{[a-z_]+\}'), '…');
