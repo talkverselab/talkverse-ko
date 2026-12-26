@@ -136,7 +136,6 @@ class DramaEpisode {
   }
 
   bool get cliche => kdrama.isNotEmpty;
-  int get cutCount => (turns.length + 1) ~/ 2;
 
   /// `{name}` 자리가 있는 편인지(있으면 이름이 빈 학습자에게 이름·성별을 묻는다).
   bool get needsName => speakers.values.any((v) => v.contains('{name}')) || turns.any((t) => t.ko.contains('{name}'));

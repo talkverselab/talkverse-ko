@@ -73,7 +73,7 @@ class _SeriesScreenState extends State<SeriesScreen> with DramaRefresh {
   Widget _continueCard(BuildContext context) {
     final last = DramaService.instance.lastOpened == null ? null : DramaService.instance.byId(DramaService.instance.lastOpened!);
     if (last == null) return const SizedBox.shrink();
-    final url = SceneArt.instance.cut(last.id, 1, small: true);
+    final url = SceneArt.instance.cut(last.id, 1, total: last.turns.length, small: true);
     return Padding(
       padding: const EdgeInsets.only(bottom: 14),
       child: Material(
@@ -133,7 +133,7 @@ class _EpisodeCard extends StatelessWidget {
   const _EpisodeCard({required this.ep, required this.no, required this.onTap});
   @override
   Widget build(BuildContext context) {
-    final url = SceneArt.instance.cut(ep.id, 1, small: true);
+    final url = SceneArt.instance.cut(ep.id, 1, total: ep.turns.length, small: true);
     final seen = DramaService.instance.watched.contains(ep.id);
     return SizedBox(
       width: 196,

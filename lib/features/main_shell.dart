@@ -391,7 +391,7 @@ class _TodayCut extends StatelessWidget {
     final list = s.list('R1');
     final e = last ?? (list.isEmpty ? null : list.first);
     if (e == null) return const SizedBox.shrink();
-    final url = SceneArt.instance.cut(e.id, 1);
+    final url = SceneArt.instance.cut(e.id, 1, total: e.turns.length);
     return Material(
       color: Colors.white,
       shape: RoundedRectangleBorder(

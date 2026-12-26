@@ -92,7 +92,7 @@ class _DialogueLevelScreenState extends State<DialogueLevelScreen> with DramaRef
   }
 
   Widget _card(BuildContext context, DramaEpisode ep) {
-    final url = SceneArt.instance.cut(ep.id, 1, small: true);
+    final url = SceneArt.instance.cut(ep.id, 1, total: ep.turns.length, small: true);
     final seen = DramaService.instance.watched.contains(ep.id);
     return SizedBox(
       width: 172,

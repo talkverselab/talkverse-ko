@@ -159,7 +159,7 @@ class _CardArt extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final url = SceneArt.instance.cut(ep.id, t.num);
+    final url = SceneArt.instance.cut(ep.id, t.num, total: ep.turns.length);
     final fallback = Center(child: Text(ep.emoji, style: const TextStyle(fontSize: 72)));
     return Container(
       width: double.infinity,

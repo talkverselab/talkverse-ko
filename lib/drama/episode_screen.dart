@@ -303,7 +303,7 @@ class _ScenePanel extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final t = ep.view(ep.turns[index]);
-    final url = SceneArt.instance.cut(ep.id, t.num);
+    final url = SceneArt.instance.cut(ep.id, t.num, total: ep.turns.length);
     final art = AnimatedSwitcher(
       duration: const Duration(milliseconds: 400),
       child: url == null
@@ -460,7 +460,7 @@ class _NextEpisode extends StatelessWidget {
   const _NextEpisode({required this.ep, required this.next, required this.onReplay, required this.onClose, required this.onCards});
   @override
   Widget build(BuildContext context) {
-    final url = next == null ? null : SceneArt.instance.cut(next!.id, 1);
+    final url = next == null ? null : SceneArt.instance.cut(next!.id, 1, total: next!.turns.length);
     return Container(
       color: const Color(0xCC0A2540),
       alignment: Alignment.center,
