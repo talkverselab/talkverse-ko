@@ -29,6 +29,10 @@ class BasicWords {
   /// 12세 이용가 — 거친 말·「죽다」류는 카드·예시에 넣지 않는다(베트남어앱 키보드 연습과 같은 원칙).
   static const skip = {'새끼', '놈', '년', '죽다', '죽이다', '취하다', ...profane}; // 12+ — 비속어 감탄사·「취하다(drunk)」도 뺀다(uk 공통 판정 10)
 
+  /// 단어 카드로 내지 않는 말 — `grammar/grammar_pieces_ko.json` 의 moved(언어감각으로 옮긴 의존명사)·hide(이름·분석 조각·거친 말·「자살」 같은 말).
+  /// 서버에서 바뀔 수 있다. 회화에서 눌렀을 때 뜻은 그대로 나온다.
+  static Set<String> notCards(Map<String, dynamic> pieces) => {...skip, ...?(pieces['moved'] as List?)?.cast<String>(), ...?(pieces['hide'] as List?)?.cast<String>()};
+
   static Future<List<BasicWord>>? _f;
   static Future<List<BasicWord>> load() => _f ??= () async {
         final raw = await rootBundle.loadString(assetPath('assets/seed/vocab.json'));

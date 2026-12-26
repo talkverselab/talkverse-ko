@@ -71,10 +71,10 @@ class _VocabularyScreenState extends State<VocabularyScreen> {
     final gp = await _grammarPieces();
     final roots = (gp['roots'] as Map?)?.cast<String, dynamic>() ?? const <String, dynamic>{};
     // moved = 의존명사·굳은 표현(언어감각으로 옮김), hide = 이름·분석 조각·욕설
-    final out = {...?(gp['moved'] as List?)?.cast<String>(), ...?(gp['hide'] as List?)?.cast<String>()};
+    final out = BasicWords.notCards(gp);
     final cliff = [
       for (final v in rows)
-        if (v.rank <= maxRank && !BasicWords.skip.contains(v.word) && !out.contains(v.word))
+        if (v.rank <= maxRank && !out.contains(v.word))
           if (v.pos != 'grammar' || v.word == '하다')
             _Word(v.rank, v.word, roman[v.word] ?? '', v.glossEn ?? '', regionOf(v.rank)) // 번역은 _Word.en 에서 한 번만 — 두 번 찾으면 번역이 다른 영어 뜻과 겹친다(fr main → principal)
           else if (roots[v.word] case final r?)

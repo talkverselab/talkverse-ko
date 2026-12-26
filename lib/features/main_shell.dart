@@ -1,3 +1,5 @@
+import 'dart:convert' show json;
+
 import 'package:drift/drift.dart' show OrderingTerm;
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
@@ -20,6 +22,7 @@ import '../review/review_service.dart';
 import '../review/review_ui.dart';
 import '../screens/about_screen.dart';
 import '../services/content_sync.dart';
+import '../services/script_sync.dart';
 import '../services/tts_service.dart';
 import '../ui/mesh_backdrop.dart';
 import '../widgets/achievement_desk.dart';
@@ -499,11 +502,15 @@ class _TodayReviewState extends State<_TodayReview> {
     await ReviewService.instance.load();
     final rows = await (db.select(db.vocab)..orderBy([(t) => OrderingTerm.asc(t.rank)])).get();
     final art = ContentSync.instance.wordIndex;
+    var out = BasicWords.skip; // 단어 목록에서 뺀 말(이름·조각·거친 말)은 복습 카드로도 내지 않는다(12-26)
+    try {
+      out = BasicWords.notCards(json.decode(await ScriptSync.instance.load('grammar/grammar_pieces_ko.json')) as Map<String, dynamic>);
+    } catch (_) {}
     final cands = <ReviewCandidate>[];
     for (final v in rows) {
       if ((v.glossEn ?? '').isEmpty || v.glossEn!.startsWith('(')) continue; // (ending) 같은 문법 조각은 카드로 안 낸다
       if (art.isNotEmpty && !art.containsKey(v.word)) continue;
-      if (BasicWords.profane.contains(v.word)) continue;
+      if (out.contains(v.word)) continue;
       _words['word:${v.word}'] = v;
       cands.add(ReviewCandidate('word:${v.word}'));
     }

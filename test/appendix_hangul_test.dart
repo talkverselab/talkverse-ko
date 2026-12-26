@@ -88,6 +88,17 @@ void main() {
     expect((await EpisodeWords.known(db, 104)).exact.keys, ['사랑']);
   });
 
+  test('이름 조각·「자살」은 단어 카드로 내지 않고, 「계」는 회화에서 뜻이 나온다(12-26)', () {
+    final out = BasicWords.notCards(jsonDecode(File('assets/data/grammar/grammar_pieces_ko.json').readAsStringSync()) as Map<String, dynamic>);
+    expect(out, containsAll(['윤', '희', '태', '계', '민', '으', '홍', '송', '잉', '경', '자살', '옥', '새끼', '씨발']));
+    expect(out, isNot(contains('똥'))); // 흔한 생활 낱말 — 그대로 둔다
+    final gye = (jsonDecode(File('assets/seed/vocab.json').readAsStringSync()) as List).firstWhere((w) => w['word'] == '계')['gloss_en'];
+    expect(gye, 'savings club (gye)');
+    for (final f in Directory('assets/data/i18n_content').listSync().whereType<File>().where((f) => f.path.endsWith('.json') && !f.path.endsWith('/en.json'))) {
+      expect((jsonDecode(f.readAsStringSync())['s'] as Map)[gye], isNotNull, reason: f.path);
+    }
+  });
+
   test('한글 단계 — 모음 21·자음 19·받침 7이 빠짐없이 한 번씩', () {
     final all = [for (final s in hangulSteps) ...s.units];
     expect(all.length, 21 + 19 + 7);
