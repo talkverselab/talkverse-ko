@@ -43,7 +43,7 @@ class EpisodeWords {
     final found = await lookupLemmas(db, [for (final l in order) l.base]);
     return [
       for (final l in order)
-        if (found[l.base] case final v? when v.rank > max && !_grammar(v.pos) && (v.glossEn ?? '').trim().isNotEmpty) IntroWord(v, l.rd),
+        if (found[l.base] case final v? when v.rank > max && !_grammar(v.pos) && (v.glossEn ?? '').trim().isNotEmpty) IntroWord(l.entry(v), l.rd),
     ];
   }
 

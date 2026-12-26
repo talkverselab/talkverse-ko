@@ -49,9 +49,9 @@ class LemmaChips extends StatelessWidget {
           for (final l in lemmas)
             _Chip(
               label: l.base,
-              gloss: gl(found[l.base]?.glossEn ?? ''),
+              gloss: gl(l.gloss.isNotEmpty ? l.gloss : found[l.base]?.glossEn ?? ''),
               compact: compact,
-              onTap: found[l.base] == null ? null : () => showWordSheet(context, found[l.base]!, l.rd),
+              onTap: found[l.base] == null ? null : () => showWordSheet(context, l.entry(found[l.base]!), l.rd),
             ),
         ];
         // compact = 한 줄 가로 스크롤 — 칩이 쌓여 그림을 밀어내지 않게
@@ -69,7 +69,7 @@ class LemmaChips extends StatelessWidget {
 
 /// 단어 시트 — 그림(있으면) · 단어 · 로마자 · 뜻 · 빈도 순위 · 듣기.
 void showWordSheet(BuildContext context, VocabEntry v, String rd) {
-  final art = ContentSync.instance.wordArt(v.word);
+  final art = v.rank == 0 ? null : ContentSync.instance.wordArt(v.word); // 순위 0 = 이 문장만의 뜻(DramaLemma.entry)
   showModalBottomSheet<void>(
     context: context,
     showDragHandle: true,
@@ -90,8 +90,8 @@ void showWordSheet(BuildContext context, VocabEntry v, String rd) {
         if (rd.isNotEmpty) Text(rd, style: const TextStyle(fontSize: 14, color: DramaColors.jade)),
         const SizedBox(height: 10),
         if ((v.glossEn ?? '').isNotEmpty) Text(gl(v.glossEn!), style: const TextStyle(fontSize: 16, color: DramaColors.body)),
-        const SizedBox(height: 10),
-        Text(trf('빈도 {0}위', [v.rank]), style: const TextStyle(fontSize: 12, color: DramaColors.muted)),
+        if (v.rank > 0) const SizedBox(height: 10),
+        if (v.rank > 0) Text(trf('빈도 {0}위', [v.rank]), style: const TextStyle(fontSize: 12, color: DramaColors.muted)),
       ]),
     ),
   );

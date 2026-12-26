@@ -111,6 +111,23 @@ void main() {
     }
   });
 
+  test('꼴이 같은 다른 말은 그 문장의 뜻으로 나온다 — 이 씨·이 회사·저(기요)(12-26)', () {
+    final p = _v('이', 5, 'grammar', '(particle)');
+    DramaLemma at(String f, int n, String b) => _ep('assets/data/dialogues/$f.json').turns.firstWhere((t) => t.num == n).lemmas.firstWhere((l) => l.base == b);
+    expect(at('R1/friends/tv_06', 8, '이').entry(p).glossEn, startsWith('Lee'));
+    expect(at('R2/work/r2_work_b1', 12, '이').entry(p).glossEn, startsWith('this'));
+    expect(at('R3/travel/r3_travel_b1', 9, '이').entry(p).glossEn, startsWith('this'));
+    expect(at('R2/work/r2_work_b1', 12, '저').entry(p), p); // 따로 적지 않은 말은 단어장 뜻 그대로
+    final ja = (jsonDecode(File('assets/data/i18n_content/ja.json').readAsStringSync())['s'] as Map);
+    for (final f in Directory('assets/data/dialogues').listSync(recursive: true).whereType<File>().where((f) => f.path.endsWith('.json'))) {
+      for (final t in (jsonDecode(f.readAsStringSync())['turns'] as List? ?? const [])) {
+        for (final l in (t['lemmas'] as List? ?? const [])) {
+          if ((l as List).length > 3) expect(ja[l[3]], isNotNull, reason: '${f.path} $l');
+        }
+      }
+    }
+  });
+
   testWidgets('새 단어: 한 칸씩 넘기고, 마지막에서 다음을 누르면 끝', (t) async {
     SharedPreferences.setMockInitialValues({});
     var done = 0;

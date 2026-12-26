@@ -90,7 +90,7 @@ class _LemmaTextState extends State<LemmaText> {
       if (v == null) {
         spans.add(TextSpan(text: l.surface));
       } else {
-        final rec = TapGestureRecognizer()..onTap = () => showWordSheet(context, v, l.rd);
+        final rec = TapGestureRecognizer()..onTap = () => showWordSheet(context, l.entry(v), l.rd);
         _recs.add(rec);
         spans.add(TextSpan(
           text: l.surface,

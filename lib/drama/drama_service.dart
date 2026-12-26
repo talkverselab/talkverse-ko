@@ -2,12 +2,14 @@ import '../core/embed_env.dart';
 import 'dart:async' show unawaited;
 import 'dart:convert';
 
+import 'package:drift/drift.dart' show Value;
 import 'package:flutter/foundation.dart' show ValueNotifier;
 import 'package:flutter/services.dart' show AssetManifest, rootBundle;
 import 'package:flutter/widgets.dart' show State, StatefulWidget;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../data/account.dart';
+import '../db/database.dart' show VocabEntry;
 import '../services/content_sync.dart';
 import '../services/learner_prefs.dart';
 import '../services/script_sync.dart';
@@ -16,10 +18,13 @@ import '../core/l10n.dart';
 /// 드라마 회화(R0~R4 · 주제별 JSON) 로더 — 일본어앱 dialogue_service 를 한국어 필드로 옮김(2026-11-03).
 /// 파일 `assets/data/dialogues/R<레벨>/<주제>/<편id>.json`, 구조는 `assets/data/dialogues/README.md`.
 /// 턴: ko(한국어) · rd(로마자) · en(영어) · note(영어 메모) · art(장면 컷 키 `scene/ko/<편id>/cut<N>`, A·B 쌍의 첫 턴).
-/// 문장 내용어 — [표면형, 기본형, 로마자](tools/add_lemmas.py).
+/// 문장 내용어 — [표면형, 기본형, 로마자](tools/add_lemmas.py). 꼴은 같고 뜻이 다른 말(이 회사의 「이」 ≠ 조사 「이」)은 넷째 칸에 이 문장에서의 뜻(영어).
 class DramaLemma {
-  final String surface, base, rd;
-  const DramaLemma(this.surface, this.base, this.rd);
+  final String surface, base, rd, gloss;
+  const DramaLemma(this.surface, this.base, this.rd, [this.gloss = '']);
+
+  /// 단어장 항목 [v] 를 이 문장의 뜻으로 — 순위·그림은 다른 뜻의 것이라 순위 0(단어창에서 둘 다 안 보임).
+  VocabEntry entry(VocabEntry v) => gloss.isEmpty ? v : v.copyWith(glossEn: Value(gloss), rank: 0);
 }
 
 class DramaTurn {
@@ -81,7 +86,7 @@ class DramaTurn {
         art: j['art'] as String?,
         lemmas: [
           for (final l in (j['lemmas'] as List? ?? const []))
-            if (l is List && l.length >= 2) DramaLemma('${l[0]}', '${l[1]}', l.length > 2 ? '${l[2]}' : ''),
+            if (l is List && l.length >= 2) DramaLemma('${l[0]}', '${l[1]}', l.length > 2 ? '${l[2]}' : '', l.length > 3 ? '${l[3]}' : ''),
         ],
         voiceAlt: [for (final a in (j['voice_alt'] as List? ?? const [])) '$a'],
       );

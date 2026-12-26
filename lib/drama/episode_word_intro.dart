@@ -162,7 +162,7 @@ class _WordCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final art = ContentSync.instance.wordArt(w.word);
+    final art = w.v.rank == 0 ? null : ContentSync.instance.wordArt(w.word); // 이 문장만의 뜻이면 그림이 다른 뜻의 것
     // 아이패드(넓은 화면)에서는 카드·그림을 키운다 — 420 고정이면 가로 화면 가운데에 작게 떴다(12-11)
     final wide = MediaQuery.sizeOf(context).shortestSide >= 600;
     return Center(
